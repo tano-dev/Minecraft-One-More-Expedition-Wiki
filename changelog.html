@@ -266,21 +266,23 @@
   </main>
 
   <script>
-    const FALLBACK_MD = `# Version 1.1 — Waypoint Rework, Holy Water & Major Balance Update
-> **Release Date**: 2026-12-02 • **Server**: One More Expedition (Fabric 26.3)
+    const FALLBACK_VI = `# Version 1.1 — Waypoint Rework, Holy Water & Major Balance Update
+> **Release Date**: 2026-12-02
 
 ## ✨ Tính Năng & Vật Phẩm Mới
 - **Rework Waypoint Hub UI (Warping Wonders)**:
-  - Thay thế dialog cũ bằng **Chest GUI 54 slots** tiếng Anh chuyên nghiệp, hỗ trợ lọc nhanh theo **All / Same Dimension / Overworld / The Nether / The End / My Waypoints / Co-op & Shared / Favorites ★** và tìm kiếm theo tên/chủ nhân.
-  - Hỗ trợ sắp xếp (**Nearest / Name A→Z / Newest / By Owner**), lọc **Public / Private**, ghim **Favorites ★**, hiển thị icon đầu thực tế của Waypoint Hub và đọc trực tiếp **Warmup / EXP Cost** từ cài đặt server.
-  - Chủ sở hữu có thể **bật/tắt Private 1-click**, **đổi tên / màu / mô tả / thông báo TP** và **quản lý Whitelist** ngay trong UI.
-  - Tự động hiện bảng **Sign đặt tên** ngay khi đặt Waypoint mới (nếu đã đổi tên sẵn trên Anvil thì tự động bỏ qua).
-- **Lệnh Mới \`/mine\` (và \`/mining\`)**: Xem nhanh chỉ số Mine Treasure tương tự \`/trigger mt_stats\`.
-- **2 Vật Phẩm Mới — \`Holy Water\` & \`Bucket of Holy Water\`**:
-  - **Holy Water**: Ép trong Anvil để xóa **1 dòng Curse ngẫu nhiên** khỏi trang bị hoặc Enchanted Book.
-  - **Bucket of Holy Water**: Ép trong Anvil để xóa **TOÀN BỘ Curse** (được bảo vệ chống đặt nước nhầm ra thế giới).
-- **Tọa Độ Tử Vong Riêng Tư (Death Coords)**: Tự động gửi tọa độ nơi vừa chết riêng trong chat cho người chơi.
-- **Nâng cấp \`/code quickcreate\`** (Admin): Chia rõ các nhánh tạo code theo \`prefix (fixed/random)\`, \`money\`, \`xp\`, \`item\`, \`loottable\` và \`enchant\`.`;
+  - Thay thế dialog cũ bằng **Chest GUI 54 slots** tiếng Anh chuyên nghiệp.
+- **Lệnh Mới \`/mine\` (và \`/mining\`)** & **2 Vật Phẩm Mới — \`Holy Water\` & \`Bucket of Holy Water\`**.
+- Xem chi tiết tại [Official Wiki](https://tano-dev.github.io/Minecraft-One-More-Expedition-Wiki/main.html) & [Donate (Vietcombank QR)](https://tano-dev.github.io/Minecraft-One-More-Expedition-Wiki/main.html?donate=vnd).`;
+
+    const FALLBACK_EN = `# Version 1.1 — Waypoint Rework, Holy Water & Major Balance Update
+> **Release Date**: 2026-12-02
+
+## ✨ New Features & Custom Items
+- **Waypoint Hub UI Rework (Warping Wonders)**:
+  - Replaced the old flat dialog with a clean **54-slot Chest GUI**.
+- **New Commands \`/mine\` & \`/mining\`** & **2 New Items — \`Holy Water\` & \`Bucket of Holy Water\`**.
+- Links: [Official Wiki](https://tano-dev.github.io/Minecraft-One-More-Expedition-Wiki/main.html) & [Donate (Vietcombank QR)](https://tano-dev.github.io/Minecraft-One-More-Expedition-Wiki/main.html?donate=vnd).`;
 
     const I18N = {
       vi: {
@@ -295,6 +297,7 @@
       }
     };
 
+    let currentVersion = "v1.1";
     let currentLang = localStorage.getItem("ome_wiki_lang") === "en" ? "en" : "vi";
     if (new URLSearchParams(location.search).get("lang") === "en") currentLang = "en";
 
@@ -306,6 +309,7 @@
       document.getElementById("backBtn").textContent = I18N[currentLang].back;
       document.getElementById("heroTitle").textContent = I18N[currentLang].title;
       document.getElementById("heroSub").textContent = I18N[currentLang].sub;
+      loadVersion(currentVersion);
     }
 
     function escapeHtml(s) {
@@ -314,6 +318,7 @@
 
     function inlineMd(s) {
       return escapeHtml(s)
+        .replace(/\[([^\]]+)\]\((https?:\/\/[^)]+)\)/g, '<a href="$2" target="_blank" rel="noopener noreferrer" style="color:var(--aqua);font-weight:700;text-decoration:underline;">$1 ↗</a>')
         .replace(/`([^`]+)`/g, "<code>$1</code>")
         .replace(/\*\*([^*]+)\*\*/g, "<strong>$1</strong>")
         .replace(/\*([^*]+)\*/g, "<em>$1</em>");
@@ -354,18 +359,19 @@
     }
 
     async function loadVersion(ver) {
+      currentVersion = ver;
+      const file = currentLang === "en" ? `changelogs/${ver}.en.md` : `changelogs/${ver}.md`;
       try {
-        const res = await fetch(`changelogs/${ver}.md?t=${Date.now()}`);
+        const res = await fetch(`${file}?t=${Date.now()}`);
         if (!res.ok) throw new Error("HTTP " + res.status);
         const text = await res.text();
         renderMarkdown(text);
       } catch (e) {
-        renderMarkdown(FALLBACK_MD);
+        renderMarkdown(currentLang === "en" ? FALLBACK_EN : FALLBACK_VI);
       }
     }
 
     setLang(currentLang);
-    loadVersion("v1.1");
   </script>
 </body>
 </html>
