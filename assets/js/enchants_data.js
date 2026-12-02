@@ -18335,35 +18335,6 @@ window.ALL_ENCHANTMENTS = [
     ]
   },
   {
-    "id": "enchantplus:hoe/seiors_oblivion",
-    "namespace": "enchantplus",
-    "raw_name": "hoe/seiors_oblivion",
-    "name": "Seior's Oblivion",
-    "name_vi": "Seior's Oblivion",
-    "tier": "common",
-    "tier_order": 4,
-    "max_level": 1,
-    "anvil_cost": 2,
-    "table": false,
-    "table_weight": 1,
-    "tradeable": false,
-    "loot": true,
-    "source_pack": "NeoEnchant-5.16.0",
-    "supported_items": "#voxel:enchantable/hoes",
-    "gear_categories": [
-      "tool"
-    ],
-    "supported_display": "Hoes",
-    "exclusive_groups": [],
-    "conflicts": [],
-    "description": "Replaces terrain beneath your feet with natural grass/earth blocks.",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantplus:hoe/seiors_oblivion\":1}}] 1",
-    "desc_vi": "Biến đổi địa hình dưới chân thành các khối cỏ và đất tự nhiên.",
-    "item_cats": [
-      "tools"
-    ]
-  },
-  {
     "id": "mt:technical/sense_of_urgency",
     "namespace": "mt",
     "raw_name": "technical/sense_of_urgency",
