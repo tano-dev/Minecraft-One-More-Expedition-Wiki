@@ -1981,7 +1981,7 @@
       pVnd.style.display = !isUsd ? "block" : "none";
     }
 
-    function openSupportModal() {
+    function openSupportModal(defaultTab) {
       const isEn = currentLang === "en";
       const htmlBox = (intro, usdTitle, usdSub, vndTitle, vndSub) => `
         <div style="margin-bottom:12px;">${intro}</div>
@@ -2022,8 +2022,16 @@
           )
         },
         features: {
-          en: ["Include your Minecraft IGN in the transfer note / Ko-fi message", "Supporters receive exclusive Cosmetic Prefix Vouchers & Discord role"],
-          vi: ["Nhớ ghi kèm tên nhân vật (IGN) trong nội dung chuyển khoản / lời nhắn Ko-fi", "Người ủng hộ sẽ nhận Prefix Cosmetic Voucher kỷ niệm & role trên Discord"]
+          en: [
+            "Include your Minecraft IGN in the transfer note / Ko-fi message",
+            "Supporters receive exclusive Cosmetic Prefix Vouchers & Discord role",
+            "If you have any issues or questions, please DM on Discord: tanokhoi (Discord ID: 419144696841895949)"
+          ],
+          vi: [
+            "Nhớ ghi kèm tên nhân vật (IGN) trong nội dung chuyển khoản / lời nhắn Ko-fi",
+            "Người ủng hộ sẽ nhận Prefix Cosmetic Voucher kỷ niệm & role trên Discord",
+            "Nếu có vấn đề hay thắc mắc gì, vui lòng liên hệ riêng trên Discord: tanokhoi (ID Discord: 419144696841895949)"
+          ]
         }
       };
       openCategoryModal({
@@ -2033,6 +2041,9 @@
         sub: { en: "Keep the server running 24/7", vi: "Duy trì máy chủ 24/7" },
         subItems: [sub]
       });
+      if (defaultTab === "vnd" || defaultTab === "usd") {
+        switchDonateTab(defaultTab);
+      }
     }
 
     function applyTranslations() {
@@ -3102,6 +3113,12 @@
 
     localStorage.removeItem("ome_wiki_bg_test");
     loadCustomEdits();
+    const _omeParams = new URLSearchParams(location.search);
+    const _omeDonate = (_omeParams.get("donate") || "").toLowerCase();
+    const _omeAutoSupport = _omeDonate || (location.hash === "#donate-vnd" ? "vnd" : (location.hash === "#support" ? "1" : ""));
+    if ((_omeDonate === "vnd" || _omeDonate === "vietcombank" || location.hash === "#donate-vnd") && !_omeParams.has("lang")) {
+      currentLang = "vi";
+    }
     if (location.protocol === "file:" || ["localhost", "127.0.0.1"].includes(location.hostname) || location.search.includes("edit=1")) {
       const edBtn = document.getElementById("mainEditModeBtn");
       if (edBtn) edBtn.style.display = "inline-flex";
@@ -3118,7 +3135,10 @@
       const h = document.getElementById("langPointerHint");
       if (h) h.style.display = "block";
     }
-    if (localStorage.getItem(DONT_SHOW_KEY) !== "true") {
+    if (_omeAutoSupport) {
+      const tab = (_omeAutoSupport === "vnd" || _omeAutoSupport === "vietcombank") ? "vnd" : (_omeAutoSupport === "usd" ? "usd" : undefined);
+      openSupportModal(tab);
+    } else if (localStorage.getItem(DONT_SHOW_KEY) !== "true") {
       document.getElementById("langModal").classList.add("active");
     }
   </script>
