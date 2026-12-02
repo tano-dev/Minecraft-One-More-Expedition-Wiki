@@ -467,14 +467,26 @@
           <div class="recipe-showcase">
             <div class="info-card highlight">
               <div class="info-head">
-                <div class="info-title"><img class="mc-pixel" src="assets/icons/mc/smithing_table.png" alt=""/>Too Expensive Extractor</div>
-                <span class="badge gold">EPIC • SMITHING</span>
+                <div class="info-title"><img class="mc-pixel" src="assets/icons/mc/anvil.png" alt=""/>Too Expensive Extractor</div>
+                <span class="badge gold">EPIC • ANVIL</span>
               </div>
               ${craft3x3(teeGrid, "paper", 1, "Too Expensive Extractor", true)}
               <p class="recipe-note">
                 ${vi
-                  ? "<strong>Nguyên liệu:</strong> 6× Amethyst Shard + 2× Echo Shard + 1× Paper.<br/><strong>Cách dùng:</strong> Đặt trang bị bị lỗi <em>Too Expensive!</em> cùng Extractor vào <strong>Bàn Rèn (Smithing Table)</strong> để xóa giới hạn sửa đồ mà vẫn giữ nguyên phù phép."
-                  : "<strong>Ingredients:</strong> 6× Amethyst Shard + 2× Echo Shard + 1× Paper.<br/><strong>Usage:</strong> Combine your <em>Too Expensive!</em> gear with the Extractor in a <strong>Smithing Table</strong> to reset its anvil repair cost while keeping all enchants."}
+                  ? "<strong>Nguyên liệu:</strong> 6× Amethyst Shard + 2× Echo Shard + 1× Paper.<br/><strong>Cách dùng:</strong> Đặt trang bị/sách bị lỗi <em>Too Expensive!</em> cùng Extractor vào <strong>Đe (Anvil)</strong> để xóa giới hạn sửa đồ và cộng thêm 1 lần bypass Anvil."
+                  : "<strong>Ingredients:</strong> 6× Amethyst Shard + 2× Echo Shard + 1× Paper.<br/><strong>Usage:</strong> Combine your <em>Too Expensive!</em> gear/book with the Extractor in an <strong>Anvil</strong> to reset its repair cost and grant +1 Anvil bypass charge."}
+              </p>
+            </div>
+
+            <div class="info-card highlight">
+              <div class="info-head">
+                <div class="info-title"><img class="mc-pixel" src="assets/icons/mc/ghast_tear.png" alt=""/>Holy Water &amp; Bucket of Holy Water</div>
+                <span class="badge aqua">RARE / EPIC • ANVIL</span>
+              </div>
+              <p class="recipe-note">
+                ${vi
+                  ? "<strong>Holy Water (Ghast Tear):</strong> Ép vào <strong>Đe (Anvil)</strong> với trang bị hoặc Enchanted Book để xóa <strong>1 dòng Curse ngẫu nhiên</strong> (1 EXP Lv).<br/><strong>Bucket of Holy Water (Water Bucket):</strong> Ép vào <strong>Đe (Anvil)</strong> để xóa <strong>TOÀN BỘ Curse</strong> (3 EXP Lv) và được bảo vệ chống đặt nước nhầm."
+                  : "<strong>Holy Water (Ghast Tear):</strong> Combine with Gear or an Enchanted Book in an <strong>Anvil</strong> to remove <strong>1 random Curse</strong> (1 EXP Lv).<br/><strong>Bucket of Holy Water (Water Bucket):</strong> Combine in an <strong>Anvil</strong> to remove <strong>ALL Curses</strong> (3 EXP Lv); protected against accidental placement."}
               </p>
             </div>
 

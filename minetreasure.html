@@ -369,7 +369,7 @@
       <div class="sec-card">
         <div class="sec-head">
           <h2 class="sec-title" id="mechTitle">Cơ Chế Hoạt Động (Mine Treasure v1.6.5)</h2>
-          <code>/trigger mt_stats</code>
+          <code>/mine (/mining)</code>
         </div>
         <div class="mech-grid" id="mechGrid"></div>
       </div>
@@ -762,11 +762,11 @@
       document.getElementById("mechGrid").innerHTML = (vi ? [
         ["1. Đào Block & Roll Kho Báu", ["Hỗ trợ <strong>43 loại block</strong> tự nhiên (Đá, Deepslate, Quặng, Netherrack, End Stone, Terracotta...).", "Mỗi block thuộc 1 trong 8 nhóm hệ số từ <code>0.4x</code> (Low) đến <code>2.0x</code> (Diamond/Emerald Ore).", "Mỗi lần đập block sẽ roll độc lập từng hạng: Common, Rare, Epic, Legendary, Mythical."]],
         ["2. Phụ Thuộc Biome Đang Đứng", ["Rương rơi ra sẽ lấy bảng loot theo <strong>Biome nơi bạn đang đào</strong> (23 nhóm Biome từ Overworld, Hang sâu, Nether đến The End).", "Mỗi Biome có <strong>vũ khí / giáp độc quyền</strong> riêng (VD: <em>Rift Axe</em> ở Deep Dark, <em>Soul Scythe</em> ở Soul Sand Valley)."]],
-        ["3. Số Rolls & Thống Kê", ["Số vật phẩm trong mỗi rương dùng công thức <code>Scaled Binomial + Bonus Rolls</code> (Legendary/Mythical cho nhiều roll hơn).", "Dùng lệnh <code>/trigger mt_stats</code> trong game để xem tổng số rương đã đào và thời gian Charm còn lại."]]
+        ["3. Số Rolls & Thống Kê", ["Số vật phẩm trong mỗi rương dùng công thức <code>Scaled Binomial + Bonus Rolls</code> (Legendary/Mythical cho nhiều roll hơn).", "Dùng lệnh <code>/mine</code> (hoặc <code>/mining</code>, <code>/trigger mt_stats</code>) trong game để xem tổng số rương đã đào và thời gian Charm còn lại."]]
       ] : [
         ["1. Block Mining & Chest Rolls", ["Supports <strong>43 natural blocks</strong> (Stone, Deepslate, Ores, Netherrack, End Stone, Terracotta...).", "Each block belongs to 1 of 8 multiplier tiers from <code>0.4x</code> (Low) up to <code>2.0x</code> (Diamond/Emerald Ore).", "Breaking a block independently rolls Common, Rare, Epic, Legendary, and Mythical."]],
         ["2. Biome-Based Loot Tables", ["Unearthed chests pull from the <strong>Biome you are mining in</strong> (23 Biome groups across Overworld, Caves, Nether & The End).", "Each Biome features <strong>exclusive weapons/armor</strong> (e.g. <em>Rift Axe</em> in Deep Dark, <em>Soul Scythe</em> in Soul Sand Valley)."]],
-        ["3. Chest Rolls & Stats", ["Item count per chest uses <code>Scaled Binomial + Bonus Rolls</code> (higher tiers grant more bonus rolls).", "Run <code>/trigger mt_stats</code> in-game to inspect total chests mined and remaining Charm duration."]]
+        ["3. Chest Rolls & Stats", ["Item count per chest uses <code>Scaled Binomial + Bonus Rolls</code> (higher tiers grant more bonus rolls).", "Run <code>/mine</code> (or <code>/mining</code>, <code>/trigger mt_stats</code>) in-game to inspect total chests mined and remaining Charm duration."]]
       ]).map(([t, pts]) => `<div class="mech-box"><h3>${t}</h3><ul>${pts.map(p => `<li>${p}</li>`).join("")}</ul></div>`).join("");
 
       const charmDurs = { common: "30s", rare: "120s (2m)", epic: "300s (5m)", legendary: "600s (10m)" };
