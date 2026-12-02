@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#f5c451" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="One More Expedition • KHTN 26.3" />
+  <meta property="og:title" content="Update & Changelog (V1.1) — One More Expedition Wiki" />
+  <meta property="og:description" content="Latest server updates, new items, Waypoint Hub rework, balance changes & bugfixes." />
+  <meta property="og:url" content="https://tano-dev.github.io/Minecraft-One-More-Expedition-Wiki/changelog.html" />
+  <meta property="og:image" content="https://tano-dev.github.io/Minecraft-One-More-Expedition-Wiki/assets/server-icon.png" />
+  <title>Update &amp; Changelog — One More Expedition Wiki</title>
+  <link rel="icon" type="image/png" href="assets/server-icon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/wiki-header.css" />
+  <script src="assets/wiki-lang-sync.js"></script>
+  <style>
+    :root {
+      --bg-dark: #0d131f;
+      --card-bg: rgba(18, 24, 38, 0.88);
+      --card-inner: rgba(25, 34, 52, 0.78);
+      --border-card: rgba(255, 255, 255, 0.1);
+      --text-main: #f1f5f9;
+      --text-muted: #94a3b8;
+      --gold-primary: #f5c451;
+      --aqua: #38bdf8;
+      --green: #4ade80;
+      --epic: #e879f9;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      color: var(--text-main);
+      min-height: 100vh;
+      line-height: 1.6;
+      background-color: var(--bg-dark);
+      position: relative;
+      -webkit-font-smoothing: antialiased;
+    }
+    .minecraft-bg-fixed {
+      position: fixed;
+      inset: 0;
+      z-index: -10;
+      pointer-events: none;
+      background: #101726 url('assets/bg.jpg') no-repeat center center / cover;
+    }
+    .minecraft-bg-overlay {
+      position: absolute;
+      inset: 0;
+      background: radial-gradient(circle at 50% 25%, rgba(15, 23, 42, 0.45) 0%, rgba(7, 10, 18, 0.84) 100%);
+    }
+    .mc-pixel { image-rendering: pixelated; image-rendering: crisp-edges; }
+    .header-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+      padding: 10px 24px;
+      background: rgba(11, 15, 23, 0.94);
+      backdrop-filter: blur(14px);
+      border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      flex-wrap: wrap;
+    }
+    .brand-group { display: flex; align-items: center; gap: 10px; text-decoration: none; }
+    .brand-cube-icon { width: 32px; height: 32px; border-radius: 6px; }
+    .brand-text-stack { display: flex; flex-direction: column; line-height: 1.15; }
+    .brand-khtn { font-size: 0.95rem; font-weight: 800; color: #fff; }
+    .brand-wiki { font-size: 0.72rem; font-weight: 600; color: var(--gold-primary); }
+    .nav-tabs-pill {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      background: rgba(255, 255, 255, 0.04);
+      padding: 4px;
+      border-radius: 10px;
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      flex-wrap: wrap;
+    }
+    .nav-tab-btn {
+      padding: 6px 13px;
+      font-size: 0.82rem;
+      font-weight: 700;
+      color: var(--text-muted);
+      background: transparent;
+      border: 1px solid transparent;
+      border-radius: 7px;
+      text-decoration: none;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      transition: all 0.15s ease;
+    }
+    .nav-tab-btn:hover { color: #fff; background: rgba(255, 255, 255, 0.06); }
+    .lang-pill {
+      display: inline-flex;
+      background: #0d1118;
+      border: 1px solid #2d3648;
+      border-radius: 8px;
+      padding: 2px;
+      gap: 2px;
+    }
+    .lang-btn {
+      border: none;
+      background: transparent;
+      color: var(--text-muted);
+      font-size: 0.76rem;
+      font-weight: 800;
+      padding: 5px 10px;
+      border-radius: 6px;
+      cursor: pointer;
+      font-family: inherit;
+    }
+    .lang-btn.active { background: var(--gold-primary); color: #111827; }
+    .page-wrap { max-width: 980px; margin: 26px auto 54px; padding: 0 20px; }
+    .back-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 16px;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+    .back-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 7px 14px;
+      border-radius: 9px;
+      background: var(--card-bg);
+      border: 1px solid var(--border-card);
+      color: #fff;
+      text-decoration: none;
+      font-size: 0.84rem;
+      font-weight: 700;
+      backdrop-filter: blur(10px);
+    }
+    .back-btn:hover { border-color: rgba(245, 196, 81, 0.5); color: var(--gold-primary); }
+    .version-pills { display: flex; gap: 8px; flex-wrap: wrap; }
+    .ver-pill {
+      padding: 6px 13px;
+      border-radius: 8px;
+      background: rgba(245, 196, 81, 0.14);
+      border: 1px solid rgba(245, 196, 81, 0.45);
+      color: var(--gold-primary);
+      font-size: 0.8rem;
+      font-weight: 800;
+      cursor: pointer;
+      font-family: inherit;
+    }
+    .ver-pill.active { background: var(--gold-primary); color: #111827; }
+    .hero-card {
+      background: var(--card-bg);
+      border: 1px solid var(--border-card);
+      border-radius: 16px;
+      padding: 22px 24px;
+      backdrop-filter: blur(12px);
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      margin-bottom: 18px;
+    }
+    .hero-icon-box {
+      width: 58px;
+      height: 58px;
+      border-radius: 14px;
+      background: rgba(10, 14, 23, 0.8);
+      border: 1px solid rgba(245, 196, 81, 0.3);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+    .hero-icon-box img { width: 34px; height: 34px; }
+    .hero-title { font-size: 1.45rem; font-weight: 800; color: #fff; }
+    .hero-sub { font-size: 0.9rem; color: var(--text-muted); margin-top: 2px; }
+    .md-card {
+      background: var(--card-bg);
+      border: 1px solid var(--border-card);
+      border-radius: 16px;
+      padding: 24px 26px;
+      backdrop-filter: blur(12px);
+    }
+    .md-h1 { font-size: 1.3rem; font-weight: 800; color: var(--gold-primary); margin-bottom: 6px; }
+    .md-quote {
+      background: rgba(56, 189, 248, 0.08);
+      border-left: 3px solid var(--aqua);
+      padding: 8px 12px;
+      border-radius: 0 8px 8px 0;
+      color: #cbd5e1;
+      font-size: 0.85rem;
+      margin-bottom: 18px;
+    }
+    .md-section {
+      background: var(--card-inner);
+      border: 1px solid rgba(255, 255, 255, 0.07);
+      border-radius: 12px;
+      padding: 16px 18px;
+      margin-bottom: 14px;
+    }
+    .md-h2 { font-size: 1.04rem; font-weight: 800; color: #fff; margin-bottom: 10px; }
+    .md-ul { list-style: none; display: flex; flex-direction: column; gap: 7px; }
+    .md-li { position: relative; padding-left: 16px; font-size: 0.89rem; color: #e2e8f0; }
+    .md-li::before { content: "•"; position: absolute; left: 2px; color: var(--gold-primary); font-weight: 900; }
+    .md-li.sub { margin-left: 18px; color: #cbd5e1; font-size: 0.85rem; }
+    .md-li.sub::before { content: "◦"; color: var(--aqua); }
+    code {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.82em;
+      background: rgba(15, 23, 42, 0.9);
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      color: #fde68a;
+      padding: 1px 6px;
+      border-radius: 5px;
+    }
+    strong { color: #fff; }
+  </style>
+</head>
+<body>
+  <div class="minecraft-bg-fixed"><div class="minecraft-bg-overlay"></div></div>
+
+  <header class="header-bar">
+    <a class="brand-group" href="main.html">
+      <img class="brand-cube-icon mc-pixel" src="assets/server-icon.png" alt="Logo" />
+      <div class="brand-text-stack">
+        <span class="brand-khtn">ONE MORE EXPEDITION</span>
+        <span class="brand-wiki">Update &amp; Changelog</span>
+      </div>
+    </a>
+    <div class="nav-tabs-pill">
+      <a class="nav-tab-btn" href="main.html" id="navHome">🏠 Wiki Home</a>
+      <a class="nav-tab-btn" href="changelog.html" style="color:#fff;background:rgba(245,196,81,0.16);border-color:rgba(245,196,81,0.4);">📜 Changelog</a>
+    </div>
+    <div class="lang-pill">
+      <button type="button" class="lang-btn active" id="btnVi" onclick="setLang('vi')">VI</button>
+      <button type="button" class="lang-btn" id="btnEn" onclick="setLang('en')">EN</button>
+    </div>
+  </header>
+
+  <main class="page-wrap">
+    <div class="back-bar">
+      <a class="back-btn" href="main.html" id="backBtn">◀ Quay lại Wiki</a>
+      <div class="version-pills">
+        <button type="button" class="ver-pill active" onclick="loadVersion('v1.1')">V1.1 (Latest)</button>
+      </div>
+    </div>
+
+    <section class="hero-card">
+      <div class="hero-icon-box">
+        <img class="mc-pixel" src="assets/icons/writable_book.png" alt="Changelog" />
+      </div>
+      <div>
+        <h1 class="hero-title" id="heroTitle">Update &amp; Changelog — V1.1</h1>
+        <p class="hero-sub" id="heroSub">Tổng hợp toàn bộ tính năng mới, cân bằng và bản vá lỗi mới nhất của server.</p>
+      </div>
+    </section>
+
+    <article class="md-card" id="changelogContent">
+      <p style="color:var(--text-muted);">Loading changelog...</p>
+    </article>
+  </main>
+
+  <script>
+    const FALLBACK_MD = `# Version 1.1 — Waypoint Rework, Holy Water & Major Balance Update
+> **Release Date**: 2026-12-02 • **Server**: One More Expedition (Fabric 26.3)
+
+## ✨ Tính Năng & Vật Phẩm Mới
+- **Rework Waypoint Hub UI (Warping Wonders)**:
+  - Thay thế dialog cũ bằng **Chest GUI 54 slots** tiếng Anh chuyên nghiệp, hỗ trợ lọc nhanh theo **All / Same Dimension / Overworld / The Nether / The End / My Waypoints / Co-op & Shared / Favorites ★** và tìm kiếm theo tên/chủ nhân.
+  - Hỗ trợ sắp xếp (**Nearest / Name A→Z / Newest / By Owner**), lọc **Public / Private**, ghim **Favorites ★**, hiển thị icon đầu thực tế của Waypoint Hub và đọc trực tiếp **Warmup / EXP Cost** từ cài đặt server.
+  - Chủ sở hữu có thể **bật/tắt Private 1-click**, **đổi tên / màu / mô tả / thông báo TP** và **quản lý Whitelist** ngay trong UI.
+  - Tự động hiện bảng **Sign đặt tên** ngay khi đặt Waypoint mới (nếu đã đổi tên sẵn trên Anvil thì tự động bỏ qua).
+- **Lệnh Mới \`/mine\` (và \`/mining\`)**: Xem nhanh chỉ số Mine Treasure tương tự \`/trigger mt_stats\`.
+- **2 Vật Phẩm Mới — \`Holy Water\` & \`Bucket of Holy Water\`**:
+  - **Holy Water**: Ép trong Anvil để xóa **1 dòng Curse ngẫu nhiên** khỏi trang bị hoặc Enchanted Book.
+  - **Bucket of Holy Water**: Ép trong Anvil để xóa **TOÀN BỘ Curse** (được bảo vệ chống đặt nước nhầm ra thế giới).
+- **Tọa Độ Tử Vong Riêng Tư (Death Coords)**: Tự động gửi tọa độ nơi vừa chết riêng trong chat cho người chơi.
+- **Nâng cấp \`/code quickcreate\`** (Admin): Chia rõ các nhánh tạo code theo \`prefix (fixed/random)\`, \`money\`, \`xp\`, \`item\`, \`loottable\` và \`enchant\`.`;
+
+    const I18N = {
+      vi: {
+        back: "◀ Quay lại Wiki",
+        title: "Update & Changelog — V1.1",
+        sub: "Tổng hợp toàn bộ tính năng mới, cân bằng và bản vá lỗi mới nhất của server."
+      },
+      en: {
+        back: "◀ Back to Wiki",
+        title: "Update & Changelog — V1.1",
+        sub: "Full patch notes covering new features, balance updates, and bugfixes."
+      }
+    };
+
+    let currentLang = localStorage.getItem("ome_wiki_lang") === "en" ? "en" : "vi";
+    if (new URLSearchParams(location.search).get("lang") === "en") currentLang = "en";
+
+    function setLang(lang) {
+      currentLang = lang === "en" ? "en" : "vi";
+      localStorage.setItem("ome_wiki_lang", currentLang);
+      document.getElementById("btnVi").classList.toggle("active", currentLang === "vi");
+      document.getElementById("btnEn").classList.toggle("active", currentLang === "en");
+      document.getElementById("backBtn").textContent = I18N[currentLang].back;
+      document.getElementById("heroTitle").textContent = I18N[currentLang].title;
+      document.getElementById("heroSub").textContent = I18N[currentLang].sub;
+    }
+
+    function escapeHtml(s) {
+      return String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
+    }
+
+    function inlineMd(s) {
+      return escapeHtml(s)
+        .replace(/`([^`]+)`/g, "<code>$1</code>")
+        .replace(/\*\*([^*]+)\*\*/g, "<strong>$1</strong>")
+        .replace(/\*([^*]+)\*/g, "<em>$1</em>");
+    }
+
+    function renderMarkdown(md) {
+      const lines = md.replace(/\r/g, "").split("\n");
+      let html = "";
+      let inSection = false;
+      let inList = false;
+
+      const closeList = () => { if (inList) { html += "</ul>"; inList = false; } };
+      const closeSection = () => { closeList(); if (inSection) { html += "</section>"; inSection = false; } };
+
+      for (const line of lines) {
+        if (!line.trim()) continue;
+        if (line.startsWith("# ")) {
+          closeSection();
+          html += `<h2 class="md-h1">${inlineMd(line.slice(2))}</h2>`;
+        } else if (line.startsWith("> ")) {
+          closeList();
+          html += `<div class="md-quote">${inlineMd(line.slice(2))}</div>`;
+        } else if (line.startsWith("## ")) {
+          closeSection();
+          html += `<section class="md-section"><h3 class="md-h2">${inlineMd(line.slice(3))}</h3><ul class="md-ul">`;
+          inSection = true;
+          inList = true;
+        } else if (line.startsWith("  - ")) {
+          if (!inList) { html += `<ul class="md-ul">`; inList = true; }
+          html += `<li class="md-li sub">${inlineMd(line.slice(4))}</li>`;
+        } else if (line.startsWith("- ")) {
+          if (!inList) { html += `<ul class="md-ul">`; inList = true; }
+          html += `<li class="md-li">${inlineMd(line.slice(2))}</li>`;
+        }
+      }
+      closeSection();
+      document.getElementById("changelogContent").innerHTML = html;
+    }
+
+    async function loadVersion(ver) {
+      try {
+        const res = await fetch(`changelogs/${ver}.md?t=${Date.now()}`);
+        if (!res.ok) throw new Error("HTTP " + res.status);
+        const text = await res.text();
+        renderMarkdown(text);
+      } catch (e) {
+        renderMarkdown(FALLBACK_MD);
+      }
+    }
+
+    setLang(currentLang);
+    loadVersion("v1.1");
+  </script>
+</body>
+</html>
