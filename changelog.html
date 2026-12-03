@@ -268,7 +268,8 @@
     <div class="back-bar">
       <a class="back-btn" href="main.html" id="backBtn">◀ Quay lại Wiki</a>
       <div class="version-pills">
-        <button type="button" class="ver-pill active" onclick="loadVersion('v1.1')">V1.1 (Latest)</button>
+        <button type="button" class="ver-pill active" onclick="loadVersion('v1.2')">V1.2 (Latest)</button>
+        <button type="button" class="ver-pill" onclick="loadVersion('v1.1')">V1.1</button>
       </div>
     </div>
 
@@ -277,7 +278,7 @@
         <img class="mc-pixel" src="assets/icons/writable_book.png" alt="Changelog" />
       </div>
       <div>
-        <h1 class="hero-title" id="heroTitle">Update &amp; Changelog — V1.1</h1>
+        <h1 class="hero-title" id="heroTitle">Update &amp; Changelog — V1.2</h1>
         <p class="hero-sub" id="heroSub">Tổng hợp toàn bộ tính năng mới, cân bằng và bản vá lỗi mới nhất của server.</p>
       </div>
     </section>
@@ -312,7 +313,7 @@
         navEnchants: "Bách Khoa Phù Phép",
         navFishing: "Bách Khoa Câu Cá",
         back: "◀ Quay lại Wiki",
-        title: "Update & Changelog — V1.1",
+        title: "Update & Changelog — V1.2",
         sub: "Tổng hợp toàn bộ tính năng mới, cân bằng và bản vá lỗi mới nhất của server."
       },
       en: {
@@ -320,12 +321,12 @@
         navEnchants: "Enchantments Wiki",
         navFishing: "Fishing Wiki",
         back: "◀ Back to Wiki",
-        title: "Update & Changelog — V1.1",
+        title: "Update & Changelog — V1.2",
         sub: "Full patch notes covering new features, balance updates, and bugfixes."
       }
     };
 
-    let currentVersion = "v1.1";
+    let currentVersion = "v1.2";
     let currentLang = localStorage.getItem("ome_wiki_lang") === "en" ? "en" : "vi";
     if (new URLSearchParams(location.search).get("lang") === "en") currentLang = "en";
 
