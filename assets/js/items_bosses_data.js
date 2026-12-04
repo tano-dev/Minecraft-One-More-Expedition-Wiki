@@ -10,13 +10,19 @@ const CUSTOM_ITEMS_DATA = [
     "name_en": "Dragonblade",
     "name_vi": "Lưỡi kiếm Rồng thiêng",
     "stats_en": [
-      "Stellarity: Technical/Draconic 1"
+      "+8 Attack Damage (9) • ATK Speed: 1.0 • +0.5 Sweeping • +0.3 Reach",
+      "3 Stacks (16s) → Heavy Punch (8s CD, 40% Armor Pen)",
+      "Wall Slam: 24.0 HP (+4.0/KB Lv) + Voided 12s + 2.75b Splash (4.0 HP)",
+      "Open Air: 7.0 HP (+1.5/KB Lv) + Voided 8s + Slowness VII (1s)"
     ],
     "stats_vi": [
-      "Stellarity: Technical/Draconic 1"
+      "+8 Attack Damage (9) • ATK Speed: 1.0 • +0.5 Sweeping • +0.3 Reach",
+      "Tích 3 tầng (16s) → Trọng kích (CD 8s, xuyên 40% giáp)",
+      "Đập tường: 24.0 HP (+4.0/Lv KB) + Voided 12s + Lan 2.75 khối (4.0 HP)",
+      "Đánh hụt tường: 7.0 HP (+1.5/Lv KB) + Voided 8s + Slowness VII (1s)"
     ],
-    "desc_en": "A fearsome sword with an otherwordly punch! • 'It came from the edge of The End' • ᴛɪᴘ: ᴘᴜɴᴄʜ ᴛʜᴇᴍ ɪɴᴛᴏ ᴡᴀʟʟs",
-    "desc_vi": "Một thanh kiếm cực kì đáng sợ với những nhát trọng kích nằm ngoài sức tưởng tượng! • 'Nó đến từ rìa của The End' • ᴍẹᴏ ɴʜỏ: ʜãʏ đẩʏ ᴋẻ địᴄʜ ᴠàᴏ ᴛườɴɢ",
+    "desc_en": "Draconic greatsword (+8 DMG, 1.0 ATK Speed, +0.5 Sweeping, +0.3 Reach). Stacks to 3 (16s) for a 40% armor-piercing punch (8s CD): wall slam deals 24.0 HP (+4.0/KB Lv), Voided 12s & 2.75-block splash (4.0 HP + Weakness I 3s); open air deals 7.0 HP (+1.5/KB Lv), Voided 8s & Slowness VII (1s).",
+    "desc_vi": "Lưỡi kiếm Rồng thiêng (+8 sát thương, tốc đánh 1.0, +0.5 quét kiếm, +0.3 tầm đánh). Đánh trúng tích tối đa 3 tầng (tồn tại 16s); ngồi rón rén tung nhát trọng kích xuyên 40% giáp (hồi chiêu 8s): đẩy đập tường gây 24.0 HP (+4.0 HP mỗi cấp Knockback), Voided 12s và nổ lan 2.75 khối (4.0 HP + Weakness I 3s); không trúng tường gây 7.0 HP (+1.5/Lv KB), Slowness VII (1s) và Weakness I (7s).",
     "obtain_en": "Ender Dragon Boss Drop / Dragon Altar Crafting (The End)",
     "obtain_vi": "Rơi từ Ender Dragon / Chế tạo tại Dragon Altar (The End)",
     "base_item": "netherite_sword"
@@ -29,20 +35,22 @@ const CUSTOM_ITEMS_DATA = [
     "icon": "assets/icons/items/dnt/keys/ominous_sealing_key.png",
     "custom_tex": true,
     "name_en": "Ominous Sealing Key",
-    "name_vi": "Chìa Khóa Phong Ấn Điềm Gở",
+    "name_vi": "Chìa Khóa Niêm Phong Điềm Gở",
     "stats_en": [
-      "Unlocks Boss Vault",
-      "Structure Progression"
+      "Type: Ominous Trial Key",
+      "Structure: Sealing Halls (Nether)",
+      "Source: Ominous Trial Spawners"
     ],
     "stats_vi": [
-      "Mở Rương Boss Vault",
-      "Tiến trình công trình"
+      "Loại: Ominous Trial Key",
+      "Công trình: Sealing Halls (Nether)",
+      "Nguồn: Ominous Trial Spawner (Blaze/Ghast/Magma Cube)"
     ],
-    "desc_en": "Unlocks high-tier Trial Vaults and sealed treasure rooms inside Dungeons & Taverns / Nova Structures.",
-    "desc_vi": "Dùng để mở khóa Trial Vault cấp cao và phòng kho báu bị niêm phong trong Dungeons & Taverns / Nova Structures.",
-    "obtain_en": "Drops from Structure Trial Spawners & Guarded Vaults (Dungeons & Taverns).",
-    "obtain_vi": "Rơi từ Trial Spawner trong công trình & Rương bảo vệ (Dungeons & Taverns).",
-    "base_item": "trial_key"
+    "desc_en": "Ominous key for the Nether's Sealing Halls, dropped by Ominous Trial Spawners to unlock Ominous Sealing Vaults.",
+    "desc_vi": "Chìa khóa Điềm Gở của công trình Đại Sảnh Niêm Phong (Sealing Halls — Nether). Rơi từ Ominous Trial Spawner (Blaze, Ghast, Magma Cube) để mở Ominous Sealing Vault.",
+    "obtain_en": "Ominous Trial Spawners in Sealing Halls (The Nether)",
+    "obtain_vi": "Ominous Trial Spawner trong Đại Sảnh Niêm Phong (Sealing Halls — Nether)",
+    "base_item": "ominous_trial_key"
   },
   {
     "id": "stellarity:enderite_smithing_template",
@@ -53,10 +61,16 @@ const CUSTOM_ITEMS_DATA = [
     "custom_tex": true,
     "name_en": "Smithing Template",
     "name_vi": "Mẫu rèn",
-    "stats_en": [],
-    "stats_vi": [],
-    "desc_en": "Enderite Upgrade • Netherite Equipment • Only usable at the Altar of The Accursed • %1$s %2$s • %1$s %2$s • %1$s %2$s • %1$s %2$s",
-    "desc_vi": "Nâng cấp Enderit • Trang bị Netherit • Chỉ sử dụng được tại Tế đàn Nguyền rủa • %1$s %2$s • %1$s %2$s • %1$s %2$s • %1$s %2$s",
+    "stats_en": [
+      "Rarity: Rare",
+      "Used at Altar of the Accursed"
+    ],
+    "stats_vi": [
+      "Độ hiếm: Rare",
+      "Dùng tại Altar of the Accursed"
+    ],
+    "desc_en": "Enderite Upgrade Smithing Template for Netherite equipment. Exclusively usable at the Altar of the Accursed after defeating the Ender Dragon.",
+    "desc_vi": "Mẫu rèn Nâng cấp Enderite dành cho trang bị Netherite. Chỉ sử dụng được bằng cách ném kèm nguyên liệu lên Tế đàn Nguyền rủa (Altar of the Accursed) sau khi hạ Ender Dragon.",
     "obtain_en": "Stellarity Structures, End Altar Crafting & End Chests",
     "obtain_vi": "Công trình Stellarity, Chế tạo End Altar & Rương The End",
     "base_item": "endermite_spawn_egg"
@@ -69,11 +83,21 @@ const CUSTOM_ITEMS_DATA = [
     "icon": "assets/icons/items/kattersstructures/the_beast_within.png",
     "custom_tex": true,
     "name_en": "The Beast within",
-    "name_vi": "The Beast within",
-    "stats_en": [],
-    "stats_vi": [],
-    "desc_en": "Consumes 3 Levels to cast",
-    "desc_vi": "Consumes 3 Levels to cast",
+    "name_vi": "Quái Thú Bên Trong (The Beast Within)",
+    "stats_en": [
+      "Cost: 3 XP Levels",
+      "Cast: 1s • Cooldown: 100s",
+      "90%: Strength III, Speed II, Resistance III (20s)",
+      "10%: Instant Death"
+    ],
+    "stats_vi": [
+      "Tiêu hao: 3 Cấp XP",
+      "Niệm: 1s • Hồi chiêu: 100s",
+      "90%: Strength III, Speed II, Resistance III (20s)",
+      "10%: Tử vong tức thì"
+    ],
+    "desc_en": "Consumes 3 XP Levels to cast in 1s (100s cooldown). 90% chance to grant Strength III, Speed II, and Resistance III for 20s; 10% chance to instantly kill the caster.",
+    "desc_vi": "Tiêu tốn 3 Cấp XP để niệm trong 1 giây (hồi chiêu 100s). 90% tỉ lệ nhận Sức Mạnh III, Tăng Tốc II và Kháng Cự III trong 20 giây; 10% tỉ lệ bị quái thú nuốt chửng và tử vong ngay lập tức.",
     "obtain_en": "Drops from Arachne & Theron Bosses (Katters Structures)",
     "obtain_vi": "Rơi từ boss Arachne & Theron (Katters Structures)",
     "base_item": "blaze_rod"
@@ -87,10 +111,18 @@ const CUSTOM_ITEMS_DATA = [
     "custom_tex": true,
     "name_en": "Slayer Crossbow",
     "name_vi": "Nỏ tất sát",
-    "stats_en": [],
-    "stats_vi": [],
-    "desc_en": "Shoots highly damaging energy bolts • with infinite pierce, but limited range",
-    "desc_vi": "Bắn ra một tia năng lượng với sát thương lớn • với lực xuyên thấu vô hạn, nhưng tầm xa bị hạn chế",
+    "stats_en": [
+      "Base Beam Damage: 9.0 HP (+ enchant bonus)",
+      "Infinite Pierce • Max Range: 150 ray steps",
+      "Fire Resistant"
+    ],
+    "stats_vi": [
+      "Sát thương tia cơ bản: 9.0 HP (+ bonus phù phép)",
+      "Xuyên thấu vô hạn • Tầm tối đa: 150 bước ray",
+      "Kháng lửa"
+    ],
+    "desc_en": "Fire-resistant energy crossbow firing infinite-pierce branching beams up to 150 ray steps, dealing 9.0 HP base damage (#damage 90 × 0.1) plus enchantment bonuses.",
+    "desc_vi": "Nỏ Tất Sát kháng lửa: bắn ra tia năng lượng rẽ nhánh xuyên thấu vô hạn mục tiêu trong tầm giới hạn 150 bước ray, gây sát thương cơ bản 9.0 HP (xác nhận từ #damage=90 × 0.1 của kohara) cộng thêm theo phù phép.",
     "obtain_en": "Stellarity Structures, End Altar Crafting & End Chests",
     "obtain_vi": "Công trình Stellarity, Chế tạo End Altar & Rương The End",
     "base_item": "crossbow"
@@ -103,20 +135,22 @@ const CUSTOM_ITEMS_DATA = [
     "icon": "assets/icons/items/dnt/keys/boss_sealing_key.png",
     "custom_tex": true,
     "name_en": "Boss Sealing Key",
-    "name_vi": "Chìa Khóa Phong Ấn Boss",
+    "name_vi": "Chìa Khóa Niêm Phong Trùm",
     "stats_en": [
-      "Unlocks Boss Vault",
-      "Structure Progression"
+      "Type: Ominous Trial Key",
+      "Structure: Sealing Halls (Nether)",
+      "Unlocks: Sealing Halls Boss Vault"
     ],
     "stats_vi": [
-      "Mở Rương Boss Vault",
-      "Tiến trình công trình"
+      "Loại: Ominous Trial Key",
+      "Công trình: Sealing Halls (Nether)",
+      "Mở: Rương Boss Vault (Sealing Halls)"
     ],
-    "desc_en": "Unlocks high-tier Trial Vaults and sealed treasure rooms inside Dungeons & Taverns / Nova Structures.",
-    "desc_vi": "Dùng để mở khóa Trial Vault cấp cao và phòng kho báu bị niêm phong trong Dungeons & Taverns / Nova Structures.",
-    "obtain_en": "Drops from Structure Trial Spawners & Guarded Vaults (Dungeons & Taverns).",
-    "obtain_vi": "Rơi từ Trial Spawner trong công trình & Rương bảo vệ (Dungeons & Taverns).",
-    "base_item": "trial_key"
+    "desc_en": "Boss key dropped in the Sealing Halls' boss chamber (The Nether) to unlock the Sealing Halls Boss Vault.",
+    "desc_vi": "Chìa khóa trùm của Đại Sảnh Niêm Phong (Sealing Halls — Nether), rơi từ phòng Boss của Sealing Halls để mở Rương Boss Vault (kèm thành tựu Ghastbuster!).",
+    "obtain_en": "Boss Spawner in Sealing Halls (The Nether)",
+    "obtain_vi": "Boss Spawner trong Đại Sảnh Niêm Phong (Sealing Halls — Nether)",
+    "base_item": "ominous_trial_key"
   },
   {
     "id": "stellarity:call_of_the_void",
@@ -128,13 +162,17 @@ const CUSTOM_ITEMS_DATA = [
     "name_en": "Call of The Void",
     "name_vi": "Tiếng gọi Hư không",
     "stats_en": [
-      "Stellarity:Void Shot 1"
+      "Void Shot 1",
+      "Durability: 424 • Fire Resistant",
+      "Void Shrapnel: 4 DMG (ignores i-frames)"
     ],
     "stats_vi": [
-      "Stellarity:Void Shot 1"
+      "Void Shot 1",
+      "Độ bền: 424 • Kháng lửa",
+      "Mảnh vỡ Hư Không: 4 DMG xuyên i-frames"
     ],
-    "desc_en": "Shoots Void Arrows, which reduce • enemy HP and shatter on impact",
-    "desc_vi": "Bắn ra Mũi tên Hư không, làm giảm • HP của kẻ địch và vỡ vụn khi va chạm",
+    "desc_en": "Void Bow (424 durability, fire resistant, Void Shot 1). Fires Void Arrows reducing max HP and bursting into shrapnel dealing 4 damage ignoring invulnerability frames.",
+    "desc_vi": "Cung Hư Không (độ bền 424, kháng lửa, gắn sẵn Void Shot 1). Bắn Mũi tên Hư không làm giảm HP tối đa kẻ địch và vỡ thành mảnh văng gây 4 sát thương bỏ qua miễn sát thương (i-frames) khi va chạm.",
     "obtain_en": "Stellarity Structures, End Altar Crafting & End Chests",
     "obtain_vi": "Công trình Stellarity, Chế tạo End Altar & Rương The End",
     "base_item": "bow"
@@ -147,20 +185,22 @@ const CUSTOM_ITEMS_DATA = [
     "icon": "assets/icons/items/dnt/keys/citadel_boss_key.png",
     "custom_tex": true,
     "name_en": "Citadel Boss Key",
-    "name_vi": "Chìa Khóa Boss Thành Trì",
+    "name_vi": "Chìa Khóa Trùm Thành Trì",
     "stats_en": [
-      "Unlocks Boss Vault",
-      "Structure Progression"
+      "Type: Ominous Trial Key",
+      "Structure: Lone Citadel (Overworld)",
+      "Unlocks: Lone Citadel Boss Vault"
     ],
     "stats_vi": [
-      "Mở Rương Boss Vault",
-      "Tiến trình công trình"
+      "Loại: Ominous Trial Key",
+      "Công trình: Lone Citadel (Overworld)",
+      "Mở: Boss Vault Thành Trì Đơn Độc"
     ],
-    "desc_en": "Unlocks high-tier Trial Vaults and sealed treasure rooms inside Dungeons & Taverns / Nova Structures.",
-    "desc_vi": "Dùng để mở khóa Trial Vault cấp cao và phòng kho báu bị niêm phong trong Dungeons & Taverns / Nova Structures.",
-    "obtain_en": "Drops from Structure Trial Spawners & Guarded Vaults (Dungeons & Taverns).",
-    "obtain_vi": "Rơi từ Trial Spawner trong công trình & Rương bảo vệ (Dungeons & Taverns).",
-    "base_item": "trial_key"
+    "desc_en": "Dropped by the Lone Citadel Boss Spawner (Normal & Ominous) to unlock the Lone Citadel Boss Vault.",
+    "desc_vi": "Chìa khóa trùm rơi từ Boss Spawner (Thường & Ominous) trong Thành Trì Đơn Độc (Lone Citadel), dùng mở Rương Boss Vault đỉnh thành trì.",
+    "obtain_en": "Boss Spawner in Lone Citadel (Overworld)",
+    "obtain_vi": "Boss Spawner trong Thành Trì Đơn Độc (Lone Citadel — Overworld)",
+    "base_item": "ominous_trial_key"
   },
   {
     "id": "dnt:monument_boss_key",
@@ -169,21 +209,23 @@ const CUSTOM_ITEMS_DATA = [
     "rarity": "epic",
     "icon": "assets/icons/items/dnt/keys/monument_boss_key.png",
     "custom_tex": true,
-    "name_en": "Monument Boss Key",
-    "name_vi": "Chìa Khóa Boss Đền Nước",
+    "name_en": "Trident Trial Boss Key",
+    "name_vi": "Chìa Khóa Trùm Thử Thách Đinh Ba",
     "stats_en": [
-      "Unlocks Boss Vault",
-      "Structure Progression"
+      "Type: Ominous Trial Key",
+      "Structure: Trident Trial Monument",
+      "Unlocks: Trident Trial Monument Boss Vault"
     ],
     "stats_vi": [
-      "Mở Rương Boss Vault",
-      "Tiến trình công trình"
+      "Loại: Ominous Trial Key",
+      "Công trình: Trident Trial Monument",
+      "Mở: Boss Vault Đền Thử Thách Đinh Ba"
     ],
-    "desc_en": "Unlocks high-tier Trial Vaults and sealed treasure rooms inside Dungeons & Taverns / Nova Structures.",
-    "desc_vi": "Dùng để mở khóa Trial Vault cấp cao và phòng kho báu bị niêm phong trong Dungeons & Taverns / Nova Structures.",
-    "obtain_en": "Drops from Structure Trial Spawners & Guarded Vaults (Dungeons & Taverns).",
-    "obtain_vi": "Rơi từ Trial Spawner trong công trình & Rương bảo vệ (Dungeons & Taverns).",
-    "base_item": "trial_key"
+    "desc_en": "Dropped by Elder Guardian / Boss Spawners inside the Trident Trial Monument to unlock its Boss Vault.",
+    "desc_vi": "Chìa khóa trùm rơi từ Elder Guardian / Boss Spawner trong Đài Tưởng Niệm Thử Thách Đinh Ba (Trident Trial Monument), dùng mở Rương Boss Vault dưới biển.",
+    "obtain_en": "Elder Guardian & Boss Trial Spawners in Trident Trial Monument",
+    "obtain_vi": "Elder Guardian & Boss Trial Spawner trong Trident Trial Monument",
+    "base_item": "ominous_trial_key"
   },
   {
     "id": "kattersstructures:the_soul_siphon",
@@ -193,11 +235,21 @@ const CUSTOM_ITEMS_DATA = [
     "icon": "assets/icons/items/kattersstructures/the_soul_siphon.png",
     "custom_tex": true,
     "name_en": "The Soul Siphon",
-    "name_vi": "The Soul Siphon",
-    "stats_en": [],
-    "stats_vi": [],
-    "desc_en": "Consumes 3 Levels to cast",
-    "desc_vi": "Consumes 3 Levels to cast",
+    "name_vi": "Gậy Hút Hồn (The Soul Siphon)",
+    "stats_en": [
+      "Cost: 3 XP Levels",
+      "Cast: 1s • Cooldown: 100s",
+      "Absorption XXI (30s)",
+      "Instant Health XXI"
+    ],
+    "stats_vi": [
+      "Tiêu hao: 3 Cấp XP",
+      "Niệm: 1s • Hồi chiêu: 100s",
+      "Absorption XXI (30s)",
+      "Instant Health XXI"
+    ],
+    "desc_en": "Consumes 3 XP Levels to cast in 1s (100s cooldown). Grants Instant Health XXI and Absorption XXI (+42 yellow hearts) for 30s.",
+    "desc_vi": "Tiêu tốn 3 Cấp XP để niệm trong 1 giây (hồi chiêu 100s). Hồi đầy máu ngay lập tức (Instant Health XXI) và tạo lớp giáp máu khổng lồ Absorption XXI (+42 tim vàng) trong 30 giây.",
     "obtain_en": "Drops from Rusta Boss (Katters Structures)",
     "obtain_vi": "Rơi từ boss Rusta (Katters Structures)",
     "base_item": "blaze_rod"
@@ -210,11 +262,21 @@ const CUSTOM_ITEMS_DATA = [
     "icon": "assets/icons/items/kattersstructures/the_staff_of_ages.png",
     "custom_tex": true,
     "name_en": "The Staff of Ages",
-    "name_vi": "The Staff of Ages",
-    "stats_en": [],
-    "stats_vi": [],
-    "desc_en": "Consumes 3 Levels to cast",
-    "desc_vi": "Consumes 3 Levels to cast",
+    "name_vi": "Quyền Trượng Thời Gian (The Staff of Ages)",
+    "stats_en": [
+      "Cost: 3 XP Levels",
+      "Cast: 1s • Cooldown: 100s",
+      "10-block AoE: Slowness VI & Blindness VI (4s)",
+      "Self: Regeneration IV (10s)"
+    ],
+    "stats_vi": [
+      "Tiêu hao: 3 Cấp XP",
+      "Niệm: 1s • Hồi chiêu: 100s",
+      "AoE 10 khối: Slowness VI & Blindness VI (4s)",
+      "Bản thân: Regeneration IV (10s)"
+    ],
+    "desc_en": "Consumes 3 XP Levels to cast in 1s (100s cooldown). Inflicts Slowness VI & Blindness VI (4s) to all entities within 10 blocks while granting Regeneration IV (10s) to the caster.",
+    "desc_vi": "Tiêu tốn 3 Cấp XP để niệm trong 1 giây (hồi chiêu 100s). Gây Làm Chậm VI và Mù Lòa VI (4s) lên mọi thực thể trong bán kính 10 khối, đồng thời hồi phục bản thân với Hồi Máu IV trong 10 giây.",
     "obtain_en": "Drops from Raj Boss (Katters Structures)",
     "obtain_vi": "Rơi từ boss Raj (Katters Structures)",
     "base_item": "blaze_rod"
@@ -227,20 +289,22 @@ const CUSTOM_ITEMS_DATA = [
     "icon": "assets/icons/items/dnt/keys/toxic_boss_key.png",
     "custom_tex": true,
     "name_en": "Toxic Boss Key",
-    "name_vi": "Chìa Khóa Boss Đầm Lầy Độc",
+    "name_vi": "Chìa Khóa Trùm Độc Hại",
     "stats_en": [
-      "Unlocks Boss Vault",
-      "Structure Progression"
+      "Type: Ominous Trial Key",
+      "Structure: Toxic Lair",
+      "Unlocks: Toxic Lair Boss Vault"
     ],
     "stats_vi": [
-      "Mở Rương Boss Vault",
-      "Tiến trình công trình"
+      "Loại: Ominous Trial Key",
+      "Công trình: Toxic Lair (Hang Ổ Độc Hại)",
+      "Mở: Boss Vault Hang Ổ Độc Hại"
     ],
-    "desc_en": "Unlocks high-tier Trial Vaults and sealed treasure rooms inside Dungeons & Taverns / Nova Structures.",
-    "desc_vi": "Dùng để mở khóa Trial Vault cấp cao và phòng kho báu bị niêm phong trong Dungeons & Taverns / Nova Structures.",
-    "obtain_en": "Drops from Structure Trial Spawners & Guarded Vaults (Dungeons & Taverns).",
-    "obtain_vi": "Rơi từ Trial Spawner trong công trình & Rương bảo vệ (Dungeons & Taverns).",
-    "base_item": "trial_key"
+    "desc_en": "Dropped by the Spider Boss Spawner (Normal & Ominous) in the Toxic Lair to unlock the Toxic Boss Vault.",
+    "desc_vi": "Chìa khóa trùm rơi từ Spider Boss Spawner (Thường & Ominous) trong Hang Ổ Độc Hại (Toxic Lair), dùng mở Rương Boss Vault.",
+    "obtain_en": "Spider Boss Spawner in Toxic Lair",
+    "obtain_vi": "Spider Boss Spawner trong Hang Ổ Độc Hại (Toxic Lair)",
+    "base_item": "ominous_trial_key"
   },
   {
     "id": "stellarity:amethyst_budfish",
@@ -251,10 +315,16 @@ const CUSTOM_ITEMS_DATA = [
     "custom_tex": true,
     "name_en": "Amethyst Budfish",
     "name_vi": "Cá nục thạch anh tím",
-    "stats_en": [],
-    "stats_vi": [],
-    "desc_en": "Custom Stellarity item (cooked_cod).",
-    "desc_vi": "Custom Stellarity item (cooked_cod).",
+    "stats_en": [
+      "Inedible (!food)",
+      "Void Fishing Ingredient"
+    ],
+    "stats_vi": [
+      "Không ăn được (!food)",
+      "Nguyên liệu câu cá Hư Không"
+    ],
+    "desc_en": "Inedible Void fish caught in The End used for Stellarity crafting and collection.",
+    "desc_vi": "Cá nục thạch anh tím câu tại The End (không thể ăn trực tiếp), dùng làm nguyên liệu chế tạo / sưu tầm của Stellarity.",
     "obtain_en": "End Fishing (Fisher of Voids / End Void Pools)",
     "obtain_vi": "Câu cá tại The End (Cần Fisher of Voids / Hồ hư không)",
     "base_item": "cooked_cod"
@@ -268,10 +338,18 @@ const CUSTOM_ITEMS_DATA = [
     "custom_tex": true,
     "name_en": "Ancient Wooden Sword",
     "name_vi": "Kiếm gỗ cổ đại",
-    "stats_en": [],
-    "stats_vi": [],
-    "desc_en": "'reject Trails&Tales, embrace Indev'",
-    "desc_vi": "'từ chối Trails&Tales, đón nhận Indev'",
+    "stats_en": [
+      "+3 Attack Damage (4)",
+      "Attack Speed: +2,133 (No Attack Cooldown)",
+      "Fire Resistant"
+    ],
+    "stats_vi": [
+      "+3 Attack Damage (4)",
+      "Attack Speed: +2,133 (Không hồi chiêu đánh)",
+      "Kháng lửa"
+    ],
+    "desc_en": "Fire-resistant relic sword (+3 attack damage) with +2,133 Attack Speed enabling zero-cooldown classic spam attacks.",
+    "desc_vi": "Kiếm Gỗ Cổ Đại kháng lửa (+3 sát thương) mang tốc độ đánh +2,133 giúp spam đánh liên tục không có thời gian hồi chiêu giống phiên bản Minecraft Indev/1.8.",
     "obtain_en": "Stellarity Structures, End Altar Crafting & End Chests",
     "obtain_vi": "Công trình Stellarity, Chế tạo End Altar & Rương The End",
     "base_item": "wooden_sword"
@@ -285,10 +363,16 @@ const CUSTOM_ITEMS_DATA = [
     "custom_tex": true,
     "name_en": "Blazing Hatchet",
     "name_vi": "Rìu rực lửa",
-    "stats_en": [],
-    "stats_vi": [],
-    "desc_en": "Packs a fiery, yet powerful punch • Incendium",
-    "desc_vi": "Cung cấp một cú đánh nảy lửa và mạnh mẽ • Incendium",
+    "stats_en": [
+      "Diamond Axe",
+      "4-block AoE: Knockback & 3s Burn"
+    ],
+    "stats_vi": [
+      "Diamond Axe",
+      "AoE 4 khối: Đẩy lùi & Đốt cháy 3s"
+    ],
+    "desc_en": "Explosive Diamond Axe whose strikes blast back and ignite mobs within a 4-block radius for 3 seconds (60 ticks).",
+    "desc_vi": "Rìu Kim Cương bùng nổ: đòn đánh trúng tạo vụ nổ lửa đẩy lùi và thiêu đốt toàn bộ mob trong bán kính 4 khối suốt 3 giây (60 ticks).",
     "obtain_en": "Incendium Structures: Forbidden Castle, Sanctum, Pipeline, Quartz Flats & Reactor",
     "obtain_vi": "Rương công trình Incendium: Forbidden Castle, Sanctum, Pipeline, Quartz Flats & Reactor",
     "base_item": "diamond_axe"
@@ -302,10 +386,18 @@ const CUSTOM_ITEMS_DATA = [
     "custom_tex": true,
     "name_en": "Book of Conveyance",
     "name_vi": "Cuốn sách của sự Vận chuyển",
-    "stats_en": [],
-    "stats_vi": [],
-    "desc_en": "Casts a controllable spark that • teleports you to the first block it hits • Tilt your head around to guide it • Cooldown: 20 seconds",
-    "desc_vi": "Niệm phép tạo ra một tia sáng di chuyển có thể điều khiển được • dịch chuyển bạn đến khối đầu tiên nó va chạm • Nghiêng đầu của bạn để điều hướng cho nó • Hồi chiêu: 20 giây",
+    "stats_en": [
+      "Cooldown: 20s • Unbreakable",
+      "Controllable Bolt (up to 6s)",
+      "Slow Falling I (1s) on Land"
+    ],
+    "stats_vi": [
+      "Hồi chiêu: 20s • Không hỏng",
+      "Tia sáng bay tối đa 6s (120 ticks)",
+      "Slow Falling I (1s) khi đáp"
+    ],
+    "desc_en": "Launches a controllable light bolt (up to 6s / 120 ticks) teleporting you to the first hit block with 1s Slow Falling. Cooldown: 20s.",
+    "desc_vi": "Bắn tia sáng điều khiển theo hướng nhìn (bay tối đa 6 giây / 120 ticks), dịch chuyển bạn tới khối đầu tiên chạm phải và ban Rơi Chậm I (1s). Hồi chiêu: 20 giây.",
     "obtain_en": "Stellarity Structure Chests & Altar Crafting (The End)",
     "obtain_vi": "Rương công trình Stellarity & Chế tạo Altar (The End)",
     "base_item": "warped_fungus_on_a_stick"
@@ -319,10 +411,18 @@ const CUSTOM_ITEMS_DATA = [
     "custom_tex": true,
     "name_en": "Book of Jinx",
     "name_vi": "Cuốn sách Điềm xấu",
-    "stats_en": [],
-    "stats_vi": [],
-    "desc_en": "Shoots a growing cloud of jinx • which temporarily reduces defense • of mobs caught in it • Cooldown: 15 seconds",
-    "desc_vi": "Bắn ra một đám mây nguyền rủa bao trùm • gây giảm phòng ngự tạm thời • cho tất cả sinh vật mà nó bao phủ • Hồi chiêu: 15 giây",
+    "stats_en": [
+      "Cooldown: 15s • Unbreakable",
+      "Expanding Curse Cloud (36 ticks)",
+      "Lowers Enemy Defense"
+    ],
+    "stats_vi": [
+      "Hồi chiêu: 15s • Không hỏng",
+      "Đám mây nguyền rủa mở rộng (36 ticks)",
+      "Giảm phòng ngự kẻ địch"
+    ],
+    "desc_en": "Fires an expanding cursed cloud (36 ticks) temporarily reducing defense of all hit mobs. Cooldown: 15s.",
+    "desc_vi": "Bắn đám mây nguyền rủa lan rộng trong 1.8 giây (36 ticks), gây giảm phòng ngự tạm thời lên toàn bộ sinh vật chạm phải. Hồi chiêu: 15 giây.",
     "obtain_en": "Stellarity Structure Chests & Altar Crafting (The End)",
     "obtain_vi": "Rương công trình Stellarity & Chế tạo Altar (The End)",
     "base_item": "warped_fungus_on_a_stick"
@@ -336,10 +436,18 @@ const CUSTOM_ITEMS_DATA = [
     "custom_tex": true,
     "name_en": "Book of Light",
     "name_vi": "Cuốn sách Ánh sáng",
-    "stats_en": [],
-    "stats_vi": [],
-    "desc_en": "Summons an aura of light • which grants healing and damage reduction • to all players inside • Cooldown: 40 seconds",
-    "desc_vi": "Triệu hồi ra một vầng hào quang • hồi máu và giảm sát thương nhận vào • cho tất cả người chơi ở bên trong • Hồi chiêu: 40 giây",
+    "stats_en": [
+      "Cooldown: 60s (actual) • Unbreakable",
+      "Radius: 6–7 blocks • Duration: 20s",
+      "Regen I, Resistance I, +0.15 KB Res"
+    ],
+    "stats_vi": [
+      "Hồi chiêu: 60s (code thực) • Không hỏng",
+      "Bán kính: 6–7 khối • Duy trì: 20s",
+      "Regen I, Resistance I, +0.15 KB Res"
+    ],
+    "desc_en": "Summons a 6–7 block healing aura lasting 20s (400 ticks), granting Regeneration I, Resistance I, and +0.15 Knockback Resistance to players inside. Actual cooldown: 60s.",
+    "desc_vi": "Triệu hồi vầng hào quang bán kính 6–7 khối tồn tại 20 giây (400 ticks), liên tục ban Hồi Máu I, Kháng Cự I và +0.15 Kháng Đẩy Lùi cho mọi người chơi bên trong. Hồi chiêu thực tế: 60 giây (lore gốc ghi 40s).",
     "obtain_en": "Stellarity Structure Chests & Altar Crafting (The End)",
     "obtain_vi": "Rương công trình Stellarity & Chế tạo Altar (The End)",
     "base_item": "warped_fungus_on_a_stick"
@@ -353,10 +461,16 @@ const CUSTOM_ITEMS_DATA = [
     "custom_tex": true,
     "name_en": "Book of Obstruct",
     "name_vi": "Cuốn sách Ngăn trở",
-    "stats_en": [],
-    "stats_vi": [],
-    "desc_en": "Sends up a tough shulker wall • to make an getaway • Cooldown: 15 seconds",
-    "desc_vi": "Tạo ra một bức tường Shulker cứng cáp • để tạo đường rút lui • Hồi chiêu: 15 giây",
+    "stats_en": [
+      "Cooldown: 15s • Unbreakable",
+      "Spawns Shulker Barrier Wall"
+    ],
+    "stats_vi": [
+      "Hồi chiêu: 15s • Không hỏng",
+      "Tạo tường Shulker chắn đường"
+    ],
+    "desc_en": "Instantly raises a sturdy Shulker wall barrier to block pursuers and create an escape path. Cooldown: 15s.",
+    "desc_vi": "Dựng tức thì bức tường khối Shulker cứng cáp chặn kẻ địch để mở đường rút lui. Hồi chiêu: 15 giây.",
     "obtain_en": "Stellarity Structure Chests & Altar Crafting (The End)",
     "obtain_vi": "Rương công trình Stellarity & Chế tạo Altar (The End)",
     "base_item": "warped_fungus_on_a_stick"
@@ -387,10 +501,18 @@ const CUSTOM_ITEMS_DATA = [
     "custom_tex": true,
     "name_en": "Book of Updraft",
     "name_vi": "Cuốn sách Gió thoảng",
-    "stats_en": [],
-    "stats_vi": [],
-    "desc_en": "Propels you upwards with a strong gust of wind • and then grants the ability to glide for a short time • Cooldown starts ticking after landing • Cooldown: 16 seconds",
-    "desc_vi": "Đưa bạn lên cao với một cơn gió mạnh • và sau đó cho phép bạn lướt trong một khoảng thời gian ngắn • Thời gian hồi chiêu bắt đầu đếm ngược sau khi hạ cánh • Hồi chiêu: 16 giây",
+    "stats_en": [
+      "Cooldown: 16s (after landing) • Unbreakable",
+      "Levitation XXIV (1s)",
+      "Reduced Gravity & Fall Damage"
+    ],
+    "stats_vi": [
+      "Hồi chiêu: 16s (tính sau khi đáp) • Không hỏng",
+      "Levitation XXIV (1s)",
+      "Giảm trọng lực & sát thương rơi khi lướt"
+    ],
+    "desc_en": "Launches upward via Levitation XXIV (1s) followed by reduced gravity and fall damage gliding (sneak to cancel). 16s cooldown starts upon landing.",
+    "desc_vi": "Đẩy vọt lên cao bằng Bay Bổng XXIV (1 giây), sau đó tự động giảm trọng lực và sát thương rơi để lướt trên không (nhấn ngồi để hủy sớm). Hồi chiêu 16 giây tính từ lúc chạm đất.",
     "obtain_en": "Stellarity Structure Chests & Altar Crafting (The End)",
     "obtain_vi": "Rương công trình Stellarity & Chế tạo Altar (The End)",
     "base_item": "warped_fungus_on_a_stick"
@@ -404,10 +526,16 @@ const CUSTOM_ITEMS_DATA = [
     "custom_tex": true,
     "name_en": "Bubblefish",
     "name_vi": "Cá bong bóng",
-    "stats_en": [],
-    "stats_vi": [],
-    "desc_en": "Custom Stellarity item (pufferfish).",
-    "desc_vi": "Custom Stellarity item (pufferfish).",
+    "stats_en": [
+      "Fast 0.5s Eat (0 🍖)",
+      "Water Breathing I (19s)"
+    ],
+    "stats_vi": [
+      "Ăn nhanh 0.5s (0 🍖)",
+      "Water Breathing I (19s)"
+    ],
+    "desc_en": "Fast-consumed Void fish (0.5s, 0 hunger) granting Water Breathing I for 19 seconds.",
+    "desc_vi": "Cá bong bóng ăn cực nhanh trong 0.5 giây (không hồi đói), ban hiệu ứng Thở Dưới Nước I (Water Breathing) trong 19 giây.",
     "obtain_en": "End Fishing (Fisher of Voids / End Void Pools)",
     "obtain_vi": "Câu cá tại The End (Cần Fisher of Voids / Hồ hư không)",
     "base_item": "pufferfish"
@@ -421,10 +549,18 @@ const CUSTOM_ITEMS_DATA = [
     "custom_tex": true,
     "name_en": "Candied Chorus Fruit",
     "name_vi": "Kẹo Chorus",
-    "stats_en": [],
-    "stats_vi": [],
-    "desc_en": "4 🍖 2.4 🍖 • (0:14)",
-    "desc_vi": "4 🍖 2.4 🍖 • (0:14)",
+    "stats_en": [
+      "4 🍖 • 2.4 Saturation",
+      "Speed I (14s)",
+      "Random Teleport (16-block diameter)"
+    ],
+    "stats_vi": [
+      "4 🍖 • 2.4 Saturation",
+      "Speed I (14s)",
+      "Dịch chuyển ngẫu nhiên 16 khối"
+    ],
+    "desc_en": "Restores 4 hunger (2.4 saturation, always edible). Grants Speed I for 14s and randomly teleports within a 16-block diameter.",
+    "desc_vi": "Hồi 4 điểm đói (2.4 Saturation, ăn được ngay cả khi no). Ban Tăng Tốc I (Speed I) trong 14 giây và dịch chuyển ngẫu nhiên trong phạm vi đường kính 16 khối.",
     "obtain_en": "Stellarity Structures, End Altar Crafting & End Chests",
     "obtain_vi": "Công trình Stellarity, Chế tạo End Altar & Rương The End",
     "base_item": "chorus_fruit"
@@ -438,10 +574,20 @@ const CUSTOM_ITEMS_DATA = [
     "custom_tex": true,
     "name_en": "Champion Boots",
     "name_vi": "Giày Quán quân",
-    "stats_en": [],
-    "stats_vi": [],
-    "desc_en": "ғᴜʟʟ sᴇᴛ ʙᴏɴᴜs: • Fills you with Wrath of The Dragon, • providing ramping increasing damage • on combo attacks!",
-    "desc_vi": "ᴋʜɪ ᴍᴀɴɢ ᴄả ʙộ ɢɪáᴘ: • Lấp đầy bạn với Cơn thịnh nộ của Rồng, • giúp tăng dần sát thương gây ra • với các đòn liên kích!",
+    "stats_en": [
+      "Armor: 3 • Toughness: 2",
+      "KB Res: +0.08 • +2.5% DMG",
+      "Durability: 429",
+      "Full Set: +6%→30% Combo DMG"
+    ],
+    "stats_vi": [
+      "Armor: 3 • Toughness: 2",
+      "KB Res: +0.08 • +2.5% DMG",
+      "Độ bền: 429",
+      "Full Set: Combo +6%→30% DMG"
+    ],
+    "desc_en": "Champion Boots (+3 Armor, +2 Toughness, +0.08 KB Res, +2.5% DMG, 429 durability). Full Set Bonus stacks up to +30% combo damage.",
+    "desc_vi": "Giày Quán quân (+3 Giáp, +2 Độ cứng, +0.08 Kháng đẩy lùi, +2.5% Sát thương, độ bền 429). Full Set tích tầng liên kích lên tới +30% sát thương.",
     "obtain_en": "Stellarity Structures, End Altar Crafting & End Chests",
     "obtain_vi": "Công trình Stellarity, Chế tạo End Altar & Rương The End",
     "base_item": "iron_boots"
@@ -455,10 +601,20 @@ const CUSTOM_ITEMS_DATA = [
     "custom_tex": true,
     "name_en": "Champion Chestplate",
     "name_vi": "Áo Quán quân",
-    "stats_en": [],
-    "stats_vi": [],
-    "desc_en": "ғᴜʟʟ sᴇᴛ ʙᴏɴᴜs: • Fills you with Wrath of The Dragon, • providing ramping increasing damage • on combo attacks!",
-    "desc_vi": "ᴋʜɪ ᴍᴀɴɢ ᴄả ʙộ ɢɪáᴘ: • Lấp đầy bạn với Cơn thịnh nộ của Rồng, • giúp tăng dần sát thương gây ra • với các đòn liên kích!",
+    "stats_en": [
+      "Armor: 8 • Toughness: 2",
+      "KB Res: +0.08 • +2.5% DMG • +15% ATK Speed",
+      "Durability: 528",
+      "Full Set: +6%→30% Combo DMG"
+    ],
+    "stats_vi": [
+      "Armor: 8 • Toughness: 2",
+      "KB Res: +0.08 • +2.5% DMG • +15% ATK Speed",
+      "Độ bền: 528",
+      "Full Set: Combo +6%→30% DMG"
+    ],
+    "desc_en": "Champion Chestplate (+8 Armor, +2 Toughness, +0.08 KB Res, +2.5% DMG, +15% Attack Speed, 528 durability). Full Set Bonus stacks up to +30% combo damage.",
+    "desc_vi": "Áo Quán quân (+8 Giáp, +2 Độ cứng, +0.08 Kháng đẩy lùi, +2.5% Sát thương, +15% Tốc độ đánh, độ bền 528). Full Set tích tầng liên kích lên tới +30% sát thương.",
     "obtain_en": "Stellarity Structures, End Altar Crafting & End Chests",
     "obtain_vi": "Công trình Stellarity, Chế tạo End Altar & Rương The End",
     "base_item": "iron_chestplate"
@@ -472,10 +628,20 @@ const CUSTOM_ITEMS_DATA = [
     "custom_tex": true,
     "name_en": "Champion Helmet",
     "name_vi": "Mũ Vô địch",
-    "stats_en": [],
-    "stats_vi": [],
-    "desc_en": "ғᴜʟʟ sᴇᴛ ʙᴏɴᴜs: • Fills you with Wrath of The Dragon, • providing ramping increasing damage • on combo attacks!",
-    "desc_vi": "ᴋʜɪ ᴍᴀɴɢ ᴄả ʙộ ɢɪáᴘ: • Lấp đầy bạn với Cơn thịnh nộ của Rồng, • giúp tăng dần sát thương gây ra • với các đòn liên kích!",
+    "stats_en": [
+      "Armor: 3 • Toughness: 2",
+      "KB Res: +0.08 • +2.5% DMG",
+      "Durability: 415",
+      "Full Set: +6%→30% Combo DMG (5 stacks)"
+    ],
+    "stats_vi": [
+      "Armor: 3 • Toughness: 2",
+      "KB Res: +0.08 • +2.5% DMG",
+      "Độ bền: 415",
+      "Full Set: Combo +6%→30% DMG (5 tầng)"
+    ],
+    "desc_en": "Champion Helmet (+3 Armor, +2 Toughness, +0.08 KB Res, +2.5% DMG, 415 durability). Full Set Bonus grants Dragon's Fury combo stacking +6% / +12% / +18% / +24% / +30% Attack Damage.",
+    "desc_vi": "Mũ Vô địch (+3 Giáp, +2 Độ cứng, +0.08 Kháng đẩy lùi, +2.5% Sát thương, độ bền 415). Khi mang đủ 4 món: kích hoạt Cơn Thịnh Nộ Rồng, tăng sát thương liên kích qua 5 mốc (+6% / +12% / +18% / +24% / +30%).",
     "obtain_en": "Stellarity Structures, End Altar Crafting & End Chests",
     "obtain_vi": "Công trình Stellarity, Chế tạo End Altar & Rương The End",
     "base_item": "iron_helmet"
@@ -489,10 +655,20 @@ const CUSTOM_ITEMS_DATA = [
     "custom_tex": true,
     "name_en": "Champion Leggings",
     "name_vi": "Quần Quán quân",
-    "stats_en": [],
-    "stats_vi": [],
-    "desc_en": "ғᴜʟʟ sᴇᴛ ʙᴏɴᴜs: • Fills you with Wrath of The Dragon, • providing ramping increasing damage • on combo attacks!",
-    "desc_vi": "ᴋʜɪ ᴍᴀɴɢ ᴄả ʙộ ɢɪáᴘ: • Lấp đầy bạn với Cơn thịnh nộ của Rồng, • giúp tăng dần sát thương gây ra • với các đòn liên kích!",
+    "stats_en": [
+      "Armor: 6 • Toughness: 2",
+      "KB Res: +0.08 • +2.5% DMG • +0.15 Sweeping",
+      "Durability: 495",
+      "Full Set: +6%→30% Combo DMG"
+    ],
+    "stats_vi": [
+      "Armor: 6 • Toughness: 2",
+      "KB Res: +0.08 • +2.5% DMG • +0.15 Sweeping",
+      "Độ bền: 495",
+      "Full Set: Combo +6%→30% DMG"
+    ],
+    "desc_en": "Champion Leggings (+6 Armor, +2 Toughness, +0.08 KB Res, +2.5% DMG, +0.15 Sweeping Ratio, 495 durability). Full Set Bonus stacks up to +30% combo damage.",
+    "desc_vi": "Quần Quán quân (+6 Giáp, +2 Độ cứng, +0.08 Kháng đẩy lùi, +2.5% Sát thương, +0.15 Tỉ lệ quét kiếm, độ bền 495). Full Set tích tầng liên kích lên tới +30% sát thương.",
     "obtain_en": "Stellarity Structures, End Altar Crafting & End Chests",
     "obtain_vi": "Công trình Stellarity, Chế tạo End Altar & Rương The End",
     "base_item": "iron_leggings"
@@ -506,10 +682,16 @@ const CUSTOM_ITEMS_DATA = [
     "custom_tex": true,
     "name_en": "Chilling Blade",
     "name_vi": "Lưỡi gươm băng giá",
-    "stats_en": [],
-    "stats_vi": [],
-    "desc_en": "Freezes souls to the core • Incendium",
-    "desc_vi": "Đóng băng linh hồn đến tận cốt lõi • Incendium",
+    "stats_en": [
+      "Diamond Sword",
+      "On Hit: Slowness II (6s) & 6s Freeze"
+    ],
+    "stats_vi": [
+      "Diamond Sword",
+      "Đánh trúng: Slowness II (6s) & Đóng băng 6s"
+    ],
+    "desc_en": "Frost Diamond Sword inflicting Slowness II for 6 seconds and freezing targets for 6 seconds (120 ticks).",
+    "desc_vi": "Kiếm Kim Cương băng giá: đòn đánh trúng gây Làm Chậm II trong 6 giây và đóng băng mục tiêu suốt 6 giây (120 ticks).",
     "obtain_en": "Incendium Structures: Forbidden Castle, Sanctum, Pipeline, Quartz Flats & Reactor",
     "obtain_vi": "Rương công trình Incendium: Forbidden Castle, Sanctum, Pipeline, Quartz Flats & Reactor",
     "base_item": "diamond_sword"
@@ -540,10 +722,14 @@ const CUSTOM_ITEMS_DATA = [
     "custom_tex": true,
     "name_en": "Chorus Plating",
     "name_vi": "Vỏ bọc Chorus",
-    "stats_en": [],
-    "stats_vi": [],
-    "desc_en": "Used to reinforce Netherite Armor",
-    "desc_vi": "Sử dụng để tăng cường cho bộ giáp Netherit",
+    "stats_en": [
+      "Altar Material & Armor Trim (stellarity:chorus)"
+    ],
+    "stats_vi": [
+      "Vật liệu rèn & Armor Trim (stellarity:chorus)"
+    ],
+    "desc_en": "Used to reinforce Netherite gear at the End Altar and functions as a Chorus Armor Trim material.",
+    "desc_vi": "Tấm vỏ bọc Chorus dùng làm nguyên liệu nâng cấp trang bị Netherite tại End Altar và làm vật liệu khảm hoa văn giáp (Armor Trim: Chorus).",
     "obtain_en": "Stellarity Structures, End Altar Crafting & End Chests",
     "obtain_vi": "Công trình Stellarity, Chế tạo End Altar & Rương The End",
     "base_item": "endermite_spawn_egg"
@@ -608,10 +794,18 @@ const CUSTOM_ITEMS_DATA = [
     "custom_tex": true,
     "name_en": "Daybreaker",
     "name_vi": "Kiếm Daybreaker",
-    "stats_en": [],
-    "stats_vi": [],
-    "desc_en": "Has a chance to drop gold • when killing any mob • Patron Item • Incendium",
-    "desc_vi": "Có cơ hội rơi ra vàng khi • tiêu diệt bất kỳ mob nào • Vật phẩm bảo trợ • Incendium",
+    "stats_en": [
+      "+5.5–7 Attack Damage (6.5–8)",
+      "Attack Speed: +25% to +40%",
+      "On Kill: 50% Gold Nugget • 0.4% Gold Ingot"
+    ],
+    "stats_vi": [
+      "+5.5–7 Attack Damage (6.5–8)",
+      "Attack Speed: +25% đến +40%",
+      "Hạ mob: 50% Gold Nugget • 0.4% Gold Ingot"
+    ],
+    "desc_en": "Fast Patron sword (+5.5–7 attack damage, +25%–40% attack speed). Killing any mob has a 50% chance to drop a Gold Nugget and 0.4% chance to drop a Gold Ingot.",
+    "desc_vi": "Kiếm Patron tốc độ cao (+5.5–7 sát thương, tăng +25%–40% tốc đánh). Khi tiêu diệt bất kỳ mob nào có 50% rơi 1 Hạt Vàng và 0.4% rơi 1 Thỏi Vàng.",
     "obtain_en": "Drops from Hovering Inferno & Forbidden Castle Treasure (The Nether)",
     "obtain_vi": "Rơi từ boss Hovering Inferno & Kho báu Forbidden Castle (Nether)",
     "base_item": "netherite_sword"
@@ -625,10 +819,14 @@ const CUSTOM_ITEMS_DATA = [
     "custom_tex": true,
     "name_en": "Decayed Clover",
     "name_vi": "Cỏ ba lá mục nát",
-    "stats_en": [],
-    "stats_vi": [],
-    "desc_en": "Increases loot quality • Increases Void Fishing luck",
-    "desc_vi": "Tăng chất lượng chiến lợi phẩm • Tăng sự may mắn khi câu cá Hư không",
+    "stats_en": [
+      "Offhand: +1 Luck & +10% Luck"
+    ],
+    "stats_vi": [
+      "Tay phụ: +1 Luck & +10% Luck"
+    ],
+    "desc_en": "Grants +1 flat Luck and +10% base Luck while held in the offhand, boosting loot quality and Void fishing luck.",
+    "desc_vi": "Cỏ ba lá mục nát: khi cầm ở tay phụ (offhand) cộng thẳng +1 May Mắn và +10% tổng chỉ số Luck, giúp tăng chất lượng chiến lợi phẩm và câu cá Hư Không.",
     "obtain_en": "Stellarity Structures, End Altar Crafting & End Chests",
     "obtain_vi": "Công trình Stellarity, Chế tạo End Altar & Rương The End",
     "base_item": "popped_chorus_fruit"
@@ -659,10 +857,18 @@ const CUSTOM_ITEMS_DATA = [
     "custom_tex": true,
     "name_en": "Dragon Wings",
     "name_vi": "Cánh Rồng",
-    "stats_en": [],
-    "stats_vi": [],
-    "desc_en": "Sturdy scales provide decent protection, • at the cost of flight speed",
-    "desc_vi": "Vảy cứng cáp, cung cấp sự bảo vệ tốt, • với cái giá phải trả là tốc độ bay",
+    "stats_en": [
+      "Armor: +3 • Toughness: +2",
+      "Movement Speed: -8%",
+      "Durability: 648"
+    ],
+    "stats_vi": [
+      "Armor: +3 • Toughness: +2",
+      "Movement Speed: -8%",
+      "Độ bền: 648"
+    ],
+    "desc_en": "Sturdy Dragon Wings providing +3 Armor, +2 Armor Toughness, and 648 durability at the cost of -8% movement speed.",
+    "desc_vi": "Cánh Rồng vảy cứng (+3 Giáp, +2 Độ cứng, độ bền 648), đánh đổi -8% tốc độ di chuyển để đổi lấy khả năng phòng thủ tốt.",
     "obtain_en": "Ender Dragon Boss Drop / Dragon Altar Crafting (The End)",
     "obtain_vi": "Rơi từ Ender Dragon / Chế tạo tại Dragon Altar (The End)",
     "base_item": "elytra"
@@ -705,10 +911,20 @@ const CUSTOM_ITEMS_DATA = [
     "custom_tex": true,
     "name_en": "Empress Wings",
     "name_vi": "Cánh Nữ Đế",
-    "stats_en": [],
-    "stats_vi": [],
-    "desc_en": "Delicate wings provide excellent • flight speed and agility • 'Yes, their flight trail is rainbow'",
-    "desc_vi": "Đôi cánh mỏng manh mang lại • tốc độ bay và sự nhanh nhẹn tuyệt vời • 'Đúng vậy, đường bay của nó là cầu vồng'",
+    "stats_en": [
+      "Movement Speed: +10%",
+      "Gravity: -35%",
+      "Fall Damage: -25%",
+      "Safe Fall Distance: +4 blocks"
+    ],
+    "stats_vi": [
+      "Movement Speed: +10%",
+      "Gravity: -35%",
+      "Fall Damage: -25%",
+      "Safe Fall Distance: +4 khối"
+    ],
+    "desc_en": "Rainbow Empress Wings granting +10% Movement Speed, -35% Gravity, -25% Fall Damage, and +4 Safe Fall Distance. Enhanced by Radiant Jewel.",
+    "desc_vi": "Cánh Nữ Đế siêu nhẹ để lại vệt cầu vồng: tăng +10% Tốc độ chạy, giảm -35% Trọng lực, giảm -25% Sát thương rơi và tăng +4 khối rơi an toàn. Được cường hóa thêm khi có Radiant Jewel trong túi.",
     "obtain_en": "Drops from Empress of Light (The End / Chapel of Light)",
     "obtain_vi": "Rơi từ boss Empress of Light (The End / Chapel of Light)",
     "base_item": "elytra"
@@ -721,19 +937,21 @@ const CUSTOM_ITEMS_DATA = [
     "icon": "assets/icons/items/dnt/keys/end_castle_key.png",
     "custom_tex": true,
     "name_en": "End Castle Key",
-    "name_vi": "Chìa Khóa Lâu Đài The End",
+    "name_vi": "Chìa Khóa Lâu Đài End",
     "stats_en": [
-      "Unlocks Boss Vault",
-      "Structure Progression"
+      "Type: Trial Key",
+      "Structure: End Castle (The End)",
+      "Unlocks: End Castle Vault"
     ],
     "stats_vi": [
-      "Mở Rương Boss Vault",
-      "Tiến trình công trình"
+      "Loại: Trial Key",
+      "Công trình: End Castle (The End)",
+      "Mở: Vault Lâu Đài End"
     ],
-    "desc_en": "Unlocks high-tier Trial Vaults and sealed treasure rooms inside Dungeons & Taverns / Nova Structures.",
-    "desc_vi": "Dùng để mở khóa Trial Vault cấp cao và phòng kho báu bị niêm phong trong Dungeons & Taverns / Nova Structures.",
-    "obtain_en": "Drops from Structure Trial Spawners & Guarded Vaults (Dungeons & Taverns).",
-    "obtain_vi": "Rơi từ Trial Spawner trong công trình & Rương bảo vệ (Dungeons & Taverns).",
+    "desc_en": "Trial Key for the End Castle (The End), obtained from End Castle chests, pots, and Phantom Spawners.",
+    "desc_vi": "Chìa khóa thường của Lâu Đài End (End Castle — The End), rơi từ rương, bình gốm và Phantom Spawner trong lâu đài để mở End Castle Vault.",
+    "obtain_en": "End Castle chests, pots & spawners (The End)",
+    "obtain_vi": "Rương, Bình gốm & Spawner trong Lâu Đài End (End Castle — The End)",
     "base_item": "trial_key"
   },
   {
@@ -745,10 +963,14 @@ const CUSTOM_ITEMS_DATA = [
     "custom_tex": true,
     "name_en": "Ender Egg",
     "name_vi": "Trứng Ender",
-    "stats_en": [],
-    "stats_vi": [],
-    "desc_en": "Custom Stellarity item (egg).",
-    "desc_vi": "Custom Stellarity item (egg).",
+    "stats_en": [
+      "Chicken Variant: stellarity:end"
+    ],
+    "stats_vi": [
+      "Biến thể gà: stellarity:end"
+    ],
+    "desc_en": "Special Ender Egg spawning the End chicken variant (stellarity:end) and used in Stellarity recipes.",
+    "desc_vi": "Trứng Ender đặc biệt nở ra gà biến thể The End (stellarity:end) và dùng làm nguyên liệu nấu ăn/chế tạo trong Stellarity.",
     "obtain_en": "Ender Dragon Boss Drop / Dragon Altar Crafting (The End)",
     "obtain_vi": "Rơi từ Ender Dragon / Chế tạo tại Dragon Altar (The End)",
     "base_item": "egg"
@@ -779,10 +1001,16 @@ const CUSTOM_ITEMS_DATA = [
     "custom_tex": true,
     "name_en": "Enderite Shard",
     "name_vi": "Mảnh vỡ Enderit",
-    "stats_en": [],
-    "stats_vi": [],
-    "desc_en": "Contains a fraction of the unknown",
-    "desc_vi": "Chứa đựng một phần của hư vô",
+    "stats_en": [
+      "Rarity: Uncommon",
+      "Altar Material & Armor Trim (stellarity:enderite)"
+    ],
+    "stats_vi": [
+      "Độ hiếm: Uncommon",
+      "Nguyên liệu rèn Altar & Armor Trim (stellarity:enderite)"
+    ],
+    "desc_en": "Core endgame shard used to forge Stellarity gear, socket gems into Void Pendant at the Altar, and apply Enderite Armor Trims.",
+    "desc_vi": "Mảnh vỡ Enderite — nguyên liệu lõi để chế tạo trang bị Enderite/Stellarity, khảm đá quý lên Void Pendant tại Tế đàn Nguyền rủa và dùng làm vật liệu Armor Trim.",
     "obtain_en": "Stellarity Structures, End Altar Crafting & End Chests",
     "obtain_vi": "Công trình Stellarity, Chế tạo End Altar & Rương The End",
     "base_item": "endermite_spawn_egg"
@@ -813,10 +1041,16 @@ const CUSTOM_ITEMS_DATA = [
     "custom_tex": true,
     "name_en": "Enderman's Hand",
     "name_vi": "Bàn tay của Enderman",
-    "stats_en": [],
-    "stats_vi": [],
-    "desc_en": "'tbh, Armadillos aren't that bad...'",
-    "desc_vi": "'Thành thật mà nói, tatu không tệ đến thế...'",
+    "stats_en": [
+      "+3 Block Interaction Range (held)",
+      "Rarity: Uncommon"
+    ],
+    "stats_vi": [
+      "+3 Block Interaction Range (khi cầm trên tay)",
+      "Độ hiếm: Uncommon"
+    ],
+    "desc_en": "Grants +3 Block Interaction Range while held in either hand.",
+    "desc_vi": "Bàn tay của Enderman: tăng thêm +3 khối tầm với đặt và phá khối (Block Interaction Range) khi cầm trên tay chính hoặc tay phụ.",
     "obtain_en": "Stellarity Structures, End Altar Crafting & End Chests",
     "obtain_vi": "Công trình Stellarity, Chế tạo End Altar & Rương The End",
     "base_item": "endermite_spawn_egg"
@@ -867,15 +1101,17 @@ const CUSTOM_ITEMS_DATA = [
     "stats_en": [
       "Piercing 5",
       "Quick Charge 1",
-      "Mending 1"
+      "Mending 1",
+      "Spectral Arrows Only • Branching Lightning Ray"
     ],
     "stats_vi": [
       "Piercing 5",
       "Quick Charge 1",
-      "Mending 1"
+      "Mending 1",
+      "Chỉ dùng Spectral Arrow • Tia sét tầm xa"
     ],
-    "desc_en": "Turns spectral arrows into • a powerful lightning attack • Incendium",
-    "desc_vi": "Biến mũi tên quỷ quái thành • một đòn tấn công sét mạnh mẽ • Incendium",
+    "desc_en": "Storm crossbow (Piercing 5, Quick Charge 1, Mending 1). Requires Spectral Arrows; converts shots into long-range branching fire-lightning rays.",
+    "desc_vi": "Nỏ sét (Piercing 5, Quick Charge 1, Mending 1, kháng knockback). Chỉ nạp được Mũi tên Quang phổ; biến phát bắn thành tia sét lửa rẽ nhánh tầm xa (tối đa 80 bước nhánh).",
     "obtain_en": "Drops from Hovering Inferno & Forbidden Castle Treasure (The Nether)",
     "obtain_vi": "Rơi từ boss Hovering Inferno & Kho báu Forbidden Castle (Nether)",
     "base_item": "crossbow"
@@ -889,10 +1125,18 @@ const CUSTOM_ITEMS_DATA = [
     "custom_tex": true,
     "name_en": "Fisher of Voids",
     "name_vi": "Cần câu Hư không",
-    "stats_en": [],
-    "stats_vi": [],
-    "desc_en": "Void Fishing is slightly quicker",
-    "desc_vi": "Câu cá Hư không sẽ nhanh hơn một chút",
+    "stats_en": [
+      "Durability: 264 • Fire Resistant",
+      "Intended Void Fishing Boost: -4s min / -8s max (from 15–45s base)",
+      "v6.0.1 Code Note: #4s/#8s unset (typo for #3s/#6s)"
+    ],
+    "stats_vi": [
+      "Độ bền: 264 • Kháng lửa",
+      "Thiết kế giảm chờ Void Fishing: -4s min / -8s max (so với 15–45s gốc)",
+      "Lưu ý code 6.0.1: biến #4s/#8s chưa khởi tạo (gọi nhầm #3s/#6s)"
+    ],
+    "desc_en": "Fire-resistant End Void rod (264 durability). Base Void Fishing takes 15–45s (-5s max per Lure). Intended to cut 4s min / 8s max wait time, though v6.0.1 has a variable typo (#4s/#8s uninitialized vs #3s/#6s).",
+    "desc_vi": "Cần câu Hư Không (độ bền 264, kháng lửa) dùng cho Void Fishing (thời gian chờ gốc 15–45s, mỗi cấp Lure giảm 5s max). Thiết kế trừ thêm 4s min / 8s max, nhưng code bản 6.0.1 bị lỗi chính tả biến (#3s/#6s khai báo nhưng gọi #4s/#8s) nên thực tế tốc độ tương đương cần thường độ bền cao.",
     "obtain_en": "End Fishing (Fisher of Voids / End Void Pools)",
     "obtain_vi": "Câu cá tại The End (Cần Fisher of Voids / Hồ hư không)",
     "base_item": "fishing_rod"
@@ -922,11 +1166,17 @@ const CUSTOM_ITEMS_DATA = [
     "icon": "assets/icons/items/stellarity/flavors_of_the_void.png",
     "custom_tex": true,
     "name_en": "Flavors of The Void",
-    "name_vi": "Flavors of The Void",
-    "stats_en": [],
-    "stats_vi": [],
-    "desc_en": "Cookbook full of flavor • lost in The Void • vol 6.0.1",
-    "desc_vi": "Cookbook full of flavor • lost in The Void • vol 6.0.1",
+    "name_vi": "Hương Vị Hư Không (Flavors of The Void)",
+    "stats_en": [
+      "Recipe Cookbook (Vol 6.0.1)",
+      "Fire Resistant"
+    ],
+    "stats_vi": [
+      "Sách công thức nấu ăn (Vol 6.0.1)",
+      "Kháng lửa"
+    ],
+    "desc_en": "Fire-resistant cookbook detailing all Stellarity Void cooking recipes (vol 6.0.1).",
+    "desc_vi": "Cuốn sách hướng dẫn toàn bộ công thức nấu các món ăn đặc sản của Stellarity trong Hư Không (phiên bản 6.0.1). Có khả năng kháng lửa.",
     "obtain_en": "Stellarity Structures, End Altar Crafting & End Chests",
     "obtain_vi": "Công trình Stellarity, Chế tạo End Altar & Rương The End",
     "base_item": "written_book"
@@ -957,10 +1207,20 @@ const CUSTOM_ITEMS_DATA = [
     "custom_tex": true,
     "name_en": "Fluffy Hammer Of Justice",
     "name_vi": "Búa mềm mại của Công lý",
-    "stats_en": [],
-    "stats_vi": [],
-    "desc_en": "Amazing hammer over here... • I wonder what it does? • GEH HA HA • - Donator Item -",
-    "desc_vi": "Chiếc búa tuyệt vời ở bên này... • Không biết nó làm gì nhỉ? • GEH HA HA • - Vật phẩm Quyên góp -",
+    "stats_en": [
+      "+14 Attack Damage (15)",
+      "Attack Speed: 0.2 (-3.8)",
+      "Durability: 1,562",
+      "Throwable Boomerang Hammer"
+    ],
+    "stats_vi": [
+      "+14 Attack Damage (15)",
+      "Attack Speed: 0.2 (-3.8)",
+      "Độ bền: 1,562",
+      "Ném bay xa & tự quay về (Boomerang)"
+    ],
+    "desc_en": "Heavy donor hammer (+14 attack damage, 0.2 attack speed, 1,562 durability) that can be thrown like a boomerang and returns to the wielder.",
+    "desc_vi": "Búa Chiến hạng nặng (+14 sát thương, tốc đánh 0.2, độ bền 1,562). Có thể ném bay ra phía trước rồi tự động quay về tay (tốn 5 độ bền/lần, tăng tốc khi có Radiant Jewel).",
     "obtain_en": "Stellarity Structures, End Altar Crafting & End Chests",
     "obtain_vi": "Công trình Stellarity, Chế tạo End Altar & Rương The End",
     "base_item": "netherite_axe"
@@ -1008,10 +1268,16 @@ const CUSTOM_ITEMS_DATA = [
     "custom_tex": true,
     "name_en": "Frozen Carpaccio",
     "name_vi": "Carpaccio đông lạnh",
-    "stats_en": [],
-    "stats_vi": [],
-    "desc_en": "7 🍖 8.4 🍖 • Random positive effect",
-    "desc_vi": "7 🍖 8.4 🍖 • Hiệu ứng có lợi ngẫu nhiên",
+    "stats_en": [
+      "7 🍖 • 8.4 Saturation",
+      "1 of 6 Random Buffs"
+    ],
+    "stats_vi": [
+      "7 🍖 • 8.4 Saturation",
+      "1/6 Buff ngẫu nhiên (Absorp/Str/Regen/Res/Jump/Speed)"
+    ],
+    "desc_en": "Restores 7 hunger & 8.4 saturation (always edible), granting 1 random buff: Absorption, Strength, Regeneration, Resistance, Jump Boost, or Speed.",
+    "desc_vi": "Hồi 7 điểm đói & 8.4 Saturation (ăn được khi no), kèm ngẫu nhiên 1 trong 6 hiệu ứng có lợi: Hấp Thụ, Sức Mạnh, Hồi Máu, Kháng Cự, Nhảy Cao hoặc Tăng Tốc.",
     "obtain_en": "Stellarity Structures, End Altar Crafting & End Chests",
     "obtain_vi": "Công trình Stellarity, Chế tạo End Altar & Rương The End",
     "base_item": "cooked_beef"
@@ -1076,10 +1342,18 @@ const CUSTOM_ITEMS_DATA = [
     "custom_tex": true,
     "name_en": "Greatsword of Sacrifice",
     "name_vi": "Đại kiếm của sự hy sinh",
-    "stats_en": [],
-    "stats_vi": [],
-    "desc_en": "Drains the life of its wielder • to inflict massive damage • Incendium",
-    "desc_vi": "Hút một lượng máu của người • sử dụng để gây sát thương lớn • Incendium",
+    "stats_en": [
+      "+18–20 Attack Damage (19–21)",
+      "Attack Speed: -2.4 & -45%",
+      "Self-damage: 2–25 HP/hit"
+    ],
+    "stats_vi": [
+      "+18–20 Attack Damage (19–21)",
+      "Attack Speed: -2.4 & -45%",
+      "Tự rút 2–25 máu/đòn"
+    ],
+    "desc_en": "Heavy greatsword (+18–20 attack damage, -45% attack speed). Each hit sacrifices the wielder's HP scaling with current health (2 self-damage at 1–10 HP up to 25 at 101+ HP).",
+    "desc_vi": "Đại kiếm cực nặng (+18–20 sát thương, tốc đánh giảm -45%). Mỗi đòn đánh trúng tự gây sát thương hiến tế lên bản thân tỉ lệ theo máu hiện tại (từ 2 máu khi dưới 10 HP, lên tới 20–25 máu khi trên 91–101 HP).",
     "obtain_en": "Incendium Structures: Forbidden Castle, Sanctum, Pipeline, Quartz Flats & Reactor",
     "obtain_vi": "Rương công trình Incendium: Forbidden Castle, Sanctum, Pipeline, Quartz Flats & Reactor",
     "base_item": "netherite_sword"
@@ -1110,10 +1384,16 @@ const CUSTOM_ITEMS_DATA = [
     "custom_tex": true,
     "name_en": "Hallowed Ingot",
     "name_vi": "Kết tinh Thần thánh",
-    "stats_en": [],
-    "stats_vi": [],
-    "desc_en": "Custom Stellarity item (endermite_spawn_egg).",
-    "desc_vi": "Custom Stellarity item (endermite_spawn_egg).",
+    "stats_en": [
+      "End Altar Material",
+      "Forges Hallowed / Empress Gear"
+    ],
+    "stats_vi": [
+      "Nguyên liệu rèn End Altar",
+      "Rèn trang bị Hallowed / Empress"
+    ],
+    "desc_en": "High-tier crafting ingot used to forge Hallowed and endgame Stellarity gear at the Altar of the Accursed.",
+    "desc_vi": "Thỏi kết tinh Thần Thánh (Hallowed Ingot) — nguyên liệu cao cấp dùng để rèn trang bị tại Tế đàn Nguyền rủa (Altar of the Accursed).",
     "obtain_en": "Stellarity Structures, End Altar Crafting & End Chests",
     "obtain_vi": "Công trình Stellarity, Chế tạo End Altar & Rương The End",
     "base_item": "endermite_spawn_egg"
@@ -1128,13 +1408,19 @@ const CUSTOM_ITEMS_DATA = [
     "name_en": "Harvester",
     "name_vi": "Hấp Hồn Kiếm",
     "stats_en": [
-      "Stellarity: Technical/Soul Harvest 1"
+      "Base: +3 DMG (4) → Max Bonus Cap: +12.0 DMG (16 total)",
+      "ATK Speed: 1.0 • +0.5 Reach",
+      "DMG/Kill: +0.03 / +0.06 / +0.11 / +0.14 / +0.78 (Boss)",
+      "Up to 3 of 8 Soul Abilities (Cryonics, Arctic Wind, Echo, Frostburn...)"
     ],
     "stats_vi": [
-      "Stellarity: Technical/Soul Harvest 1"
+      "Khởi đầu: +3 DMG (4) → Trần cộng thêm: +12.0 DMG (tổng 16)",
+      "ATK Speed: 1.0 • +0.5 Reach",
+      "Tăng DMG/kill: +0.03 / +0.06 / +0.11 / +0.14 / +0.78 (Boss)",
+      "Tối đa 3/8 Năng lực Linh hồn (Cryonics, Arctic Wind, Echo, Frostburn...)"
     ],
-    "desc_en": "Absorbs souls of slain mobs and permanently • increases its size and damage • Certains souls imbue it with magical abilities • - Developer Item -",
-    "desc_vi": "Hấp thụ linh hồn của sinh vật bị giết và vĩnh viễn • tăng kích thước và sát thương của nó • Một số linh hồn truyền cho nó khả năng kỳ diệu • - Developer Item -",
+    "desc_en": "Starts at +3 DMG (1.0 ATK Speed, +0.5 Reach) and permanently gains up to +12.0 bonus DMG on kills (+0.03 minor up to +0.78 huge/boss). Unlocks up to 3 of 8 soul abilities: Anima Conduit, Arctic Wind, Cryonics, Echo, Embrittlement, Frost Barrier, Frostburn, and Piercing Cold.",
+    "desc_vi": "Hấp Hồn Kiếm (khởi đầu +3 DMG, tốc đánh 1.0, +0.5 tầm đánh). Hạ gục mob tăng vĩnh viễn sát thương theo hạng mob (+0.03 đến +0.78 với Boss, tối đa +12.0 DMG) và mở khóa tối đa 3 trong 8 năng lực linh hồn: Anima Conduit (hồi phục/no), Arctic Wind (Slowness 4–9 khối), Cryonics (đóng băng bất tử 8s + hồi máu), Echo (sát thương dội), Embrittlement (giòn giáp), Frost Barrier (Absorption + Resistance 7s), Frostburn (7s), Piercing Cold (25% gây Jinx).",
     "obtain_en": "Stellarity Structures, End Altar Crafting & End Chests",
     "obtain_vi": "Công trình Stellarity, Chế tạo End Altar & Rương The End",
     "base_item": "iron_sword"
@@ -1148,10 +1434,16 @@ const CUSTOM_ITEMS_DATA = [
     "custom_tex": true,
     "name_en": "Hefty Pickaxe",
     "name_vi": "Cuốc chim Hefty",
-    "stats_en": [],
-    "stats_vi": [],
-    "desc_en": "A nether-oriented excavator • Incendium",
-    "desc_vi": "Một máy xúc đến từ địa ngục • Incendium",
+    "stats_en": [
+      "Netherite Pickaxe",
+      "Nether Mining Speed by Y: +6 / +10 / +25 / +38 / +55"
+    ],
+    "stats_vi": [
+      "Netherite Pickaxe",
+      "Tốc độ đào Nether theo Y: +6 / +10 / +25 / +38 / +55"
+    ],
+    "desc_en": "Netherite Pickaxe that gains massive mining speed deeper in the Nether (+6 below Y=96, +10 below 64, +25 below 32, +38 below 16, +55 below 0; +0 outside Nether).",
+    "desc_vi": "Cúp Netherite chuyên dụng cho Địa Ngục: càng xuống sâu ở Nether tốc độ đào tăng càng mạnh (Y<96: +6 • Y<64: +10 • Y<32: +25 • Y<16: +38 • Y<0: +55; ngoài Nether trở về +0).",
     "obtain_en": "Incendium Structures: Forbidden Castle, Sanctum, Pipeline, Quartz Flats & Reactor",
     "obtain_vi": "Rương công trình Incendium: Forbidden Castle, Sanctum, Pipeline, Quartz Flats & Reactor",
     "base_item": "netherite_pickaxe"
@@ -1165,10 +1457,18 @@ const CUSTOM_ITEMS_DATA = [
     "custom_tex": true,
     "name_en": "Holy Wrath",
     "name_vi": "Nỏ Holy Wrath",
-    "stats_en": [],
-    "stats_vi": [],
-    "desc_en": "Spawn a spiral of fireballs • Incendium",
-    "desc_vi": "Tạo ra một vòng xoáy cầu lửa • Incendium",
+    "stats_en": [
+      "8-block Firework Blast",
+      "Cluster Fireballs (3-block trigger)",
+      "Incompatible with Multishot"
+    ],
+    "stats_vi": [
+      "Nổ pháo hoa đẩy lùi 8 khối",
+      "Bom chùm cầu lửa (3 khối)",
+      "Không dùng chung Multishot"
+    ],
+    "desc_en": "Patron crossbow (strips Multishot) shooting explosive firework bolts that knock back enemies within 8 blocks and scatter cluster fireballs (3-block proximity detonation).",
+    "desc_vi": "Nỏ Patron cấm Multishot: bắn mũi tên nổ pháo hoa đẩy lùi quái trong bán kính 8 khối và tung ra chùm cầu lửa phát nổ khi lại gần mục tiêu trong 3 khối.",
     "obtain_en": "Rare Patron Artifact in Forbidden Castle, Sanctum & Boss Drops (The Nether)",
     "obtain_vi": "Cổ vật Patron hiếm trong Forbidden Castle, Sanctum & Boss Nether",
     "base_item": "crossbow"
@@ -1182,10 +1482,16 @@ const CUSTOM_ITEMS_DATA = [
     "custom_tex": true,
     "name_en": "Infernal Feather",
     "name_vi": "Lông vũ hỏa ngục",
-    "stats_en": [],
-    "stats_vi": [],
-    "desc_en": "The strong piece of scrap • forged from the remains • of the Hovering Inferno's shields • Incendium",
-    "desc_vi": "Mảnh nguyên liệu chắc chắn • được rèn từ các tàn tích • từ tấm khiên của Hovering Inferno • Incendium",
+    "stats_en": [
+      "Crafting Material for Infernal Wings",
+      "+6 Armor, +1 Toughness (chest attr)"
+    ],
+    "stats_vi": [
+      "Nguyên liệu rèn Infernal Wings",
+      "Armor: +6, Toughness: +1 (nếu gắn slot ngực)"
+    ],
+    "desc_en": "Rare material dropped by Hovering Inferno used to forge the armored Infernal Wings.",
+    "desc_vi": "Mảnh lông vũ hỏa ngục rơi từ Hovering Inferno, dùng để chế tạo đôi cánh bọc giáp Infernal Wings (+6 Giáp, +1 Độ cứng).",
     "obtain_en": "Drops from Hovering Inferno & Forbidden Castle Treasure (The Nether)",
     "obtain_vi": "Rơi từ boss Hovering Inferno & Kho báu Forbidden Castle (Nether)",
     "base_item": "jigsaw"
@@ -1199,10 +1505,20 @@ const CUSTOM_ITEMS_DATA = [
     "custom_tex": true,
     "name_en": "Infernal Wings",
     "name_vi": "Cánh cứng Hỏa ngục",
-    "stats_en": [],
-    "stats_vi": [],
-    "desc_en": "A pair of armored wings • forged from the scraps • of the Hovering Inferno's shields • Incendium",
-    "desc_vi": "Một đôi cánh được bọc giáp • được rèn từ những mảnh vụn • từ tấm khiên của Hovering Inferno • Incendium",
+    "stats_en": [
+      "Armor: +6",
+      "Armor Toughness: +1",
+      "Movement Speed: -5%",
+      "Knockback Resistant"
+    ],
+    "stats_vi": [
+      "Armor: +6",
+      "Armor Toughness: +1",
+      "Movement Speed: -5%",
+      "Kháng knockback"
+    ],
+    "desc_en": "Armored Elytra forged from Hovering Inferno's shields granting +6 Armor and +1 Armor Toughness at the cost of -5% Movement Speed.",
+    "desc_vi": "Cánh Elytra bọc giáp rèn từ mảnh khiên Hovering Inferno: cung cấp +6 Giáp, +1 Độ cứng (Toughness), đánh đổi -5% Tốc độ chạy.",
     "obtain_en": "Drops from Hovering Inferno & Forbidden Castle Treasure (The Nether)",
     "obtain_vi": "Rơi từ boss Hovering Inferno & Kho báu Forbidden Castle (Nether)",
     "base_item": "elytra"
@@ -1217,13 +1533,19 @@ const CUSTOM_ITEMS_DATA = [
     "name_en": "Kaleidoscope",
     "name_vi": "Rìu vạn hoa",
     "stats_en": [
-      "Stellarity: Technical/Daybroken 1"
+      "+9 Attack Damage (10) • ATK Speed: 0.8 • +0.3 Reach",
+      "Tier 1 (33–65%): 6.3–9.5 HP • 15% Armor Pen",
+      "Tier 2 (66–99%): 14.6–17.9 HP • 25% Armor Pen • 2.7b Splash",
+      "Tier 3 (100%): 30.0 HP • 35% Armor Pen • 4.2b Splash (23.1/15/9 HP)"
     ],
     "stats_vi": [
-      "Stellarity: Technical/Daybroken 1"
+      "+9 Attack Damage (10) • ATK Speed: 0.8 • +0.3 Reach",
+      "Sạc Mốc 1 (33–65%): 6.3–9.5 HP • Xuyên 15% giáp",
+      "Sạc Mốc 2 (66–99%): 14.6–17.9 HP • Xuyên 25% giáp • Lan 2.7 khối",
+      "Sạc Mốc 3 (100%): 30.0 HP • Xuyên 35% giáp • Lan 4.2 khối (23.1/15/9 HP)"
     ],
-    "desc_en": "Channels power from the core of the sun • Strike enemies to release stored energy • all at once in a powerful discharge",
-    "desc_vi": "Nhận năng lượng trực tiếp từ lõi của Mặt Trời • Tấn công kẻ địch để giải phóng tất cả năng lượng tích trữ • trong một cú bộc phá đầy uy lực",
+    "desc_en": "Solar Axe (+9 DMG, 0.8 ATK Speed, +0.3 Reach). Unleashes 3 Solar Charge tiers with Holy Flames (+1s with Radiant Jewel): Tier 1 (6.3–9.5 HP, 15% AP), Tier 2 (14.6–17.9 HP, 25% AP, 2.7b AoE), Tier 3 at 100% (30.0 HP, 35% AP, 4.2b AoE dealing 23.1/15.0/9.0 HP).",
+    "desc_vi": "Rìu Vạn Hoa (+9 DMG, tốc đánh 0.8, +0.3 tầm đánh, Daybroken). Tích năng lượng Mặt Trời xả 3 mốc kèm Holy Flames (3–4s, tăng +1s khi có Radiant Jewel): Mốc 1 (33–65%) gây 6.3–9.5 HP (15% xuyên giáp); Mốc 2 (66–99%) gây 14.6–17.9 HP (25% xuyên giáp, lan 2.7 khối); Mốc 3 (100%) bộc phát 30.0 HP (35% xuyên giáp, sóng lan 4.2 khối gây 23.1 / 15.0 / 9.0 HP).",
     "obtain_en": "Drops from Empress of Light (The End / Chapel of Light)",
     "obtain_vi": "Rơi từ boss Empress of Light (The End / Chapel of Light)",
     "base_item": "netherite_axe"
@@ -1237,10 +1559,16 @@ const CUSTOM_ITEMS_DATA = [
     "custom_tex": true,
     "name_en": "Life Crystal",
     "name_vi": "Pha lê Sinh mệnh",
-    "stats_en": [],
-    "stats_vi": [],
-    "desc_en": "Standing still rapidly replenishes health",
-    "desc_vi": "Đứng yên sẽ nhanh chóng hồi phục máu",
+    "stats_en": [
+      "Rarity: Rare",
+      "Stand Still: Ramping Health Regen (300 cap)"
+    ],
+    "stats_vi": [
+      "Độ hiếm: Rare",
+      "Đứng yên tích năng lượng hồi máu (300 mức)"
+    ],
+    "desc_en": "Rapidly regenerates health while standing completely still, ramping up across 4 intensity tiers (75 / 150 / 225 / 300); resets on movement.",
+    "desc_vi": "Pha lê Sinh mệnh: khi đứng yên sẽ tự động tích tầng năng lượng (tăng dần qua 4 mốc 75 / 150 / 225 / 300) để hồi máu nhanh chóng; di chuyển sẽ đặt lại bộ đếm.",
     "obtain_en": "Stellarity Structures, End Altar Crafting & End Chests",
     "obtain_vi": "Công trình Stellarity, Chế tạo End Altar & Rương The End",
     "base_item": "endermite_spawn_egg"
@@ -1254,10 +1582,16 @@ const CUSTOM_ITEMS_DATA = [
     "custom_tex": true,
     "name_en": "Multiplex",
     "name_vi": "Nỏ Multiplex",
-    "stats_en": [],
-    "stats_vi": [],
-    "desc_en": "Shoots a blast of fiery • arrows at a short-range • Incendium",
-    "desc_vi": "Bắn ra một luồng lửa • mũi tên ở tầm ngắn • Incendium",
+    "stats_en": [
+      "Close-Range Burst",
+      "Damage Falloff: 11 → 7 → 4"
+    ],
+    "stats_vi": [
+      "Bắn chùm tầm gần",
+      "Sát thương giảm theo tầm: 11 → 7 → 4"
+    ],
+    "desc_en": "Short-range shotgun crossbow firing arrow bursts with high close-range damage (11) falling off to 7 and 4 over 8 ticks.",
+    "desc_vi": "Nỏ bắn chùm tầm ngắn dạng shotgun: mũi tên gây 11 sát thương ở cự ly gần, giảm xuống 7 sau 5 ticks và còn 4 sát thương ở cuối tầm bay (8 ticks).",
     "obtain_en": "Incendium Structures: Forbidden Castle, Sanctum, Pipeline, Quartz Flats & Reactor",
     "obtain_vi": "Rương công trình Incendium: Forbidden Castle, Sanctum, Pipeline, Quartz Flats & Reactor",
     "base_item": "crossbow"
@@ -1269,20 +1603,22 @@ const CUSTOM_ITEMS_DATA = [
     "rarity": "rare",
     "icon": "assets/icons/items/dnt/keys/nether_key.png",
     "custom_tex": true,
-    "name_en": "Nether Fortress Key",
-    "name_vi": "Chìa Khóa Pháo Đài Nether",
+    "name_en": "Nether Keep Key",
+    "name_vi": "Chìa Khóa Thành Trì Nether (Nether Keep Key)",
     "stats_en": [
-      "Unlocks Boss Vault",
-      "Structure Progression"
+      "Type: Trial Key",
+      "Structure: Nether Keep (The Nether)",
+      "Unlocks: Nether Keep Vault"
     ],
     "stats_vi": [
-      "Mở Rương Boss Vault",
-      "Tiến trình công trình"
+      "Loại: Trial Key",
+      "Công trình: Nether Keep (The Nether)",
+      "Mở: Vault Thành Trì Nether"
     ],
-    "desc_en": "Unlocks high-tier Trial Vaults and sealed treasure rooms inside Dungeons & Taverns / Nova Structures.",
-    "desc_vi": "Dùng để mở khóa Trial Vault cấp cao và phòng kho báu bị niêm phong trong Dungeons & Taverns / Nova Structures.",
-    "obtain_en": "Drops from Structure Trial Spawners & Guarded Vaults (Dungeons & Taverns).",
-    "obtain_vi": "Rơi từ Trial Spawner trong công trình & Rương bảo vệ (Dungeons & Taverns).",
+    "desc_en": "Key for the Nether Keep dropped by Blaze & Blaze Boss Trial Spawners to unlock Nether Keep Vaults.",
+    "desc_vi": "Chìa khóa của Thành Trì Nether (Nether Keep), rơi từ Blaze & Blaze Boss Trial Spawner (Thường & Ominous) dùng mở Nether Keep Vault.",
+    "obtain_en": "Blaze & Blaze Boss Trial Spawners in Nether Keep",
+    "obtain_vi": "Blaze & Blaze Boss Trial Spawner trong Thành Trì Nether (Nether Keep)",
     "base_item": "trial_key"
   },
   {
@@ -1311,10 +1647,20 @@ const CUSTOM_ITEMS_DATA = [
     "custom_tex": true,
     "name_en": "Pho",
     "name_vi": "Phở",
-    "stats_en": [],
-    "stats_vi": [],
-    "desc_en": "13 🍖 20 🍖 • (2:30) • (2:30) • (0:32)",
-    "desc_vi": "13 🍖 20 🍖 • (2:30) • (2:30) • (0:32)",
+    "stats_en": [
+      "13 🍖 • 20 Saturation (3.5s eat)",
+      "Strength I (2m30s)",
+      "Absorption I (2m30s)",
+      "Regeneration I (32s)"
+    ],
+    "stats_vi": [
+      "13 🍖 • 20 Saturation (ăn 3.5s)",
+      "Strength I (2p30s)",
+      "Absorption I (2p30s)",
+      "Regeneration I (32s)"
+    ],
+    "desc_en": "Restores 13 hunger & 20 saturation (3.5s eat, always edible). Grants Strength I (2m30s), Absorption I (2m30s), and Regeneration I (32s).",
+    "desc_vi": "Món Phở cao cấp hồi 13 điểm đói & 20 Saturation (ăn 3.5s, ăn được khi no). Ban Sức Mạnh I (2 phút 30s), Hấp Thụ I (2 phút 30s) và Hồi Máu I (32 giây).",
     "obtain_en": "Stellarity Structures, End Altar Crafting & End Chests",
     "obtain_vi": "Công trình Stellarity, Chế tạo End Altar & Rương The End",
     "base_item": "mushroom_stew"
@@ -1363,13 +1709,17 @@ const CUSTOM_ITEMS_DATA = [
     "name_en": "Prismatic Pearl",
     "name_vi": "Ngọc Lăng kính",
     "stats_en": [
-      "Stellarity: Technical/Prismatic Pearl Return 1"
+      "Reusable Returning Ender Pearl",
+      "Cooldown: 4.9s",
+      "Rarity: Epic"
     ],
     "stats_vi": [
-      "Stellarity: Technical/Prismatic Pearl Return 1"
+      "Ngọc Ender tái sử dụng (tự quay về)",
+      "Hồi chiêu: 4.9 giây",
+      "Độ hiếm: Epic"
     ],
-    "desc_en": "Custom Stellarity item (ender_pearl).",
-    "desc_vi": "Custom Stellarity item (ender_pearl).",
+    "desc_en": "Reusable Prismatic Ender Pearl that returns to your inventory after throwing with a 4.9-second cooldown.",
+    "desc_vi": "Ngọc Lăng Kính tái sử dụng: ném để dịch chuyển như Ngọc Ender và tự động hoàn trả lại túi đồ với thời gian hồi chiêu 4.9 giây.",
     "obtain_en": "Stellarity Structures, End Altar Crafting & End Chests",
     "obtain_vi": "Công trình Stellarity, Chế tạo End Altar & Rương The End",
     "base_item": "ender_pearl"
@@ -1384,13 +1734,19 @@ const CUSTOM_ITEMS_DATA = [
     "name_en": "Prismatic Punch",
     "name_vi": "Nỏ Lăng kính",
     "stats_en": [
-      "Stellarity: Technical/Infernal Infusion 1"
+      "Infernal Infusion 1 • Fire Resistant",
+      "Normal Blast: 9.0 HP • 3-block Radius • Prismatic Inferno 4s",
+      "Multishot Blast: 13.0 HP • 5-block Radius • Prismatic Inferno 6s",
+      "With Radiant Jewel: Applies Holy Flames 4s"
     ],
     "stats_vi": [
-      "Stellarity: Technical/Infernal Infusion 1"
+      "Infernal Infusion 1 • Kháng lửa",
+      "Nổ thường: 9.0 HP • Bán kính 3 khối • Prismatic Inferno 4s",
+      "Bản Multishot: 13.0 HP • Bán kính 5 khối • Prismatic Inferno 6s",
+      "Kèm Radiant Jewel: Đổi sang Holy Flames 4s"
     ],
-    "desc_en": "Shoots exploding Prismatic Blasts • which explode multiple times • and set mobs on Prismatic Inferno",
-    "desc_vi": "Bắn ra những vụ nổ Tán sắc ánh sáng • phát nổ nhiều lần • và nhấn chìm những sinh vật chạm phải trong Ngọn lửa Lăng kính",
+    "desc_en": "Fire-resistant Empress crossbow (Infernal Infusion 1): fires multi-detonation light blasts dealing 9.0 HP in 3 blocks + 4s Prismatic Inferno (Holy Flames w/ Radiant Jewel), or 13.0 HP in 5 blocks + 6s burn with Multishot.",
+    "desc_vi": "Nỏ Lăng Kính kháng lửa (Infernal Infusion 1): bắn cầu ánh sáng phát nổ nhiều đợt (bay tối đa 5s): vụ nổ thường gây 9.0 HP trong bán kính 3 khối + Prismatic Inferno 4s (chuyển thành Holy Flames 4s khi có Radiant Jewel); khi ép Multishot tăng lên 13.0 HP trong bán kính 5 khối + 6s thiêu đốt.",
     "obtain_en": "Drops from Empress of Light (The End / Chapel of Light)",
     "obtain_vi": "Rơi từ boss Empress of Light (The End / Chapel of Light)",
     "base_item": "crossbow"
@@ -1405,13 +1761,19 @@ const CUSTOM_ITEMS_DATA = [
     "name_en": "Prismember",
     "name_vi": "Đao Hào quang",
     "stats_en": [
-      "Stellarity: Technical/Infernal Infusion 1"
+      "+7 Attack Damage (8) • ATK Speed: 1.6 • Infernal Infusion",
+      "4-block Spin: 100% Attack Damage • 40% AP (55% w/ Radiant)",
+      "Applies Prismatic Inferno 4s (Holy Flames 4s w/ Radiant)",
+      "Cooldown: 1s (0.5s with Radiant Jewel)"
     ],
     "stats_vi": [
-      "Stellarity: Technical/Infernal Infusion 1"
+      "+7 Attack Damage (8) • ATK Speed: 1.6 • Infernal Infusion",
+      "Chém xoay 4 khối: 100% Attack Damage • Xuyên 40% giáp (55% w/ Radiant)",
+      "Hiệu ứng: Prismatic Inferno 4s (Holy Flames 4s w/ Radiant)",
+      "Hồi chiêu: 1s (0.5s với Radiant Jewel)"
     ],
-    "desc_en": "Sneak to charge up a fiery spin, • igniting all nearby mobs and setting • them on Prismatic Inferno",
-    "desc_vi": "Đi rón rén để bộc phát ra một cú chém xoay rực lửa, • thiêu đốt tất cả sinh vật xung quanh và • nhấn chìm chúng trong Ngọn lửa Lăng kính",
+    "desc_en": "Prismatic sword (+7 DMG, 1.6 ATK Speed). Sneak-charge 8 ticks to spin-slash in a 4-block radius for 100% Attack Damage with 40% Armor Pen (55% w/ Radiant Jewel) and 4s Prismatic Inferno (Holy Flames w/ Radiant). 1s cooldown (0.5s w/ Radiant).",
+    "desc_vi": "Đao Hào Quang (+7 DMG, tốc đánh 1.6, Infernal Infusion). Ngồi sạc 8 nhịp để chém xoay bán kính 4 khối gây 100% Attack Damage hiện tại, xuyên 40% giáp (55% với Radiant Jewel) và thiêu đốt Prismatic Inferno 4s (nâng thành Holy Flames 4s với Radiant Jewel). Hồi chiêu 1 giây (giảm còn 0.5 giây với Radiant Jewel).",
     "obtain_en": "Stellarity Structures, End Altar Crafting & End Chests",
     "obtain_vi": "Công trình Stellarity, Chế tạo End Altar & Rương The End",
     "base_item": "netherite_sword"
@@ -1441,11 +1803,17 @@ const CUSTOM_ITEMS_DATA = [
     "icon": "assets/icons/items/stellarity/radiant_jewel.png",
     "custom_tex": true,
     "name_en": "Radiant Jewel",
-    "name_vi": "Radiant Jewel",
-    "stats_en": [],
-    "stats_vi": [],
-    "desc_en": "Enhances all Empress of Light items • while in any inventory slot",
-    "desc_vi": "Enhances all Empress of Light items • while in any inventory slot",
+    "name_vi": "Ngọc Ánh Dương (Radiant Jewel)",
+    "stats_en": [
+      "Passive in Any Inventory Slot",
+      "Enhances All Empress of Light Gear"
+    ],
+    "stats_vi": [
+      "Nội tại ở bất kỳ ô túi đồ nào",
+      "Cường hóa toàn bộ đồ Empress of Light"
+    ],
+    "desc_en": "Enhances all Empress of Light items (e.g., Starstruck Shield 3→5 stars, faster Fluffy Hammer, boosted Empress gear) while held in any inventory slot.",
+    "desc_vi": "Cường hóa toàn bộ trang bị rơi từ Empress of Light (Empress Wings, Stellar Striker, Kaleidoscope, Prismatic Punch, Starstruck Shield tăng 3→5 sao, Fluffy Hammer bay nhanh gấp đôi...) chỉ cần giữ ở bất kỳ ô nào trong túi đồ.",
     "obtain_en": "Drops from Empress of Light (The End / Chapel of Light)",
     "obtain_vi": "Rơi từ boss Empress of Light (The End / Chapel of Light)",
     "base_item": "endermite_spawn_egg"
@@ -1459,10 +1827,16 @@ const CUSTOM_ITEMS_DATA = [
     "custom_tex": true,
     "name_en": "Ragnarok",
     "name_vi": "Cung Ragnarök",
-    "stats_en": [],
-    "stats_vi": [],
-    "desc_en": "The longer you hold back the bow, • the more powerful the lightning you create • Incendium",
-    "desc_vi": "Giữ cung càng lâu, tia sét • được tạo ra càng mạnh • Incendium",
+    "stats_en": [
+      "Charge scales Lightning Range & Power",
+      "Branching Lightning Bolts"
+    ],
+    "stats_vi": [
+      "Sạc cung tăng tầm & sát thương tia sét",
+      "Giáng sét rẽ nhánh"
+    ],
+    "desc_en": "Storm Bow where holding the draw scales maximum lightning ray distance (50+ steps) and branching lightning/firework burst power.",
+    "desc_vi": "Cung Sấm Sét: kéo giữ cung càng lâu, tầm bắn và sức mạnh tia sét rẽ nhánh tạo ra càng lớn (tầm tối thiểu 50 bước + theo thời gian sạc, có tỉ lệ giáng sét thật tại điểm va chạm).",
     "obtain_en": "Incendium Structures: Forbidden Castle, Sanctum, Pipeline, Quartz Flats & Reactor",
     "obtain_vi": "Rương công trình Incendium: Forbidden Castle, Sanctum, Pipeline, Quartz Flats & Reactor",
     "base_item": "bow"
@@ -1476,10 +1850,18 @@ const CUSTOM_ITEMS_DATA = [
     "custom_tex": true,
     "name_en": "Reinforced Horse Armor",
     "name_vi": "Giáp ngựa được giá cố",
-    "stats_en": [],
-    "stats_vi": [],
-    "desc_en": "Custom Stellarity item (leather_horse_armor).",
-    "desc_vi": "Custom Stellarity item (leather_horse_armor).",
+    "stats_en": [
+      "Armor: 16 • Toughness: 6",
+      "Movement Speed: +10%",
+      "Movement Efficiency: +0.5"
+    ],
+    "stats_vi": [
+      "Armor: 16 • Toughness: 6",
+      "Movement Speed: +10%",
+      "Movement Efficiency: +0.5"
+    ],
+    "desc_en": "Heavy-duty Stellarity Horse Armor granting 16 Armor, 6 Toughness, +10% Movement Speed, and +0.5 Movement Efficiency.",
+    "desc_vi": "Giáp ngựa gia cố cao cấp của Stellarity: tăng 16 Giáp, 6 Độ cứng, +10% Tốc độ chạy và +0.5 Hiệu suất di chuyển cho ngựa.",
     "obtain_en": "Stellarity Structures, End Altar Crafting & End Chests",
     "obtain_vi": "Công trình Stellarity, Chế tạo End Altar & Rương The End",
     "base_item": "leather_horse_armor"
@@ -1494,13 +1876,15 @@ const CUSTOM_ITEMS_DATA = [
     "name_en": "Restless Nature",
     "name_vi": "Hạt giống ngọ nguậy",
     "stats_en": [
-      "Unbreaking 1"
+      "Unbreaking 1",
+      "Thrown: Restores Nether Flora"
     ],
     "stats_vi": [
-      "Unbreaking 1"
+      "Unbreaking 1",
+      "Ném để hồi sinh thực vật/cảnh quan Nether"
     ],
-    "desc_en": "A seed infused by spirits • with a final wish to regrow • the lost nature of the Nether • Incendium",
-    "desc_vi": "Một hạt giống được linh hồn truyền vào • với mong muốn cuối cùng là tái sinh • bản chất đã mất của Địa ngục • Incendium",
+    "desc_en": "Soul-infused seed (Unbreaking 1) thrown onto blocks to regrow Nether flora and fungi around impact.",
+    "desc_vi": "Hạt giống linh hồn (Unbreaking 1): khi ném xuống đất sẽ lan tỏa hiệu ứng tái sinh thảm thực vật và nấm địa ngục tại vị trí rơi.",
     "obtain_en": "Incendium Structures: Forbidden Castle, Sanctum, Pipeline, Quartz Flats & Reactor",
     "obtain_vi": "Rương công trình Incendium: Forbidden Castle, Sanctum, Pipeline, Quartz Flats & Reactor",
     "base_item": "snowball"
@@ -1514,10 +1898,16 @@ const CUSTOM_ITEMS_DATA = [
     "custom_tex": true,
     "name_en": "Sand Rune",
     "name_vi": "Tàn tích cát",
-    "stats_en": [],
-    "stats_vi": [],
-    "desc_en": "Custom Stellarity item (endermite_spawn_egg).",
-    "desc_vi": "Custom Stellarity item (endermite_spawn_egg).",
+    "stats_en": [
+      "Rarity: Uncommon",
+      "End Altar Material"
+    ],
+    "stats_vi": [
+      "Độ hiếm: Uncommon",
+      "Nguyên liệu rèn End Altar"
+    ],
+    "desc_en": "Uncommon Stellarity rune material used in Altar of the Accursed crafting recipes.",
+    "desc_vi": "Cổ ngữ Cát (Sand Rune) — nguyên liệu đặc biệt của Stellarity dùng chế tạo vũ khí/vật phẩm hệ gió cát tại Tế đàn Nguyền rủa.",
     "obtain_en": "Stellarity Structures, End Altar Crafting & End Chests",
     "obtain_vi": "Công trình Stellarity, Chế tạo End Altar & Rương The End",
     "base_item": "endermite_spawn_egg"
@@ -1532,13 +1922,19 @@ const CUSTOM_ITEMS_DATA = [
     "name_en": "Sandstorm Trident",
     "name_vi": "Đinh ba Bão cát",
     "stats_en": [
-      "Stellarity: Technical/Mighty Wind 1"
+      "+5 Attack Damage (6)",
+      "Attack Speed: 0.9 (-3.1)",
+      "Durability: 1,264 • Fire Resistant",
+      "Zero-Gravity Throw → Wind Tunnel"
     ],
     "stats_vi": [
-      "Stellarity: Technical/Mighty Wind 1"
+      "+5 Attack Damage (6)",
+      "Attack Speed: 0.9 (-3.1)",
+      "Độ bền: 1,264 • Kháng lửa",
+      "Bay không trọng lực (2s) tạo Đường Hầm Gió"
     ],
-    "desc_en": "Creates wind tunnels when thrown • 'he didn't want to do a portal gun' • - Donator Item -",
-    "desc_vi": "Tạo ra đường hầm gió khi ném • 'ảnh không muốn làm một khẩu súng dịch chuyển' • - Vật phẩm Quyên góp -",
+    "desc_en": "Zero-gravity wind trident (+5 damage, 0.9 attack speed, 1,264 durability, fire resistant) creating a traversable wind tunnel along its flight path on impact.",
+    "desc_vi": "Đinh ba Bão cát (+5 sát thương, tốc đánh 0.9, độ bền 1,264, kháng lửa, Mighty Wind 1). Khi ném bay thẳng không bị rơi (NoGravity) tối đa 2 giây và tạo đường hầm gió đẩy di chuyển khi cắm trúng đích.",
     "obtain_en": "Stellarity Structures, End Altar Crafting & End Chests",
     "obtain_vi": "Công trình Stellarity, Chế tạo End Altar & Rương The End",
     "base_item": "trident"
@@ -1552,10 +1948,16 @@ const CUSTOM_ITEMS_DATA = [
     "custom_tex": true,
     "name_en": "Satchel of Voids",
     "name_vi": "Túi đựng Hư không",
-    "stats_en": [],
-    "stats_vi": [],
-    "desc_en": "Right click on the ground to draw a sigil that • allows you to access Altar of The Accursed • from anywhere in the world • Place in a vertical item frame attached • to create your own permanent copy of the Altar",
-    "desc_vi": "Nhấp chuột phải xuống mặt đất để vẽ một pháp trận • cho phép bạn sử dụng Tế đàn Nguyền rủa • ở bất kì đâu trên thế giới • Đặt trong khung vật phẩm dọc được kèm theo • để tạo ra bản sao vĩnh viễn của Tế đàn Nguyền rủa của riêng bạn",
+    "stats_en": [
+      "Rarity: Epic • Unbreakable • Fire Resistant",
+      "Portable Altar of the Accursed"
+    ],
+    "stats_vi": [
+      "Độ hiếm: Epic • Không hỏng • Kháng lửa",
+      "Triệu hồi Tế đàn Nguyền rủa di động"
+    ],
+    "desc_en": "Unbreakable, fire-resistant portable Altar of the Accursed. Right-click ground to summon temporarily, or place in a flat item frame to create a permanent personal Altar.",
+    "desc_vi": "Túi đựng Hư Không kháng lửa & không hỏng: chuột phải xuống đất để mở pháp trận dùng Tế đàn Nguyền rủa ở bất cứ đâu; đặt vào khung vật phẩm nằm ngang để tạo bản sao Tế đàn vĩnh viễn.",
     "obtain_en": "Stellarity Structures, End Altar Crafting & End Chests",
     "obtain_vi": "Công trình Stellarity, Chế tạo End Altar & Rương The End",
     "base_item": "warped_fungus_on_a_stick"
@@ -1569,10 +1971,18 @@ const CUSTOM_ITEMS_DATA = [
     "custom_tex": true,
     "name_en": "Scarlet Dagger",
     "name_vi": "Dao găm Scarlet",
-    "stats_en": [],
-    "stats_vi": [],
-    "desc_en": "Drains the life of its slain victims • Incendium",
-    "desc_vi": "Hút đi máu của nạn nhân bị giết bởi nó • Incendium",
+    "stats_en": [
+      "+6.25–8 Attack Damage (7.25–9)",
+      "Attack Speed: +5%",
+      "On Hit: Regen II (4s) & 20% Instant Health I"
+    ],
+    "stats_vi": [
+      "+6.25–8 Attack Damage (7.25–9)",
+      "Attack Speed: +5%",
+      "Đánh trúng: Regen II (4s) & 20% Instant Health I"
+    ],
+    "desc_en": "Lifesteal dagger (+6.25–8 attack damage, +5% attack speed). Triggers Regeneration II (4s) and a 20% chance for Instant Health I.",
+    "desc_vi": "Dao găm hút máu (+6.25–8 sát thương, +5% tốc đánh). Khi đánh trúng/hạ địch ban Hồi Máu II (4s) và 20% cơ hội nhận thêm Hồi Máu Tức Thì I.",
     "obtain_en": "Incendium Structures: Forbidden Castle, Sanctum, Pipeline, Quartz Flats & Reactor",
     "obtain_vi": "Rương công trình Incendium: Forbidden Castle, Sanctum, Pipeline, Quartz Flats & Reactor",
     "base_item": "netherite_sword"
@@ -1586,10 +1996,16 @@ const CUSTOM_ITEMS_DATA = [
     "custom_tex": true,
     "name_en": "Scout's Battle Helm",
     "name_vi": "Mũ chiến đấu Scout",
-    "stats_en": [],
-    "stats_vi": [],
-    "desc_en": "You can hide, but you can't • outrun TheDancyScout • Patron Item • Incendium",
-    "desc_vi": "Bạn có thể trốn, nhưng bạn không thể • chạy trốn khỏi qua TheDancyScout • Vật phẩm bảo trợ • Incendium",
+    "stats_en": [
+      "Netherite Helmet (Emerald Sentry Trim)",
+      "Passive: Lower HP = Higher Speed"
+    ],
+    "stats_vi": [
+      "Netherite Helmet (Trim Emerald Sentry)",
+      "Nội tại: Máu càng thấp chạy càng nhanh"
+    ],
+    "desc_en": "Patron Netherite Helmet that dynamically scales Movement Speed inversely with remaining health (faster at lower HP).",
+    "desc_vi": "Mũ chiến đấu Patron (Netherite Helmet): tự động tăng mạnh tốc độ di chuyển tỉ lệ nghịch với lượng máu hiện tại (máu càng thấp chạy càng nhanh).",
     "obtain_en": "Rare Patron Artifact in Forbidden Castle, Sanctum & Boss Drops (The Nether)",
     "obtain_vi": "Cổ vật Patron hiếm trong Forbidden Castle, Sanctum & Boss Nether",
     "base_item": "netherite_helmet"
@@ -1603,10 +2019,18 @@ const CUSTOM_ITEMS_DATA = [
     "custom_tex": true,
     "name_en": "Scroll of Returning",
     "name_vi": "Cuộn giấy của sự trở lại",
-    "stats_en": [],
-    "stats_vi": [],
-    "desc_en": "A long forgotten technique • to transport back to the • overworld, where it all began... • Patron Item • Incendium",
-    "desc_vi": "Một kỹ thuật bị lãng quên từ lâu • để dịch chuyển trở lại về thế giới • bên kia, nơi tất cả bắt đầu... • Vật phẩm bảo trợ • Incendium",
+    "stats_en": [
+      "Max Stack: 1",
+      "Teleports to Overworld Spawn",
+      "Chance to Crumble on Use"
+    ],
+    "stats_vi": [
+      "Stack tối đa: 1",
+      "Dịch chuyển về Spawn Overworld",
+      "Có tỉ lệ vỡ sau khi dùng"
+    ],
+    "desc_en": "Ancient scroll teleporting the user straight back to Overworld World Spawn, with a chance to either survive or crumble after use.",
+    "desc_vi": "Cuộn giấy cổ dịch chuyển người chơi ngay lập tức về điểm hồi sinh (World Spawn) của Overworld; sau khi dùng có tỉ lệ còn nguyên vẹn hoặc tan vỡ.",
     "obtain_en": "Rare Patron Artifact in Forbidden Castle, Sanctum & Boss Drops (The Nether)",
     "obtain_vi": "Cổ vật Patron hiếm trong Forbidden Castle, Sanctum & Boss Nether",
     "base_item": "map"
@@ -1622,14 +2046,18 @@ const CUSTOM_ITEMS_DATA = [
     "name_vi": "Nỏ Sentry Wrath",
     "stats_en": [
       "Mending 1",
-      "Piercing 6"
+      "Piercing 6",
+      "Spectral Arrows Only",
+      "3s Cooldown • 4.5-block Blast (Instant DMG III)"
     ],
     "stats_vi": [
       "Mending 1",
-      "Piercing 6"
+      "Piercing 6",
+      "Chỉ dùng Spectral Arrow",
+      "Hồi chiêu: 3s • Nổ 4.5 khối (Instant DMG III)"
     ],
-    "desc_en": "Turns spectral arrows into • a slow, powerful attack. • Beware the cooldown. • Incendium",
-    "desc_vi": "Biến mũi tên quỷ quái thành • một đòn tấn công chậm nhưng mạnh. • Chú ý thời gian hồi chiêu. • Incendium",
+    "desc_en": "Heavy crossbow (Mending 1, Piercing 6). Requires Spectral Arrows; 3s (60 ticks) cooldown; blasts deal Instant Health III (undead) / Instant Damage III within 4.5 blocks and knockback within 8 blocks.",
+    "desc_vi": "Nỏ hạng nặng (Mending 1, Piercing 6, repair_cost 1000). Chỉ nạp được Mũi tên Quang phổ (Spectral Arrow); hồi chiêu 3 giây (60 ticks); khi nổ gây Instant Health III (lên Undead) / Instant Damage III (mob thường) trong bán kính 4.5 khối và đẩy lùi 8 khối.",
     "obtain_en": "Incendium Structures: Forbidden Castle, Sanctum, Pipeline, Quartz Flats & Reactor",
     "obtain_vi": "Rương công trình Incendium: Forbidden Castle, Sanctum, Pipeline, Quartz Flats & Reactor",
     "base_item": "crossbow"
@@ -1643,10 +2071,16 @@ const CUSTOM_ITEMS_DATA = [
     "custom_tex": true,
     "name_en": "Sharanga",
     "name_vi": "Cung Thiên Vũ",
-    "stats_en": [],
-    "stats_vi": [],
-    "desc_en": "Spectral Arrows travel in a straight • line and deal increased damage",
-    "desc_vi": "Chuyển đổi Mũi tên ma quỷ (Mũi tên Phát sáng) • thành Mũi tên Ánh sáng bay theo một đường thẳng",
+    "stats_en": [
+      "Durability: 424",
+      "Spectral Arrow → Straight Light Bolt (3s)"
+    ],
+    "stats_vi": [
+      "Độ bền: 424",
+      "Spectral Arrow → Tia Ánh Sáng bay thẳng (3s)"
+    ],
+    "desc_en": "Light Bow (424 durability) converting Spectral Arrows into straight-flying Light Bolts (up to 60 ticks flight).",
+    "desc_vi": "Cung Thiên Vũ (độ bền 424): chuyển hóa Mũi tên Quang phổ (Spectral Arrow) thành Tia Ánh Sáng bay thẳng tắp không bị rơi trong tối đa 3 giây (60 ticks).",
     "obtain_en": "Stellarity Structures, End Altar Crafting & End Chests",
     "obtain_vi": "Công trình Stellarity, Chế tạo End Altar & Rương The End",
     "base_item": "bow"
@@ -1660,10 +2094,18 @@ const CUSTOM_ITEMS_DATA = [
     "custom_tex": true,
     "name_en": "Shepherd's Pie",
     "name_vi": "Bánh của người chăn cừu",
-    "stats_en": [],
-    "stats_vi": [],
-    "desc_en": "20 🍖 20 🍖 • (1:04) • 'Feast fit for a king!'",
-    "desc_vi": "20 🍖 20 🍖 • (1:04) • 'Bữa ăn xứng đáng cho nhà vua'",
+    "stats_en": [
+      "20 🍖 • 20 Saturation (5s eat)",
+      "Instant Health III",
+      "Regeneration II (1m04s)"
+    ],
+    "stats_vi": [
+      "20 🍖 • 20 Saturation (ăn 5s)",
+      "Instant Health III",
+      "Regeneration II (1p04s)"
+    ],
+    "desc_en": "Royal feast restoring 20 hunger & 20 saturation (5s eat, always edible). Grants Instant Health III and Regeneration II for 1m04s.",
+    "desc_vi": "Bữa ăn hoàng gia hồi tối đa 20 điểm đói & 20 Saturation (ăn 5s, ăn được khi no). Ban Hồi Máu Tức Thì III và Hồi Máu II suốt 1 phút 4 giây.",
     "obtain_en": "Stellarity Structures, End Altar Crafting & End Chests",
     "obtain_vi": "Công trình Stellarity, Chế tạo End Altar & Rương The End",
     "base_item": "pumpkin_pie"
@@ -1677,10 +2119,20 @@ const CUSTOM_ITEMS_DATA = [
     "custom_tex": true,
     "name_en": "Shulker Axe",
     "name_vi": "Rìu Shulker",
-    "stats_en": [],
-    "stats_vi": [],
-    "desc_en": "- Donator Item -",
-    "desc_vi": "- Vật phẩm Quyên góp -",
+    "stats_en": [
+      "+9.5 Attack Damage (10.5)",
+      "Attack Speed: -3.0 & +10%",
+      "+20% Block Break Speed",
+      "Durability: 2,701"
+    ],
+    "stats_vi": [
+      "+9.5 Attack Damage (10.5)",
+      "Attack Speed: -3.0 & +10%",
+      "+20% Tốc độ phá khối",
+      "Độ bền: 2,701"
+    ],
+    "desc_en": "Donor Shulker Axe featuring +9.5 attack damage, +10% attack speed, +20% block break speed, and 2,701 durability.",
+    "desc_vi": "Rìu Shulker (Vật phẩm Quyên góp): +9.5 sát thương, +10% tốc độ đánh, +20% tốc độ phá khối và độ bền 2,701.",
     "obtain_en": "Shulking Boss Drop & End City / Stronghold Vaults (The End)",
     "obtain_vi": "Rơi từ boss Shulking & Rương End City / Stronghold (The End)",
     "base_item": "netherite_axe"
@@ -1711,10 +2163,20 @@ const CUSTOM_ITEMS_DATA = [
     "custom_tex": true,
     "name_en": "Shulker Hoe",
     "name_vi": "Cuốc Shulker",
-    "stats_en": [],
-    "stats_vi": [],
-    "desc_en": "- Donator Item -",
-    "desc_vi": "- Vật phẩm Quyên góp -",
+    "stats_en": [
+      "+0.5 Attack Damage (1.5)",
+      "Attack Speed: +10%",
+      "+20% Block Break Speed",
+      "Durability: 2,701"
+    ],
+    "stats_vi": [
+      "+0.5 Attack Damage (1.5)",
+      "Attack Speed: +10%",
+      "+20% Tốc độ phá khối",
+      "Độ bền: 2,701"
+    ],
+    "desc_en": "Donor Shulker Hoe featuring +20% block break speed, +10% attack speed, and 2,701 durability.",
+    "desc_vi": "Cuốc Shulker (Vật phẩm Quyên góp): +20% tốc độ phá khối, +10% tốc đánh và độ bền 2,701.",
     "obtain_en": "Shulking Boss Drop & End City / Stronghold Vaults (The End)",
     "obtain_vi": "Rơi từ boss Shulking & Rương End City / Stronghold (The End)",
     "base_item": "netherite_hoe"
@@ -1728,10 +2190,20 @@ const CUSTOM_ITEMS_DATA = [
     "custom_tex": true,
     "name_en": "Shulker Pickaxe",
     "name_vi": "Cuốc chim Shulker",
-    "stats_en": [],
-    "stats_vi": [],
-    "desc_en": "- Donator Item -",
-    "desc_vi": "- Vật phẩm Quyên góp -",
+    "stats_en": [
+      "+5.5 Attack Damage (6.5)",
+      "Attack Speed: -2.8 & +10%",
+      "+20% Block Break Speed",
+      "Durability: 2,701"
+    ],
+    "stats_vi": [
+      "+5.5 Attack Damage (6.5)",
+      "Attack Speed: -2.8 & +10%",
+      "+20% Tốc độ phá khối",
+      "Độ bền: 2,701"
+    ],
+    "desc_en": "Donor Shulker Pickaxe featuring +20% block break speed, +5.5 attack damage, +10% attack speed, and 2,701 durability.",
+    "desc_vi": "Cúp Shulker (Vật phẩm Quyên góp): +20% tốc độ phá khối, +5.5 sát thương, +10% tốc đánh và độ bền cực cao 2,701.",
     "obtain_en": "Shulking Boss Drop & End City / Stronghold Vaults (The End)",
     "obtain_vi": "Rơi từ boss Shulking & Rương End City / Stronghold (The End)",
     "base_item": "netherite_pickaxe"
@@ -1745,10 +2217,20 @@ const CUSTOM_ITEMS_DATA = [
     "custom_tex": true,
     "name_en": "Shulker Shovel",
     "name_vi": "Xẻng Shulker",
-    "stats_en": [],
-    "stats_vi": [],
-    "desc_en": "- Donator Item -",
-    "desc_vi": "- Vật phẩm Quyên góp -",
+    "stats_en": [
+      "+6.0 Attack Damage (7.0)",
+      "Attack Speed: -3.0 & +10%",
+      "+20% Block Break Speed",
+      "Durability: 2,701"
+    ],
+    "stats_vi": [
+      "+6.0 Attack Damage (7.0)",
+      "Attack Speed: -3.0 & +10%",
+      "+20% Tốc độ phá khối",
+      "Độ bền: 2,701"
+    ],
+    "desc_en": "Donor Shulker Shovel featuring +20% block break speed, +6 attack damage, +10% attack speed, and 2,701 durability.",
+    "desc_vi": "Xẻng Shulker (Vật phẩm Quyên góp): +20% tốc độ phá khối, +6 sát thương, +10% tốc đánh và độ bền 2,701.",
     "obtain_en": "Shulking Boss Drop & End City / Stronghold Vaults (The End)",
     "obtain_vi": "Rơi từ boss Shulking & Rương End City / Stronghold (The End)",
     "base_item": "netherite_shovel"
@@ -1761,11 +2243,19 @@ const CUSTOM_ITEMS_DATA = [
     "icon": "assets/icons/items/stellarity/shulker_spear_in_hand.png",
     "custom_tex": true,
     "name_en": "Shulker Spear",
-    "name_vi": "Shulker Spear",
-    "stats_en": [],
-    "stats_vi": [],
-    "desc_en": "- Donator Item -",
-    "desc_vi": "- Vật phẩm Quyên góp -",
+    "name_vi": "Thương Shulker (Shulker Spear)",
+    "stats_en": [
+      "+4.5 Attack Damage (5.5)",
+      "Attack Speed: -3.13 & +10%",
+      "Durability: 2,701"
+    ],
+    "stats_vi": [
+      "+4.5 Attack Damage (5.5)",
+      "Attack Speed: -3.13 & +10%",
+      "Độ bền: 2,701"
+    ],
+    "desc_en": "Donor Shulker Spear featuring +4.5 attack damage, +10% attack speed, and 2,701 durability.",
+    "desc_vi": "Thương Shulker (Vật phẩm Quyên góp): +4.5 sát thương, +10% tốc độ đánh và độ bền 2,701.",
     "obtain_en": "Shulking Boss Drop & End City / Stronghold Vaults (The End)",
     "obtain_vi": "Rơi từ boss Shulking & Rương End City / Stronghold (The End)",
     "base_item": "netherite_spear"
@@ -1779,10 +2269,20 @@ const CUSTOM_ITEMS_DATA = [
     "custom_tex": true,
     "name_en": "Shulker Sword",
     "name_vi": "Kiếm Shulker",
-    "stats_en": [],
-    "stats_vi": [],
-    "desc_en": "- Donator Item -",
-    "desc_vi": "- Vật phẩm Quyên góp -",
+    "stats_en": [
+      "+7.5 Attack Damage (8.5)",
+      "Attack Speed: -2.4 & +10%",
+      "+20% Block Break Speed",
+      "Durability: 2,701"
+    ],
+    "stats_vi": [
+      "+7.5 Attack Damage (8.5)",
+      "Attack Speed: -2.4 & +10%",
+      "+20% Tốc độ phá khối",
+      "Độ bền: 2,701"
+    ],
+    "desc_en": "Donor Shulker Sword featuring +7.5 attack damage, +10% attack speed, +20% block break speed, and 2,701 durability.",
+    "desc_vi": "Kiếm Shulker (Vật phẩm Quyên góp): +7.5 sát thương, +10% tốc độ đánh, +20% tốc độ phá khối và độ bền vượt trội 2,701.",
     "obtain_en": "Shulking Boss Drop & End City / Stronghold Vaults (The End)",
     "obtain_vi": "Rơi từ boss Shulking & Rương End City / Stronghold (The End)",
     "base_item": "netherite_sword"
@@ -1796,10 +2296,16 @@ const CUSTOM_ITEMS_DATA = [
     "custom_tex": true,
     "name_en": "Soaring Insignia",
     "name_vi": "Phù hiệu Thiên không",
-    "stats_en": [],
-    "stats_vi": [],
-    "desc_en": "Grants infinite flight but with • limited speed and agility • Look up or down while sneaking to • ascend or descend respectively",
-    "desc_vi": "Trao cho bạn khả năng bay lượn vĩnh viễn nhưng với • sự nhanh nhẹn hạn chế • Nhìn lên hoặc xuống trong khi đi rón rén để • bay lên hoặc đáp xuống",
+    "stats_en": [
+      "Rarity: Epic • Fire Resistant",
+      "Infinite Flight (Zero Gravity)"
+    ],
+    "stats_vi": [
+      "Độ hiếm: Epic • Kháng lửa",
+      "Bay lượn vĩnh viễn (trọng lực 0)"
+    ],
+    "desc_en": "Fire-resistant trinket granting infinite zero-gravity flight; look up or down while sneaking to ascend or descend.",
+    "desc_vi": "Phù hiệu Thiên Không kháng lửa: trao khả năng bay lơ lửng vô hạn (trọng lực = 0) với tốc độ kiểm soát; nhìn lên/xuống lúc đi rón rén để bay lên hoặc hạ xuống.",
     "obtain_en": "Drops from Empress of Light (The End / Chapel of Light)",
     "obtain_vi": "Rơi từ boss Empress of Light (The End / Chapel of Light)",
     "base_item": "endermite_spawn_egg"
@@ -1813,10 +2319,18 @@ const CUSTOM_ITEMS_DATA = [
     "custom_tex": true,
     "name_en": "Spectral Fury",
     "name_vi": "Ánh sáng Cuồng bạo",
-    "stats_en": [],
-    "stats_vi": [],
-    "desc_en": "Overcharged shots convert • Spectral Arrows into wisps • which seek out and attack mobs",
-    "desc_vi": "Kéo cung thật mạnh để chuyển hóa • Mũi tên ma quỷ (Mũi tên phát sáng) thành ma trơi • săn lùng và tấn công những sinh vật gần đó",
+    "stats_en": [
+      "Durability: 636",
+      "1.5s Charge → Homing Wisp (16–24 blocks)",
+      "Pierces up to 4 Targets • Glowing (10s)"
+    ],
+    "stats_vi": [
+      "Độ bền: 636",
+      "Giữ cung 1.5s → Ma Trơi tự tìm mục tiêu (16–24 khối)",
+      "Xuyên tối đa 4 mục tiêu • Glowing (10s)"
+    ],
+    "desc_en": "Homing Bow (636 durability): drawing for 1.5s (30 ticks) turns Spectral Arrows into homing wisps (16–24 block seek range) piercing up to 4 targets and applying Glowing (10s).",
+    "desc_vi": "Cung Ánh Sáng Cuồng Bạo (độ bền 636): kéo giữ cung 1.5 giây (30 ticks) biến Mũi tên Quang phổ thành Ma Trơi tự săn đuổi kẻ địch trong bán kính 16–24 khối, xuyên tối đa 4 mục tiêu và gây Glowing (10s).",
     "obtain_en": "Stellarity Structures, End Altar Crafting & End Chests",
     "obtain_vi": "Công trình Stellarity, Chế tạo End Altar & Rương The End",
     "base_item": "bow"
@@ -1830,10 +2344,20 @@ const CUSTOM_ITEMS_DATA = [
     "custom_tex": true,
     "name_en": "Starless Scythe",
     "name_vi": "Lưỡi hái Sát Tinh",
-    "stats_en": [],
-    "stats_vi": [],
-    "desc_en": "Part of dealt damage is converted into healing • Can damage multiple mobs in one swing",
-    "desc_vi": "Một phần lượng sát thương gây ra sẽ được chuyển hóa thành hồi phục • Có thể gây sát thương cho nhiều sinh vật trong 1 lần chém",
+    "stats_en": [
+      "+9 Attack Damage (10)",
+      "Attack Speed: 0.9 (-3.1)",
+      "+0.6 Sweeping • +0.3 Reach • 1,232 Durability",
+      "Lifesteal: 8% DMG (+2%/Fortune Lv +0.5%/swept mob)"
+    ],
+    "stats_vi": [
+      "+9 Attack Damage (10)",
+      "Attack Speed: 0.9 (-3.1)",
+      "+0.6 Sweeping • +0.3 Reach • Độ bền: 1,232",
+      "Hút máu: 8% DMG (+2%/Lv Fortune +0.5%/mob quét)"
+    ],
+    "desc_en": "Sweeping scythe (+9 damage, 0.9 attack speed, +0.6 sweeping, +0.3 reach, 1,232 durability). Heals for 8% of damage dealt (+2% per Fortune level + 0.5% per extra swept target).",
+    "desc_vi": "Lưỡi hái Sát Tinh (+9 sát thương, tốc đánh 0.9, +0.6 quét kiếm, +0.3 tầm đánh, độ bền 1,232). Chém đa mục tiêu và hồi máu bằng 8% sát thương gây ra (tăng thêm +2% mỗi cấp Fortune và +0.5% mỗi mục tiêu trúng đòn quét).",
     "obtain_en": "Stellarity Structures, End Altar Crafting & End Chests",
     "obtain_vi": "Công trình Stellarity, Chế tạo End Altar & Rương The End",
     "base_item": "wooden_hoe"
@@ -1847,10 +2371,14 @@ const CUSTOM_ITEMS_DATA = [
     "custom_tex": true,
     "name_en": "Starlight Soot",
     "name_vi": "Bồ hóng Ánh sao",
-    "stats_en": [],
-    "stats_vi": [],
-    "desc_en": "Toss it into a Cauldron with water • to allow for temporary item transmutation • 'May contain Fairy'",
-    "desc_vi": "Quăng nó vào một cái vạc có nước • để cho phép chuyển đổi tạm thời • 'Có thể chứa Tiểu Tiên'",
+    "stats_en": [
+      "Cauldron Transmutation Catalyst"
+    ],
+    "stats_vi": [
+      "Nguyên liệu Vạc Chuyển Hóa (Cauldron Crafting)"
+    ],
+    "desc_en": "Throw into a water cauldron to enable temporary Cauldron Transmutation crafting in Stellarity; also used to craft Satchel of Voids.",
+    "desc_vi": "Bồ hóng Ánh sao: ném vào vạc nước để kích hoạt chế tạo chuyển hóa tạm thời (Cauldron Crafting) trong Stellarity, cũng dùng chế tạo Satchel of Voids.",
     "obtain_en": "Stellarity Structures, End Altar Crafting & End Chests",
     "obtain_vi": "Công trình Stellarity, Chế tạo End Altar & Rương The End",
     "base_item": "endermite_spawn_egg"
@@ -1864,10 +2392,20 @@ const CUSTOM_ITEMS_DATA = [
     "custom_tex": true,
     "name_en": "Stellar Striker",
     "name_vi": "Tinh Phạt Kiếm",
-    "stats_en": [],
-    "stats_vi": [],
-    "desc_en": "Attack or kill mobs to collect stars • Sneak and attack to send the stars flying • all at once to deal high burst damage • - Developer Item -",
-    "desc_vi": "Tấn công hoặc tiêu diệt sinh vật để thu thập những ngôi sao • Đi rón rén và tấn công để phóng ra những ngôi sao • gây ra lượng sát thương nổ khổng lồ • - Developer Item -",
+    "stats_en": [
+      "+7 Attack Damage (8) • ATK Speed: 1.2 • +0.3 Reach",
+      "Up to 5 Homing Stars (45-block lock, 6s CD)",
+      "Per Star: 9.0 HP Direct + 6.0 HP Splash (3 blocks)",
+      "50% Armor Pen • Ignores i-frames (up to 45.0 HP burst)"
+    ],
+    "stats_vi": [
+      "+7 Attack Damage (8) • ATK Speed: 1.2 • +0.3 Reach",
+      "Tích tối đa 5 sao tự tìm mục tiêu (tầm 45 khối, CD 6s)",
+      "Mỗi sao: 9.0 HP trực tiếp + 6.0 HP nổ lan (3 khối)",
+      "Xuyên 50% giáp • Bỏ qua i-frames (tối đa 45.0 HP/loạt)"
+    ],
+    "desc_en": "Starlight sword (+7 DMG, 1.2 ATK Speed, +0.3 Reach) storing up to 5 homing stars (45-block raycast, 6s CD). Each star deals 9.0 HP direct + 6.0 HP 3-block splash with 50% Armor Pen ignoring i-frames (45.0 HP full burst).",
+    "desc_vi": "Tinh Phạt Kiếm (+7 DMG, tốc đánh 1.2, +0.3 tầm đánh). Tự tích và nhận thêm điểm sao khi đánh/hạ địch (tối đa 5 sao). Ngồi + đánh phóng loạt sao tự truy đuổi (tầm khóa 45 khối, hồi chiêu 6s): mỗi sao gây 9.0 HP trực tiếp + 6.0 HP lan trong 3 khối, xuyên 50% giáp và bỏ qua i-frames (dồn đủ 5 sao đạt 45.0 HP).",
     "obtain_en": "Drops from Empress of Light (The End / Chapel of Light)",
     "obtain_vi": "Rơi từ boss Empress of Light (The End / Chapel of Light)",
     "base_item": "netherite_sword"
@@ -1898,10 +2436,20 @@ const CUSTOM_ITEMS_DATA = [
     "custom_tex": true,
     "name_en": "Tamaris",
     "name_vi": "Tamaris",
-    "stats_en": [],
-    "stats_vi": [],
-    "desc_en": "Sneak to instantly kill • a nearby enemy with low health • 'Property of Captain Charo' • - Developer Item -",
-    "desc_vi": "Đi rón rén để ngay lập tức nhảy đến • ám sát kẻ địch thấp máu lân cận • 'Vật sở hữu của Thuyền trưởng Charo' • - Developer Item -",
+    "stats_en": [
+      "+6 Attack Damage (7) • ATK Speed: 1.6 • Durability: 1,562",
+      "Execute Threshold: ≤ 25% Max HP (Non-Boss)",
+      "Range: 10–20 blocks • Deals 999.0 HP Armor-Piercing",
+      "Cooldown: ~1s (hit) / 10s (fail)"
+    ],
+    "stats_vi": [
+      "+6 Attack Damage (7) • ATK Speed: 1.6 • Độ bền: 1,562",
+      "Ngưỡng kết liễu: ≤ 25% Máu tối đa (không áp dụng Boss)",
+      "Tầm đánh dấu: 10–20 khối • Gây 999.0 HP xuyên giáp",
+      "Hồi chiêu: ~1s (thành công) / 10s (trượt)"
+    ],
+    "desc_en": "Execution sword (+6 DMG, 1.6 ATK Speed, 1,562 durability). Marks non-boss foes at ≤25% Max HP within 10–20 blocks; sneak to blink and deal 999.0 armor-piercing damage (~1s CD on hit, 10s on miss).",
+    "desc_vi": "Kiếm ám sát (+6 DMG, tốc đánh 1.6, độ bền 1,562). Đánh dấu mọi kẻ địch thường có máu ≤ 25% trong phạm vi 10–20 khối; ngồi rón rén để dịch chuyển tới tung nhát chém 999.0 HP xuyên giáp kết liễu tức thì (không tác dụng lên Boss; hồi chiêu ngắn ~1s khi hạ được mục tiêu, 10s nếu trượt).",
     "obtain_en": "Stellarity Structures, End Altar Crafting & End Chests",
     "obtain_vi": "Công trình Stellarity, Chế tạo End Altar & Rương The End",
     "base_item": "netherite_sword"
@@ -1915,10 +2463,18 @@ const CUSTOM_ITEMS_DATA = [
     "custom_tex": true,
     "name_en": "The Beginning",
     "name_vi": "Dao găm Khởi nguyên",
-    "stats_en": [],
-    "stats_vi": [],
-    "desc_en": "Attracts Spirits on attacks • Hold The End in the other hand and look • at them to teleport to their location, • damaging all mobs and gaining a short buff • 'RIP Spirit Daggers [*]' • - Developer Item -",
-    "desc_vi": "Thu hút tinh linh với mỗi nhát chém • Cầm Dao găm Kết thúc trên tay còn lại và nhìn • vào những tinh linh để dịch chuyển đến vị trí của chúng, • gây sát thương tất cả sinh vật và nhận được hiệu ứng tăng cường ngắn • 'RIP Dao găm Tinh linh [*]' • - Developer Item -",
+    "stats_en": [
+      "+4 DMG (mainhand) • +1 DMG / +5% Speed (offhand)",
+      "Attack Speed: 2.0 (-2.0)",
+      "Reach: -0.3 • Durability: 484"
+    ],
+    "stats_vi": [
+      "+4 Attack Damage (tay chính) • +1 DMG / +5% Speed (tay phụ)",
+      "Attack Speed: 2.0 (-2.0)",
+      "Reach: -0.3 • Độ bền: 484"
+    ],
+    "desc_en": "Fast dual daggers (+4 mainhand damage, 2.0 attack speed, -0.3 reach, 484 durability; offhand +1 damage or +5% speed). Spawns spirits on slash for teleport AoE bursts.",
+    "desc_vi": "Bộ song dao găm tốc độ cao (+4 sát thương tay chính, tốc đánh 2.0, tầm đánh -0.3, độ bền 484; tay phụ cộng +1 DMG hoặc +5% tốc chạy). Đánh tạo tinh linh và dịch chuyển gây sát thương AoE + buff ngắn khi cầm đủ cặp Khởi Nguyên & Kết Thúc.",
     "obtain_en": "Stellarity Structures, End Altar Crafting & End Chests",
     "obtain_vi": "Công trình Stellarity, Chế tạo End Altar & Rương The End",
     "base_item": "netherite_sword"
@@ -1931,11 +2487,19 @@ const CUSTOM_ITEMS_DATA = [
     "icon": "assets/icons/items/kattersstructures/weather_shaper.png",
     "custom_tex": true,
     "name_en": "The Weather Shaper",
-    "name_vi": "The Weather Shaper",
-    "stats_en": [],
-    "stats_vi": [],
-    "desc_en": "Consumes 3 Levels to cast",
-    "desc_vi": "Consumes 3 Levels to cast",
+    "name_vi": "Gậy Đổi Thời Tiết (The Weather Shaper)",
+    "stats_en": [
+      "Cost: 3 XP Levels",
+      "Cast: 1s • Cooldown: 100s",
+      "Toggle: Clear ↔ Thunder"
+    ],
+    "stats_vi": [
+      "Tiêu hao: 3 Cấp XP",
+      "Niệm: 1s • Hồi chiêu: 100s",
+      "Chuyển đổi: Trời Quang ↔ Giông Bão"
+    ],
+    "desc_en": "Consumes 3 XP Levels to cast in 1s (100s cooldown). Switches thunder weather to clear, or summons a thunderstorm otherwise.",
+    "desc_vi": "Tiêu tốn 3 Cấp XP để niệm trong 1 giây (hồi chiêu 100s). Đảo ngược thời tiết hiện tại: chuyển trời giông bão sang trời quang, hoặc gọi giông bão ngay lập tức nếu trời đang nắng/mưa.",
     "obtain_en": "Drops from Tenku Boss (Katters Structures)",
     "obtain_vi": "Rơi từ boss Tenku (Katters Structures)",
     "base_item": "blaze_rod"
@@ -1949,10 +2513,16 @@ const CUSTOM_ITEMS_DATA = [
     "custom_tex": true,
     "name_en": "Torch of Lunacy",
     "name_vi": "Ngọn đuốc Lunacy",
-    "stats_en": [],
-    "stats_vi": [],
-    "desc_en": "Emits a strange light which • blinds nearby desert blazes • if kept in your inventory • Incendium",
-    "desc_vi": "Phát ra ánh sáng huyền bí • làm mù Quỷ lửa sa mạc gần đó • khi giữ trong túi đồ của bạn • Incendium",
+    "stats_en": [
+      "Passive in Inventory",
+      "Blinds Dune Blazes within 25 blocks"
+    ],
+    "stats_vi": [
+      "Tác dụng thụ động trong túi đồ",
+      "Làm mù Dune Blaze bán kính 25 khối"
+    ],
+    "desc_en": "Passively blinds all Dune Blazes within a 25-block radius while carried anywhere in your inventory.",
+    "desc_vi": "Chỉ cần giữ trong túi đồ sẽ tự động phát ánh sáng huyền bí làm mù toàn bộ Quỷ Lửa Sa Mạc (Dune Blaze) trong bán kính 25 khối.",
     "obtain_en": "Incendium Structures: Forbidden Castle, Sanctum, Pipeline, Quartz Flats & Reactor",
     "obtain_vi": "Rương công trình Incendium: Forbidden Castle, Sanctum, Pipeline, Quartz Flats & Reactor",
     "base_item": "soul_torch"
@@ -1966,10 +2536,18 @@ const CUSTOM_ITEMS_DATA = [
     "custom_tex": true,
     "name_en": "Trailblazer",
     "name_vi": "Cung Trailblazer",
-    "stats_en": [],
-    "stats_vi": [],
-    "desc_en": "Fires more powerful arrows • the longer you pull the bow. • Spectral arrows leave • a trail of blaze. • Incendium",
-    "desc_vi": "Kéo và giữ cung càng lâu thì • mũi tên bắn ra càng mạnh. • Mũi tên quỷ quái sẽ • để lại một vệt lửa. • Incendium",
+    "stats_en": [
+      "Charge scales Damage",
+      "Spectral Arrow: 3s Fireball Trail",
+      "Knockback Resistant"
+    ],
+    "stats_vi": [
+      "Sạc cung tăng sát thương",
+      "Spectral Arrow: Vệt cầu lửa 3s",
+      "Kháng knockback"
+    ],
+    "desc_en": "Blazing Bow whose arrow damage scales with charge time; Spectral Arrows drop a trail of small fireballs for 3 seconds (60 ticks) and detonate on impact.",
+    "desc_vi": "Cung Hỏa Tiễn: kéo giữ càng lâu mũi tên càng mạnh; khi bắn Mũi tên Quang phổ sẽ thả vệt cầu lửa nhỏ suốt 3 giây (60 ticks) và phát nổ pháo hoa lúc chạm đất.",
     "obtain_en": "Incendium Structures: Forbidden Castle, Sanctum, Pipeline, Quartz Flats & Reactor",
     "obtain_vi": "Rương công trình Incendium: Forbidden Castle, Sanctum, Pipeline, Quartz Flats & Reactor",
     "base_item": "bow"
@@ -1983,10 +2561,16 @@ const CUSTOM_ITEMS_DATA = [
     "custom_tex": true,
     "name_en": "Unstable Powder",
     "name_vi": "Bột bất ổn",
-    "stats_en": [],
-    "stats_vi": [],
-    "desc_en": "Emits a brilliant light when dropped • Incendium",
-    "desc_vi": "Phát ra ánh sáng rực rỡ khi vứt xuống • Incendium",
+    "stats_en": [
+      "Drop to Trigger: Flash Detonation",
+      "Glowing I (20s) in 80-block radius"
+    ],
+    "stats_vi": [
+      "Vứt xuống đất: Phát nổ ánh sáng",
+      "Glowing I (20s) bán kính 80 khối"
+    ],
+    "desc_en": "Dropping this powder triggers a bright flash applying Glowing I (20s) to all mobs within an 80-block radius.",
+    "desc_vi": "Khi vứt xuống đất sẽ kích hoạt tia chớp ánh sáng làm phát sáng (Glowing I trong 20 giây) toàn bộ sinh vật xung quanh trong bán kính cực rộng 80 khối.",
     "obtain_en": "Incendium Structures: Forbidden Castle, Sanctum, Pipeline, Quartz Flats & Reactor",
     "obtain_vi": "Rương công trình Incendium: Forbidden Castle, Sanctum, Pipeline, Quartz Flats & Reactor",
     "base_item": "glowstone_dust"
@@ -2000,10 +2584,18 @@ const CUSTOM_ITEMS_DATA = [
     "custom_tex": true,
     "name_en": "Void Pendant",
     "name_vi": "Mặt Dây Chuyền Hư Không (Void Pendant)",
-    "stats_en": [],
-    "stats_vi": [],
-    "desc_en": "Can be imbued with any gem • An Enderite Shard is needed for imbuements",
-    "desc_vi": "Có thể được khảm bằng bất kỳ loại đá quý nào • Cần có một mảnh Enderite để tiến hành khảm đá quý",
+    "stats_en": [
+      "9 Gem Sockets at End Altar (+1 Enderite Shard)",
+      "Amethyst(15b Glow) • Copper(15% 4DMG) • Diamond(+6% ATK Spd) • Emerald(+1 Luck)",
+      "Gold(+15% Mine/+5 Eff) • Iron(+1 Tough) • Lapis(5% +5XP) • Netherite(+2 DMG/+0.35 Sweep) • Quartz(+4% Spd/Jump)"
+    ],
+    "stats_vi": [
+      "Khảm 9 loại đá quý tại End Altar (+1 Enderite Shard)",
+      "Amethyst(Glow 15b) • Copper(15% 4DMG) • Diamond(+6% ATK Spd) • Emerald(+1 Luck)",
+      "Gold(+15% Mine Spd/+5 Eff) • Iron(+1 Tough) • Lapis(5% +5XP) • Netherite(+2 DMG/+0.35 Sweep) • Quartz(+4% Spd/Jump)"
+    ],
+    "desc_en": "Socketable at the End Altar with 1 Enderite Shard + 1 of 9 gems/ingots (100% verified from Stellarity 6.0.1 mcfunctions — see individual socketed cards for full specs).",
+    "desc_vi": "Mặt Dây Chuyền Hư Không: khảm tại End Altar bằng 1 Mảnh Enderite + 1 trong 9 đá quý/thỏi (đã sửa chính xác 100% theo code Stellarity 6.0.1 — xem chi tiết từng biến thể riêng biệt trong danh sách). Nổi bật nhất là Netherite (+2 DMG & +0.35 quét kiếm), Diamond (+6% tốc đánh) và Emerald (+1 Luck).",
     "obtain_en": "Stellarity Structures, End Altar Crafting & End Chests",
     "obtain_vi": "Công trình Stellarity, Chế tạo End Altar & Rương The End",
     "base_item": "endermite_spawn_egg"
@@ -2018,13 +2610,19 @@ const CUSTOM_ITEMS_DATA = [
     "name_en": "Voltaic Trident",
     "name_vi": "Đinh ba Voltaic",
     "stats_en": [
-      "Loyalty 1"
+      "+11–13 Attack Damage (12–14)",
+      "Attack Speed: 1.1 (-2.9)",
+      "Loyalty 1",
+      "10-block Chain Lightning (up to 12 mobs)"
     ],
     "stats_vi": [
-      "Loyalty 1"
+      "+11–13 Attack Damage (12–14)",
+      "Attack Speed: 1.1 (-2.9)",
+      "Loyalty 1",
+      "Nổ sét dây chuyền 10 khối (tối đa 12 mob)"
     ],
-    "desc_en": "Feel its electrical power • Incendium",
-    "desc_vi": "Hãy cảm nhận năng lượng điện của nó • Incendium",
+    "desc_en": "Electric Trident (+11–13 attack damage, Loyalty 1). Thrown impacts detonate chain lightning targeting up to 12 mobs within 10 blocks (20% chance per tick to summon lightning bolts).",
+    "desc_vi": "Đinh Ba điện năng (+11–13 sát thương, Loyalty 1). Khi ném trúng tạo vụ nổ điện phóng tia sét dây chuyền (70% tỉ lệ mỗi mục tiêu, tối đa 12 mob trong bán kính 10 khối, kèm 20% giáng sét thật).",
     "obtain_en": "Incendium Structures: Forbidden Castle, Sanctum, Pipeline, Quartz Flats & Reactor",
     "obtain_vi": "Rương công trình Incendium: Forbidden Castle, Sanctum, Pipeline, Quartz Flats & Reactor",
     "base_item": "trident"
@@ -2038,10 +2636,20 @@ const CUSTOM_ITEMS_DATA = [
     "custom_tex": true,
     "name_en": "Warping Witherblade",
     "name_vi": "Đại kiếm Witherblade",
-    "stats_en": [],
-    "stats_vi": [],
-    "desc_en": "\"For in life all things return • to death, and in death all things • return to the shadow of CENSOR\" • Patron Item • Incendium",
-    "desc_vi": "\"Vì trong cuộc sống mọi thứ đều đi đến • cái chết và trong cái chết mọi thứ • đều trở thành cái bóng của CENSOR\" • Vật phẩm bảo trợ • Incendium",
+    "stats_en": [
+      "+13 Attack Damage (14)",
+      "Attack Speed: 1.6 (-2.4)",
+      "Speed: -15% to -22.5%",
+      "40%: Wither XI (2s) • 2.25s CD"
+    ],
+    "stats_vi": [
+      "+13 Attack Damage (14)",
+      "Attack Speed: 1.6 (-2.4)",
+      "Tốc chạy: -15% đến -22.5%",
+      "40%: Wither XI (2s) • CD 2.25s"
+    ],
+    "desc_en": "Patron greatsword (+13 attack damage, -15% to -22.5% movement speed). Hits have a 40% chance to apply Wither XI (2s); active ability has a 2.25s (45 ticks) cooldown.",
+    "desc_vi": "Đại kiếm Patron (+13 sát thương, giảm 15%–22.5% tốc chạy khi cầm). Đòn đánh có 40% tỉ lệ gây Héo Mòn XI (2s); kỹ năng dịch chuyển/kích hoạt hồi chiêu 2.25 giây (45 ticks).",
     "obtain_en": "12% personal drop from Witherswrath (Enhanced Wither) & Incendium Sanctum",
     "obtain_vi": "12% tỉ lệ rơi cá nhân từ Witherswrath (Wither) & Incendium Sanctum",
     "base_item": "netherite_sword"
@@ -2097,14 +2705,16 @@ const CUSTOM_ITEMS_DATA = [
     "name_vi": "Kiếm Withersbane",
     "stats_en": [
       "Unbreaking 8",
-      "Mending 1"
+      "Mending 1",
+      "4-block Purifying Chain: Instant Health/Damage II"
     ],
     "stats_vi": [
       "Unbreaking 8",
-      "Mending 1"
+      "Mending 1",
+      "Tia thanh tẩy 4 khối: Instant Health/Damage II"
     ],
-    "desc_en": "An ancient blade to smite • the impurity from the Nether • Incendium",
-    "desc_vi": "Một lưỡi kiếm cổ xưa dùng để • thanh tẩy tạp chất từ Địa ngục • Incendium",
+    "desc_en": "Ancient Golden Sword (Unbreaking 8, Mending 1). Strikes chain purifying rays to nearby Nether/undead targets within 4 blocks dealing Instant Health II (to undead) or Instant Damage II.",
+    "desc_vi": "Kiếm Vàng cổ (Unbreaking 8, Mending 1). Đòn đánh bắn tia năng lượng lan sang các mục tiêu địa ngục trong bán kính 4 khối, gây Instant Health II (sát thương mạnh lên Undead) / Instant Damage II (mob thường).",
     "obtain_en": "Incendium Structures: Forbidden Castle, Sanctum, Pipeline, Quartz Flats & Reactor",
     "obtain_vi": "Rương công trình Incendium: Forbidden Castle, Sanctum, Pipeline, Quartz Flats & Reactor",
     "base_item": "golden_sword"
@@ -2116,21 +2726,23 @@ const CUSTOM_ITEMS_DATA = [
     "rarity": "uncommon",
     "icon": "assets/icons/items/dnt/explorer_map.png",
     "custom_tex": true,
-    "name_en": "DnT Explorer Chart & Maps",
-    "name_vi": "Bản Đồ Thám Hiểm DnT",
+    "name_en": "DnT Explorer Charts & Maps (103 Types)",
+    "name_vi": "Biểu Đồ & Bản Đồ Thám Hiểm DnT (103 Loại)",
     "stats_en": [
-      "Unlocks Boss Vault",
-      "Structure Progression"
+      "103 Structure Locator Charts",
+      "Usage: Right-click to unfold into a Filled Map",
+      "Must be unfolded in the matching dimension"
     ],
     "stats_vi": [
-      "Mở Rương Boss Vault",
-      "Tiến trình công trình"
+      "103 loại Biểu đồ (Charts) dẫn đường công trình",
+      "Cách dùng: Chuột phải để mở thành Bản đồ (Filled Map)",
+      "Lưu ý: Phải mở đúng chiều không gian (Overworld / Nether / End)"
     ],
-    "desc_en": "Unlocks high-tier Trial Vaults and sealed treasure rooms inside Dungeons & Taverns / Nova Structures.",
-    "desc_vi": "Dùng để mở khóa Trial Vault cấp cao và phòng kho báu bị niêm phong trong Dungeons & Taverns / Nova Structures.",
-    "obtain_en": "Drops from Structure Trial Spawners & Guarded Vaults (Dungeons & Taverns).",
-    "obtain_vi": "Rơi từ Trial Spawner trong công trình & Rương bảo vệ (Dungeons & Taverns).",
-    "base_item": "trial_key"
+    "desc_en": "System of 103 Explorer Charts in Dungeons & Taverns v6.2.0. Right-click in the matching dimension to unfold into a Filled Map pointing to Overworld, Nether, or End structures (Lone Citadel, Sealing Halls, Toxic Lair, Shrines I–VI, End Castle, 12 Taverns, etc.).",
+    "desc_vi": "Hệ thống 103 Biểu đồ Thám hiểm (Explorer Charts) của Dungeons & Taverns v6.2.0: chuột phải để bung ra Bản đồ dẫn đường tới các công trình Overworld (Ancient City, Lone Citadel, Illager Manor, Toxic Lair, Shrine Bậc I–VI, Quán rượu 12 loại gỗ...), Nether (Sealing Halls, Nether Keep, Nether Port, Piglin Donjon/Hamlet/Outstation...) và The End (End Castle). Không thể mở nếu đứng sai chiều không gian.",
+    "obtain_en": "Tavern chests, Mansion Map Rooms, Structure Vaults & Villager Trades",
+    "obtain_vi": "Rương Quán rượu (Taverns), Phòng Bản đồ Dinh thự, Rương Vault & Trao đổi Dân làng",
+    "base_item": "filled_map"
   },
   {
     "id": "stellarity:phantom_wings",
@@ -2142,13 +2754,15 @@ const CUSTOM_ITEMS_DATA = [
     "name_en": "Phantom Wings",
     "name_vi": "Cánh Phantom",
     "stats_en": [
-      "+65.0% Gravity"
+      "Gravity: +65%",
+      "Durability: 70"
     ],
     "stats_vi": [
-      "+65.0% Gravity"
+      "Gravity: +65%",
+      "Độ bền: 70"
     ],
-    "desc_en": "They leave a lot to wish for...",
-    "desc_vi": "Họ để lại nhiều điều đáng mong ước...",
+    "desc_en": "Fragile early Elytra (70 durability) that increases Gravity by +65%.",
+    "desc_vi": "Cánh Phantom cấp thấp (độ bền chỉ 70) tăng +65% Trọng lực khiến rơi nhanh hơn so với Elytra thường.",
     "obtain_en": "Stellarity Structures, End Altar Crafting & End Chests",
     "obtain_vi": "Công trình Stellarity, Chế tạo End Altar & Rương The End",
     "base_item": "elytra"
@@ -2162,10 +2776,16 @@ const CUSTOM_ITEMS_DATA = [
     "custom_tex": true,
     "name_en": "Prismatic Sushi",
     "name_vi": "Sushi Lăng kính",
-    "stats_en": [],
-    "stats_vi": [],
-    "desc_en": "4 🍖 2.4 🍖 • (0:40)",
-    "desc_vi": "4 🍖 2.4 🍖 • (0:40)",
+    "stats_en": [
+      "4 🍖 • 2.4 Saturation (1s eat)",
+      "Health Boost I (40s)"
+    ],
+    "stats_vi": [
+      "4 🍖 • 2.4 Saturation (ăn 1s)",
+      "Health Boost I (40s)"
+    ],
+    "desc_en": "Fast 1s snack restoring 4 hunger (2.4 saturation, always edible) and granting Health Boost I (+2 hearts) for 40s.",
+    "desc_vi": "Ăn nhanh trong 1 giây, hồi 4 điểm đói (2.4 Saturation, ăn được khi no) và ban Tăng Máu Tối Đa I (Health Boost I, +2 tim) trong 40 giây.",
     "obtain_en": "Stellarity Structures, End Altar Crafting & End Chests",
     "obtain_vi": "Công trình Stellarity, Chế tạo End Altar & Rương The End",
     "base_item": "tropical_fish"
@@ -2219,10 +2839,16 @@ const CUSTOM_ITEMS_DATA = [
     "custom_tex": false,
     "name_en": "Bell Flower",
     "name_vi": "Hoa Chuông",
-    "stats_en": [],
-    "stats_vi": [],
-    "desc_en": "Reveals nearby entities while held • - Donator Item -",
-    "desc_vi": "Hiển thị các sinh vật gần đó khi được giữ • - Vật phẩm Quyên góp -",
+    "stats_en": [
+      "Rarity: Rare • Donor Item (gold_nugget)",
+      "No Active Function in v6.0.1 (see Amethyst Void Pendant)"
+    ],
+    "stats_vi": [
+      "Độ hiếm: Rare • Vật phẩm Quyên góp (gold_nugget)",
+      "Không có hàm tick riêng trong v6.0.1 (xem Amethyst Void Pendant)"
+    ],
+    "desc_en": "Stellarity Donor Item (gold_nugget). Lore mentions revealing nearby entities, though v6.0.1 contains no active mcfunction for it (entity glowing within 15 blocks is handled by Amethyst Void Pendant).",
+    "desc_vi": "Hoa Chuông (Vật phẩm Quyên góp của Stellarity, nền gold_nugget). Lore ghi hiển thị sinh vật gần đó khi giữ, nhưng trong code datapack 6.0.1 không có hàm kích hoạt riêng (tính năng phát sáng định vị sinh vật bán kính 15 khối nằm ở Amethyst Void Pendant).",
     "obtain_en": "Stellarity Structures, End Altar Crafting & End Chests",
     "obtain_vi": "Công trình Stellarity, Chế tạo End Altar & Rương The End",
     "base_item": "gold_nugget"
@@ -2235,11 +2861,19 @@ const CUSTOM_ITEMS_DATA = [
     "icon": "assets/icons/gold_ingot.png",
     "custom_tex": false,
     "name_en": "Boss Key",
-    "name_vi": "Boss Key",
-    "stats_en": [],
-    "stats_vi": [],
-    "desc_en": "Custom Kattersstructures item (trial_key).",
-    "desc_vi": "Custom Kattersstructures item (trial_key).",
+    "name_vi": "Chìa Khóa Boss (Boss Key)",
+    "stats_en": [
+      "Max Stack: 16",
+      "Fire Resistant",
+      "Opens Boss Vault"
+    ],
+    "stats_vi": [
+      "Stack tối đa: 16",
+      "Kháng lửa",
+      "Mở Rương Boss Vault"
+    ],
+    "desc_en": "Key dropped by Katters Structures Bosses to open Great Treasure Boss Vaults. Fire resistant.",
+    "desc_vi": "Chìa khóa cổ rơi từ các Boss hầm ngục Katters Structures, dùng để mở Rương Kho Báu lớn (Boss Vault). Có khả năng kháng lửa.",
     "obtain_en": "Katters Structures Dungeon Chests (Unlocks Boss Chambers)",
     "obtain_vi": "Rương Dungeon Katters Structures (Mở phòng Boss)",
     "base_item": "trial_key"
@@ -2253,10 +2887,16 @@ const CUSTOM_ITEMS_DATA = [
     "custom_tex": false,
     "name_en": "Cake Batter",
     "name_vi": "Bánh bột",
-    "stats_en": [],
-    "stats_vi": [],
-    "desc_en": "Torte's infamous deadly cake! • Incendium",
-    "desc_vi": "Cái bánh chết người khét tiếng của Torte! • Incendium",
+    "stats_en": [
+      "+2 Attack Damage",
+      "On Hit: Saturation II (3s) or Hunger VI (5s)"
+    ],
+    "stats_vi": [
+      "+2 Attack Damage",
+      "Đánh trúng: Saturation II (3s) hoặc Hunger VI (5s)"
+    ],
+    "desc_en": "Torte's combat cake (+2 attack damage): grants Saturation II (3s) on use/hit, or inflicts Hunger VI (5s) if overeaten.",
+    "desc_vi": "Chiếc bánh chiến đấu (+2 sát thương) từ đầu bếp Torte: khi đánh trúng giúp hồi no (Saturation II trong 3s), nhưng ăn/dùng quá nhiều sẽ bị đau bụng (Hunger VI trong 5s).",
     "obtain_en": "Incendium Structures: Forbidden Castle, Sanctum, Pipeline, Quartz Flats & Reactor",
     "obtain_vi": "Rương công trình Incendium: Forbidden Castle, Sanctum, Pipeline, Quartz Flats & Reactor",
     "base_item": "cake"
@@ -2270,10 +2910,14 @@ const CUSTOM_ITEMS_DATA = [
     "custom_tex": false,
     "name_en": "Chorus Petal",
     "name_vi": "Cánh hoa Chorus",
-    "stats_en": [],
-    "stats_vi": [],
-    "desc_en": "'Soft and delicate'",
-    "desc_vi": "'Mềm mại và tinh tế'",
+    "stats_en": [
+      "End Crafting & Cooking Ingredient"
+    ],
+    "stats_vi": [
+      "Nguyên liệu chế tạo & nấu ăn The End"
+    ],
+    "desc_en": "Delicate Chorus Petal used in Stellarity cooking, brewing, and crafting recipes.",
+    "desc_vi": "Cánh hoa Chorus mềm mại rơi từ thực vật Chorus, dùng làm nguyên liệu chế tạo đồ ăn, thuốc và công thức Stellarity.",
     "obtain_en": "Stellarity Structures, End Altar Crafting & End Chests",
     "obtain_vi": "Công trình Stellarity, Chế tạo End Altar & Rương The End",
     "base_item": "popped_chorus_fruit"
@@ -2304,10 +2948,18 @@ const CUSTOM_ITEMS_DATA = [
     "custom_tex": false,
     "name_en": "Crest of The End",
     "name_vi": "Dấu ấn The End",
-    "stats_en": [],
-    "stats_vi": [],
-    "desc_en": "Blocking damage adds extra power • to your next attack in retaliation",
-    "desc_vi": "Đỡ sát thương sẽ tăng thêm sức mạnh • cho đòn đánh kế tiếp của bạn",
+    "stats_en": [
+      "+5% Attack Damage (held) • Fire Resistant",
+      "On Block: +15% / +30% / +45% DMG (4s)",
+      "Axe Block: Instant +45% & 4.5-block Blast"
+    ],
+    "stats_vi": [
+      "+5% Attack Damage (cầm tay) • Kháng lửa",
+      "Chặn đòn: +15% / +30% / +45% DMG (4s)",
+      "Chặn Rìu: Lên ngay +45% & Nổ 4.5 khối"
+    ],
+    "desc_en": "Fire-resistant offensive shield (+5% passive damage). Blocking stacks +15% / +30% / +45% next-hit Attack Damage (4s); blocking an axe immediately grants max +45% and blasts enemies within 4.5 blocks.",
+    "desc_vi": "Khiên Dấu Ấn The End (+5% sát thương thụ động, kháng lửa). Chặn đòn tích tối đa 3 tầng buff sát thương cho đòn đánh kế tiếp (+15% / +30% / +45% trong 4 giây); chặn trúng đòn Rìu lên thẳng +45% và tạo vụ nổ bán kính 4.5 khối.",
     "obtain_en": "Stellarity Structures, End Altar Crafting & End Chests",
     "obtain_vi": "Công trình Stellarity, Chế tạo End Altar & Rương The End",
     "base_item": "shield"
@@ -2321,10 +2973,18 @@ const CUSTOM_ITEMS_DATA = [
     "custom_tex": false,
     "name_en": "Death Potion",
     "name_vi": "Thuốc tử thần",
-    "stats_en": [],
-    "stats_vi": [],
-    "desc_en": "Make your choice, adventurous stranger • Drink the brew, and bide the danger, • Or wonder till it drives you mad; • What would have happened if you had?",
-    "desc_vi": "Hãy lựa chọn, kẻ thích phiêu lưu • Uống rượu và chấp nhận nguy hiểm, • Hoặc thắc mắc đến mức phát điên; • Điều gì sẽ xảy ra nếu bạn làm vậy?",
+    "stats_en": [
+      "Instant Damage II + XXIX (Lethal)",
+      "13 Infinite Debuffs",
+      "Bad Omen VI (60s)"
+    ],
+    "stats_vi": [
+      "Instant Damage II + XXIX (Chết ngay)",
+      "13 Debuff vĩnh viễn",
+      "Bad Omen VI (60s)"
+    ],
+    "desc_en": "Hidden-tooltip lethal potion applying Instant Damage II + XXIX alongside 13 infinite debuffs (Darkness II, Slowness X, Wither V, Levitation L, Unluck C, etc.) and Bad Omen VI (60s).",
+    "desc_vi": "Thuốc Tử Thần ẩn hiệu ứng: uống vào dính Instant Damage II + XXIX (tử vong gần như tức thì) cùng 13 hiệu ứng bất lợi vĩnh viễn (Darkness II, Slowness X, Mining Fatigue X, Weakness X, Poison III, Wither V, Levitation L, Unluck C...) và Bad Omen VI (60s).",
     "obtain_en": "Incendium Structures: Forbidden Castle, Sanctum, Pipeline, Quartz Flats & Reactor",
     "obtain_vi": "Rương công trình Incendium: Forbidden Castle, Sanctum, Pipeline, Quartz Flats & Reactor",
     "base_item": "potion"
@@ -2338,10 +2998,18 @@ const CUSTOM_ITEMS_DATA = [
     "custom_tex": false,
     "name_en": "Elixir of Undying",
     "name_vi": "Thuốc bất tử",
-    "stats_en": [],
-    "stats_vi": [],
-    "desc_en": "Custom Incendium item (potion).",
-    "desc_vi": "Custom Incendium item (potion).",
+    "stats_en": [
+      "Regeneration II (60s)",
+      "Resistance V (30s — Invulnerable)",
+      "Absorption IV (4m)"
+    ],
+    "stats_vi": [
+      "Regeneration II (60s)",
+      "Resistance V (30s — Bất tử)",
+      "Absorption IV (4 phút)"
+    ],
+    "desc_en": "Incendium Elixir granting Regeneration II (60s), Resistance V (30s — damage immunity), and Absorption IV (4m).",
+    "desc_vi": "Dược phẩm Bất Tử của Incendium: ban Hồi Máu II (1 phút), Kháng Cự V (30 giây — miễn nhiễm sát thương) và Hấp Thụ IV (4 phút).",
     "obtain_en": "Incendium Structures: Forbidden Castle, Sanctum, Pipeline, Quartz Flats & Reactor",
     "obtain_vi": "Rương công trình Incendium: Forbidden Castle, Sanctum, Pipeline, Quartz Flats & Reactor",
     "base_item": "potion"
@@ -2356,13 +3024,17 @@ const CUSTOM_ITEMS_DATA = [
     "name_en": "Hazmat Boots",
     "name_vi": "Giày Hazmat",
     "stats_en": [
-      "Incendium:Poison Protection 1"
+      "Armor: 2.75–3",
+      "Durability: 195",
+      "Poison Protection 1 (Poison Immunity)"
     ],
     "stats_vi": [
-      "Incendium:Poison Protection 1"
+      "Armor: 2.75–3",
+      "Độ bền: 195",
+      "Poison Protection 1 (Miễn nhiễm Độc)"
     ],
-    "desc_en": "Incendium",
-    "desc_vi": "Incendium",
+    "desc_en": "Incendium Hazmat Boots providing 2.75–3 Armor (195 durability) and Poison Protection 1 (immunity to poison damage).",
+    "desc_vi": "Giày bảo hộ Hazmat của Incendium: cộng 2.75–3 Giáp (độ bền 195) và gắn sẵn Poison Protection 1 giúp miễn nhiễm sát thương Độc.",
     "obtain_en": "Incendium Structures: Forbidden Castle, Sanctum, Pipeline, Quartz Flats & Reactor",
     "obtain_vi": "Rương công trình Incendium: Forbidden Castle, Sanctum, Pipeline, Quartz Flats & Reactor",
     "base_item": "leather_boots"
@@ -2377,13 +3049,17 @@ const CUSTOM_ITEMS_DATA = [
     "name_en": "Hazmat Chestplate",
     "name_vi": "Giáp Hazmat",
     "stats_en": [
-      "Incendium:Poison Protection 1"
+      "Armor: 7–8",
+      "Durability: 240",
+      "Poison Protection 1 (Poison Immunity)"
     ],
     "stats_vi": [
-      "Incendium:Poison Protection 1"
+      "Armor: 7–8",
+      "Độ bền: 240",
+      "Poison Protection 1 (Miễn nhiễm Độc)"
     ],
-    "desc_en": "Incendium",
-    "desc_vi": "Incendium",
+    "desc_en": "Incendium Hazmat Chestplate providing 7–8 Armor (240 durability) and Poison Protection 1 (immunity to poison damage).",
+    "desc_vi": "Áo bảo hộ Hazmat của Incendium: cộng 7–8 Giáp (độ bền 240) và gắn sẵn Poison Protection 1 giúp miễn nhiễm sát thương Độc.",
     "obtain_en": "Incendium Structures: Forbidden Castle, Sanctum, Pipeline, Quartz Flats & Reactor",
     "obtain_vi": "Rương công trình Incendium: Forbidden Castle, Sanctum, Pipeline, Quartz Flats & Reactor",
     "base_item": "leather_chestplate"
@@ -2398,13 +3074,17 @@ const CUSTOM_ITEMS_DATA = [
     "name_en": "Hazmat Helmet",
     "name_vi": "Mũ Hazmat",
     "stats_en": [
-      "Incendium:Poison Protection 1"
+      "Armor: 2.5–3",
+      "Durability: 225",
+      "Poison Protection 1 (Poison Immunity)"
     ],
     "stats_vi": [
-      "Incendium:Poison Protection 1"
+      "Armor: 2.5–3",
+      "Độ bền: 225",
+      "Poison Protection 1 (Miễn nhiễm Độc)"
     ],
-    "desc_en": "Incendium",
-    "desc_vi": "Incendium",
+    "desc_en": "Incendium Hazmat Helmet providing 2.5–3 Armor (225 durability) and Poison Protection 1 (immunity to poison damage).",
+    "desc_vi": "Mũ bảo hộ Hazmat của Incendium: cộng 2.5–3 Giáp (độ bền 225) và gắn sẵn Poison Protection 1 giúp miễn nhiễm sát thương Độc.",
     "obtain_en": "Incendium Structures: Forbidden Castle, Sanctum, Pipeline, Quartz Flats & Reactor",
     "obtain_vi": "Rương công trình Incendium: Forbidden Castle, Sanctum, Pipeline, Quartz Flats & Reactor",
     "base_item": "leather_helmet"
@@ -2419,13 +3099,17 @@ const CUSTOM_ITEMS_DATA = [
     "name_en": "Hazmat Leggings",
     "name_vi": "Quần Hazmat",
     "stats_en": [
-      "Incendium:Poison Protection 1"
+      "Armor: 5–6",
+      "Durability: 165",
+      "Poison Protection 1 (Poison Immunity)"
     ],
     "stats_vi": [
-      "Incendium:Poison Protection 1"
+      "Armor: 5–6",
+      "Độ bền: 165",
+      "Poison Protection 1 (Miễn nhiễm Độc)"
     ],
-    "desc_en": "Incendium",
-    "desc_vi": "Incendium",
+    "desc_en": "Incendium Hazmat Leggings providing 5–6 Armor (165 durability) and Poison Protection 1 (immunity to poison damage).",
+    "desc_vi": "Quần bảo hộ Hazmat của Incendium: cộng 5–6 Giáp (độ bền 165) và gắn sẵn Poison Protection 1 giúp miễn nhiễm sát thương Độc.",
     "obtain_en": "Incendium Structures: Forbidden Castle, Sanctum, Pipeline, Quartz Flats & Reactor",
     "obtain_vi": "Rương công trình Incendium: Forbidden Castle, Sanctum, Pipeline, Quartz Flats & Reactor",
     "base_item": "leather_leggings"
@@ -2439,10 +3123,14 @@ const CUSTOM_ITEMS_DATA = [
     "custom_tex": false,
     "name_en": "Miner's Ale",
     "name_vi": "Rượu của thợ mỏ",
-    "stats_en": [],
-    "stats_vi": [],
-    "desc_en": "Custom Incendium item (potion).",
-    "desc_vi": "Custom Incendium item (potion).",
+    "stats_en": [
+      "Haste III (15m)"
+    ],
+    "stats_vi": [
+      "Haste III (15 phút)"
+    ],
+    "desc_en": "Incendium brew granting Haste III for 15 minutes (18,000 ticks).",
+    "desc_vi": "Rượu Thợ Mỏ của Incendium: ban hiệu ứng Đào Nhanh III (Haste III) kéo dài 15 phút (18,000 ticks).",
     "obtain_en": "Incendium Structures: Forbidden Castle, Sanctum, Pipeline, Quartz Flats & Reactor",
     "obtain_vi": "Rương công trình Incendium: Forbidden Castle, Sanctum, Pipeline, Quartz Flats & Reactor",
     "base_item": "potion"
@@ -2456,10 +3144,18 @@ const CUSTOM_ITEMS_DATA = [
     "custom_tex": false,
     "name_en": "Necrotic Shield",
     "name_vi": "Khiên Necrotic",
-    "stats_en": [],
-    "stats_vi": [],
-    "desc_en": "Reacts to attacks with • an explosion of death • Incendium",
-    "desc_vi": "Phản ứng với các đòn tấn công • bằng một vụ nổ chết chóc • Incendium",
+    "stats_en": [
+      "Offhand: -0.1% to -7% Attack Damage",
+      "On Block: Wither I (10s) in 4.5 blocks",
+      "Cooldown: 6s"
+    ],
+    "stats_vi": [
+      "Tay phụ: -0.1% đến -7% Attack Damage",
+      "Đỡ đòn: Wither I (10s) bán kính 4.5 khối",
+      "Hồi chiêu: 6s"
+    ],
+    "desc_en": "Shield with slight offhand damage penalty (-0.1% to -7%). Blocking unleashes a necrotic blast applying Wither I (10s) within 4.5 blocks (6s cooldown).",
+    "desc_vi": "Khiên Héo Mòn (kháng knockback, giảm nhẹ 0.1%–7% sát thương khi cầm tay phụ). Chặn đòn tấn công tạo sóng khói gây Wither I (10s) cho mọi mục tiêu trong bán kính 4.5 khối (hồi chiêu 6 giây).",
     "obtain_en": "Incendium Structures: Forbidden Castle, Sanctum, Pipeline, Quartz Flats & Reactor",
     "obtain_vi": "Rương công trình Incendium: Forbidden Castle, Sanctum, Pipeline, Quartz Flats & Reactor",
     "base_item": "shield"
@@ -2473,10 +3169,14 @@ const CUSTOM_ITEMS_DATA = [
     "custom_tex": false,
     "name_en": "Potion of Bad Omen",
     "name_vi": "Thuốc Điềm Xấu",
-    "stats_en": [],
-    "stats_vi": [],
-    "desc_en": "Custom Incendium item (potion).",
-    "desc_vi": "Custom Incendium item (potion).",
+    "stats_en": [
+      "Bad Omen I (60s)"
+    ],
+    "stats_vi": [
+      "Bad Omen I (60s)"
+    ],
+    "desc_en": "Incendium potion granting Bad Omen I for 60 seconds (1,200 ticks).",
+    "desc_vi": "Thuốc Điềm Xấu của Incendium: ban hiệu ứng Bad Omen I trong 60 giây (1,200 ticks).",
     "obtain_en": "Incendium Structures: Forbidden Castle, Sanctum, Pipeline, Quartz Flats & Reactor",
     "obtain_vi": "Rương công trình Incendium: Forbidden Castle, Sanctum, Pipeline, Quartz Flats & Reactor",
     "base_item": "potion"
@@ -2489,11 +3189,17 @@ const CUSTOM_ITEMS_DATA = [
     "icon": "assets/icons/shield.png",
     "custom_tex": false,
     "name_en": "Prismatic Shield",
-    "name_vi": "Prismatic Shield",
-    "stats_en": [],
-    "stats_vi": [],
-    "desc_en": "Custom Stellarity item (shield).",
-    "desc_vi": "Custom Stellarity item (shield).",
+    "name_vi": "Khiên Lăng Kính (Stellarity)",
+    "stats_en": [
+      "Durability: 512 (Vanilla: 336)",
+      "No Active Counter Passive (Upgraded Durability Banner Shield)"
+    ],
+    "stats_vi": [
+      "Độ bền: 512 (Khiên thường: 336)",
+      "Không có nội tại phản đòn (thuần nâng cấp độ bền & hoa văn)"
+    ],
+    "desc_en": "Stellarity Prismatic Shield: confirmed in v6.0.1 datapack to be a 512-durability custom banner shield with no active counter-beam passive (unlike Incendium's Prismatic Shield).",
+    "desc_vi": "Khiên Lăng Kính của Stellarity: xác nhận từ datapack 6.0.1 chỉ nâng cấp độ bền lên 512 cùng hoa văn Lăng Kính đặc trưng, không có kỹ năng bắn tia phản đòn (khác với Khiên Prismatic của Incendium).",
     "obtain_en": "Stellarity Structures, End Altar Crafting & End Chests",
     "obtain_vi": "Công trình Stellarity, Chế tạo End Altar & Rương The End",
     "base_item": "shield"
@@ -2507,10 +3213,18 @@ const CUSTOM_ITEMS_DATA = [
     "custom_tex": false,
     "name_en": "Prismatic Shield",
     "name_vi": "Khiên Prismactic",
-    "stats_en": [],
-    "stats_vi": [],
-    "desc_en": "Reflects attacks with a • powerful spark of light • Incendium",
-    "desc_vi": "Phản lại các đòn tấn công • bằng một tia sáng mạnh mẽ • Incendium",
+    "stats_en": [
+      "Offhand: -0.1% to -5% Armor Toughness",
+      "On Block: Explosive Light Beam",
+      "Cooldown: 6s"
+    ],
+    "stats_vi": [
+      "Tay phụ: -0.1% đến -5% Armor Toughness",
+      "Đỡ đòn: Bắn tia phản sáng nổ",
+      "Hồi chiêu: 6s"
+    ],
+    "desc_en": "Incendium Prismatic Shield (-0.1% to -5% offhand toughness). Blocking fires explosive light beams back at attackers (6s cooldown).",
+    "desc_vi": "Khiên Lăng Kính của Incendium (kháng knockback, giảm nhẹ 0.1%–5% Độ cứng tay phụ). Chặn đòn bắn ra chùm tia sáng phát nổ pháo hoa về phía kẻ địch (hồi chiêu 6 giây).",
     "obtain_en": "Incendium Structures: Forbidden Castle, Sanctum, Pipeline, Quartz Flats & Reactor",
     "obtain_vi": "Rương công trình Incendium: Forbidden Castle, Sanctum, Pipeline, Quartz Flats & Reactor",
     "base_item": "shield"
@@ -2524,10 +3238,16 @@ const CUSTOM_ITEMS_DATA = [
     "custom_tex": false,
     "name_en": "Radiation Shield",
     "name_vi": "Khiên Radiation",
-    "stats_en": [],
-    "stats_vi": [],
-    "desc_en": "Releases radiation • when blocking an attack • Incendium",
-    "desc_vi": "Giải phóng ra phóng xạ • khi chặn đòn tấn công • Incendium",
+    "stats_en": [
+      "On Block: Poison I (10s) in 4.5 blocks",
+      "Cooldown: 6s"
+    ],
+    "stats_vi": [
+      "Đỡ đòn: Poison I (10s) bán kính 4.5 khối",
+      "Hồi chiêu: 6s"
+    ],
+    "desc_en": "Blocking an attack releases a radiation wave inflicting Poison I (10s) on nearby entities within 4.5 blocks (6s cooldown).",
+    "desc_vi": "Khiên Phóng Xạ: khi chặn đòn tấn công sẽ phát tán đám mây phóng xạ gây Độc I (10s) lên mọi kẻ địch trong bán kính 4.5 khối (hồi chiêu 6 giây).",
     "obtain_en": "Incendium Structures: Forbidden Castle, Sanctum, Pipeline, Quartz Flats & Reactor",
     "obtain_vi": "Rương công trình Incendium: Forbidden Castle, Sanctum, Pipeline, Quartz Flats & Reactor",
     "base_item": "shield"
@@ -2540,11 +3260,21 @@ const CUSTOM_ITEMS_DATA = [
     "icon": "assets/icons/nether_star.png",
     "custom_tex": false,
     "name_en": "Raj's Lightning Rod",
-    "name_vi": "Raj's Lightning Rod",
-    "stats_en": [],
-    "stats_vi": [],
-    "desc_en": "• Summons lightning in a 12 block radius • • Cooldown: 2 seconds",
-    "desc_vi": "• Summons lightning in a 12 block radius • • Cooldown: 2 seconds",
+    "name_vi": "Gậy Sét của Raj (Raj's Lightning Rod)",
+    "stats_en": [
+      "Enlightning 1",
+      "4 Lightning Bolts (4–12 blocks)",
+      "Cooldown: 2s",
+      "Fire Resistant"
+    ],
+    "stats_vi": [
+      "Enlightning 1",
+      "4 tia sét (bán kính 4–12 khối)",
+      "Hồi chiêu: 2 giây",
+      "Kháng lửa"
+    ],
+    "desc_en": "Summons 4 lightning bolts randomly within 4–12 blocks (2s cooldown). Comes with Enlightning 1 (opens Deep Blue portal) and fire resistance.",
+    "desc_vi": "Triệu hồi 4 tia sét ngẫu nhiên trong bán kính 4–12 khối xung quanh người dùng (hồi chiêu 2 giây). Gắn sẵn Enlightning 1 (giáng sét & kích hoạt cổng Deep Blue) và kháng lửa.",
     "obtain_en": "Drops from Raj Boss / Crafted with Raj Rod Block",
     "obtain_vi": "Rơi từ boss Raj / Chế tạo từ Raj Rod Block",
     "base_item": "blaze_rod"
@@ -2557,11 +3287,17 @@ const CUSTOM_ITEMS_DATA = [
     "icon": "assets/icons/totem_of_undying.png",
     "custom_tex": false,
     "name_en": "Rusta's Random Totem",
-    "name_vi": "Rusta's Random Totem",
-    "stats_en": [],
-    "stats_vi": [],
-    "desc_en": "Revives the player with an • additional random effect.",
-    "desc_vi": "Revives the player with an • additional random effect.",
+    "name_vi": "Totem Ngẫu Nhiên của Rusta",
+    "stats_en": [
+      "Totem Revive",
+      "1 of 20 Random Effects"
+    ],
+    "stats_vi": [
+      "Hồi sinh như Totem",
+      "1/20 hiệu ứng ngẫu nhiên"
+    ],
+    "desc_en": "Revives the player on death with 1 of 20 random outcomes (diamonds, extra totem, wither skull, coal, map, or spawning allays, bees, falling anvil, darkness, rainbow, trader, etc.).",
+    "desc_vi": "Hồi sinh người chơi khi chết kèm 1 trong 20 sự kiện ngẫu nhiên: tặng vật phẩm (Kim cương, Totem, Đầu Wither, Than, Bản đồ, Trứng...) hoặc triệu hồi thực thể/hiệu ứng (Allay, Ong, Đe rơi, Bóng tối, Cầu vồng, Thương nhân...).",
     "obtain_en": "Katters Structures Bosses & Dungeon Vaults",
     "obtain_vi": "Boss & Rương hầm ngục Katters Structures",
     "base_item": "totem_of_undying"
@@ -2592,10 +3328,18 @@ const CUSTOM_ITEMS_DATA = [
     "custom_tex": false,
     "name_en": "Starstruck Shield",
     "name_vi": "Khiên sao băng",
-    "stats_en": [],
-    "stats_vi": [],
-    "desc_en": "Stars will fall after blocking damage",
-    "desc_vi": "Các ngôi sao sẽ rơi xuống sau khi chặn sát thương",
+    "stats_en": [
+      "Durability: 512",
+      "On Block: 3 Stars (5 with Radiant Jewel)",
+      "Star Effect: 4s"
+    ],
+    "stats_vi": [
+      "Độ bền: 512",
+      "Đỡ đòn: Gọi 3 sao (5 sao với Radiant Jewel)",
+      "Hiệu ứng sao: 4s"
+    ],
+    "desc_en": "512-durability shield summoning 3 falling stars upon blocking damage (upgraded to 5 stars while carrying Radiant Jewel).",
+    "desc_vi": "Khiên Sao Băng (độ bền 512): khi chặn sát thương sẽ triệu hồi 3 ngôi sao rơi xuống tấn công kẻ địch (tăng lên 5 ngôi sao nếu có Radiant Jewel trong túi đồ).",
     "obtain_en": "Stellarity Structures, End Altar Crafting & End Chests",
     "obtain_vi": "Công trình Stellarity, Chế tạo End Altar & Rương The End",
     "base_item": "shield"
@@ -2609,13 +3353,1331 @@ const CUSTOM_ITEMS_DATA = [
     "custom_tex": false,
     "name_en": "Sus Brew",
     "name_vi": "Sus Brew",
-    "stats_en": [],
-    "stats_vi": [],
-    "desc_en": "Custom Incendium item (potion).",
-    "desc_vi": "Custom Incendium item (potion).",
+    "stats_en": [
+      "Strength IV (75s)",
+      "Resistance II (50s)",
+      "Slowness I (3m20s)",
+      "Nausea I (10s)"
+    ],
+    "stats_vi": [
+      "Strength IV (75s)",
+      "Resistance II (50s)",
+      "Slowness I (3p20s)",
+      "Nausea I (10s)"
+    ],
+    "desc_en": "Suspicious Incendium brew granting Strength IV (75s) and Resistance II (50s), paired with Slowness I (3m20s) and Nausea I (10s).",
+    "desc_vi": "Loại thuốc khả nghi của Incendium: ban Sức Mạnh IV (75s) và Kháng Cự II (50s), đánh đổi bằng Làm Chậm I (3 phút 20s) và Buồn Nôn I (10s).",
     "obtain_en": "Incendium Structures: Forbidden Castle, Sanctum, Pipeline, Quartz Flats & Reactor",
     "obtain_vi": "Rương công trình Incendium: Forbidden Castle, Sanctum, Pipeline, Quartz Flats & Reactor",
     "base_item": "potion"
+  },
+  {
+    "id": "stellarity:floral_helmet",
+    "pack": "stellarity",
+    "category": "armor",
+    "rarity": "rare",
+    "icon": "assets/icons/items/stellarity/floral_helmet.png",
+    "custom_tex": true,
+    "name_en": "Floral Helmet",
+    "name_vi": "Mũ Hoa Cỏ (Floral Helmet)",
+    "stats_en": [
+      "Armor: 3 • Toughness: 3 • KB Res: +0.1",
+      "Melee DMG: -5% • Durability: 407",
+      "Full Set: +10% Arrow DMG, Bloom (4.0 +2.0/stack), Sneak Invisibility"
+    ],
+    "stats_vi": [
+      "Armor: 3 • Toughness: 3 • KB Res: +0.1",
+      "Sát thương cận chiến: -5% • Độ bền: 407",
+      "Full Set: +10% DMG tên, Bloom (4.0 +2.0/tầng), Tàng hình khi ngồi trong cây"
+    ],
+    "desc_en": "Ranger armor piece (+3 Armor, +3 Toughness, +0.1 KB Res, -5% melee DMG, 407 durability). Full Set boosts arrow damage (+10%) & velocity, inflicts Bloom (4.0 base + 2.0/stack), and grants Invisibility when sneaking in foliage.",
+    "desc_vi": "Mũ cung thủ (+3 Giáp, +3 Độ cứng, +0.1 Kháng đẩy lùi, -5% sát thương cận chiến, độ bền 407). Full Set tăng +10% sát thương & vận tốc mũi tên, gây hiệu ứng Bloom (4.0 DMG gốc + 2.0/tầng) và tàng hình khi ngồi trong tán lá/hoa.",
+    "obtain_en": "Stellarity Structures, End Altar Crafting & End Chests",
+    "obtain_vi": "Công trình Stellarity, Chế tạo End Altar & Rương The End",
+    "base_item": "iron_helmet"
+  },
+  {
+    "id": "stellarity:floral_chestplate",
+    "pack": "stellarity",
+    "category": "armor",
+    "rarity": "rare",
+    "icon": "assets/icons/items/stellarity/floral_chestplate.png",
+    "custom_tex": true,
+    "name_en": "Floral Chestplate",
+    "name_vi": "Áo Hoa Cỏ (Floral Chestplate)",
+    "stats_en": [
+      "Armor: 8 • Toughness: 3 • KB Res: +0.1",
+      "Melee DMG: -5% • Durability: 592",
+      "Increases Arrow Velocity • Full Set: Bloom & Invisibility"
+    ],
+    "stats_vi": [
+      "Armor: 8 • Toughness: 3 • KB Res: +0.1",
+      "Sát thương cận chiến: -5% • Độ bền: 592",
+      "Tăng vận tốc mũi tên • Full Set: Bloom & Tàng hình"
+    ],
+    "desc_en": "Ranger chestplate (+8 Armor, +3 Toughness, +0.1 KB Res, -5% melee DMG, 592 durability) that accelerates fired arrows; Full Set adds +10% arrow damage, Bloom stacking, and foliage sneak invisibility.",
+    "desc_vi": "Áo cung thủ (+8 Giáp, +3 Độ cứng, +0.1 Kháng đẩy lùi, -5% sát thương cận chiến, độ bền 592) giúp tăng vận tốc mũi tên; Full Set thêm +10% sát thương tên, Bloom và tàng hình trong tán cây.",
+    "obtain_en": "Stellarity Structures, End Altar Crafting & End Chests",
+    "obtain_vi": "Công trình Stellarity, Chế tạo End Altar & Rương The End",
+    "base_item": "iron_chestplate"
+  },
+  {
+    "id": "stellarity:floral_leggings",
+    "pack": "stellarity",
+    "category": "armor",
+    "rarity": "rare",
+    "icon": "assets/icons/items/stellarity/floral_leggings.png",
+    "custom_tex": true,
+    "name_en": "Floral Leggings",
+    "name_vi": "Quần Hoa Cỏ (Floral Leggings)",
+    "stats_en": [
+      "Armor: 6 • Toughness: 3 • KB Res: +0.1",
+      "Melee DMG: -5% • Durability: 555",
+      "Full Set: +10% Arrow DMG, Bloom & Foliage Invisibility"
+    ],
+    "stats_vi": [
+      "Armor: 6 • Toughness: 3 • KB Res: +0.1",
+      "Sát thương cận chiến: -5% • Độ bền: 555",
+      "Full Set: +10% DMG tên, Bloom & Tàng hình trong cây"
+    ],
+    "desc_en": "Ranger leggings (+6 Armor, +3 Toughness, +0.1 KB Res, -5% melee DMG, 555 durability). Full Set grants +10% arrow damage, Bloom damage stacking, and sneak invisibility in foliage.",
+    "desc_vi": "Quần cung thủ (+6 Giáp, +3 Độ cứng, +0.1 Kháng đẩy lùi, -5% sát thương cận chiến, độ bền 555). Full Set tăng +10% sát thương tên, tích tầng Bloom và tàng hình khi ngồi trong cây.",
+    "obtain_en": "Stellarity Structures, End Altar Crafting & End Chests",
+    "obtain_vi": "Công trình Stellarity, Chế tạo End Altar & Rương The End",
+    "base_item": "iron_leggings"
+  },
+  {
+    "id": "stellarity:floral_boots",
+    "pack": "stellarity",
+    "category": "armor",
+    "rarity": "rare",
+    "icon": "assets/icons/items/stellarity/floral_boots.png",
+    "custom_tex": true,
+    "name_en": "Floral Boots",
+    "name_vi": "Giày Hoa Cỏ (Floral Boots)",
+    "stats_en": [
+      "Armor: 3 • Toughness: 3 • KB Res: +0.1",
+      "Movement Speed: +7% • Melee DMG: -5% • Durability: 429",
+      "Full Set: +10% Arrow DMG, Bloom & Foliage Invisibility"
+    ],
+    "stats_vi": [
+      "Armor: 3 • Toughness: 3 • KB Res: +0.1",
+      "Tốc độ chạy: +7% • Sát thương cận chiến: -5% • Độ bền: 429",
+      "Full Set: +10% DMG tên, Bloom & Tàng hình trong cây"
+    ],
+    "desc_en": "Ranger boots (+3 Armor, +3 Toughness, +0.1 KB Res, +7% Movement Speed, -5% melee DMG, 429 durability). Full Set boosts arrow damage/velocity and grants Bloom & foliage invisibility.",
+    "desc_vi": "Giày cung thủ (+3 Giáp, +3 Độ cứng, +0.1 Kháng đẩy lùi, +7% Tốc chạy, -5% sát thương cận chiến, độ bền 429). Full Set tăng sát thương tên, Bloom và tàng hình trong cây.",
+    "obtain_en": "Stellarity Structures, End Altar Crafting & End Chests",
+    "obtain_vi": "Công trình Stellarity, Chế tạo End Altar & Rương The End",
+    "base_item": "iron_boots"
+  },
+  {
+    "id": "stellarity:hallowed_helmet",
+    "pack": "stellarity",
+    "category": "armor",
+    "rarity": "epic",
+    "icon": "assets/icons/items/stellarity/hallowed_helmet.png",
+    "custom_tex": true,
+    "name_en": "Hallowed Helmet",
+    "name_vi": "Mũ Thần Thánh (Hallowed Helmet)",
+    "stats_en": [
+      "Armor: 3 • Toughness: 3 • KB Res: +0.1",
+      "Safe Fall Distance: +1 • Durability: 407",
+      "Full Set: Holy Protection (Negates 1 Hit, 27s CD)"
+    ],
+    "stats_vi": [
+      "Armor: 3 • Toughness: 3 • KB Res: +0.1",
+      "Rơi an toàn: +1 khối • Độ bền: 407",
+      "Full Set: Holy Protection (Chặn hoàn toàn 1 đòn, CD 27s)"
+    ],
+    "desc_en": "Hallowed Helmet (+3 Armor, +3 Toughness, +0.1 KB Res, +1 Safe Fall, 407 durability). Full Set grants Holy Protection, negating the next hit completely with brief invulnerability (27s / 540-tick cooldown).",
+    "desc_vi": "Mũ Thần Thánh (+3 Giáp, +3 Độ cứng, +0.1 Kháng đẩy lùi, +1 khối rơi an toàn, độ bền 407). Full Set kích hoạt Holy Protection giúp né/triệt tiêu hoàn toàn 1 đòn sát thương kèm kháng đẩy lùi (hồi chiêu 27 giây).",
+    "obtain_en": "Altar of the Accursed (Hallowed Ingots) / Empress of Light",
+    "obtain_vi": "Chế tạo tại End Altar (Hallowed Ingot) / Empress of Light",
+    "base_item": "iron_helmet"
+  },
+  {
+    "id": "stellarity:hallowed_chestplate",
+    "pack": "stellarity",
+    "category": "armor",
+    "rarity": "epic",
+    "icon": "assets/icons/items/stellarity/hallowed_chestplate.png",
+    "custom_tex": true,
+    "name_en": "Hallowed Chestplate",
+    "name_vi": "Áo Thần Thánh (Hallowed Chestplate)",
+    "stats_en": [
+      "Armor: 8 • Toughness: 3 • KB Res: +0.1",
+      "Safe Fall Distance: +1 • Durability: 592",
+      "Full Set: Holy Protection (Negates 1 Hit, 27s CD)"
+    ],
+    "stats_vi": [
+      "Armor: 8 • Toughness: 3 • KB Res: +0.1",
+      "Rơi an toàn: +1 khối • Độ bền: 592",
+      "Full Set: Holy Protection (Chặn hoàn toàn 1 đòn, CD 27s)"
+    ],
+    "desc_en": "Hallowed Chestplate (+8 Armor, +3 Toughness, +0.1 KB Res, +1 Safe Fall, 592 durability). Full Set grants Holy Protection (complete 1-hit dodge every 27s).",
+    "desc_vi": "Áo Thần Thánh (+8 Giáp, +3 Độ cứng, +0.1 Kháng đẩy lùi, +1 khối rơi an toàn, độ bền 592). Full Set kích hoạt Holy Protection chặn hoàn toàn 1 đòn đánh mỗi 27 giây.",
+    "obtain_en": "Altar of the Accursed (Hallowed Ingots) / Empress of Light",
+    "obtain_vi": "Chế tạo tại End Altar (Hallowed Ingot) / Empress of Light",
+    "base_item": "iron_chestplate"
+  },
+  {
+    "id": "stellarity:hallowed_leggings",
+    "pack": "stellarity",
+    "category": "armor",
+    "rarity": "epic",
+    "icon": "assets/icons/items/stellarity/hallowed_leggings.png",
+    "custom_tex": true,
+    "name_en": "Hallowed Leggings",
+    "name_vi": "Quần Thần Thánh (Hallowed Leggings)",
+    "stats_en": [
+      "Armor: 6 • Toughness: 3 • KB Res: +0.1",
+      "Jump: +15% • Sneak Speed: +25% • Durability: 555",
+      "Full Set: Holy Protection (Negates 1 Hit, 27s CD)"
+    ],
+    "stats_vi": [
+      "Armor: 6 • Toughness: 3 • KB Res: +0.1",
+      "Lực nhảy: +15% • Tốc độ ngồi: +25% • Độ bền: 555",
+      "Full Set: Holy Protection (Chặn hoàn toàn 1 đòn, CD 27s)"
+    ],
+    "desc_en": "Hallowed Leggings (+6 Armor, +3 Toughness, +0.1 KB Res, +15% Jump Strength, +25% Sneaking Speed, 555 durability). Full Set grants Holy Protection (27s CD).",
+    "desc_vi": "Quần Thần Thánh (+6 Giáp, +3 Độ cứng, +0.1 Kháng đẩy lùi, +15% lực nhảy, +25% tốc độ ngồi, độ bền 555). Full Set kích hoạt Holy Protection chặn hoàn toàn 1 đòn mỗi 27 giây.",
+    "obtain_en": "Altar of the Accursed (Hallowed Ingots) / Empress of Light",
+    "obtain_vi": "Chế tạo tại End Altar (Hallowed Ingot) / Empress of Light",
+    "base_item": "iron_leggings"
+  },
+  {
+    "id": "stellarity:hallowed_boots",
+    "pack": "stellarity",
+    "category": "armor",
+    "rarity": "epic",
+    "icon": "assets/icons/items/stellarity/hallowed_boots.png",
+    "custom_tex": true,
+    "name_en": "Hallowed Boots",
+    "name_vi": "Giày Thần Thánh (Hallowed Boots)",
+    "stats_en": [
+      "Armor: 3 • Toughness: 3 • KB Res: +0.1",
+      "Speed: +10% • Step Height: +0.5 • Durability: 481",
+      "Full Set: Holy Protection (Negates 1 Hit, 27s CD)"
+    ],
+    "stats_vi": [
+      "Armor: 3 • Toughness: 3 • KB Res: +0.1",
+      "Tốc chạy: +10% • Bước cao: +0.5 • Độ bền: 481",
+      "Full Set: Holy Protection (Chặn hoàn toàn 1 đòn, CD 27s)"
+    ],
+    "desc_en": "Hallowed Boots (+3 Armor, +3 Toughness, +0.1 KB Res, +10% Movement Speed, +0.5 Step Height, 481 durability). Full Set grants Holy Protection (27s CD).",
+    "desc_vi": "Giày Thần Thánh (+3 Giáp, +3 Độ cứng, +0.1 Kháng đẩy lùi, +10% tốc chạy, +0.5 chiều cao bước chân, độ bền 481). Full Set kích hoạt Holy Protection chặn hoàn toàn 1 đòn mỗi 27 giây.",
+    "obtain_en": "Altar of the Accursed (Hallowed Ingots) / Empress of Light",
+    "obtain_vi": "Chế tạo tại End Altar (Hallowed Ingot) / Empress of Light",
+    "base_item": "iron_boots"
+  },
+  {
+    "id": "stellarity:shulker_helmet",
+    "pack": "stellarity",
+    "category": "armor",
+    "rarity": "epic",
+    "icon": "assets/icons/items/stellarity/shulker_helmet.png",
+    "custom_tex": true,
+    "name_en": "Shulker Helmet",
+    "name_vi": "Mũ Shulker (Shulker Helmet)",
+    "stats_en": [
+      "Armor: 3 • Toughness: 4 • KB Res: +0.2",
+      "ATK Speed: -3% • Move Speed: -3% • Durability: 607",
+      "Full Set: 50% Counter Shulker Bullet • Res I/II/III when swarmed"
+    ],
+    "stats_vi": [
+      "Armor: 3 • Toughness: 4 • KB Res: +0.2",
+      "Tốc đánh: -3% • Tốc chạy: -3% • Độ bền: 607",
+      "Full Set: 50% bắn đạn Shulker phản đòn • Res I/II/III khi bị vây"
+    ],
+    "desc_en": "Ultra-tank Shulker Helmet (+3 Armor, +4 Toughness, +0.2 KB Res, -3% Speed/ATK Speed, 607 durability). Full Set fires counter Shulker Bullets (50% on hit) and grants Resistance I (3–5 mobs), II (6–9), or III (10+ mobs) within 5 blocks.",
+    "desc_vi": "Mũ giáp siêu trâu (+3 Giáp, +4 Độ cứng, +0.2 Kháng đẩy lùi, -3% tốc chạy/tốc đánh, độ bền 607). Full Set có 50% bắn đạn Shulker phản đòn khi bị đánh và nhận Resistance I (3–5 quái) / II (6–9 quái) / III (10+ quái) trong 5 khối.",
+    "obtain_en": "Shulking Boss Drop & End Altar Crafting (The End)",
+    "obtain_vi": "Rơi từ boss Shulking & Chế tạo tại End Altar (The End)",
+    "base_item": "iron_helmet"
+  },
+  {
+    "id": "stellarity:shulker_chestplate",
+    "pack": "stellarity",
+    "category": "armor",
+    "rarity": "epic",
+    "icon": "assets/icons/items/stellarity/shulker_chestplate.png",
+    "custom_tex": true,
+    "name_en": "Shulker Chestplate",
+    "name_vi": "Áo Giáp Shulker (Shulker Chestplate)",
+    "stats_en": [
+      "Armor: 8 • Toughness: 4 • KB Res: +0.2",
+      "ATK Speed: -3% • Move Speed: -3% • Durability: 792",
+      "Passive: Weakness Immunity • Full Set: Res I/II/III & Counter Bullets"
+    ],
+    "stats_vi": [
+      "Armor: 8 • Toughness: 4 • KB Res: +0.2",
+      "Tốc đánh: -3% • Tốc chạy: -3% • Độ bền: 792",
+      "Nội tại: Miễn nhiễm Weakness • Full Set: Res I/II/III & Đạn phản đòn"
+    ],
+    "desc_en": "Ultra-tank Shulker Chestplate (+8 Armor, +4 Toughness, +0.2 KB Res, 792 durability) granting permanent Weakness immunity. Full Set adds 50% counter Shulker Bullets and Resistance I–III when swarmed.",
+    "desc_vi": "Áo giáp siêu trâu (+8 Giáp, +4 Độ cứng, +0.2 Kháng đẩy lùi, -3% tốc chạy/đánh, độ bền 792) miễn nhiễm vĩnh viễn hiệu ứng Yếu Ớt (Weakness). Full Set bắn đạn Shulker phản đòn và nhận Resistance I–III khi bị bao vây.",
+    "obtain_en": "Shulking Boss Drop & End Altar Crafting (The End)",
+    "obtain_vi": "Rơi từ boss Shulking & Chế tạo tại End Altar (The End)",
+    "base_item": "iron_chestplate"
+  },
+  {
+    "id": "stellarity:shulker_leggings",
+    "pack": "stellarity",
+    "category": "armor",
+    "rarity": "epic",
+    "icon": "assets/icons/items/stellarity/shulker_leggings.png",
+    "custom_tex": true,
+    "name_en": "Shulker Leggings",
+    "name_vi": "Quần Shulker (Shulker Leggings)",
+    "stats_en": [
+      "Armor: 6 • Toughness: 4 • KB Res: +0.2",
+      "ATK Speed: -3% • Move Speed: -3% • Durability: 755",
+      "Passive: Levitation Immunity • Full Set: Res I/II/III & Counter Bullets"
+    ],
+    "stats_vi": [
+      "Armor: 6 • Toughness: 4 • KB Res: +0.2",
+      "Tốc đánh: -3% • Tốc chạy: -3% • Độ bền: 755",
+      "Nội tại: Miễn nhiễm Levitation • Full Set: Res I/II/III & Đạn phản đòn"
+    ],
+    "desc_en": "Ultra-tank Shulker Leggings (+6 Armor, +4 Toughness, +0.2 KB Res, 755 durability) granting permanent Levitation immunity. Full Set adds 50% counter Shulker Bullets and Resistance I–III when swarmed.",
+    "desc_vi": "Quần giáp siêu trâu (+6 Giáp, +4 Độ cứng, +0.2 Kháng đẩy lùi, -3% tốc chạy/đánh, độ bền 755) miễn nhiễm vĩnh viễn hiệu ứng Bay Bổng (Levitation). Full Set bắn đạn Shulker phản đòn và nhận Resistance I–III khi bị bao vây.",
+    "obtain_en": "Shulking Boss Drop & End Altar Crafting (The End)",
+    "obtain_vi": "Rơi từ boss Shulking & Chế tạo tại End Altar (The End)",
+    "base_item": "iron_leggings"
+  },
+  {
+    "id": "stellarity:shulker_boots",
+    "pack": "stellarity",
+    "category": "armor",
+    "rarity": "epic",
+    "icon": "assets/icons/items/stellarity/shulker_boots.png",
+    "custom_tex": true,
+    "name_en": "Shulker Boots",
+    "name_vi": "Giày Shulker (Shulker Boots)",
+    "stats_en": [
+      "Armor: 3 • Toughness: 4 • KB Res: +0.2",
+      "ATK Speed: -3% • Move Speed: -3% • Durability: 681",
+      "Full Set: 50% Counter Shulker Bullet • Res I/II/III when swarmed"
+    ],
+    "stats_vi": [
+      "Armor: 3 • Toughness: 4 • KB Res: +0.2",
+      "Tốc đánh: -3% • Tốc chạy: -3% • Độ bền: 681",
+      "Full Set: 50% bắn đạn Shulker phản đòn • Res I/II/III khi bị vây"
+    ],
+    "desc_en": "Ultra-tank Shulker Boots (+3 Armor, +4 Toughness, +0.2 KB Res, -3% Speed/ATK Speed, 681 durability). Full Set fires counter Shulker Bullets (50% on hit) and grants Resistance I–III when surrounded.",
+    "desc_vi": "Giày giáp siêu trâu (+3 Giáp, +4 Độ cứng, +0.2 Kháng đẩy lùi, -3% tốc chạy/đánh, độ bền 681). Full Set bắn đạn Shulker phản đòn và nhận Resistance I–III khi bị bao vây.",
+    "obtain_en": "Shulking Boss Drop & End Altar Crafting (The End)",
+    "obtain_vi": "Rơi từ boss Shulking & Chế tạo tại End Altar (The End)",
+    "base_item": "iron_boots"
+  },
+  {
+    "id": "stellarity:void_pendant_amethyst",
+    "pack": "stellarity",
+    "category": "trinket",
+    "rarity": "rare",
+    "icon": "assets/icons/items/stellarity/void_pendant/amethyst.png",
+    "custom_tex": true,
+    "name_en": "Void Pendant (Amethyst)",
+    "name_vi": "Mặt Dây Chuyền Hư Không (Thạch Anh Tím)",
+    "stats_en": [
+      "Sneak: Glowing I (5s) in 15-block radius",
+      "Cooldown: 45s"
+    ],
+    "stats_vi": [
+      "Ngồi rón rén: Glowing I (5s) bán kính 15 khối",
+      "Hồi chiêu: 45s"
+    ],
+    "desc_en": "Socketed with Amethyst: sneaking highlights all entities within 15 blocks with Glowing I for 5 seconds (45s cooldown).",
+    "desc_vi": "Khảm Thạch Anh Tím: ngồi rón rén phát sóng định vị làm phát sáng (Glowing I trong 5s) toàn bộ thực thể trong bán kính 15 khối (hồi chiêu 45 giây).",
+    "obtain_en": "End Altar: Void Pendant + 1 Enderite Shard + 1 Amethyst Shard",
+    "obtain_vi": "End Altar: Void Pendant + 1 Enderite Shard + 1 Mảnh Thạch Anh Tím",
+    "base_item": "endermite_spawn_egg"
+  },
+  {
+    "id": "stellarity:void_pendant_copper",
+    "pack": "stellarity",
+    "category": "trinket",
+    "rarity": "rare",
+    "icon": "assets/icons/items/stellarity/void_pendant/copper.png",
+    "custom_tex": true,
+    "name_en": "Void Pendant (Copper)",
+    "name_vi": "Mặt Dây Chuyền Hư Không (Đồng)",
+    "stats_en": [
+      "On Hit: 15% chance for 4.0 HP Electric Spark",
+      "Ignores i-frames & No Knockback"
+    ],
+    "stats_vi": [
+      "Đánh trúng: 15% tia điện gây 4.0 HP",
+      "Bỏ qua i-frames & Không đẩy lùi"
+    ],
+    "desc_en": "Socketed with Copper: melee hits have a 15% chance to zap the target with a 4.0 HP electric spark ignoring invulnerability frames.",
+    "desc_vi": "Khảm Đồng: đòn đánh có 15% cơ hội phóng tia điện gây thêm 4.0 sát thương bỏ qua miễn sát thương (i-frames) và không đẩy lùi.",
+    "obtain_en": "End Altar: Void Pendant + 1 Enderite Shard + 1 Copper Ingot",
+    "obtain_vi": "End Altar: Void Pendant + 1 Enderite Shard + 1 Thỏi Đồng",
+    "base_item": "endermite_spawn_egg"
+  },
+  {
+    "id": "stellarity:void_pendant_diamond",
+    "pack": "stellarity",
+    "category": "trinket",
+    "rarity": "rare",
+    "icon": "assets/icons/items/stellarity/void_pendant/diamond.png",
+    "custom_tex": true,
+    "name_en": "Void Pendant (Diamond)",
+    "name_vi": "Mặt Dây Chuyền Hư Không (Kim Cương)",
+    "stats_en": [
+      "+6% Attack Speed (Multiplied Total)"
+    ],
+    "stats_vi": [
+      "+6% Tốc độ đánh (Attack Speed)"
+    ],
+    "desc_en": "Socketed with Diamond: passively increases total Attack Speed by +6%.",
+    "desc_vi": "Khảm Kim Cương: tăng thụ động +6% tổng Tốc độ đánh (Attack Speed).",
+    "obtain_en": "End Altar: Void Pendant + 1 Enderite Shard + 1 Diamond",
+    "obtain_vi": "End Altar: Void Pendant + 1 Enderite Shard + 1 Kim Cương",
+    "base_item": "endermite_spawn_egg"
+  },
+  {
+    "id": "stellarity:void_pendant_emerald",
+    "pack": "stellarity",
+    "category": "trinket",
+    "rarity": "rare",
+    "icon": "assets/icons/items/stellarity/void_pendant/emerald.png",
+    "custom_tex": true,
+    "name_en": "Void Pendant (Emerald)",
+    "name_vi": "Mặt Dây Chuyền Hư Không (Ngọc Lục Bảo)",
+    "stats_en": [
+      "+1.0 Luck"
+    ],
+    "stats_vi": [
+      "+1.0 May Mắn (Luck)"
+    ],
+    "desc_en": "Socketed with Emerald: passively grants +1.0 Luck for better chest loot and fishing drops.",
+    "desc_vi": "Khảm Ngọc Lục Bảo: cộng thẳng +1.0 chỉ số May Mắn (Luck) tăng chất lượng rương kho báu và câu cá.",
+    "obtain_en": "End Altar: Void Pendant + 1 Enderite Shard + 1 Emerald",
+    "obtain_vi": "End Altar: Void Pendant + 1 Enderite Shard + 1 Ngọc Lục Bảo",
+    "base_item": "endermite_spawn_egg"
+  },
+  {
+    "id": "stellarity:void_pendant_gold",
+    "pack": "stellarity",
+    "category": "trinket",
+    "rarity": "rare",
+    "icon": "assets/icons/items/stellarity/void_pendant/gold.png",
+    "custom_tex": true,
+    "name_en": "Void Pendant (Gold)",
+    "name_vi": "Mặt Dây Chuyền Hư Không (Vàng)",
+    "stats_en": [
+      "+15% Block Break Speed",
+      "+5 Mining Efficiency"
+    ],
+    "stats_vi": [
+      "+15% Tốc độ phá khối",
+      "+5 Hiệu suất đào (Mining Efficiency)"
+    ],
+    "desc_en": "Socketed with Gold: passively boosts Block Break Speed by +15% and Mining Efficiency by +5.",
+    "desc_vi": "Khảm Vàng: tăng thụ động +15% Tốc độ phá khối và +5 Hiệu suất đào (Mining Efficiency).",
+    "obtain_en": "End Altar: Void Pendant + 1 Enderite Shard + 1 Gold Ingot",
+    "obtain_vi": "End Altar: Void Pendant + 1 Enderite Shard + 1 Thỏi Vàng",
+    "base_item": "endermite_spawn_egg"
+  },
+  {
+    "id": "stellarity:void_pendant_iron",
+    "pack": "stellarity",
+    "category": "trinket",
+    "rarity": "rare",
+    "icon": "assets/icons/items/stellarity/void_pendant/iron.png",
+    "custom_tex": true,
+    "name_en": "Void Pendant (Iron)",
+    "name_vi": "Mặt Dây Chuyền Hư Không (Sắt)",
+    "stats_en": [
+      "+1.0 Armor Toughness"
+    ],
+    "stats_vi": [
+      "+1.0 Độ cứng Giáp (Armor Toughness)"
+    ],
+    "desc_en": "Socketed with Iron: passively increases Armor Toughness by +1.0.",
+    "desc_vi": "Khảm Sắt: cộng thụ động +1.0 Độ cứng Giáp (Armor Toughness).",
+    "obtain_en": "End Altar: Void Pendant + 1 Enderite Shard + 1 Iron Ingot",
+    "obtain_vi": "End Altar: Void Pendant + 1 Enderite Shard + 1 Thỏi Sắt",
+    "base_item": "endermite_spawn_egg"
+  },
+  {
+    "id": "stellarity:void_pendant_lapis",
+    "pack": "stellarity",
+    "category": "trinket",
+    "rarity": "rare",
+    "icon": "assets/icons/items/stellarity/void_pendant/lapis.png",
+    "custom_tex": true,
+    "name_en": "Void Pendant (Lapis)",
+    "name_vi": "Mặt Dây Chuyền Hư Không (Ngọc Lưu Ly)",
+    "stats_en": [
+      "5% chance on combat hit/hurt to drop +5 XP Orb"
+    ],
+    "stats_vi": [
+      "5% tỉ lệ rơi thêm +5 XP khi giao tranh"
+    ],
+    "desc_en": "Socketed with Lapis Lazuli: 5% chance when taking/dealing combat hits to spawn an experience orb worth 5 XP.",
+    "desc_vi": "Khảm Ngọc Lưu Ly: có 5% cơ hội tạo thêm ngọc kinh nghiệm trị giá +5 XP trong giao tranh.",
+    "obtain_en": "End Altar: Void Pendant + 1 Enderite Shard + 1 Lapis Lazuli",
+    "obtain_vi": "End Altar: Void Pendant + 1 Enderite Shard + 1 Ngọc Lưu Ly",
+    "base_item": "endermite_spawn_egg"
+  },
+  {
+    "id": "stellarity:void_pendant_netherite",
+    "pack": "stellarity",
+    "category": "trinket",
+    "rarity": "epic",
+    "icon": "assets/icons/items/stellarity/void_pendant/netherite.png",
+    "custom_tex": true,
+    "name_en": "Void Pendant (Netherite)",
+    "name_vi": "Mặt Dây Chuyền Hư Không (Netherite)",
+    "stats_en": [
+      "+2.0 Attack Damage",
+      "+0.35 Sweeping Damage Ratio"
+    ],
+    "stats_vi": [
+      "+2.0 Sát thương đánh (Attack Damage)",
+      "+0.35 Tỉ lệ quét kiếm (Sweeping)"
+    ],
+    "desc_en": "Socketed with Netherite: passively grants +2.0 flat Attack Damage and +0.35 Sweeping Damage Ratio.",
+    "desc_vi": "Khảm Netherite: cộng thẳng +2.0 Sát thương cận chiến và +0.35 Tỉ lệ sát thương quét kiếm (mạnh nhất cho build cận chiến).",
+    "obtain_en": "End Altar: Void Pendant + 1 Enderite Shard + 1 Netherite Ingot",
+    "obtain_vi": "End Altar: Void Pendant + 1 Enderite Shard + 1 Thỏi Netherite",
+    "base_item": "endermite_spawn_egg"
+  },
+  {
+    "id": "stellarity:void_pendant_quartz",
+    "pack": "stellarity",
+    "category": "trinket",
+    "rarity": "rare",
+    "icon": "assets/icons/items/stellarity/void_pendant/quartz.png",
+    "custom_tex": true,
+    "name_en": "Void Pendant (Quartz)",
+    "name_vi": "Mặt Dây Chuyền Hư Không (Thạch Anh)",
+    "stats_en": [
+      "+4% Movement Speed",
+      "+4% Jump Strength • +0.04 Movement Efficiency"
+    ],
+    "stats_vi": [
+      "+4% Tốc độ chạy",
+      "+4% Lực nhảy • +0.04 Hiệu suất di chuyển"
+    ],
+    "desc_en": "Socketed with Nether Quartz: passively grants +4% Movement Speed, +4% Jump Strength, and +0.04 Movement Efficiency.",
+    "desc_vi": "Khảm Thạch Anh: tăng thụ động +4% Tốc độ chạy, +4% Lực nhảy và +0.04 Hiệu suất di chuyển.",
+    "obtain_en": "End Altar: Void Pendant + 1 Enderite Shard + 1 Nether Quartz",
+    "obtain_vi": "End Altar: Void Pendant + 1 Enderite Shard + 1 Thạch Anh Nether",
+    "base_item": "endermite_spawn_egg"
+  },
+  {
+    "id": "stellarity:map_chapel_of_light",
+    "pack": "stellarity",
+    "category": "key",
+    "rarity": "rare",
+    "icon": "assets/icons/items/stellarity/map/chapel_of_light_map.png",
+    "custom_tex": true,
+    "name_en": "Chapel of Light Map",
+    "name_vi": "Bản Đồ Thánh Đường Ánh Sáng",
+    "stats_en": [
+      "Structure Locator (The End)",
+      "Points to Chapel of Light (Empress of Light)"
+    ],
+    "stats_vi": [
+      "Định vị công trình The End",
+      "Dẫn tới Chapel of Light (Empress of Light)"
+    ],
+    "desc_en": "Explorer map pointing to the Chapel of Light in The End, where Empress of Light is summoned.",
+    "desc_vi": "Bản đồ dẫn đường tới Thánh Đường Ánh Sáng (Chapel of Light) tại The End — đấu trường triệu hồi Boss Empress of Light.",
+    "obtain_en": "Stellarity Structures & End Chests",
+    "obtain_vi": "Rương công trình Stellarity & The End",
+    "base_item": "filled_map"
+  },
+  {
+    "id": "stellarity:map_end_city",
+    "pack": "stellarity",
+    "category": "key",
+    "rarity": "rare",
+    "icon": "assets/icons/items/stellarity/map/end_city_map.png",
+    "custom_tex": true,
+    "name_en": "End City Map",
+    "name_vi": "Bản Đồ Thành Phố End",
+    "stats_en": [
+      "Structure Locator (The End)",
+      "Points to End City"
+    ],
+    "stats_vi": [
+      "Định vị công trình The End",
+      "Dẫn tới End City"
+    ],
+    "desc_en": "Explorer map locating the nearest End City in The End.",
+    "desc_vi": "Bản đồ dẫn đường tới Thành Phố End (End City) gần nhất tại The End.",
+    "obtain_en": "Stellarity Structures & End Chests",
+    "obtain_vi": "Rương công trình Stellarity & The End",
+    "base_item": "filled_map"
+  },
+  {
+    "id": "stellarity:map_floating_treasure",
+    "pack": "stellarity",
+    "category": "key",
+    "rarity": "rare",
+    "icon": "assets/icons/items/stellarity/map/floating_treasure_map.png",
+    "custom_tex": true,
+    "name_en": "Floating Treasure Map",
+    "name_vi": "Bản Đồ Kho Báu Nổi",
+    "stats_en": [
+      "Structure Locator (The End)",
+      "Points to Floating Treasure"
+    ],
+    "stats_vi": [
+      "Định vị công trình The End",
+      "Dẫn tới Kho Báu Nổi The End"
+    ],
+    "desc_en": "Explorer map pointing to a Floating Treasure vault structure in The End.",
+    "desc_vi": "Bản đồ dẫn đường tới công trình Kho Báu Nổi (Floating Treasure) lơ lửng tại The End.",
+    "obtain_en": "Stellarity Structures & End Chests",
+    "obtain_vi": "Rương công trình Stellarity & The End",
+    "base_item": "filled_map"
+  },
+  {
+    "id": "stellarity:map_village",
+    "pack": "stellarity",
+    "category": "key",
+    "rarity": "rare",
+    "icon": "assets/icons/items/stellarity/map/end_village_map.png",
+    "custom_tex": true,
+    "name_en": "End Village Map",
+    "name_vi": "Bản Đồ Làng The End",
+    "stats_en": [
+      "Structure Locator (The End)",
+      "Points to End Village"
+    ],
+    "stats_vi": [
+      "Định vị công trình The End",
+      "Dẫn tới Làng The End (Stellarity)"
+    ],
+    "desc_en": "Explorer map locating a Stellarity End Village in The End.",
+    "desc_vi": "Bản đồ dẫn đường tới Làng The End của Stellarity.",
+    "obtain_en": "Stellarity Structures & End Chests",
+    "obtain_vi": "Rương công trình Stellarity & The End",
+    "base_item": "filled_map"
+  },
+  {
+    "id": "stellarity:loaf_of_plenty",
+    "pack": "stellarity",
+    "category": "consumable",
+    "rarity": "epic",
+    "icon": "assets/icons/mc/bread.png",
+    "custom_tex": false,
+    "name_en": "Loaf of Plenty",
+    "name_vi": "Ổ Bánh Mì Vô Tận (Loaf of Plenty)",
+    "stats_en": [
+      "5 🍖 • 6.0 Saturation (Always Edible)",
+      "Reusable • Cooldown: 10s",
+      "Rarity: Epic"
+    ],
+    "stats_vi": [
+      "5 🍖 • 6.0 Saturation (Ăn được khi no)",
+      "Tái sử dụng • Hồi chiêu: 10s",
+      "Độ hiếm: Epic"
+    ],
+    "desc_en": "Infinite Epic bread restoring 5 hunger & 6 saturation (always edible) with a 10-second reuse cooldown.",
+    "desc_vi": "Ổ bánh mì vô tận bậc Epic hồi 5 điểm đói & 6.0 Saturation (ăn được khi no) với thời gian hồi 10 giây mỗi lần ăn.",
+    "obtain_en": "Stellarity Structures, End Altar Crafting & End Chests",
+    "obtain_vi": "Công trình Stellarity, Chế tạo End Altar & Rương The End",
+    "base_item": "bread"
+  },
+  {
+    "id": "stellarity:chorus_juice",
+    "pack": "stellarity",
+    "category": "consumable",
+    "rarity": "rare",
+    "icon": "assets/icons/blaze_powder.png",
+    "custom_tex": false,
+    "name_en": "Chorus Juice",
+    "name_vi": "Nước Ép Chorus (Chorus Juice)",
+    "stats_en": [
+      "Speed I (50s)",
+      "Jump Boost I (50s)"
+    ],
+    "stats_vi": [
+      "Speed I (50s)",
+      "Jump Boost I (50s)"
+    ],
+    "desc_en": "Refreshing Chorus beverage granting Speed I and Jump Boost I for 50 seconds (1,000 ticks).",
+    "desc_vi": "Nước ép Chorus ban Tăng Tốc I và Nhảy Cao I kéo dài 50 giây (1,000 ticks).",
+    "obtain_en": "Stellarity Cauldron Crafting & End Chests",
+    "obtain_vi": "Vạc Chế Tạo Stellarity & Rương The End",
+    "base_item": "potion"
+  },
+  {
+    "id": "stellarity:void_pufferfish",
+    "pack": "stellarity",
+    "category": "consumable",
+    "rarity": "rare",
+    "icon": "assets/icons/mc/pufferfish.png",
+    "custom_tex": false,
+    "name_en": "Enchanted Pufferfish",
+    "name_vi": "Cá Nóc Phù Phép (Stellarity)",
+    "stats_en": [
+      "1 🍖 • 0 Saturation (5s eat)",
+      "Rarity: Rare • Glowing"
+    ],
+    "stats_vi": [
+      "1 🍖 • 0 Saturation (ăn 5s)",
+      "Độ hiếm: Rare • Phát sáng"
+    ],
+    "desc_en": "Rare enchanted Void-fished pufferfish (5s eat time, always edible) used in special Stellarity recipes/achievements.",
+    "desc_vi": "Cá nóc phù phép hiếm câu được tại Hư Không The End (ăn trong 5s, ăn được khi no), dùng cho công thức & sưu tầm Stellarity.",
+    "obtain_en": "End Void Fishing (Stellarity)",
+    "obtain_vi": "Câu cá Hư Không The End (Stellarity)",
+    "base_item": "pufferfish"
+  },
+  {
+    "id": "stellarity:empty_enchanted_book",
+    "pack": "stellarity",
+    "category": "consumable",
+    "rarity": "uncommon",
+    "icon": "assets/icons/enchanted_book.png",
+    "custom_tex": false,
+    "name_en": "Empty Enchanted Book",
+    "name_vi": "Sách Phù Phép Trống",
+    "stats_en": [
+      "Rarity: Uncommon",
+      "Altar & Cauldron Crafting Material"
+    ],
+    "stats_vi": [
+      "Độ hiếm: Uncommon",
+      "Nguyên liệu chế tạo End Altar / Vạc"
+    ],
+    "desc_en": "Glowing blank enchanted book used as a base reagent for Stellarity spellbooks and Altar recipes.",
+    "desc_vi": "Cuốn sách phát sáng chưa ghi phép, dùng làm nguyên liệu nền để chế tạo sách phép và công thức tại End Altar.",
+    "obtain_en": "Stellarity Structures & End Chests",
+    "obtain_vi": "Rương công trình Stellarity & The End",
+    "base_item": "enchanted_book"
+  },
+  {
+    "id": "stellarity:amarene",
+    "pack": "stellarity",
+    "category": "consumable",
+    "rarity": "rare",
+    "icon": "assets/icons/blaze_powder.png",
+    "custom_tex": false,
+    "name_en": "Amarene",
+    "name_vi": "Dược Phẩm Amarene",
+    "stats_en": [
+      "Speed II (48s) • Regen I (48s) • Weakness I (48s)",
+      "Saturation IV (tức thì) • Luck I (4 phút)"
+    ],
+    "stats_vi": [
+      "Speed II (48s) • Regen I (48s) • Weakness I (48s)",
+      "Saturation IV (tức thì) • Luck I (4 phút)"
+    ],
+    "desc_en": "Exotic Stellarity brew granting Speed II, Regeneration I, Weakness I (48s), instant Saturation IV, and Luck I (4 minutes).",
+    "desc_vi": "Loại rượu/thuốc đặc biệt ban Tăng Tốc II, Hồi Máu I, Yếu Ớt I (48s), hồi no Saturation IV tức thì và May Mắn I suốt 4 phút.",
+    "obtain_en": "Stellarity Cauldron Brewing & End Chests",
+    "obtain_vi": "Pha chế Vạc Stellarity & Rương The End",
+    "base_item": "potion"
+  },
+  {
+    "id": "stellarity:blind_rage_potion",
+    "pack": "stellarity",
+    "category": "consumable",
+    "rarity": "rare",
+    "icon": "assets/icons/blaze_powder.png",
+    "custom_tex": false,
+    "name_en": "Blind Rage Potion",
+    "name_vi": "Thuốc Cuồng Nộ Mù Quáng (Blind Rage)",
+    "stats_en": [
+      "Base: Strength III + Darkness I (15s)",
+      "Extended: Strength III + Darkness I (22.5s)"
+    ],
+    "stats_vi": [
+      "Thường: Strength III + Darkness I (15s)",
+      "Kéo dài: Strength III + Darkness I (22.5s)"
+    ],
+    "desc_en": "Grants massive Strength III paired with Darkness I for 15s (22.5s Extended).",
+    "desc_vi": "Ban Sức Mạnh III cực lớn đánh đổi bằng Bóng Tối I trong 15 giây (22.5 giây ở bản Kéo dài).",
+    "obtain_en": "Stellarity Cauldron Brewing & End Chests",
+    "obtain_vi": "Pha chế Vạc Stellarity & Rương The End",
+    "base_item": "potion"
+  },
+  {
+    "id": "stellarity:endurance_potion",
+    "pack": "stellarity",
+    "category": "consumable",
+    "rarity": "rare",
+    "icon": "assets/icons/blaze_powder.png",
+    "custom_tex": false,
+    "name_en": "Endurance Potion",
+    "name_vi": "Thuốc Bền Bỉ (Endurance)",
+    "stats_en": [
+      "Base: Resistance I (2m) • Ext: Resistance I (4m)",
+      "Level II: Resistance II (1m)"
+    ],
+    "stats_vi": [
+      "Thường: Resistance I (2p) • Kéo dài: Resistance I (4p)",
+      "Cấp II: Resistance II (1p)"
+    ],
+    "desc_en": "Defensive potion granting Resistance I for 2m (4m Extended) or Resistance II for 1m.",
+    "desc_vi": "Thuốc phòng thủ ban Kháng Cự I trong 2 phút (4 phút bản Kéo dài) hoặc Kháng Cự II trong 1 phút.",
+    "obtain_en": "Stellarity Cauldron Brewing & End Chests",
+    "obtain_vi": "Pha chế Vạc Stellarity & Rương The End",
+    "base_item": "potion"
+  },
+  {
+    "id": "stellarity:entanglement_potion",
+    "pack": "stellarity",
+    "category": "consumable",
+    "rarity": "rare",
+    "icon": "assets/icons/blaze_powder.png",
+    "custom_tex": false,
+    "name_en": "Entanglement Potion",
+    "name_vi": "Thuốc Trói Buộc (Entanglement)",
+    "stats_en": [
+      "Splash Potion • Base: Slowness V (11s)",
+      "Ext: Slowness V (14s) • II: Slowness VI (8s)"
+    ],
+    "stats_vi": [
+      "Thuốc ném • Thường: Slowness V (11s)",
+      "Kéo dài: Slowness V (14s) • II: Slowness VI (8s)"
+    ],
+    "desc_en": "Splash potion immobilizing targets with Slowness V (11s / 14s Ext) or Slowness VI (8s).",
+    "desc_vi": "Thuốc ném khống chế cực mạnh gây Làm Chậm V (11s / 14s Kéo dài) hoặc Làm Chậm VI (8s).",
+    "obtain_en": "Stellarity Cauldron Brewing & End Chests",
+    "obtain_vi": "Pha chế Vạc Stellarity & Rương The End",
+    "base_item": "splash_potion"
+  },
+  {
+    "id": "stellarity:frost_cloud_potion",
+    "pack": "stellarity",
+    "category": "consumable",
+    "rarity": "rare",
+    "icon": "assets/icons/blaze_powder.png",
+    "custom_tex": false,
+    "name_en": "Frost Cloud Potion",
+    "name_vi": "Thuốc Mây Băng (Frost Cloud)",
+    "stats_en": [
+      "Lingering Potion",
+      "Slowness C (6s — Đóng băng tại chỗ)"
+    ],
+    "stats_vi": [
+      "Thuốc tồn lưu (Lingering)",
+      "Slowness C (6s — Đóng băng tại chỗ)"
+    ],
+    "desc_en": "Lingering potion creating a freezing cloud that applies Slowness C (complete root) for 6 seconds.",
+    "desc_vi": "Thuốc tồn lưu tạo vùng mây băng gây Làm Chậm cấp 100 (đứng yên hoàn toàn) trong 6 giây.",
+    "obtain_en": "Stellarity Cauldron Brewing & End Chests",
+    "obtain_vi": "Pha chế Vạc Stellarity & Rương The End",
+    "base_item": "lingering_potion"
+  },
+  {
+    "id": "stellarity:hellfire_treader_potion",
+    "pack": "stellarity",
+    "category": "consumable",
+    "rarity": "rare",
+    "icon": "assets/icons/blaze_powder.png",
+    "custom_tex": false,
+    "name_en": "Hellfire Treader Potion",
+    "name_vi": "Thuốc Bộ Hành Hỏa Ngục",
+    "stats_en": [
+      "Base: Speed I + Fire Res (4m) • Ext: 8m",
+      "Level II: Speed II + Fire Res (2m)"
+    ],
+    "stats_vi": [
+      "Thường: Speed I + Kháng Lửa (4p) • Kéo dài: 8p",
+      "Cấp II: Speed II + Kháng Lửa (2p)"
+    ],
+    "desc_en": "Nether mobility brew combining Speed I + Fire Resistance for 4m (8m Ext), or Speed II + Fire Res for 2m.",
+    "desc_vi": "Thuốc cơ động đi Nether kết hợp Tăng Tốc I + Kháng Lửa trong 4 phút (8 phút Kéo dài), hoặc Tăng Tốc II + Kháng Lửa trong 2 phút.",
+    "obtain_en": "Stellarity Cauldron Brewing & End Chests",
+    "obtain_vi": "Pha chế Vạc Stellarity & Rương The End",
+    "base_item": "potion"
+  },
+  {
+    "id": "stellarity:lifeforce_potion",
+    "pack": "stellarity",
+    "category": "consumable",
+    "rarity": "rare",
+    "icon": "assets/icons/blaze_powder.png",
+    "custom_tex": false,
+    "name_en": "Lifeforce Potion",
+    "name_vi": "Thuốc Sinh Lực (Lifeforce)",
+    "stats_en": [
+      "Base: Health Boost I (3m) • Ext: 6m",
+      "Level II: Health Boost II (1m30s)"
+    ],
+    "stats_vi": [
+      "Thường: Health Boost I (+2 tim, 3p) • Kéo dài: 6p",
+      "Cấp II: Health Boost II (+4 tim, 1p30s)"
+    ],
+    "desc_en": "Increases Maximum Health via Health Boost I (+2 hearts for 3m / 6m Ext) or Health Boost II (+4 hearts for 1m30s).",
+    "desc_vi": "Tăng máu tối đa tạm thời với Health Boost I (+2 tim trong 3 phút / 6 phút Kéo dài) hoặc Health Boost II (+4 tim trong 1 phút 30s).",
+    "obtain_en": "Stellarity Cauldron Brewing & End Chests",
+    "obtain_vi": "Pha chế Vạc Stellarity & Rương The End",
+    "base_item": "potion"
+  },
+  {
+    "id": "stellarity:luck_potion",
+    "pack": "stellarity",
+    "category": "consumable",
+    "rarity": "rare",
+    "icon": "assets/icons/blaze_powder.png",
+    "custom_tex": false,
+    "name_en": "Luck Potion",
+    "name_vi": "Thuốc May Mắn (Stellarity)",
+    "stats_en": [
+      "Luck I (5m — Vanilla Luck Potion)"
+    ],
+    "stats_vi": [
+      "Luck I (5 phút — Tăng May Mắn)"
+    ],
+    "desc_en": "Craftable Luck Potion granting Luck I for 5 minutes to boost chest and fishing rolls.",
+    "desc_vi": "Thuốc May Mắn có thể pha chế trong Stellarity, ban Luck I trong 5 phút giúp tăng chất lượng rương và câu cá.",
+    "obtain_en": "Stellarity Cauldron Brewing & End Chests",
+    "obtain_vi": "Pha chế Vạc Stellarity & Rương The End",
+    "base_item": "potion"
+  },
+  {
+    "id": "stellarity:poseidons_nectar",
+    "pack": "stellarity",
+    "category": "consumable",
+    "rarity": "epic",
+    "icon": "assets/icons/blaze_powder.png",
+    "custom_tex": false,
+    "name_en": "Poseidon's Nectar",
+    "name_vi": "Mật Hoa Poseidon (Poseidon's Nectar)",
+    "stats_en": [
+      "Conduit Power I (6m30s)",
+      "Absorption I (6m30s)",
+      "Dolphin's Grace I (6m30s)"
+    ],
+    "stats_vi": [
+      "Conduit Power I (6p30s)",
+      "Absorption I (6p30s)",
+      "Dolphin's Grace I (6p30s)"
+    ],
+    "desc_en": "Oceanic elixir granting Conduit Power, Absorption I, and Dolphin's Grace for 6 minutes 30 seconds (7,800 ticks).",
+    "desc_vi": "Dược phẩm đại dương ban Sức Mạnh Ống Dẫn, Hấp Thụ I và Ơn Cá Heo suốt 6 phút 30 giây (7,800 ticks).",
+    "obtain_en": "Stellarity Cauldron Brewing & End Chests",
+    "obtain_vi": "Pha chế Vạc Stellarity & Rương The End",
+    "base_item": "potion"
+  },
+  {
+    "id": "stellarity:red_potion",
+    "pack": "stellarity",
+    "category": "consumable",
+    "rarity": "rare",
+    "icon": "assets/icons/blaze_powder.png",
+    "custom_tex": false,
+    "name_en": "Red Potion",
+    "name_vi": "Thuốc Đỏ Nguyền Rủa (Red Potion)",
+    "stats_en": [
+      "11 Debuff vĩnh viễn cấp X (Darkness/Slow/Poison/Wither/Unluck...)",
+      "Bad Omen X (60s)"
+    ],
+    "stats_vi": [
+      "11 Debuff vĩnh viễn cấp X (Darkness/Slow/Poison/Wither/Unluck...)",
+      "Bad Omen X (60s)"
+    ],
+    "desc_en": "Cursed Terraria-inspired Red Potion inflicting 11 infinite level-X debuffs (Darkness, Slowness, Mining Fatigue, Hunger, Weakness, Poison, Wither, Unluck, Blindness, Nausea, Glowing) + Bad Omen X (60s).",
+    "desc_vi": "Thuốc Đỏ nguyền rủa gây 11 hiệu ứng bất lợi vĩnh viễn cấp X (Darkness, Slowness, Mining Fatigue, Hunger, Weakness, Poison, Wither, Unluck, Blindness, Nausea, Glowing) kèm Bad Omen X (60s).",
+    "obtain_en": "Stellarity Structures & End Chests",
+    "obtain_vi": "Rương công trình Stellarity & The End",
+    "base_item": "potion"
+  },
+  {
+    "id": "stellarity:regeneraga",
+    "pack": "stellarity",
+    "category": "consumable",
+    "rarity": "epic",
+    "icon": "assets/icons/blaze_powder.png",
+    "custom_tex": false,
+    "name_en": "Regeneraga",
+    "name_vi": "Siêu Thuốc Hồi Phục (Regeneraga)",
+    "stats_en": [
+      "Instant Health II + Regen III (7s / 10.5s Ext)",
+      "Level II: Instant Health II + Regen V (3.5s)"
+    ],
+    "stats_vi": [
+      "Instant Health II + Regen III (7s / 10.5s Kéo dài)",
+      "Cấp II: Instant Health II + Regen V (3.5s)"
+    ],
+    "desc_en": "Emergency combat healing brew combining Instant Health II with Regeneration III (7s / 10.5s Ext) or Regeneration V (3.5s).",
+    "desc_vi": "Thuốc cấp cứu giao tranh cực mạnh kết hợp Hồi Máu Tức Thì II cùng Hồi Máu III (7s / 10.5s Kéo dài) hoặc Hồi Máu V (3.5s).",
+    "obtain_en": "Stellarity Cauldron Brewing & End Chests",
+    "obtain_vi": "Pha chế Vạc Stellarity & Rương The End",
+    "base_item": "potion"
+  },
+  {
+    "id": "stellarity:royal_jelly",
+    "pack": "stellarity",
+    "category": "consumable",
+    "rarity": "rare",
+    "icon": "assets/icons/mc/honey_bottle.png",
+    "custom_tex": false,
+    "name_en": "Royal Jelly",
+    "name_vi": "Sữa Ong Chúa (Royal Jelly)",
+    "stats_en": [
+      "6 🍖 • 3.6 Saturation (1.5s drink)",
+      "Cleanses 11 Debuffs (Wither, Poison, Blindness, Slowness...)",
+      "Base: Absorption I (3s) • II: Absorption II (1.5s)"
+    ],
+    "stats_vi": [
+      "6 🍖 • 3.6 Saturation (uống 1.5s)",
+      "Giải 11 Debuff (Wither, Poison, Blindness, Slowness...)",
+      "Thường: Absorption I (3s) • II: Absorption II (1.5s)"
+    ],
+    "desc_en": "Fast 1.5s honey brew restoring 6 hunger, cleansing 11 negative status effects (Wither, Poison, Weakness, Darkness, Blindness, Slowness, Bad Omen, etc.), and granting brief Absorption I (3s) or II (1.5s).",
+    "desc_vi": "Mật ong giải độc uống nhanh 1.5s hồi 6 điểm đói, xóa sạch 11 hiệu ứng bất lợi (Wither, Độc, Yếu Ớt, Bóng Tối, Mù Lòa, Làm Chậm, Bad Omen...) và ban Hấp Thụ I (3s) hoặc II (1.5s).",
+    "obtain_en": "Stellarity Cauldron Brewing & End Chests",
+    "obtain_vi": "Pha chế Vạc Stellarity & Rương The End",
+    "base_item": "honey_bottle"
+  },
+  {
+    "id": "stellarity:spelunker_potion",
+    "pack": "stellarity",
+    "category": "consumable",
+    "rarity": "rare",
+    "icon": "assets/icons/blaze_powder.png",
+    "custom_tex": false,
+    "name_en": "Spelunker Potion",
+    "name_vi": "Thuốc Thám Hiểm Hang (Spelunker)",
+    "stats_en": [
+      "Base: Night Vision + Haste I (3m) • Ext: 6m",
+      "Level II: Night Vision + Haste II (1m30s)"
+    ],
+    "stats_vi": [
+      "Thường: Nhìn Đêm + Haste I (3p) • Kéo dài: 6p",
+      "Cấp II: Nhìn Đêm + Haste II (1p30s)"
+    ],
+    "desc_en": "Mining potion combining Night Vision and Haste I for 3m (6m Ext), or Night Vision + Haste II for 1m30s.",
+    "desc_vi": "Thuốc đào mỏ kết hợp Nhìn Đêm (Night Vision) và Đào Nhanh I trong 3 phút (6 phút Kéo dài), hoặc Đào Nhanh II trong 1 phút 30s.",
+    "obtain_en": "Stellarity Cauldron Brewing & End Chests",
+    "obtain_vi": "Pha chế Vạc Stellarity & Rương The End",
+    "base_item": "potion"
+  },
+  {
+    "id": "dnt:cave_chamber_key",
+    "pack": "dnt",
+    "category": "key",
+    "rarity": "rare",
+    "icon": "assets/icons/items/dnt/keys/cave_chamber_key.png",
+    "custom_tex": true,
+    "name_en": "Cave Chamber Key",
+    "name_vi": "Chìa Khóa Hầm Mỏ (Cave Chamber Key)",
+    "stats_en": [
+      "Type: Trial Key",
+      "Structure: Cave Chamber Colony (Overworld)"
+    ],
+    "stats_vi": [
+      "Loại: Trial Key",
+      "Công trình: Cave Chamber Colony (Overworld)"
+    ],
+    "desc_en": "Trial Key for Cave Chamber Colony, dropped by dungeon pots and Skeleton/Mob Trial Spawners.",
+    "desc_vi": "Chìa khóa mở Vault của Khu Dân Cư Hang Động (Cave Chamber Colony), rơi từ bình gốm và Trial Spawner trong hầm ngục.",
+    "obtain_en": "Cave Chamber Colony pots & Trial Spawners (DnT)",
+    "obtain_vi": "Bình gốm & Trial Spawner trong Cave Chamber Colony (DnT)",
+    "base_item": "trial_key"
+  },
+  {
+    "id": "dnt:citadel_key",
+    "pack": "dnt",
+    "category": "key",
+    "rarity": "rare",
+    "icon": "assets/icons/items/dnt/keys/citadel_key.png",
+    "custom_tex": true,
+    "name_en": "Citadel Key",
+    "name_vi": "Chìa Khóa Thành Trì (Citadel Key)",
+    "stats_en": [
+      "Type: Trial Key",
+      "Structure: Lone Citadel (Overworld)"
+    ],
+    "stats_vi": [
+      "Loại: Trial Key",
+      "Công trình: Lone Citadel (Overworld)"
+    ],
+    "desc_en": "Standard Trial Key for Lone Citadel, obtained from Lone Citadel chests and Breeze Trial Spawners.",
+    "desc_vi": "Chìa khóa thường của Thành Trì Đơn Độc (Lone Citadel), rơi từ rương và Breeze Trial Spawner để mở Citadel Vault.",
+    "obtain_en": "Lone Citadel chests & Trial Spawners (DnT)",
+    "obtain_vi": "Rương & Trial Spawner trong Lone Citadel (DnT)",
+    "base_item": "trial_key"
+  },
+  {
+    "id": "dnt:creeper_key",
+    "pack": "dnt",
+    "category": "key",
+    "rarity": "rare",
+    "icon": "assets/icons/items/dnt/keys/creeper_key.png",
+    "custom_tex": true,
+    "name_en": "Creeping Key",
+    "name_vi": "Chìa Khóa Creeper (Creeping Key)",
+    "stats_en": [
+      "Type: Trial Key",
+      "Structure: Creeping Crypt (Overworld)"
+    ],
+    "stats_vi": [
+      "Loại: Trial Key",
+      "Công trình: Creeping Crypt (Overworld)"
+    ],
+    "desc_en": "Trial Key for Creeping Crypt, dropped by Creeper and Skeleton Trial Spawners inside the crypt.",
+    "desc_vi": "Chìa khóa của Hầm Mộ Lạnh Lẽo (Creeping Crypt), rơi từ Creeper & Skeleton Trial Spawner để mở Creeping Vault.",
+    "obtain_en": "Creeping Crypt Trial Spawners (DnT)",
+    "obtain_vi": "Trial Spawner trong Creeping Crypt (DnT)",
+    "base_item": "trial_key"
+  },
+  {
+    "id": "dnt:end_ship_key",
+    "pack": "dnt",
+    "category": "key",
+    "rarity": "epic",
+    "icon": "assets/icons/items/dnt/keys/end_ship_key.png",
+    "custom_tex": true,
+    "name_en": "End Ship Key",
+    "name_vi": "Chìa Khóa Tàu End (End Ship Key)",
+    "stats_en": [
+      "Type: Ominous Trial Key",
+      "Structure: End Castle / Ship (The End)"
+    ],
+    "stats_vi": [
+      "Loại: Ominous Trial Key",
+      "Công trình: End Castle / End Ship (The End)"
+    ],
+    "desc_en": "High-tier Ominous Key dropped by End Castle Boss & Ominous Phantom Spawners to unlock End Ship Vaults.",
+    "desc_vi": "Chìa khóa Điềm Gở rơi từ Boss & Ominous Phantom Spawner tại Lâu Đài End, dùng mở Rương Vault trên Tàu End.",
+    "obtain_en": "End Castle Boss & Ominous Spawners (The End)",
+    "obtain_vi": "Boss & Ominous Spawner tại End Castle (The End)",
+    "base_item": "ominous_trial_key"
+  },
+  {
+    "id": "dnt:hamlet_key",
+    "pack": "dnt",
+    "category": "key",
+    "rarity": "rare",
+    "icon": "assets/icons/items/dnt/keys/hamlet_key.png",
+    "custom_tex": true,
+    "name_en": "Hamlet Key",
+    "name_vi": "Chìa Khóa Ấp Piglin (Hamlet Key)",
+    "stats_en": [
+      "Type: Trial Key",
+      "Structure: Piglin Hamlet (The Nether)"
+    ],
+    "stats_vi": [
+      "Loại: Trial Key",
+      "Công trình: Piglin Hamlet (The Nether)"
+    ],
+    "desc_en": "Trial Key for Piglin Hamlet in The Nether, dropped by Piglin Brutes, Piglins, and Magma Cube Spawners.",
+    "desc_vi": "Chìa khóa của Ấp Piglin (Piglin Hamlet — Nether), rơi từ Piglin Brute, Piglin và Magma Cube Spawner để mở Hamlet Vault.",
+    "obtain_en": "Piglin Hamlet mobs & Trial Spawners (The Nether)",
+    "obtain_vi": "Piglin Brute & Spawner trong Piglin Hamlet (Nether)",
+    "base_item": "trial_key"
+  },
+  {
+    "id": "dnt:monument_key",
+    "pack": "dnt",
+    "category": "key",
+    "rarity": "rare",
+    "icon": "assets/icons/items/dnt/keys/monument_key.png",
+    "custom_tex": true,
+    "name_en": "Trident Trial Key",
+    "name_vi": "Chìa Khóa Thử Thách Đinh Ba",
+    "stats_en": [
+      "Type: Trial Key",
+      "Structure: Trident Trial Monument (Ocean)"
+    ],
+    "stats_vi": [
+      "Loại: Trial Key",
+      "Công trình: Trident Trial Monument (Đại dương)"
+    ],
+    "desc_en": "Standard Trial Key for the Trident Trial Monument, dropped by Drowned Trial Spawners.",
+    "desc_vi": "Chìa khóa thường của Đài Tưởng Niệm Thử Thách Đinh Ba (Trident Trial Monument), rơi từ Drowned Trial Spawner.",
+    "obtain_en": "Drowned Trial Spawners in Trident Trial Monument",
+    "obtain_vi": "Drowned Trial Spawner trong Trident Trial Monument",
+    "base_item": "trial_key"
+  },
+  {
+    "id": "dnt:nether_port_key",
+    "pack": "dnt",
+    "category": "key",
+    "rarity": "rare",
+    "icon": "assets/icons/items/dnt/keys/nether_port_key.png",
+    "custom_tex": true,
+    "name_en": "Nether Port Key",
+    "name_vi": "Chìa Khóa Cảng Nether (Nether Port Key)",
+    "stats_en": [
+      "Type: Trial Key",
+      "Structure: Nether Port (The Nether)"
+    ],
+    "stats_vi": [
+      "Loại: Trial Key",
+      "Công trình: Nether Port (The Nether)"
+    ],
+    "desc_en": "Trial Key for Nether Port, dropped by Blaze and Blaze Boss Trial Spawners at the Nether Port.",
+    "desc_vi": "Chìa khóa của Cảng Nether (Nether Port), rơi từ Blaze & Blaze Boss Trial Spawner dùng mở Nether Port Vault.",
+    "obtain_en": "Blaze & Blaze Boss Spawners in Nether Port",
+    "obtain_vi": "Blaze & Blaze Boss Spawner tại Nether Port",
+    "base_item": "trial_key"
+  },
+  {
+    "id": "dnt:ominous_shrine_key",
+    "pack": "dnt",
+    "category": "key",
+    "rarity": "epic",
+    "icon": "assets/icons/items/dnt/keys/ominous_shrine_key.png",
+    "custom_tex": true,
+    "name_en": "Ominous Shrine Key",
+    "name_vi": "Chìa Khóa Miếu Thờ Điềm Gở",
+    "stats_en": [
+      "Type: Ominous Trial Key",
+      "Structure: Shrines Tier I–VI & Shrine Tower"
+    ],
+    "stats_vi": [
+      "Loại: Ominous Trial Key",
+      "Công trình: Miếu Thờ Bậc I–VI & Tháp Miếu Thờ"
+    ],
+    "desc_en": "Ominous Key dropped by Ominous Trial Spawners across all DnT Shrines (Tiers I–VI) to unlock Ominous Shrine Vaults.",
+    "desc_vi": "Chìa khóa Điềm Gở rơi từ Ominous Trial Spawner tại các Miếu Thờ Bậc I–VI (Shrines) và Tháp Miếu Thờ để mở Ominous Shrine Vault.",
+    "obtain_en": "Ominous Trial Spawners in DnT Shrines (Tiers I–VI)",
+    "obtain_vi": "Ominous Trial Spawner trong Miếu Thờ DnT (Bậc I–VI)",
+    "base_item": "ominous_trial_key"
+  },
+  {
+    "id": "dnt:ominous_toxic_key",
+    "pack": "dnt",
+    "category": "key",
+    "rarity": "epic",
+    "icon": "assets/icons/items/dnt/keys/ominous_toxic_key.png",
+    "custom_tex": true,
+    "name_en": "Ominous Toxic Key",
+    "name_vi": "Chìa Khóa Độc Hại Điềm Gở",
+    "stats_en": [
+      "Type: Ominous Trial Key",
+      "Structure: Toxic Lair (Overworld)"
+    ],
+    "stats_vi": [
+      "Loại: Ominous Trial Key",
+      "Công trình: Toxic Lair (Overworld)"
+    ],
+    "desc_en": "Ominous Key obtained from Toxic Lair archaeology and Ominous Bogged Trial Spawners to unlock Ominous Toxic Vaults.",
+    "desc_vi": "Chìa khóa Điềm Gở tìm thấy qua khảo cổ và Ominous Bogged Trial Spawner trong Hang Ổ Độc Hại (Toxic Lair).",
+    "obtain_en": "Toxic Lair Archaeology & Ominous Bogged Spawners",
+    "obtain_vi": "Khảo cổ & Ominous Bogged Spawner trong Toxic Lair",
+    "base_item": "ominous_trial_key"
+  },
+  {
+    "id": "dnt:donjon_key",
+    "pack": "dnt",
+    "category": "key",
+    "rarity": "rare",
+    "icon": "assets/icons/items/dnt/keys/donjon_key.png",
+    "custom_tex": true,
+    "name_en": "Piglin Donjon Key",
+    "name_vi": "Chìa Khóa Donjon Piglin",
+    "stats_en": [
+      "Type: Trial Key",
+      "Structure: Piglin Donjon (The Nether)"
+    ],
+    "stats_vi": [
+      "Loại: Trial Key",
+      "Công trình: Piglin Donjon (The Nether)"
+    ],
+    "desc_en": "Trial Key for Piglin Donjon, dropped by Piglin Brutes, Piglins, and Donjon chests.",
+    "desc_vi": "Chìa khóa của Hầm Ngục Piglin (Piglin Donjon — Nether), rơi từ rương, Piglin và Piglin Brute để mở Donjon Vault.",
+    "obtain_en": "Piglin Donjon chests & Piglin Brutes (The Nether)",
+    "obtain_vi": "Rương & Piglin Brute trong Piglin Donjon (Nether)",
+    "base_item": "trial_key"
+  },
+  {
+    "id": "dnt:outstation_key",
+    "pack": "dnt",
+    "category": "key",
+    "rarity": "rare",
+    "icon": "assets/icons/items/dnt/keys/outstation_key.png",
+    "custom_tex": true,
+    "name_en": "Piglin Outstation Key",
+    "name_vi": "Chìa Khóa Tiền Đồn Piglin",
+    "stats_en": [
+      "Type: Trial Key",
+      "Structure: Piglin Outstation (The Nether)"
+    ],
+    "stats_vi": [
+      "Loại: Trial Key",
+      "Công trình: Piglin Outstation (The Nether)"
+    ],
+    "desc_en": "Trial Key for Piglin Outstation, dropped by Piglins, Piglin Brutes, and Magma Cube Spawners.",
+    "desc_vi": "Chìa khóa của Trạm Ngoại Vi Piglin (Piglin Outstation — Nether), rơi từ Piglin, Piglin Brute và Magma Cube Spawner.",
+    "obtain_en": "Piglin Outstation mobs & Spawners (The Nether)",
+    "obtain_vi": "Piglin Brute & Spawner tại Piglin Outstation (Nether)",
+    "base_item": "trial_key"
+  },
+  {
+    "id": "dnt:sealing_key",
+    "pack": "dnt",
+    "category": "key",
+    "rarity": "rare",
+    "icon": "assets/icons/items/dnt/keys/sealing_key.png",
+    "custom_tex": true,
+    "name_en": "Sealing Key",
+    "name_vi": "Chìa Khóa Niêm Phong (Sealing Key)",
+    "stats_en": [
+      "Type: Trial Key",
+      "Structure: Sealing Halls (The Nether)"
+    ],
+    "stats_vi": [
+      "Loại: Trial Key",
+      "Công trình: Sealing Halls (The Nether)"
+    ],
+    "desc_en": "Standard Trial Key for Sealing Halls in The Nether, found in Sealing Pots and Normal Trial Spawners.",
+    "desc_vi": "Chìa khóa thường của Đại Sảnh Niêm Phong (Sealing Halls — Nether), tìm thấy trong bình gốm và Trial Spawner thường.",
+    "obtain_en": "Sealing Halls pots & Normal Trial Spawners (Nether)",
+    "obtain_vi": "Bình gốm & Trial Spawner thường tại Sealing Halls (Nether)",
+    "base_item": "trial_key"
+  },
+  {
+    "id": "dnt:shrine_key",
+    "pack": "dnt",
+    "category": "key",
+    "rarity": "rare",
+    "icon": "assets/icons/items/dnt/keys/shrine_key.png",
+    "custom_tex": true,
+    "name_en": "Shrine Key",
+    "name_vi": "Chìa Khóa Miếu Thờ (Shrine Key)",
+    "stats_en": [
+      "Type: Trial Key",
+      "Structure: Shrines Tier I–VI & Shrine Tower"
+    ],
+    "stats_vi": [
+      "Loại: Trial Key",
+      "Công trình: Miếu Thờ Bậc I–VI & Tháp Miếu Thờ"
+    ],
+    "desc_en": "Standard Trial Key dropped by Normal Trial Spawners and pots inside DnT Shrines (Tiers I–VI).",
+    "desc_vi": "Chìa khóa thường rơi từ bình gốm và Trial Spawner tại các Miếu Thờ DnT (Bậc I–VI) dùng mở Shrine Vault.",
+    "obtain_en": "DnT Shrines (Tiers I–VI) pots & Trial Spawners",
+    "obtain_vi": "Bình gốm & Trial Spawner tại Miếu Thờ DnT (Bậc I–VI)",
+    "base_item": "trial_key"
+  },
+  {
+    "id": "dnt:toxic_key",
+    "pack": "dnt",
+    "category": "key",
+    "rarity": "rare",
+    "icon": "assets/icons/items/dnt/keys/toxic_key.png",
+    "custom_tex": true,
+    "name_en": "Toxic Key",
+    "name_vi": "Chìa Khóa Độc Hại (Toxic Key)",
+    "stats_en": [
+      "Type: Trial Key",
+      "Structure: Toxic Lair (Overworld)"
+    ],
+    "stats_vi": [
+      "Loại: Trial Key",
+      "Công trình: Toxic Lair (Overworld)"
+    ],
+    "desc_en": "Standard Trial Key for Toxic Lair, obtained from archaeology, chests, and Normal Bogged Trial Spawners.",
+    "desc_vi": "Chìa khóa thường của Hang Ổ Độc Hại (Toxic Lair), nhận qua khảo cổ, rương và Bogged Trial Spawner thường.",
+    "obtain_en": "Toxic Lair archaeology, chests & Bogged Spawners",
+    "obtain_vi": "Khảo cổ, rương & Bogged Spawner trong Toxic Lair",
+    "base_item": "trial_key"
   }
 ];
 

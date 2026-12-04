@@ -8,12 +8,12 @@
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="One More Expedition • KHTN 26.3" />
   <meta property="og:title" content="Custom Items & Bosses — One More Expedition Wiki" />
-  <meta property="og:description" content="Browse 145+ custom-textured items (Stellarity, Incendium, Katters, DnT) and 14 server Boss encounters." />
+  <meta property="og:description" content="Browse 201 verified custom items (Stellarity, Incendium, Katters Structures, DnT v6.2.0, Warping Wonders) with full stats and 14 server Boss encounters." />
   <meta property="og:url" content="https://tano-dev.github.io/Minecraft-One-More-Expedition-Wiki/bosses.html" />
   <meta property="og:image" content="https://tano-dev.github.io/Minecraft-One-More-Expedition-Wiki/assets/server-icon.png" />
   <meta name="twitter:card" content="summary" />
   <meta name="twitter:title" content="Custom Items & Bosses — One More Expedition Wiki" />
-  <meta name="twitter:description" content="Browse 145+ custom-textured items (Stellarity, Incendium, Katters, DnT) and 14 server Boss encounters." />
+  <meta name="twitter:description" content="Browse 201 verified custom items (Stellarity, Incendium, Katters Structures, DnT v6.2.0, Warping Wonders) with full stats and 14 server Boss encounters." />
   <meta name="twitter:image" content="https://tano-dev.github.io/Minecraft-One-More-Expedition-Wiki/assets/server-icon.png" />
   <!-- /OME Embed Meta -->
   <title>Custom Items &amp; Bosses — One More Expedition Wiki</title>
@@ -395,6 +395,8 @@
       color: #bae6fd;
       font-size: 0.73rem;
       font-weight: 700;
+      line-height: 1.35;
+      overflow-wrap: anywhere;
     }
     .hp-pill {
       padding: 3px 9px;
@@ -409,7 +411,7 @@
       font-size: 0.82rem;
       color: #cbd5e1;
       display: -webkit-box;
-      -webkit-line-clamp: 2;
+      -webkit-line-clamp: 3;
       -webkit-box-orient: vertical;
       overflow: hidden;
     }
@@ -627,7 +629,7 @@
           <div class="mode-btn-icon"><img class="mc-pixel" src="assets/icons/dragonblade.png" alt=""/></div>
           <div>
             <div class="mode-btn-title" id="modeItemsTitle">Vật Phẩm Tùy Chỉnh (Custom Items)</div>
-            <div class="mode-btn-sub" id="modeItemsSub">Vũ khí, Giáp, Cổ vật, Phép &amp; Chìa khóa</div>
+            <div class="mode-btn-sub" id="modeItemsSub">Vũ khí, Giáp, Cổ vật, Thuốc, Phép, Chìa khóa &amp; Bản đồ</div>
           </div>
         </div>
         <span class="mode-count-pill" id="itemsTotalPill">0</span>
@@ -663,6 +665,7 @@
             <option value="dnt">Dungeons &amp; Taverns</option>
           </select>
           <select id="itemSortSelect" class="filter-select">
+            <option value="rarity">Sắp xếp: Độ hiếm</option>
             <option value="name">Sắp xếp: Tên (A-Z)</option>
             <option value="pack">Sắp xếp: Pack</option>
           </select>
@@ -676,8 +679,8 @@
           <button type="button" class="chip-btn" data-cat="tool"><img class="mc-pixel" src="assets/icons/diamond_pickaxe.png" alt=""/> <span id="catTool">Công cụ</span></button>
           <button type="button" class="chip-btn" data-cat="spellbook"><img class="mc-pixel" src="assets/icons/enchanted_book.png" alt=""/> <span id="catSpell">Sách phép</span></button>
           <button type="button" class="chip-btn" data-cat="trinket"><img class="mc-pixel" src="assets/icons/totem_of_undying.png" alt=""/> <span id="catTrinket">Phụ kiện &amp; Khiên</span></button>
-          <button type="button" class="chip-btn" data-cat="key"><img class="mc-pixel" src="assets/icons/ender_pearl.png" alt=""/> <span id="catKey">Chìa khóa &amp; Tiện ích</span></button>
-          <button type="button" class="chip-btn" data-cat="consumable"><img class="mc-pixel" src="assets/icons/blaze_powder.png" alt=""/> <span id="catConsumable">Nguyên liệu &amp; Đồ ăn</span></button>
+          <button type="button" class="chip-btn" data-cat="key"><img class="mc-pixel" src="assets/icons/ender_pearl.png" alt=""/> <span id="catKey">Chìa khóa &amp; Bản đồ</span></button>
+          <button type="button" class="chip-btn" data-cat="consumable"><img class="mc-pixel" src="assets/icons/blaze_powder.png" alt=""/> <span id="catConsumable">Thuốc, Đồ ăn &amp; Nguyên liệu</span></button>
         </div>
       </div>
 
@@ -737,7 +740,7 @@
     </div>
   </div>
 
-  <script src="assets/js/items_bosses_data.js"></script>
+  <script src="assets/js/items_bosses_data.js?v=2"></script>
   <script>
     const LANG_KEY = "ome_wiki_lang";
     let currentLang = localStorage.getItem(LANG_KEY) || "vi";
@@ -808,11 +811,11 @@
       document.getElementById("heroTitle").textContent = vi ? "Vật Phẩm Tùy Chỉnh & Trùm (Items • Bosses)" : "Custom Items & Bosses";
       document.getElementById("heroSub").textContent = "Items • Bosses";
       document.getElementById("heroDesc").textContent = vi
-        ? "Tra cứu toàn bộ vật phẩm có texture riêng (Stellarity, Incendium, Katters Structures, Warping Wonders, DnT) kèm chỉ số, công dụng, cách sở hữu và toàn bộ Boss trên server."
-        : "Browse all custom-textured items (Stellarity, Incendium, Katters Structures, Warping Wonders, DnT) with stats, abilities, obtain methods, and every server Boss encounter.";
+        ? `Tra cứu toàn bộ ${CUSTOM_ITEMS_DATA.length} vật phẩm tùy chỉnh (Stellarity, Incendium, Katters Structures, Warping Wonders, DnT v6.2.0) đã đối chiếu đầy đủ chỉ số, kỹ năng, cách sở hữu cùng ${BOSSES_DATA.length} Boss trên server.`
+        : `Browse all ${CUSTOM_ITEMS_DATA.length} verified custom items (Stellarity, Incendium, Katters Structures, Warping Wonders, DnT v6.2.0) with full stats, abilities, obtain methods, and ${BOSSES_DATA.length} server Boss encounters.`;
 
       document.getElementById("modeItemsTitle").textContent = vi ? "Vật Phẩm Tùy Chỉnh (Custom Items)" : "Custom Items";
-      document.getElementById("modeItemsSub").textContent = vi ? "Vũ khí, Giáp, Cổ vật, Sách phép & Chìa khóa" : "Weapons, Armor, Relics, Spellbooks & Keys";
+      document.getElementById("modeItemsSub").textContent = vi ? "Vũ khí, Giáp, Cổ vật, Thuốc, Phép, Chìa khóa & Bản đồ" : "Weapons, Armor, Relics, Potions, Spellbooks, Keys & Maps";
       document.getElementById("modeBossesTitle").textContent = vi ? "Trùm & Săn Boss (Bosses)" : "Bosses & Encounters";
       document.getElementById("modeBossesSub").textContent = "Stellarity, Incendium, Wither, Katters, DDD & DnT";
 
@@ -833,8 +836,8 @@
       document.getElementById("catTool").textContent = vi ? "Công cụ" : "Tools";
       document.getElementById("catSpell").textContent = vi ? "Sách phép" : "Spellbooks";
       document.getElementById("catTrinket").textContent = vi ? "Phụ kiện & Khiên" : "Trinkets & Shields";
-      document.getElementById("catKey").textContent = vi ? "Chìa khóa & Tiện ích" : "Keys & Utility";
-      document.getElementById("catConsumable").textContent = vi ? "Nguyên liệu & Đồ ăn" : "Materials & Food";
+      document.getElementById("catKey").textContent = vi ? "Chìa khóa & Bản đồ" : "Keys & Maps";
+      document.getElementById("catConsumable").textContent = vi ? "Thuốc, Đồ ăn & Nguyên liệu" : "Potions, Food & Materials";
 
       document.getElementById("dimAll").textContent = vi ? "Tất cả Boss" : "All Bosses";
       document.getElementById("itemClickHint").textContent = vi ? "Nhấp vào thẻ để xem chỉ số & cách sở hữu" : "Click any item card for stats & obtain details";
@@ -844,8 +847,9 @@
       const pSel = document.getElementById("itemPackSelect");
       pSel.options[0].text = vi ? "Pack: Tất cả" : "Pack: All";
       const sSel = document.getElementById("itemSortSelect");
-      sSel.options[0].text = vi ? "Sắp xếp: Tên (A-Z)" : "Sort: Name (A-Z)";
-      sSel.options[1].text = vi ? "Sắp xếp: Pack" : "Sort: Pack";
+      sSel.options[0].text = vi ? "Sắp xếp: Độ hiếm" : "Sort: Rarity";
+      sSel.options[1].text = vi ? "Sắp xếp: Tên (A-Z)" : "Sort: Name (A-Z)";
+      sSel.options[2].text = vi ? "Sắp xếp: Pack" : "Sort: Pack";
 
       renderOtherPills();
       renderItems();
@@ -880,6 +884,12 @@
       });
 
       list.sort((a, b) => {
+        if (sortBy === "rarity") {
+          const ra = RARITY_ORDER[a.rarity] ?? 9;
+          const rb = RARITY_ORDER[b.rarity] ?? 9;
+          if (ra !== rb) return ra - rb;
+          return (vi ? a.name_vi : a.name_en).localeCompare(vi ? b.name_vi : b.name_en);
+        }
         if (sortBy === "pack") return a.pack.localeCompare(b.pack) || (vi ? a.name_vi : a.name_en).localeCompare(vi ? b.name_vi : b.name_en);
         return (vi ? a.name_vi : a.name_en).localeCompare(vi ? b.name_vi : b.name_en);
       });
@@ -904,8 +914,10 @@
               </div>
             </div>
             <div class="badge-row">
+              <span class="badge rar-${esc(it.rarity || 'rare')}">${esc((it.rarity || 'rare').toUpperCase())}</span>
               <span class="badge">${esc(PACK_NAMES[it.pack] || it.pack)}</span>
               ${stats.slice(0, 2).map(s => `<span class="stat-pill">${esc(s)}</span>`).join("")}
+              ${stats.length > 2 ? `<span class="badge">+${stats.length - 2}</span>` : ""}
             </div>
             <div class="card-desc">${esc(desc)}</div>
             <div class="card-obtain">
@@ -974,6 +986,7 @@
       document.getElementById("modalTitle").textContent = vi ? it.name_vi : it.name_en;
       document.getElementById("modalSub").textContent = it.id;
       document.getElementById("modalBadges").innerHTML = `
+        <span class="badge rar-${esc(it.rarity || 'rare')}">${esc((it.rarity || 'rare').toUpperCase())}</span>
         <span class="badge">${esc(PACK_NAMES[it.pack] || it.pack)}</span>
         <span class="badge">${esc(it.base_item)}</span>
       `;

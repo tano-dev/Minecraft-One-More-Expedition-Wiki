@@ -1649,27 +1649,38 @@
         icon: "assets/icons/dragonblade.png",
         badge: { vi: "BOSS & ĐỒ HIẾM", en: "BOSSES & LOOT" },
         name: { vi: "Custom Items / Bosses", en: "Custom Items / Bosses" },
-        sub: { vi: "Items • Bosses", en: "Items • Bosses" },
+        sub: { vi: "201 Items • 14 Bosses", en: "201 Items • 14 Bosses" },
         subItems: [
           {
-            icon: "assets/icons/dragon_egg.png",
-            badge: "END BOSS",
-            rarity: "color-mythic",
-            name: { vi: "Ender Dragon (True Ending) & Empress of Light", en: "Ender Dragon & Empress of Light" },
-            desc: { vi: "Ender Dragon được nâng cấp nhiều pha chiến đấu, thưởng sách phù phép cấp Rồng và vật phẩm độc quyền Crystal Heartfish. Empress of Light (Stellarity) rớt đồ cá nhân thẳng vào túi / /stash.", en: "Multi-phase Ender Dragon dropping Dragon-tier enchant books and the exclusive Crystal Heartfish. Empress of Light (Stellarity) grants personal loot straight to inventory / /stash." },
+            icon: "assets/icons/dragonblade.png",
+            badge: "201 CUSTOM ITEMS",
+            rarity: "color-gold",
+            name: { vi: "201 Vật Phẩm Tùy Chỉnh (Đầy Đủ Chỉ Số)", en: "201 Verified Custom Items" },
+            desc: { vi: "Tra cứu trọn vẹn 201 vật phẩm tùy chỉnh gồm 4 bộ giáp Stellarity (Champion, Hallowed, Shulker, Floral), 9 Void Pendant khảm đá quý, 13 dòng thuốc Stellarity, kho vũ khí/thuốc Incendium, 4 gậy phép Theron (Katters) cùng 21 Chìa Khóa & 103 Biểu đồ thám hiểm DnT v6.2.0.", en: "Browse all 201 verified custom items including 4 Stellarity Armor Sets (Champion, Hallowed, Shulker, Floral), 9 socketed Void Pendants, 13 Stellarity potion lines, Incendium relics & brews, 4 Katters Theron spells, and 21 Keys + 103 Explorer Charts from DnT v6.2.0." },
             features: {
-              vi: ["Crystal Heartfish: độc quyền từ Ender Dragon", "Sách Dragon-tier & loot cá nhân theo sát thương đóng góp"],
-              en: ["Crystal Heartfish: Ender Dragon exclusive drop", "Personal loot & Dragon-tier books scaled by damage contribution"]
+              vi: ["Đầy đủ chỉ số Attack Damage, Armor, Độ bền, Hồi chiêu & Nội tại", "Gồm 21 Chìa Khóa Boss/Vault & 103 Biểu đồ công trình DnT v6.2.0"],
+              en: ["Complete Attack Damage, Armor, Durability, Cooldown & Passive stats", "Includes all 21 DnT v6.2.0 Vault Keys & 103 Explorer Charts"]
+            }
+          },
+          {
+            icon: "assets/icons/dragon_egg.png",
+            badge: "END BOSSES",
+            rarity: "color-mythic",
+            name: { vi: "Ender Dragon, Empress of Light & Shulking", en: "Ender Dragon, Empress of Light & Shulking" },
+            desc: { vi: "Ender Dragon (300 HP đa pha, rơi Crystal Heartfish & Dragonblade), Empress of Light (500 HP tại Chapel of Light) và Shulking (1,000 HP rơi Giáp & Công cụ Shulker).", en: "Multi-phase Ender Dragon (300 HP, Crystal Heartfish & Dragonblade), Empress of Light (500 HP at Chapel of Light), and Shulking (1,000 HP dropping Shulker Armor & Tools)." },
+            features: {
+              vi: ["Crystal Heartfish: tăng vĩnh viễn +0.5 tim (tối đa +5 tim)", "Sách Dragon-tier & loot cá nhân gửi thẳng vào túi / /stash"],
+              en: ["Crystal Heartfish: permanently adds +0.5 heart (up to +5 hearts)", "Personal loot & Dragon-tier books routed straight to inventory / /stash"]
             }
           },
           {
             icon: "assets/icons/nether_star.png",
-            badge: "WITHER & INFERNO",
+            badge: "NETHER & DUNGEON",
             rarity: "color-special",
-            name: { vi: "Witherswrath & Hovering Inferno", en: "Witherswrath & Hovering Inferno" },
-            desc: { vi: "Wither nâng cấp (đảm bảo 1x Nether Star + tỉ lệ Warping Witherblade 12%) và Hovering Inferno từ Incendium với AI chiến đấu mới.", en: "Enhanced Wither (guaranteed 1x Nether Star + 12% Warping Witherblade) and Incendium's Hovering Inferno with custom AI." },
+            name: { vi: "Witherswrath, Hovering Inferno, Katters, DDD & DnT", en: "Witherswrath, Hovering Inferno, Katters, DDD & DnT" },
+            desc: { vi: "Witherswrath 600 HP (đảm bảo 1× Nether Star + 12% Warping Witherblade), Hovering Inferno 600 HP (Incendium) cùng 5 Boss Katters Structures (Arachne, Raj, Rusta, Tenku, Theron) và Boss hầm ngục DDD / DnT.", en: "600 HP Witherswrath (guaranteed 1× Nether Star + 12% Warping Witherblade), 600 HP Hovering Inferno (Incendium), 5 Katters Bosses (Arachne, Raj, Rusta, Tenku, Theron), plus DDD & DnT Trial Bosses." },
             features: {
-              vi: ["Loot Boss được trao cá nhân + tự vào /stash nếu đầy túi", "Không rơi ra đất gây lag hay bị cướp đồ"],
+              vi: ["Loot Boss trao cá nhân + tự vào /stash nếu đầy túi", "Không rơi ra đất gây lag hay bị cướp đồ"],
               en: ["Personal boss loot routed to inventory / /stash", "No ground drops to prevent lag or loot stealing"]
             }
           }
@@ -2913,7 +2924,7 @@
 
     function toggleMainEditMode() {
       document.body.classList.toggle("edit-mode");
-      document.getElementById("mainEditModeBtn")?.classList.toggle("active", document.body.classList.contains("edit-mode"));
+      document.getElementById("mainEditModeBtn").classList.toggle("active", document.body.classList.contains("edit-mode"));
     }
 
     function closeEditorModal() {

@@ -502,8 +502,8 @@
               ${craft3x3(rajGrid, "lightning_rod", 1, "Raj's Lightning Rod Holder", false)}
               <p class="recipe-note">
                 ${vi
-                  ? "<strong>Nguyên liệu:</strong> 2× Copper Ingot + 1× Smooth Stone Slab + 2× Stick.<br/><strong>Cách dùng:</strong> Đặt giá đỡ và gắn <em>Raj's Lightning Rod</em> vào để triệu hồi sét định kỳ xung quanh."
-                  : "<strong>Ingredients:</strong> 2× Copper Ingot + 1× Smooth Stone Slab + 2× Stick.<br/><strong>Usage:</strong> Place this holder and insert a <em>Raj's Lightning Rod</em> to periodically summon lightning around it."}
+                  ? "<strong>Nguyên liệu:</strong> 2× Copper Ingot + 1× Smooth Stone Slab + 2× Stick.<br/><strong>Cách dùng:</strong> Đặt giá đỡ và gắn <em>Raj's Lightning Rod</em> (4 tia sét bán kính 4–12 khối, hồi chiêu 2s) vào để triệu hồi sét định kỳ xung quanh."
+                  : "<strong>Ingredients:</strong> 2× Copper Ingot + 1× Smooth Stone Slab + 2× Stick.<br/><strong>Usage:</strong> Place this holder and insert a <em>Raj's Lightning Rod</em> (4 lightning bolts in 4–12 blocks, 2s CD) to periodically summon lightning around it."}
               </p>
             </div>
 
@@ -562,7 +562,7 @@
                 ${recipeRow([["stel:chorus_plating", 8, "8× Chorus Plating"], ["book", 1, "Book"], ["stel:enderite_shard", 10, "10× Enderite Shard"]], "stel:book_of_jinx", 1, "Book of Jinx", "<strong>Book of Jinx</strong>")}
                 ${recipeRow([["ender_pearl", 16, "16× Ender Pearl"], ["book", 1, "Book"], ["stel:enderite_shard", 32, "32× Enderite Shard"]], "stel:book_of_conveyance", 1, "Book of Conveyance", "<strong>Book of Conveyance</strong>")}
                 ${recipeRow([["stel:enderite_upgrade_smithing_template", 1, "Enderite Smithing Template"], ["shield", 1, "Shield"], ["netherite_ingot", 1, "Netherite Ingot"]], "shield", 1, "Crest of the End", "<strong>Crest of the End</strong>")}
-                ${recipeRow([["bundle", 1, "Bundle"], ["gunpowder", 64, "64× Starlight Soot"], ["nether_star", 2, "2× Nether Star"], ["stel:enderite_shard", 64, "64× Enderite Shard"], ["netherite_ingot", 4, "4× Netherite Ingot"]], "stel:satchel_of_voids", 1, "Satchel of Voids", "<strong>Satchel of Voids</strong>")}
+                ${recipeRow([["bundle", 1, "Bundle"], ["stel:pixie_dust", 64, "64× Starlight Soot"], ["nether_star", 2, "2× Nether Star"], ["stel:enderite_shard", 64, "64× Enderite Shard"], ["netherite_ingot", 4, "4× Netherite Ingot"]], "stel:satchel_of_voids", 1, "Satchel of Voids", "<strong>Satchel of Voids</strong>")}
               </div>
             </div>
 
@@ -590,10 +590,10 @@
                 <span class="badge green">16 RECIPES</span>
               </div>
               <div class="recipe-rows">
-                ${recipeRow([["stel:enderite_upgrade_smithing_template", 1, "Enderite Template"], ["stel:hallowed_ingot", 4, "4× Hallowed Ingot"], ["netherite_chestplate", 1, "Netherite Armor (Helmet/Chest/Legs/Boots)"]], "stel:hallowed_chestplate", 1, "Hallowed Armor", "<strong>Hallowed Set</strong> (4)")}
-                ${recipeRow([["stel:enderite_upgrade_smithing_template", 1, "Enderite Template"], ["stel:chorus_plating", 4, "4× Chorus Plating"], ["netherite_chestplate", 1, "Netherite Armor (Helmet/Chest/Legs/Boots)"]], "stel:champion_chestplate", 1, "Champion Armor", "<strong>Champion Set</strong> (4)")}
-                ${recipeRow([["stel:enderite_upgrade_smithing_template", 1, "Enderite Template"], ["shulker_shell", 4, "4× Shulker Shell"], ["netherite_chestplate", 1, "Netherite Armor (Helmet/Chest/Legs/Boots)"]], "stel:shulker_chestplate", 1, "Shulker Armor", "<strong>Shulker Set</strong> (4)")}
-                ${recipeRow([["stel:enderite_upgrade_smithing_template", 1, "Enderite Template"], ["cherry_leaves", 8, "8× Cherry Leaves"], ["netherite_chestplate", 1, "Netherite Armor (Helmet/Chest/Legs/Boots)"]], "stel:floral_chestplate", 1, "Floral Armor", "<strong>Floral Set</strong> (4)")}
+                ${recipeRow([["stel:enderite_upgrade_smithing_template", 1, "Enderite Template"], ["stel:hallowed_ingot", 4, "4× Hallowed Ingot"], ["netherite_chestplate", 1, "Netherite Armor (Helmet/Chest/Legs/Boots)"]], "stel:hallowed_chestplate", 1, "Hallowed Armor", vi ? "<strong>Hallowed Set</strong> • Chặn 1 đòn (CD 27s)" : "<strong>Hallowed Set</strong> • 1-Hit Dodge (27s CD)")}
+                ${recipeRow([["stel:enderite_upgrade_smithing_template", 1, "Enderite Template"], ["stel:chorus_plating", 4, "4× Chorus Plating"], ["netherite_chestplate", 1, "Netherite Armor (Helmet/Chest/Legs/Boots)"]], "stel:champion_chestplate", 1, "Champion Armor", vi ? "<strong>Champion Set</strong> • Combo +6%→30% DMG" : "<strong>Champion Set</strong> • +6%→30% Combo DMG")}
+                ${recipeRow([["stel:enderite_upgrade_smithing_template", 1, "Enderite Template"], ["shulker_shell", 4, "4× Shulker Shell"], ["netherite_chestplate", 1, "Netherite Armor (Helmet/Chest/Legs/Boots)"]], "stel:shulker_chestplate", 1, "Shulker Armor", vi ? "<strong>Shulker Set</strong> • Res I–III & 50% đạn phản" : "<strong>Shulker Set</strong> • Res I–III & Counter Bullets")}
+                ${recipeRow([["stel:enderite_upgrade_smithing_template", 1, "Enderite Template"], ["cherry_leaves", 8, "8× Cherry Leaves"], ["netherite_chestplate", 1, "Netherite Armor (Helmet/Chest/Legs/Boots)"]], "stel:floral_chestplate", 1, "Floral Armor", vi ? "<strong>Floral Set</strong> • +10% DMG tên & Bloom" : "<strong>Floral Set</strong> • +10% Arrow DMG & Bloom")}
               </div>
               <p class="recipe-note">${vi ? "Áp dụng cho cả 4 mảnh: <strong>Helmet, Chestplate, Leggings, Boots</strong> (Netherite gốc)." : "Applies to all 4 slots: <strong>Helmet, Chestplate, Leggings, Boots</strong> (Netherite base)."}</p>
             </div>
@@ -604,15 +604,15 @@
                 <span class="badge aqua">9 + 17 RECIPES</span>
               </div>
               <div class="recipe-rows">
-                ${recipeRow([["stel:void_pendant", 1, "Void Pendant"], ["stel:enderite_shard", 1, "Enderite Shard"], ["amethyst_shard", 1, "Amethyst Shard"]], "stel:void_pendant/amethyst", 1, "Void Pendant (Amethyst)", "Amethyst")}
-                ${recipeRow([["stel:void_pendant", 1, "Void Pendant"], ["stel:enderite_shard", 1, "Enderite Shard"], ["copper_ingot", 1, "Copper Ingot"]], "stel:void_pendant/copper", 1, "Void Pendant (Copper)", "Copper")}
-                ${recipeRow([["stel:void_pendant", 1, "Void Pendant"], ["stel:enderite_shard", 1, "Enderite Shard"], ["diamond", 1, "Diamond"]], "stel:void_pendant/diamond", 1, "Void Pendant (Diamond)", "Diamond")}
-                ${recipeRow([["stel:void_pendant", 1, "Void Pendant"], ["stel:enderite_shard", 1, "Enderite Shard"], ["emerald", 1, "Emerald"]], "stel:void_pendant/emerald", 1, "Void Pendant (Emerald)", "Emerald")}
-                ${recipeRow([["stel:void_pendant", 1, "Void Pendant"], ["stel:enderite_shard", 1, "Enderite Shard"], ["gold_ingot", 1, "Gold Ingot"]], "stel:void_pendant/gold", 1, "Void Pendant (Gold)", "Gold")}
-                ${recipeRow([["stel:void_pendant", 1, "Void Pendant"], ["stel:enderite_shard", 1, "Enderite Shard"], ["iron_ingot", 1, "Iron Ingot"]], "stel:void_pendant/iron", 1, "Void Pendant (Iron)", "Iron")}
-                ${recipeRow([["stel:void_pendant", 1, "Void Pendant"], ["stel:enderite_shard", 1, "Enderite Shard"], ["lapis_lazuli", 1, "Lapis Lazuli"]], "stel:void_pendant/lapis", 1, "Void Pendant (Lapis)", "Lapis")}
-                ${recipeRow([["stel:void_pendant", 1, "Void Pendant"], ["stel:enderite_shard", 1, "Enderite Shard"], ["netherite_ingot", 1, "Netherite Ingot"]], "stel:void_pendant/netherite", 1, "Void Pendant (Netherite)", "Netherite")}
-                ${recipeRow([["stel:void_pendant", 1, "Void Pendant"], ["stel:enderite_shard", 1, "Enderite Shard"], ["quartz", 1, "Nether Quartz"]], "stel:void_pendant/quartz", 1, "Void Pendant (Quartz)", "Quartz")}
+                ${recipeRow([["stel:void_pendant", 1, "Void Pendant"], ["stel:enderite_shard", 1, "Enderite Shard"], ["amethyst_shard", 1, "Amethyst Shard"]], "stel:void_pendant/amethyst", 1, "Void Pendant (Amethyst)", vi ? "<strong>Amethyst</strong> • Glow 15 khối (5s, CD 45s)" : "<strong>Amethyst</strong> • 15b Glow (5s, 45s CD)")}
+                ${recipeRow([["stel:void_pendant", 1, "Void Pendant"], ["stel:enderite_shard", 1, "Enderite Shard"], ["copper_ingot", 1, "Copper Ingot"]], "stel:void_pendant/copper", 1, "Void Pendant (Copper)", vi ? "<strong>Copper</strong> • 15% tia điện 4.0 HP" : "<strong>Copper</strong> • 15% 4.0 HP Spark")}
+                ${recipeRow([["stel:void_pendant", 1, "Void Pendant"], ["stel:enderite_shard", 1, "Enderite Shard"], ["diamond", 1, "Diamond"]], "stel:void_pendant/diamond", 1, "Void Pendant (Diamond)", "<strong>Diamond</strong> • +6% ATK Speed")}
+                ${recipeRow([["stel:void_pendant", 1, "Void Pendant"], ["stel:enderite_shard", 1, "Enderite Shard"], ["emerald", 1, "Emerald"]], "stel:void_pendant/emerald", 1, "Void Pendant (Emerald)", "<strong>Emerald</strong> • +1.0 Luck")}
+                ${recipeRow([["stel:void_pendant", 1, "Void Pendant"], ["stel:enderite_shard", 1, "Enderite Shard"], ["gold_ingot", 1, "Gold Ingot"]], "stel:void_pendant/gold", 1, "Void Pendant (Gold)", vi ? "<strong>Gold</strong> • +15% tốc đào, +5 Eff" : "<strong>Gold</strong> • +15% Break Spd, +5 Eff")}
+                ${recipeRow([["stel:void_pendant", 1, "Void Pendant"], ["stel:enderite_shard", 1, "Enderite Shard"], ["iron_ingot", 1, "Iron Ingot"]], "stel:void_pendant/iron", 1, "Void Pendant (Iron)", "<strong>Iron</strong> • +1.0 Armor Toughness")}
+                ${recipeRow([["stel:void_pendant", 1, "Void Pendant"], ["stel:enderite_shard", 1, "Enderite Shard"], ["lapis_lazuli", 1, "Lapis Lazuli"]], "stel:void_pendant/lapis", 1, "Void Pendant (Lapis)", vi ? "<strong>Lapis</strong> • 5% rơi +5 XP" : "<strong>Lapis</strong> • 5% +5 XP Orb")}
+                ${recipeRow([["stel:void_pendant", 1, "Void Pendant"], ["stel:enderite_shard", 1, "Enderite Shard"], ["netherite_ingot", 1, "Netherite Ingot"]], "stel:void_pendant/netherite", 1, "Void Pendant (Netherite)", "<strong>Netherite</strong> • +2.0 DMG, +0.35 Sweep")}
+                ${recipeRow([["stel:void_pendant", 1, "Void Pendant"], ["stel:enderite_shard", 1, "Enderite Shard"], ["quartz", 1, "Nether Quartz"]], "stel:void_pendant/quartz", 1, "Void Pendant (Quartz)", vi ? "<strong>Quartz</strong> • +4% Speed & Jump" : "<strong>Quartz</strong> • +4% Speed & Jump")}
                 ${recipeRow([["elytra", 1, "Elytra"], ["red_dye", 1, "Any Dye (16 colors)"]], "elytra", 1, "Dyed Elytra", vi ? "Nhuộm 16 màu" : "Dye (16 colors)")}
                 ${recipeRow([["elytra", 1, "Dyed Elytra"], ["water_bucket", 1, "Water Bucket"]], "elytra", 1, "Uncolored Elytra", vi ? "Tẩy màu Elytra" : "Uncolor Elytra")}
               </div>
