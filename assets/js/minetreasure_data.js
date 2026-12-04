@@ -9938,8 +9938,8 @@ const MINE_TREASURE_DATA = {
       },
       {
        "name": "End Amulet",
-       "raw_id": "minecraft:amethyst_shard",
-       "icon_id": "minecraft:amethyst_shard",
+       "raw_id": "minecraft:golden_carrot",
+       "icon_id": "minecraft:golden_carrot",
        "weight": 1,
        "count": "1",
        "chance_cond": null,
@@ -9954,7 +9954,7 @@ const MINE_TREASURE_DATA = {
         "Block Interaction Range: 2"
        ],
        "pct": 4.76,
-       "icon": "assets/icons/mc/amethyst_shard.png"
+       "icon": "assets/icons/mc/golden_carrot.png"
       },
       {
        "name": "Enchanted Chorus Fruit",

@@ -1939,9 +1939,9 @@ window.ALL_ENCHANTMENTS = [
     "supported_display": "Boots",
     "exclusive_groups": [],
     "conflicts": [],
-    "description": "Increases movement speed by +20% per level (up to +100% speed at Lv V).",
+    "description": "7% chance per level (up to 35% at Lv V) to dodge incoming damage (5s cooldown). No conflicts.",
     "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantplus:boots/agility\":5}}] 1",
-    "desc_vi": "Tăng tốc độ di chuyển thêm +20% mỗi cấp (tối đa +100% tốc độ ở Lv V).",
+    "desc_vi": "7% tỉ lệ mỗi cấp (tối đa 35% ở Lv V) né tránh hoàn toàn sát thương (hồi 5s). Không xung khắc.",
     "item_cats": [
       "armor"
     ]
@@ -2502,7 +2502,7 @@ window.ALL_ENCHANTMENTS = [
     "tier": "epic",
     "tier_order": 2,
     "max_level": 3,
-    "anvil_cost": 2,
+    "anvil_cost": 6,
     "table": true,
     "table_weight": 12,
     "tradeable": true,
@@ -2534,9 +2534,9 @@ window.ALL_ENCHANTMENTS = [
         "name": "Rejuvenation"
       }
     ],
-    "description": "Grants Saturation I for 2s while moving with the shield equipped.",
+    "description": "Every 5s when hunger is not full, has a 35% / 55% / 75% chance to restore +1 / +2 / +3 hunger (no extra Saturation; eat food for fast healing).",
     "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:crispbread\":3}}] 1",
-    "desc_vi": "Ban hiệu ứng No Nê (Saturation I) trong 2s khi di chuyển với Khiên trên tay.",
+    "desc_vi": "Mỗi 5s khi thanh đói chưa đầy, có 35% / 55% / 75% cơ hội hồi +1 / +2 / +3 điểm đói (không cộng Saturation; muốn hồi máu nhanh vẫn phải ăn đồ ăn).",
     "item_cats": [
       "shield"
     ]
@@ -2960,9 +2960,9 @@ window.ALL_ENCHANTMENTS = [
         "name": "Voidweave"
       }
     ],
-    "description": "Passively repairs durability over time while in the Nether dimension.",
+    "description": "Passively repairs durability over time while in the Nether dimension. Buffed to 24/36/48 dur/min. Paused while gliding with Elytra.",
     "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:emberweave\":3}}] 1",
-    "desc_vi": "Tự động sửa +1 độ bền theo thời gian tại Nether (~1 mỗi 6s / 4s / 3s qua Lv I–III).",
+    "desc_vi": "Tự động sửa +1 độ bền theo thời gian tại Nether (~1 mỗi 6s / 4s / 3s qua Lv I–III). Tốc độ sửa 24/36/48 độ bền/phút. Tạm ngưng khi đang bay Elytra.",
     "item_cats": [
       "tools",
       "universal"
@@ -3700,9 +3700,9 @@ window.ALL_ENCHANTMENTS = [
         "name": "Voidweave"
       }
     ],
-    "description": "Passively repairs item durability over time under open night sky.",
+    "description": "Passively repairs item durability over time under open night sky. Buffed to 24/36/48 dur/min. Paused while gliding with Elytra. Works in Overworld & Skyblock.",
     "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:moonweave\":3}}] 1",
-    "desc_vi": "Tự động sửa +1 độ bền theo thời gian dưới trời đêm (~1 mỗi 6s / 4s / 3s qua Lv I–III).",
+    "desc_vi": "Tự động sửa +1 độ bền theo thời gian dưới trời đêm (~1 mỗi 6s / 4s / 3s qua Lv I–III). Tốc độ sửa 24/36/48 độ bền/phút. Tạm ngưng khi đang bay Elytra. Hỗ trợ Overworld & Skyblock.",
     "item_cats": [
       "tools",
       "universal"
@@ -3915,9 +3915,9 @@ window.ALL_ENCHANTMENTS = [
         "name": "Voidweave"
       }
     ],
-    "description": "Gradually repairs item durability when exposed to direct daylight.",
+    "description": "Repairs item durability passively in bright light (30 dur/min, up to ~60/min in daylight) in Overworld, Skyblock & The End. Paused while gliding with Elytra.",
     "give_command": "/give @p enchanted_book[enchantments={levels:{\"nova_structures:photosynthesis\":1}}] 1",
-    "desc_vi": "Tự động sửa chữa dần độ bền vật phẩm khi tiếp xúc trực tiếp với ánh sáng ban ngày.",
+    "desc_vi": "Tự sửa độ bền ở nơi sáng (30/phút, tối đa ~60/phút ban ngày ngoài trời) tại Overworld, Skyblock & The End. Tạm ngưng khi đang bay Elytra.",
     "item_cats": [
       "tools",
       "universal"
@@ -4379,9 +4379,9 @@ window.ALL_ENCHANTMENTS = [
         "name": "Voidweave"
       }
     ],
-    "description": "Passively repairs item durability over time while submerged in water.",
+    "description": "Passively repairs item durability over time while submerged in water. Buffed to 24/36/48 dur/min. Paused while gliding with Elytra.",
     "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:tideweave\":3}}] 1",
-    "desc_vi": "Tự động sửa +1 độ bền theo thời gian khi ngâm nước (~1 mỗi 6s / 4s / 3s qua Lv I–III).",
+    "desc_vi": "Tự động sửa +1 độ bền theo thời gian khi ngâm nước (~1 mỗi 6s / 4s / 3s qua Lv I–III). Tốc độ sửa 24/36/48 độ bền/phút. Tạm ngưng khi đang bay Elytra.",
     "item_cats": [
       "tools",
       "universal"
@@ -4412,13 +4412,29 @@ window.ALL_ENCHANTMENTS = [
     ],
     "conflicts": [
       {
+        "id": "enchantencore:sonic",
+        "name": "Sonic"
+      },
+      {
+        "id": "enchantencore:path_speed",
+        "name": "Path Speed"
+      },
+      {
+        "id": "enchantencore:sand_speed",
+        "name": "Sand Speed"
+      },
+      {
+        "id": "enchantencore:end_speed",
+        "name": "End Speed"
+      },
+      {
         "id": "minecraft:soul_speed",
         "name": "Soul Speed"
       }
     ],
-    "description": "Increases step height by +0.5 (+0.1 per level above I) and movement speed by +0.01 (+0.005 per level above I).",
+    "description": "Increases sprinting speed (+25% / +35% / +45%) and step height on boots. Sole Epic boot speed enchant.",
     "give_command": "/give @p enchanted_book[enchantments={levels:{\"nova_structures:traveler\":3}}] 1",
-    "desc_vi": "Tăng chiều cao bước chân thêm +0.5 (+0.1 mỗi cấp trên I) và tốc độ chạy thêm +0.01 (+0.005 mỗi cấp trên I).",
+    "desc_vi": "Tăng tốc chạy khi sprint (+25% / +35% / +45%) và bước lên block (step height). Enchant tốc chạy Epic duy nhất.",
     "item_cats": [
       "armor"
     ]
@@ -4586,9 +4602,9 @@ window.ALL_ENCHANTMENTS = [
         "name": "Tideweave"
       }
     ],
-    "description": "Passively repairs item durability over time while in The End dimension.",
+    "description": "Passively repairs item durability over time while in The End dimension. Buffed to 24/36/48 dur/min. Paused while gliding with Elytra.",
     "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:voidweave\":3}}] 1",
-    "desc_vi": "Tự động sửa +1 độ bền theo thời gian tại The End (~1 mỗi 6s / 4s / 3s qua Lv I–III).",
+    "desc_vi": "Tự động sửa +1 độ bền theo thời gian tại The End (~1 mỗi 6s / 4s / 3s qua Lv I–III). Tốc độ sửa 24/36/48 độ bền/phút. Tạm ngưng khi đang bay Elytra.",
     "item_cats": [
       "tools",
       "universal"
@@ -5867,6 +5883,10 @@ window.ALL_ENCHANTMENTS = [
       {
         "id": "kattersstructures:web_walker",
         "name": "Web Walker"
+      },
+      {
+        "id": "nova_structures:traveler",
+        "name": "Traveler"
       }
     ],
     "description": "Increases movement speed by +4.05% (+1.05% per level above I, up to +6.15% at Lv III) and efficiency in The End (4% durability wear chance).",
@@ -8852,6 +8872,10 @@ window.ALL_ENCHANTMENTS = [
       {
         "id": "enchantencore:strafe",
         "name": "Strafe"
+      },
+      {
+        "id": "nova_structures:traveler",
+        "name": "Traveler"
       }
     ],
     "description": "Increases movement speed on Dirt Paths by +4.05% (+1.05% per level above I, up to +6.15% at Lv III) with a 4% wear chance.",
@@ -9512,6 +9536,10 @@ window.ALL_ENCHANTMENTS = [
       {
         "id": "kattersstructures:web_walker",
         "name": "Web Walker"
+      },
+      {
+        "id": "nova_structures:traveler",
+        "name": "Traveler"
       }
     ],
     "description": "Increases movement speed on Sand by +4.05% (+1.05% per level above I, up to +6.15% at Lv III) with a 4% wear chance.",
@@ -9992,6 +10020,10 @@ window.ALL_ENCHANTMENTS = [
       {
         "id": "kattersstructures:web_walker",
         "name": "Web Walker"
+      },
+      {
+        "id": "nova_structures:traveler",
+        "name": "Traveler"
       }
     ],
     "description": "Increases movement speed by +0.015 (+0.01 per level above I, up to +0.035 at Lv III), while reducing sneaking speed by -0.15.",
@@ -18057,9 +18089,9 @@ window.ALL_ENCHANTMENTS = [
         "name": "Voidweave"
       }
     ],
-    "description": "Passively repairs item durability over time while standing in Overworld rain.",
+    "description": "Passively repairs item durability over time while standing in Overworld rain. Works in Overworld & Skyblock. Paused while gliding with Elytra.",
     "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:rainweave\":3}}] 1",
-    "desc_vi": "Tự động sửa +1 độ bền theo thời gian dưới trời mưa (~1 mỗi 6s / 4s / 3s qua Lv I–III).",
+    "desc_vi": "Tự động sửa +1 độ bền theo thời gian dưới trời mưa (~1 mỗi 6s / 4s / 3s qua Lv I–III). Hỗ trợ Overworld & Skyblock. Tạm ngưng khi đang bay Elytra.",
     "item_cats": [
       "tools",
       "universal"
