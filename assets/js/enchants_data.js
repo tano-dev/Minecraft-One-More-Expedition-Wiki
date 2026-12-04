@@ -1170,9 +1170,9 @@ window.ALL_ENCHANTMENTS = [
       "Ultimate (Max 1/item)"
     ],
     "conflicts": [],
-    "description": "Boosts forward flight thrust while gliding; thrust scales across Lv I–III. [ULTIMATE]",
+    "description": "Pulses forward flight thrust every 1.5s while gliding and holding Jump (0.6 / 0.85 / 1.1 across Lv I–III, up to 24 b/s). [ULTIMATE]",
     "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantplus:elytra/propulsion\":3}}] 1",
-    "desc_vi": "Tăng lực đẩy bay về phía trước khi lượn Elytra thêm +1 / +2 / +3 mỗi cấp qua Lv I–III.",
+    "desc_vi": "Đẩy nhẹ về phía trước mỗi 1.5s khi đang lượn Elytra và giữ Space (lực 0.6 / 0.85 / 1.1 qua Lv I–III, tối đa 24 b/s).",
     "item_cats": [
       "elytra"
     ]
@@ -8494,9 +8494,9 @@ window.ALL_ENCHANTMENTS = [
         "name": "Refuel"
       }
     ],
-    "description": "Reduces gravity by -0.03 (-0.015 per level above I, up to -0.06 at Lv III) for higher jumps and slower falls.",
+    "description": "Reduces gravity by -15% / -30% / -45% (-0.012 per level, up to -0.036 at Lv III) for higher jumps and slower falls.",
     "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:moonwalk\":3}}] 1",
-    "desc_vi": "Giảm trọng lực -0.03 (-0.015 mỗi cấp trên I, tối đa -0.06 ở Lv III) giúp nhảy cao hơn và rơi chậm hơn.",
+    "desc_vi": "Giảm trọng lực -15% / -30% / -45% (-0.012 mỗi cấp, tối đa -0.036 ở Lv III) giúp nhảy cao hơn và rơi chậm hơn.",
     "item_cats": [
       "elytra",
       "mount"
