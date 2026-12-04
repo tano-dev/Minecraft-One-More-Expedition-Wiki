@@ -1156,10 +1156,10 @@ window.ALL_ENCHANTMENTS = [
     "tier_order": 1,
     "max_level": 3,
     "anvil_cost": 4,
-    "table": true,
+    "table": false,
     "table_weight": 1,
     "tradeable": false,
-    "loot": true,
+    "loot": false,
     "source_pack": "NeoEnchant-5.16.0",
     "supported_items": "#voxel:enchantable/elytra",
     "gear_categories": [
@@ -13800,7 +13800,7 @@ window.ALL_ENCHANTMENTS = [
     "table": false,
     "table_weight": 1,
     "tradeable": false,
-    "loot": true,
+    "loot": false,
     "source_pack": "Stellarity-6.0.1",
     "supported_items": "['minecraft:diamond_sword']",
     "gear_categories": [
@@ -14116,7 +14116,7 @@ window.ALL_ENCHANTMENTS = [
     "table": false,
     "table_weight": 1,
     "tradeable": false,
-    "loot": true,
+    "loot": false,
     "source_pack": "Stellarity-6.0.1",
     "supported_items": "['minecraft:netherite_sword']",
     "gear_categories": [
@@ -15022,7 +15022,7 @@ window.ALL_ENCHANTMENTS = [
     "table": false,
     "table_weight": 1,
     "tradeable": false,
-    "loot": true,
+    "loot": false,
     "source_pack": "mine-treasure-1.6.5",
     "supported_items": "minecraft:acacia_button",
     "gear_categories": [
@@ -15116,7 +15116,7 @@ window.ALL_ENCHANTMENTS = [
     "table": false,
     "table_weight": 1,
     "tradeable": false,
-    "loot": true,
+    "loot": false,
     "source_pack": "mine-treasure-1.6.5",
     "supported_items": "#minecraft:enchantable/mining",
     "gear_categories": [
@@ -15240,7 +15240,7 @@ window.ALL_ENCHANTMENTS = [
     "table": false,
     "table_weight": 1,
     "tradeable": false,
-    "loot": true,
+    "loot": false,
     "source_pack": "mine-treasure-1.6.5",
     "supported_items": "#minecraft:enchantable/sharp_weapon",
     "gear_categories": [
@@ -15419,7 +15419,7 @@ window.ALL_ENCHANTMENTS = [
     "table": false,
     "table_weight": 1,
     "tradeable": false,
-    "loot": true,
+    "loot": false,
     "source_pack": "mine-treasure-1.6.5",
     "supported_items": "minecraft:acacia_button",
     "gear_categories": [
@@ -15912,7 +15912,7 @@ window.ALL_ENCHANTMENTS = [
     "table": false,
     "table_weight": 1,
     "tradeable": false,
-    "loot": true,
+    "loot": false,
     "source_pack": "Stellarity-6.0.1",
     "supported_items": "['minecraft:netherite_sword', 'minecraft:crossbow']",
     "gear_categories": [
@@ -16032,7 +16032,7 @@ window.ALL_ENCHANTMENTS = [
     "table": false,
     "table_weight": 1,
     "tradeable": false,
-    "loot": true,
+    "loot": false,
     "source_pack": "mine-treasure-1.6.5",
     "supported_items": "#minecraft:enchantable/head_armor",
     "gear_categories": [
@@ -16061,7 +16061,7 @@ window.ALL_ENCHANTMENTS = [
     "table": false,
     "table_weight": 1,
     "tradeable": false,
-    "loot": true,
+    "loot": false,
     "source_pack": "mine-treasure-1.6.5",
     "supported_items": "#minecraft:enchantable/sharp_weapon",
     "gear_categories": [
@@ -16512,7 +16512,7 @@ window.ALL_ENCHANTMENTS = [
     "table": false,
     "table_weight": 1,
     "tradeable": false,
-    "loot": true,
+    "loot": false,
     "source_pack": "Stellarity-6.0.1",
     "supported_items": "#minecraft:enchantable/trident",
     "gear_categories": [
@@ -16672,7 +16672,7 @@ window.ALL_ENCHANTMENTS = [
     "table": false,
     "table_weight": 1,
     "tradeable": false,
-    "loot": true,
+    "loot": false,
     "source_pack": "mine-treasure-1.6.5",
     "supported_items": "minecraft:acacia_button",
     "gear_categories": [
@@ -17565,7 +17565,7 @@ window.ALL_ENCHANTMENTS = [
     "table": false,
     "table_weight": 1,
     "tradeable": false,
-    "loot": true,
+    "loot": false,
     "source_pack": "Stellarity-6.0.1",
     "supported_items": "[]",
     "gear_categories": [
@@ -18379,7 +18379,7 @@ window.ALL_ENCHANTMENTS = [
     "table": false,
     "table_weight": 1,
     "tradeable": false,
-    "loot": true,
+    "loot": false,
     "source_pack": "mine-treasure-1.6.5",
     "supported_items": "minecraft:acacia_button",
     "gear_categories": [
@@ -18725,7 +18725,7 @@ window.ALL_ENCHANTMENTS = [
     "table": false,
     "table_weight": 1,
     "tradeable": false,
-    "loot": true,
+    "loot": false,
     "source_pack": "Stellarity-6.0.1",
     "supported_items": "['minecraft:diamond_sword']",
     "gear_categories": [
@@ -19684,7 +19684,7 @@ window.ALL_ENCHANTMENTS = [
     "table": false,
     "table_weight": 1,
     "tradeable": false,
-    "loot": true,
+    "loot": false,
     "source_pack": "Stellarity-6.0.1",
     "supported_items": "['minecraft:iron_nugget']",
     "gear_categories": [
@@ -19713,7 +19713,7 @@ window.ALL_ENCHANTMENTS = [
     "table": false,
     "table_weight": 1,
     "tradeable": false,
-    "loot": true,
+    "loot": false,
     "source_pack": "Stellarity-6.0.1",
     "supported_items": "['minecraft:iron_nugget']",
     "gear_categories": [
@@ -19742,7 +19742,7 @@ window.ALL_ENCHANTMENTS = [
     "table": false,
     "table_weight": 1,
     "tradeable": false,
-    "loot": true,
+    "loot": false,
     "source_pack": "Stellarity-6.0.1",
     "supported_items": "['minecraft:iron_nugget']",
     "gear_categories": [
@@ -19771,7 +19771,7 @@ window.ALL_ENCHANTMENTS = [
     "table": false,
     "table_weight": 1,
     "tradeable": false,
-    "loot": true,
+    "loot": false,
     "source_pack": "Stellarity-6.0.1",
     "supported_items": "['minecraft:iron_nugget']",
     "gear_categories": [
@@ -19800,7 +19800,7 @@ window.ALL_ENCHANTMENTS = [
     "table": false,
     "table_weight": 1,
     "tradeable": false,
-    "loot": true,
+    "loot": false,
     "source_pack": "Stellarity-6.0.1",
     "supported_items": "['minecraft:iron_nugget']",
     "gear_categories": [
@@ -19829,7 +19829,7 @@ window.ALL_ENCHANTMENTS = [
     "table": false,
     "table_weight": 1,
     "tradeable": false,
-    "loot": true,
+    "loot": false,
     "source_pack": "Stellarity-6.0.1",
     "supported_items": "['minecraft:iron_nugget']",
     "gear_categories": [
@@ -19858,7 +19858,7 @@ window.ALL_ENCHANTMENTS = [
     "table": false,
     "table_weight": 1,
     "tradeable": false,
-    "loot": true,
+    "loot": false,
     "source_pack": "Stellarity-6.0.1",
     "supported_items": "['minecraft:iron_nugget']",
     "gear_categories": [
@@ -19887,7 +19887,7 @@ window.ALL_ENCHANTMENTS = [
     "table": false,
     "table_weight": 1,
     "tradeable": false,
-    "loot": true,
+    "loot": false,
     "source_pack": "Stellarity-6.0.1",
     "supported_items": "['minecraft:iron_nugget']",
     "gear_categories": [
@@ -19916,7 +19916,7 @@ window.ALL_ENCHANTMENTS = [
     "table": false,
     "table_weight": 1,
     "tradeable": false,
-    "loot": true,
+    "loot": false,
     "source_pack": "Stellarity-6.0.1",
     "supported_items": "['minecraft:iron_nugget']",
     "gear_categories": [
