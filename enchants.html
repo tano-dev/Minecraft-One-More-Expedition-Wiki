@@ -1193,7 +1193,7 @@
       </a>
       <a href="enchants.html" class="ome-nav-btn active" style="color: #f5c451; border-color: rgba(245, 196, 81, 0.7);">
         <img src="assets/icons/enchanted_book.png" alt=""/>
-        <span data-i18n="navEnchants">Bách Khoa Phù Phép</span>
+        <span data-i18n="navEnchants" style="color:#ef4444;font-weight:700;">I'm watching you</span>
       </a>
       <a href="fishing.html" class="ome-nav-btn" style="color: #38bdf8; border-color: rgba(56, 189, 248, 0.45);">
         <img src="assets/icons/fishing_rod.png" alt=""/>
@@ -1223,7 +1223,7 @@
     <section class="hero-banner">
       <div class="hero-top">
         <h2 class="hero-title">
-          <span id="enchHeroTitle">Bách Khoa Phù Phép</span>
+          <span id="enchHeroTitle" style="color:#ef4444;">I'm watching you</span>
         </h2>
       </div>
       <p class="hero-subtitle" id="enchHeroSub">
@@ -2558,7 +2558,7 @@
       }
       const navUi = l === "en"
         ? { navHome: "Main Page", navEnchants: "Enchantments Wiki", navFishing: "Fishing Wiki", navWorld: "Biomes & Structures", navCommands: "Quick Commands" }
-        : { navHome: "Trang Chủ", navEnchants: "Bách Khoa Phù Phép", navFishing: "Bách Khoa Câu Cá", navWorld: "Quần Xã & Công Trình", navCommands: "Lệnh Nhanh" };
+        : { navHome: "Trang Chủ", navEnchants: "I'm watching you", navFishing: "Bách Khoa Câu Cá", navWorld: "Quần Xã & Công Trình", navCommands: "Lệnh Nhanh" };
       document.querySelectorAll("[data-i18n]").forEach(el => {
         const k = el.getAttribute("data-i18n");
         if (navUi[k]) el.textContent = navUi[k];
@@ -2631,7 +2631,7 @@
             </div>
           </div>`;
       } else {
-        if (heroTitle) heroTitle.textContent = "Bách Khoa Phù Phép";
+        if (heroTitle) { heroTitle.textContent = "I'm watching you"; heroTitle.style.color = "#ef4444"; }
         if (heroSub) heroSub.innerHTML = `
           <div>Tra cứu toàn bộ <strong id="totalHeroCount">${cnt}</strong> phù phép có thể sở hữu hiện tại kèm thông số cộng dồn theo cấp.</div>
           <div class="source-rates-grid">
