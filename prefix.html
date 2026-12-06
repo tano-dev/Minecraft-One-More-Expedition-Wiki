@@ -275,6 +275,9 @@
       .article-card { padding: 15px; }
     }
   </style>
+  <meta name="robots" content="noai, noimageai" />
+  <meta name="copyright" content="One More Expedition — All Rights Reserved" />
+  <script src="assets/wiki-guard.js"></script>
 </head>
 <body>
   <div class="minecraft-bg-fixed">
@@ -344,87 +347,6 @@
     </section>
   </main>
 
-  <script>
-    const LANG_KEY = "ome_wiki_lang";
-    let currentLang = localStorage.getItem(LANG_KEY) || "en";
-    const PAGE_DATA = {"id": "prefix", "icon": "assets/icons/name_tag.png", "badge": {"vi": "DANH HIỆU", "en": "COSMETICS"}, "name": {"vi": "Rank / Prefix", "en": "Rank / Prefix"}, "sub": {"vi": "Danh Hiệu • /rank", "en": "Emblems • /rank"}, "subItems": [{"icon": "assets/icons/name_tag.png", "badge": "10 CATEGORIES", "rarity": "color-mythic", "name": {"vi": "Quản Lý Prefix (/prefix, /rank)", "en": "Prefix Studio (/prefix, /rank)"}, "desc": {"vi": "Tùy biến biểu tượng đứng trước tên bạn trên Chat, Tablist và Nametag với 10 danh mục (192 biểu tượng), 16 màu và bật/tắt Bold.", "en": "Customize your Chat, Tablist, and Nametag emblem across 10 categories (192 emblems), 16 colors, and Bold toggle."}, "features": {"vi": ["Định dạng Chat: ▸ [prefix] Tên: nội dung", "10 nhóm: Combat, Professions, Royalty, Celestial, Nature, Greek, Runes, Mystic, Fun, Events (Limited)", "Dùng /prefix, /prefixes hoặc /rank để mở GUI"], "en": ["Chat format: ▸ [prefix] Name: message", "10 categories: Combat, Professions, Royalty, Celestial, Nature, Greek, Runes, Mystic, Fun, Events (Limited)", "Open with /prefix, /prefixes, or /rank"]}}, {"icon": "assets/icons/nether_star.png", "badge": "SLOT MACHINE", "rarity": "color-gold", "name": {"vi": "Prefix Mystery Voucher (Quay Hũ)", "en": "Prefix Mystery Voucher (Slot Spin)"}, "desc": {"vi": "Mua trong /shop (mục Extras, $100k–$150k) hoặc nhận từ sự kiện. Chuột phải để quay Slot Machine mở khóa ngẫu nhiên 1 biểu tượng chưa sở hữu!", "en": "Buy in /shop (Extras tab, $100k–$150k) or win from events. Right-click to spin the Slot Machine for an unowned emblem!"}, "features": {"vi": ["Chống trùng lặp 100%: chỉ quay ra emblem bạn chưa có", "Màn hình chiến thắng giữ nguyên để chụp ảnh khoe kèm nút Equip Now", "Được bảo vệ khỏi mất khi chết trong NiceKeepInventory & chặn đổi tên mob/Anvil"], "en": ["100% anti-duplicate: only rolls unowned emblems", "Victory screen stays open for screenshots with an instant Equip Now button", "Kept on death via NiceKeepInventory & protected from Anvils/mob naming"]}}]};
-    const ALL_SYSTEMS = [{"id": "skyblock", "icon": "assets/icons/oak_sapling.png", "name": {"vi": "Skyblock", "en": "Skyblock"}, "href": "skyblock.html"}, {"id": "world", "icon": "assets/icons/spyglass.png", "name": {"vi": "Biomes & Structures", "en": "Biomes & Structures"}, "href": "world.html"}, {"id": "adventure", "icon": "assets/icons/compass.png", "name": {"vi": "Adventure", "en": "Adventure"}, "href": "adventure.html"}, {"id": "enchants", "icon": "assets/icons/enchanted_book.png", "name": {"vi": "Enchantments", "en": "Enchantments"}, "href": "enchants.html"}, {"id": "fishing", "icon": "assets/icons/fishing_rod.png", "name": {"vi": "Fishing", "en": "Fishing"}, "href": "fishing.html"}, {"id": "minetreasure", "icon": "assets/icons/netherite_pickaxe.png", "name": {"vi": "Mine Treasure", "en": "Mine Treasure"}, "href": "minetreasure.html"}, {"id": "bosses", "icon": "assets/icons/dragonblade.png", "name": {"vi": "Custom Items / Bosses", "en": "Custom Items / Bosses"}, "href": "bosses.html"}, {"id": "warping", "icon": "assets/icons/ender_pearl.png", "name": {"vi": "Teleports", "en": "Teleports"}, "href": "warping.html"}, {"id": "quests", "icon": "assets/icons/writable_book.png", "name": {"vi": "Daily Quests", "en": "Daily Quests"}, "href": "quests.html"}, {"id": "economy", "icon": "assets/icons/emerald.png", "name": {"vi": "Economy", "en": "Economy"}, "href": "economy.html"}, {"id": "prefix", "icon": "assets/icons/name_tag.png", "name": {"vi": "Rank / Prefix", "en": "Rank / Prefix"}, "href": "prefix.html"}, {"id": "redeem", "icon": "assets/icons/paper.png", "name": {"vi": "Codes", "en": "Codes"}, "href": "redeem.html"}, {"id": "utility", "icon": "assets/icons/amethyst_shard.png", "name": {"vi": "Utility & QoL", "en": "Utility & QoL"}, "href": "utility.html"}, {"id": "recommended_mods", "icon": "assets/icons/nether_star.png", "name": {"vi": "Best Client Mods", "en": "Best Client Mods"}, "href": "mods.html"}];
-
-    function setLanguage(lang) {
-      currentLang = (lang === "en") ? "en" : "vi";
-      localStorage.setItem(LANG_KEY, currentLang);
-      renderPage();
-    window.addEventListener("storage", e => {
-      if (e.key === LANG_KEY && e.newValue && e.newValue !== currentLang) {
-        currentLang = e.newValue === "en" ? "en" : "vi";
-        renderPage();
-      }
-    });
-    }
-
-    function renderPage() {
-      document.documentElement.lang = currentLang;
-      document.getElementById("btnLangEn").classList.toggle("active", currentLang === "en");
-      document.getElementById("btnLangVi").classList.toggle("active", currentLang === "vi");
-
-      const ui = currentLang === "vi" ? {
-        navHome: "Trang Chủ",
-        navEnchants: "I'm watching you",
-        navFishing: "Bách Khoa Câu Cá",
-        navCommands: "Lệnh Nhanh",
-        back: "← Quay lại Trang Chủ",
-        other: "Khám Phá Hệ Thống Khác"
-      } : {
-        navHome: "Main Page",
-        navEnchants: "Enchantments Wiki",
-        navFishing: "Fishing Wiki",
-        navCommands: "Quick Commands",
-        back: "← Back to Main Page",
-        other: "Browse Other Systems"
-      };
-
-      document.querySelectorAll("[data-i18n]").forEach(el => {
-        const k = el.getAttribute("data-i18n");
-        if (ui[k]) el.textContent = ui[k];
-      });
-      document.getElementById("backHomeBtn").textContent = ui.back;
-      document.getElementById("otherTitle").textContent = ui.other;
-      document.getElementById("heroTitle").textContent = PAGE_DATA.name[currentLang] || PAGE_DATA.name.en;
-      document.getElementById("heroSub").textContent = PAGE_DATA.sub[currentLang] || PAGE_DATA.sub.en;
-
-      document.getElementById("articlesContainer").innerHTML = (PAGE_DATA.subItems || []).map(item => `
-        <article class="article-card">
-          <div class="article-head">
-            <div class="article-title-row">
-              <img class="mc-pixel" src="${item.icon || PAGE_DATA.icon}" alt=""/>
-              <h2>${item.name[currentLang] || item.name.en}</h2>
-            </div>
-            ${item.badge ? `<span class="article-badge">${item.badge}</span>` : ""}
-          </div>
-          <p class="article-desc">${item.desc[currentLang] || item.desc.en}</p>
-          <ul class="feature-list">
-            ${((item.features && (item.features[currentLang] || item.features.en)) || []).map(f => `
-              <li><span class="feature-dot">▸</span><span>${f}</span></li>
-            `).join("")}
-          </ul>
-        </article>
-      `).join("");
-
-      document.getElementById("otherPills").innerHTML = ALL_SYSTEMS.map(sys => `
-        <a href="${sys.href}" class="other-pill ${sys.id === PAGE_DATA.id ? 'current' : ''}">
-          <img class="mc-pixel" src="${sys.icon}" alt=""/>
-          <span>${sys.name[currentLang] || sys.name.en}</span>
-        </a>
-      `).join("");
-    }
-
-    renderPage();
-    window.addEventListener("storage", e => {
-      if (e.key === LANG_KEY && e.newValue && e.newValue !== currentLang) {
-        currentLang = e.newValue === "en" ? "en" : "vi";
-        renderPage();
-      }
-    });
-  </script>
+  <script src="assets/pages/prefix.js"></script>
 </body>
 </html>

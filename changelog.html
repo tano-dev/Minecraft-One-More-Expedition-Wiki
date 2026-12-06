@@ -220,6 +220,9 @@
     }
     strong { color: #fff; }
   </style>
+  <meta name="robots" content="noai, noimageai" />
+  <meta name="copyright" content="One More Expedition — All Rights Reserved" />
+  <script src="assets/wiki-guard.js"></script>
 </head>
 <body>
   <div class="minecraft-bg-fixed"><div class="minecraft-bg-overlay"></div></div>
@@ -290,122 +293,6 @@
     </article>
   </main>
 
-  <script>
-    const FALLBACK_VI = `# Version 1.1 — Waypoint Rework, Holy Water & Major Balance Update
-> **Release Date**: 2026-12-02
-
-## ✨ Tính Năng & Vật Phẩm Mới
-- **Rework Waypoint Hub UI (Warping Wonders)**:
-  - Thay thế dialog cũ bằng **Chest GUI 54 slots** tiếng Anh chuyên nghiệp.
-- **Lệnh Mới \`/mine\` (và \`/mining\`)** & **2 Vật Phẩm Mới — \`Holy Water\` & \`Bucket of Holy Water\`**.
-- Xem chi tiết tại [Official Wiki](https://tano-dev.github.io/Minecraft-One-More-Expedition-Wiki/main.html) & [Donate (Vietcombank QR)](https://tano-dev.github.io/Minecraft-One-More-Expedition-Wiki/main.html?donate=vnd).`;
-
-    const FALLBACK_EN = `# Version 1.1 — Waypoint Rework, Holy Water & Major Balance Update
-> **Release Date**: 2026-12-02
-
-## ✨ New Features & Custom Items
-- **Waypoint Hub UI Rework (Warping Wonders)**:
-  - Replaced the old flat dialog with a clean **54-slot Chest GUI**.
-- **New Commands \`/mine\` & \`/mining\`** & **2 New Items — \`Holy Water\` & \`Bucket of Holy Water\`**.
-- Links: [Official Wiki](https://tano-dev.github.io/Minecraft-One-More-Expedition-Wiki/main.html) & [Donate (Vietcombank QR)](https://tano-dev.github.io/Minecraft-One-More-Expedition-Wiki/main.html?donate=vnd).`;
-
-    const I18N = {
-      vi: {
-        navHome: "Trang Chủ",
-        navEnchants: "I'm watching you",
-        navFishing: "Bách Khoa Câu Cá",
-        back: "◀ Quay lại Wiki",
-        title: "Update & Changelog — V1.4",
-        sub: "Tổng hợp toàn bộ tính năng mới, cân bằng và bản vá lỗi mới nhất của server."
-      },
-      en: {
-        navHome: "Main Page",
-        navEnchants: "Enchantments Wiki",
-        navFishing: "Fishing Wiki",
-        back: "◀ Back to Wiki",
-        title: "Update & Changelog — V1.4",
-        sub: "Full patch notes covering new features, balance updates, and bugfixes."
-      }
-    };
-
-    let currentVersion = "v1.4";
-    let currentLang = localStorage.getItem("ome_wiki_lang") === "en" ? "en" : "vi";
-    if (new URLSearchParams(location.search).get("lang") === "en") currentLang = "en";
-
-    function setLanguage(lang) {
-      currentLang = lang === "en" ? "en" : "vi";
-      localStorage.setItem("ome_wiki_lang", currentLang);
-      document.getElementById("btnLangVi").classList.toggle("active", currentLang === "vi");
-      document.getElementById("btnLangEn").classList.toggle("active", currentLang === "en");
-      document.getElementById("navHome").textContent = I18N[currentLang].navHome;
-      document.getElementById("navEnchants").textContent = I18N[currentLang].navEnchants;
-      document.getElementById("navFishing").textContent = I18N[currentLang].navFishing;
-      document.getElementById("backBtn").textContent = I18N[currentLang].back;
-      document.getElementById("heroTitle").textContent = I18N[currentLang].title;
-      document.getElementById("heroSub").textContent = I18N[currentLang].sub;
-      loadVersion(currentVersion);
-    }
-
-    function escapeHtml(s) {
-      return String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
-    }
-
-    function inlineMd(s) {
-      return escapeHtml(s)
-        .replace(/\[([^\]]+)\]\((https?:\/\/[^)]+)\)/g, '<a href="$2" target="_blank" rel="noopener noreferrer" style="color:var(--aqua);font-weight:700;text-decoration:underline;">$1 ↗</a>')
-        .replace(/`([^`]+)`/g, "<code>$1</code>")
-        .replace(/\*\*([^*]+)\*\*/g, "<strong>$1</strong>")
-        .replace(/\*([^*]+)\*/g, "<em>$1</em>");
-    }
-
-    function renderMarkdown(md) {
-      const lines = md.replace(/\r/g, "").split("\n");
-      let html = "";
-      let inSection = false;
-      let inList = false;
-
-      const closeList = () => { if (inList) { html += "</ul>"; inList = false; } };
-      const closeSection = () => { closeList(); if (inSection) { html += "</section>"; inSection = false; } };
-
-      for (const line of lines) {
-        if (!line.trim()) continue;
-        if (line.startsWith("# ")) {
-          closeSection();
-          html += `<h2 class="md-h1">${inlineMd(line.slice(2))}</h2>`;
-        } else if (line.startsWith("> ")) {
-          closeList();
-          html += `<div class="md-quote">${inlineMd(line.slice(2))}</div>`;
-        } else if (line.startsWith("## ")) {
-          closeSection();
-          html += `<section class="md-section"><h3 class="md-h2">${inlineMd(line.slice(3))}</h3><ul class="md-ul">`;
-          inSection = true;
-          inList = true;
-        } else if (line.startsWith("  - ")) {
-          if (!inList) { html += `<ul class="md-ul">`; inList = true; }
-          html += `<li class="md-li sub">${inlineMd(line.slice(4))}</li>`;
-        } else if (line.startsWith("- ")) {
-          if (!inList) { html += `<ul class="md-ul">`; inList = true; }
-          html += `<li class="md-li">${inlineMd(line.slice(2))}</li>`;
-        }
-      }
-      closeSection();
-      document.getElementById("changelogContent").innerHTML = html;
-    }
-
-    async function loadVersion(ver) {
-      currentVersion = ver;
-      const file = currentLang === "en" ? `changelogs/${ver}.en.md` : `changelogs/${ver}.md`;
-      try {
-        const res = await fetch(`${file}?t=${Date.now()}`);
-        if (!res.ok) throw new Error("HTTP " + res.status);
-        const text = await res.text();
-        renderMarkdown(text);
-      } catch (e) {
-        renderMarkdown(currentLang === "en" ? FALLBACK_EN : FALLBACK_VI);
-      }
-    }
-
-    setLanguage(currentLang);
-  </script>
+  <script src="assets/pages/changelog.js"></script>
 </body>
 </html>
