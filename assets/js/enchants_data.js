@@ -7090,9 +7090,9 @@ window.ALL_ENCHANTMENTS = [
         "name": "Voidweave"
       }
     ],
-    "description": "Gradually repairs the equipped item's durability while moving.",
+    "description": "Resets Anvil RepairCost to 0 while moving and reduces Anvil XP cost by 25%.",
     "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:handyman\":1}}] 1",
-    "desc_vi": "Tự động sửa chữa dần độ bền vật phẩm đang trang bị khi di chuyển.",
+    "desc_vi": "Tự động reset phí đe (RepairCost = 0) khi di chuyển và giảm 25% chi phí XP khi ép/sửa trên Đe.",
     "item_cats": [
       "universal"
     ]
@@ -18089,9 +18089,9 @@ window.ALL_ENCHANTMENTS = [
         "name": "Voidweave"
       }
     ],
-    "description": "Passively repairs item durability over time while standing in Overworld rain. Works in Overworld & Skyblock. Paused while gliding with Elytra.",
+    "description": "Passively repairs item durability over time (30/48/72 per min) in Overworld/Skyblock rain or while in water. Works on offhand too; pauses while gliding with Elytra.",
     "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:rainweave\":3}}] 1",
-    "desc_vi": "Tự động sửa +1 độ bền theo thời gian dưới trời mưa (~1 mỗi 6s / 4s / 3s qua Lv I–III). Hỗ trợ Overworld & Skyblock. Tạm ngưng khi đang bay Elytra.",
+    "desc_vi": "Tự động sửa độ bền (30 / 48 / 72 mỗi phút qua Lv I–III) khi đứng dưới mưa (Overworld & mưa Skyblock) hoặc khi ngâm nước, hoạt động cả ở tay trái. Tạm ngưng khi bay Elytra.",
     "item_cats": [
       "tools",
       "universal"
@@ -18199,9 +18199,9 @@ window.ALL_ENCHANTMENTS = [
         "name": "Voidweave"
       }
     ],
-    "description": "Repairs 1.0 (+0.5 per level above I, up to 3.0 at Lv V) wolf armor durability whenever the wolf is attacked.",
+    "description": "Repairs 2.0 (+1.0 per level above I, up to 6.0 at Lv V) wolf armor durability whenever the wolf is attacked.",
     "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:sacrifice\":5}}] 1",
-    "desc_vi": "Hồi phục 1.0 (+0.5 mỗi cấp trên I, tối đa 3.0 ở Lv V) độ bền Giáp Sói mỗi khi Sói bị tấn công.",
+    "desc_vi": "Hồi phục 2.0 (+1.0 mỗi cấp trên I, tối đa 6.0 ở Lv V) độ bền Giáp Sói mỗi khi Sói bị tấn công.",
     "item_cats": [
       "mount",
       "universal"
