@@ -265,6 +265,40 @@
       padding: 1px 6px; border-radius: 5px; margin-left: 6px;
       background: rgba(248, 113, 113, 0.18); border: 1px solid rgba(248, 113, 113, 0.55); color: #fca5a5;
     }
+    .p2p-list { display: flex; flex-direction: column; gap: 8px; }
+    .p2p-card {
+      background: rgba(255,255,255,0.03); border: 1px solid rgba(255,255,255,0.08);
+      border-radius: 12px; overflow: hidden; transition: border-color .15s;
+    }
+    .p2p-card:hover { border-color: rgba(56,189,248,0.45); }
+    .p2p-head {
+      display: flex; align-items: center; justify-content: space-between; gap: 10px;
+      padding: 10px 14px; cursor: pointer; flex-wrap: wrap;
+    }
+    .p2p-left { display: flex; align-items: center; gap: 9px; flex-wrap: wrap; }
+    .p2p-badge {
+      font-size: 0.7rem; font-weight: 800; padding: 2px 8px; border-radius: 6px; text-transform: uppercase;
+      font-family: 'JetBrains Mono', monospace;
+    }
+    .p2p-badge.pay { background: rgba(56,189,248,0.16); color: #7dd3fc; border: 1px solid rgba(56,189,248,0.4); }
+    .p2p-badge.ah { background: rgba(245,196,81,0.16); color: #fde68a; border: 1px solid rgba(245,196,81,0.4); }
+    .p2p-badge.orders { background: rgba(192,132,252,0.16); color: #e9d5ff; border: 1px solid rgba(192,132,252,0.4); }
+    .p2p-profile-btn {
+      font-size: 0.72rem; padding: 2px 8px; border-radius: 6px; border: 1px solid rgba(255,255,255,0.14);
+      background: rgba(255,255,255,0.06); color: #cbd5e1; cursor: pointer; text-decoration: none; font-weight: 700;
+    }
+    .p2p-profile-btn:hover { background: rgba(56,189,248,0.2); color: #fff; border-color: rgba(56,189,248,0.5); }
+    .p2p-right { display: flex; align-items: center; gap: 10px; }
+    .p2p-txs {
+      display: none; border-top: 1px solid rgba(255,255,255,0.07);
+      background: rgba(8,12,22,0.55); padding: 8px 14px;
+    }
+    .p2p-card.open .p2p-txs { display: block; }
+    .p2p-tx-row {
+      display: flex; align-items: center; justify-content: space-between; gap: 10px;
+      padding: 5px 0; font-size: 0.79rem; border-bottom: 1px dashed rgba(255,255,255,0.06);
+    }
+    .p2p-tx-row:last-child { border-bottom: none; }
     .hidden { display: none !important; }
     @media (max-width: 640px) {
       .mc-grid { grid-template-columns: repeat(9, 36px); gap: 4px; }
@@ -401,6 +435,6 @@
 
   <div id="mcTooltip" class="mc-tooltip"></div>
   <script src="assets/js/enchants_data.js"></script>
-  <script src="assets/pages/stats.js?v=20261207p"></script>
+  <script src="assets/pages/stats.js?v=20261207q"></script>
 </body>
 </html>
