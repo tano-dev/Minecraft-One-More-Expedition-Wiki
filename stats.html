@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#f5c451" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="One More Expedition • KHTN 26.3" />
+  <meta property="og:title" content="Server Statistics &amp; Player Profiles — One More Expedition Wiki" />
+  <meta property="og:description" content="Live server rankings, economy analytics, and Minecraft player profile &amp; inventory viewer." />
+  <meta property="og:image" content="https://tano-dev.github.io/Minecraft-One-More-Expedition-Wiki/assets/server-icon.png" />
+  <title>Server Statistics — One More Expedition Wiki</title>
+  <link rel="icon" type="image/png" href="assets/server-icon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/wiki-header.css" />
+  <script src="assets/wiki-lang-sync.js"></script>
+  <meta name="robots" content="noai, noimageai" />
+  <meta name="copyright" content="One More Expedition — All Rights Reserved" />
+  <script src="assets/wiki-guard.js"></script>
+  <style>
+    :root {
+      --bg-dark: #0d131f;
+      --card-bg: rgba(18, 24, 38, 0.9);
+      --card-inner: rgba(25, 34, 52, 0.82);
+      --border-card: rgba(255, 255, 255, 0.1);
+      --text-main: #f1f5f9;
+      --text-muted: #94a3b8;
+      --gold: #f5c451;
+      --aqua: #38bdf8;
+      --green: #4ade80;
+      --purple: #c084fc;
+      --red: #f87171;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      color: var(--text-main);
+      min-height: 100vh;
+      line-height: 1.55;
+      background-color: var(--bg-dark);
+      -webkit-font-smoothing: antialiased;
+    }
+    .minecraft-bg-fixed {
+      position: fixed; inset: 0; z-index: -10; pointer-events: none;
+      background: #101726 url('assets/bg.jpg') no-repeat center center / cover;
+    }
+    .minecraft-bg-overlay {
+      position: absolute; inset: 0;
+      background: radial-gradient(circle at 50% 20%, rgba(15, 23, 42, 0.5) 0%, rgba(7, 10, 18, 0.88) 100%);
+    }
+    .mc-pixel { image-rendering: pixelated; image-rendering: crisp-edges; }
+    .page-wrap { max-width: 1220px; margin: 0 auto; padding: 22px 18px 60px; }
+    .top-bar { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 18px; }
+    .back-btn {
+      display: inline-flex; align-items: center; gap: 7px; padding: 8px 14px; border-radius: 10px;
+      background: rgba(255,255,255,0.06); border: 1px solid rgba(255,255,255,0.12);
+      color: #e2e8f0; text-decoration: none; font-size: 0.85rem; font-weight: 700;
+    }
+    .back-btn:hover { background: rgba(255,255,255,0.12); }
+    .sync-badge {
+      display: inline-flex; align-items: center; gap: 8px; padding: 6px 12px; border-radius: 999px;
+      background: rgba(74, 222, 128, 0.12); border: 1px solid rgba(74, 222, 128, 0.35);
+      color: #86efac; font-size: 0.78rem; font-weight: 700;
+    }
+    .hero-card {
+      background: var(--card-bg); border: 1px solid var(--border-card); border-radius: 16px;
+      padding: 20px 24px; backdrop-filter: blur(12px);
+      display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px;
+      margin-bottom: 18px;
+    }
+    .hero-left { display: flex; align-items: center; gap: 16px; }
+    .hero-icon-box {
+      width: 56px; height: 56px; border-radius: 14px; background: rgba(10,14,23,0.85);
+      border: 1px solid rgba(245,196,81,0.35); display: flex; align-items: center; justify-content: center; flex-shrink: 0;
+    }
+    .hero-icon-box img { width: 34px; height: 34px; }
+    .hero-title { font-size: 1.45rem; font-weight: 800; color: #fff; }
+    .hero-sub { font-size: 0.88rem; color: var(--text-muted); margin-top: 2px; }
+    .main-tabs { display: flex; gap: 8px; }
+    .main-tab-btn {
+      display: inline-flex; align-items: center; gap: 8px; padding: 10px 18px; border-radius: 12px;
+      background: rgba(255,255,255,0.05); border: 1px solid rgba(255,255,255,0.12);
+      color: #cbd5e1; font-size: 0.9rem; font-weight: 800; cursor: pointer; transition: all .15s;
+    }
+    .main-tab-btn img { width: 18px; height: 18px; }
+    .main-tab-btn.active {
+      background: linear-gradient(135deg, rgba(245,196,81,0.22), rgba(56,189,248,0.16));
+      border-color: rgba(245,196,81,0.65); color: #fff;
+    }
+    .kpi-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 12px; margin-bottom: 18px; }
+    .kpi-card {
+      background: var(--card-bg); border: 1px solid var(--border-card); border-radius: 14px;
+      padding: 14px 16px; display: flex; align-items: center; gap: 12px;
+    }
+    .kpi-card img { width: 30px; height: 30px; flex-shrink: 0; }
+    .kpi-label { font-size: 0.74rem; color: var(--text-muted); font-weight: 700; text-transform: uppercase; letter-spacing: 0.04em; }
+    .kpi-value { font-size: 1.18rem; font-weight: 800; color: #fff; font-family: 'JetBrains Mono', monospace; }
+    .panel {
+      background: var(--card-bg); border: 1px solid var(--border-card); border-radius: 16px;
+      padding: 20px; margin-bottom: 18px; backdrop-filter: blur(12px);
+    }
+    .panel-title { display: flex; align-items: center; gap: 9px; font-size: 1.04rem; font-weight: 800; color: var(--gold); margin-bottom: 14px; }
+    .panel-title img { width: 20px; height: 20px; }
+    .rank-pills { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 16px; }
+    .rank-pill {
+      display: inline-flex; align-items: center; gap: 6px; padding: 7px 13px; border-radius: 10px;
+      background: rgba(255,255,255,0.05); border: 1px solid rgba(255,255,255,0.1);
+      color: #cbd5e1; font-size: 0.82rem; font-weight: 700; cursor: pointer;
+    }
+    .rank-pill img { width: 16px; height: 16px; }
+    .rank-pill.active { background: rgba(56,189,248,0.18); border-color: rgba(56,189,248,0.6); color: #fff; }
+    .rank-table { width: 100%; border-collapse: collapse; }
+    .rank-table th { text-align: left; font-size: 0.76rem; color: var(--text-muted); text-transform: uppercase; padding: 9px 10px; border-bottom: 1px solid rgba(255,255,255,0.08); }
+    .rank-table td { padding: 10px; border-bottom: 1px solid rgba(255,255,255,0.05); font-size: 0.88rem; }
+    .rank-row { cursor: pointer; transition: background .12s; }
+    .rank-row:hover { background: rgba(56,189,248,0.1); }
+    .rank-num { font-family: 'JetBrains Mono', monospace; font-weight: 800; width: 42px; }
+    .rank-1 { color: #f5c451; } .rank-2 { color: #e2e8f0; } .rank-3 { color: #f59e0b; }
+    .player-cell { display: flex; align-items: center; gap: 10px; font-weight: 700; color: #fff; }
+    .player-head { width: 26px; height: 26px; border-radius: 5px; background: rgba(0,0,0,0.35); }
+    .mono { font-family: 'JetBrains Mono', monospace; font-weight: 700; }
+    .bar-bg { width: 100%; max-width: 180px; height: 8px; background: rgba(255,255,255,0.07); border-radius: 999px; overflow: hidden; }
+    .bar-fill { height: 100%; background: linear-gradient(90deg, var(--gold), var(--aqua)); border-radius: 999px; }
+
+    /* Players Tab */
+    .search-box-wrap { position: relative; max-width: 520px; margin-bottom: 14px; }
+    .search-input {
+      width: 100%; padding: 12px 16px 12px 42px; border-radius: 12px;
+      background: rgba(11,16,27,0.92); border: 1px solid rgba(245,196,81,0.38);
+      color: #fff; font-size: 0.94rem; font-weight: 600; outline: none;
+    }
+    .search-input:focus { border-color: var(--aqua); box-shadow: 0 0 0 3px rgba(56,189,248,0.18); }
+    .search-icon { position: absolute; left: 13px; top: 50%; transform: translateY(-50%); width: 19px; height: 19px; pointer-events: none; }
+    .search-dropdown {
+      position: absolute; top: calc(100% + 6px); left: 0; right: 0; z-index: 50;
+      background: #0f172a; border: 1px solid rgba(255,255,255,0.16); border-radius: 12px;
+      max-height: 260px; overflow-y: auto; display: none; box-shadow: 0 12px 30px rgba(0,0,0,0.55);
+    }
+    .search-item {
+      display: flex; align-items: center; justify-content: space-between; padding: 9px 12px; cursor: pointer;
+      border-bottom: 1px solid rgba(255,255,255,0.05);
+    }
+    .search-item:hover { background: rgba(56,189,248,0.15); }
+    .player-chips { display: flex; flex-wrap: wrap; gap: 7px; margin-bottom: 18px; }
+    .player-chip {
+      display: inline-flex; align-items: center; gap: 6px; padding: 5px 10px; border-radius: 9px;
+      background: rgba(255,255,255,0.05); border: 1px solid rgba(255,255,255,0.1);
+      color: #e2e8f0; font-size: 0.8rem; font-weight: 700; cursor: pointer;
+    }
+    .player-chip.active { background: rgba(245,196,81,0.2); border-color: rgba(245,196,81,0.65); color: #fff; }
+    .player-chip img { width: 18px; height: 18px; border-radius: 3px; }
+    .profile-header {
+      display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px;
+      padding-bottom: 16px; border-bottom: 1px solid rgba(255,255,255,0.08); margin-bottom: 16px;
+    }
+    .profile-id { display: flex; align-items: center; gap: 14px; }
+    .profile-avatar { width: 64px; height: 64px; border-radius: 12px; border: 2px solid rgba(245,196,81,0.5); background: rgba(0,0,0,0.4); }
+    .profile-name { font-size: 1.35rem; font-weight: 800; color: #fff; }
+    .profile-meta { font-size: 0.82rem; color: var(--text-muted); margin-top: 2px; }
+    .charts-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 16px; margin-bottom: 18px; }
+    .chart-box {
+      background: var(--card-inner); border: 1px solid rgba(255,255,255,0.08); border-radius: 14px; padding: 16px;
+    }
+    .chart-title { display: flex; align-items: center; gap: 8px; font-size: 0.92rem; font-weight: 800; color: #fff; margin-bottom: 12px; }
+    .chart-title img { width: 18px; height: 18px; }
+    .pie-wrap { display: flex; flex-wrap: wrap; align-items: center; gap: 18px; }
+    .pie-legend { display: flex; flex-direction: column; gap: 6px; flex: 1; min-width: 150px; }
+    .legend-row { display: flex; align-items: center; justify-content: space-between; gap: 8px; font-size: 0.8rem; }
+    .legend-left { display: flex; align-items: center; gap: 7px; color: #e2e8f0; }
+    .legend-dot { width: 10px; height: 10px; border-radius: 3px; flex-shrink: 0; }
+    .hbar-list { display: flex; flex-direction: column; gap: 9px; }
+    .hbar-row { display: flex; flex-direction: column; gap: 3px; }
+    .hbar-top { display: flex; align-items: center; justify-content: space-between; font-size: 0.8rem; color: #e2e8f0; }
+    .hbar-label { display: inline-flex; align-items: center; gap: 6px; }
+    .hbar-label img { width: 16px; height: 16px; }
+    .hbar-track { width: 100%; height: 9px; background: rgba(255,255,255,0.07); border-radius: 999px; overflow: hidden; }
+    .hbar-val { height: 100%; border-radius: 999px; }
+
+    /* Minecraft Inventory Viewer */
+    .inv-controls { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px; margin-bottom: 14px; }
+    .inv-layout { display: flex; flex-wrap: wrap; gap: 18px; align-items: flex-start; }
+    .armor-col { display: flex; flex-direction: column; gap: 6px; }
+    .mc-grid-wrap { display: flex; flex-direction: column; gap: 10px; overflow-x: auto; }
+    .mc-grid { display: grid; grid-template-columns: repeat(9, 46px); gap: 5px; }
+    .mc-slot {
+      width: 46px; height: 46px; position: relative; border-radius: 6px;
+      background: rgba(10, 14, 24, 0.92);
+      border: 2px solid rgba(148, 163, 184, 0.22);
+      box-shadow: inset 2px 2px 0 rgba(0,0,0,0.45), inset -1px -1px 0 rgba(255,255,255,0.06);
+      display: flex; align-items: center; justify-content: center;
+    }
+    .mc-slot.has-item { cursor: pointer; border-color: rgba(245,196,81,0.3); }
+    .mc-slot.has-item:hover { border-color: var(--aqua); background: rgba(56,189,248,0.16); }
+    .mc-slot.enchanted { box-shadow: inset 0 0 12px rgba(192,132,252,0.42), 0 0 8px rgba(192,132,252,0.22); border-color: rgba(192,132,252,0.6); }
+    .mc-slot img { width: 32px; height: 32px; object-fit: contain; }
+    .slot-count {
+      position: absolute; right: 3px; bottom: 1px; font-family: 'JetBrains Mono', monospace;
+      font-size: 0.72rem; font-weight: 800; color: #fff; text-shadow: 1px 1px 0 #000, -1px -1px 0 #000;
+    }
+    .slot-tag {
+      position: absolute; left: 3px; top: 1px; font-size: 0.56rem; color: #64748b; font-weight: 700; text-transform: uppercase;
+    }
+    .mc-tooltip {
+      position: fixed; z-index: 9999; pointer-events: none; display: none;
+      background: rgba(12, 8, 22, 0.96); border: 2px solid #5b21b6; border-radius: 8px;
+      padding: 8px 12px; max-width: 280px; box-shadow: 0 8px 24px rgba(0,0,0,0.7);
+      font-size: 0.8rem; line-height: 1.45;
+    }
+    .tt-name { font-weight: 800; color: #fff; margin-bottom: 3px; }
+    .tt-name.ench { color: #38bdf8; }
+    .tt-id { font-family: 'JetBrains Mono', monospace; font-size: 0.7rem; color: #64748b; margin-top: 4px; }
+    .tt-ench { color: #c4b5fd; font-size: 0.76rem; }
+    .hidden { display: none !important; }
+    @media (max-width: 640px) {
+      .mc-grid { grid-template-columns: repeat(9, 36px); gap: 4px; }
+      .mc-slot { width: 36px; height: 36px; }
+      .mc-slot img { width: 24px; height: 24px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="minecraft-bg-fixed"><div class="minecraft-bg-overlay"></div></div>
+
+  <header class="ome-header">
+    <a href="main.html" class="ome-brand">
+      <img class="ome-brand-icon" src="assets/server-icon.png" alt="OME Logo" />
+      <div class="ome-brand-text">
+        <span class="ome-brand-title">One More Expedition</span>
+        <span class="ome-brand-sub">KHTN Server Wiki • 26.3</span>
+      </div>
+    </a>
+    <nav class="ome-nav">
+      <a href="main.html" class="ome-nav-btn" style="border-color: rgba(59, 130, 246, 0.45); color: #93c5fd;">
+        <img src="assets/icons/grass_block_side.png" alt=""/>
+        <span data-i18n="navHome">Trang Chủ</span>
+      </a>
+      <a href="enchants.html" class="ome-nav-btn" style="border-color: rgba(168, 85, 247, 0.45); color: #d8b4fe;">
+        <img src="assets/icons/enchanted_book.png" alt=""/>
+        <span data-i18n="navEnchants">Bách Khoa Phù Phép</span>
+      </a>
+      <a href="fishing.html" class="ome-nav-btn" style="border-color: rgba(56, 189, 248, 0.45); color: #7dd3fc;">
+        <img src="assets/icons/fishing_rod.png" alt=""/>
+        <span data-i18n="navFishing">Bách Khoa Câu Cá</span>
+      </a>
+      <a href="stats.html" class="ome-nav-btn active" style="border-color: rgba(245, 196, 81, 0.65); color: #fde68a;">
+        <img src="assets/icons/beacon.png" alt=""/>
+        <span data-i18n="navStats">Server Statistics</span>
+      </a>
+      <a href="changelog.html" class="ome-nav-btn" style="border-color: rgba(74, 222, 128, 0.45); color: #86efac;">
+        <img src="assets/icons/writable_book.png" alt=""/>
+        <span data-i18n="navChangelog">Update &amp; Changelog</span>
+      </a>
+    </nav>
+    <div class="ome-header-right">
+      <div class="ome-lang-pill">
+        <button type="button" class="ome-lang-btn" id="btnLangEn" onclick="setLanguage('en')">🇺🇸 EN</button>
+        <button type="button" class="ome-lang-btn active" id="btnLangVi" onclick="setLanguage('vi')">🇻🇳 VI</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="page-wrap">
+    <div class="top-bar">
+      <a class="back-btn" href="main.html" id="backBtn">◀ Quay lại Wiki</a>
+      <div class="sync-badge" id="syncBadge">
+        <img class="mc-pixel" src="assets/icons/clock.png" style="width:15px;height:15px;" alt=""/>
+        <span id="syncText">Loading snapshot...</span>
+      </div>
+    </div>
+
+    <section class="hero-card">
+      <div class="hero-left">
+        <div class="hero-icon-box">
+          <img class="mc-pixel" src="assets/icons/beacon.png" alt="Stats" />
+        </div>
+        <div>
+          <h1 class="hero-title" id="heroTitle">Server Statistics &amp; Player Profiles</h1>
+          <p class="hero-sub" id="heroSub">Thống kê toàn server, bảng xếp hạng đa hạng mục và tra cứu túi đồ / kinh tế từng người chơi.</p>
+        </div>
+      </div>
+      <div class="main-tabs">
+        <button type="button" class="main-tab-btn active" id="tabBtnServer" onclick="switchMainTab('server')">
+          <img class="mc-pixel" src="assets/icons/beacon.png" alt=""/>
+          <span id="tabLblServer">Server</span>
+        </button>
+        <button type="button" class="main-tab-btn" id="tabBtnPlayers" onclick="switchMainTab('players')">
+          <img class="mc-pixel" src="assets/icons/spyglass.png" alt=""/>
+          <span id="tabLblPlayers">Players</span>
+        </button>
+      </div>
+    </section>
+
+    <!-- TAB 1: SERVER -->
+    <section id="viewServer">
+      <div class="kpi-grid" id="serverKpis"></div>
+      <div class="panel">
+        <div class="panel-title">
+          <img class="mc-pixel" src="assets/icons/nether_star.png" alt=""/>
+          <span id="rankTitle">Bảng Xếp Hạng Server (Nhấp vào người chơi để xem hồ sơ)</span>
+        </div>
+        <div class="rank-pills" id="rankPills"></div>
+        <div style="overflow-x:auto;">
+          <table class="rank-table">
+            <thead>
+              <tr>
+                <th>#</th>
+                <th id="thPlayer">Người Chơi</th>
+                <th id="thMetric">Chỉ Số</th>
+                <th id="thSecondary">Phụ</th>
+                <th id="thBar">Tỉ Lệ</th>
+              </tr>
+            </thead>
+            <tbody id="rankTbody"></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- TAB 2: PLAYERS -->
+    <section id="viewPlayers" class="hidden">
+      <div class="panel">
+        <div class="panel-title">
+          <img class="mc-pixel" src="assets/icons/spyglass.png" alt=""/>
+          <span id="searchTitle">Tra Cứu Hồ Sơ &amp; Túi Đồ Người Chơi</span>
+        </div>
+        <div class="search-box-wrap">
+          <img class="mc-pixel search-icon" src="assets/icons/spyglass.png" alt=""/>
+          <input type="text" id="playerSearchInput" class="search-input" placeholder="Nhập tên người chơi..." autocomplete="off" />
+          <div id="searchDropdown" class="search-dropdown"></div>
+        </div>
+        <div class="player-chips" id="playerChips"></div>
+        <div id="playerProfileRoot"></div>
+      </div>
+    </section>
+  </main>
+
+  <div id="mcTooltip" class="mc-tooltip"></div>
+  <script src="assets/pages/stats.js"></script>
+</body>
+</html>
