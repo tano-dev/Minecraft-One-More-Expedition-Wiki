@@ -97,6 +97,23 @@
     .kpi-card img { width: 30px; height: 30px; flex-shrink: 0; }
     .kpi-label { font-size: 0.74rem; color: var(--text-muted); font-weight: 700; text-transform: uppercase; letter-spacing: 0.04em; }
     .kpi-value { font-size: 1.18rem; font-weight: 800; color: #fff; font-family: 'JetBrains Mono', monospace; }
+    .kpi-groups { display: grid; grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)); gap: 14px; margin-bottom: 18px; }
+    .kpi-group {
+      background: var(--card-bg); border: 1px solid var(--border-card); border-radius: 16px;
+      padding: 16px 18px; backdrop-filter: blur(12px); display: flex; flex-direction: column; gap: 10px;
+    }
+    .kpi-group-hdr {
+      display: flex; align-items: center; gap: 8px; padding-bottom: 9px;
+      border-bottom: 1px solid rgba(255,255,255,0.08); font-size: 0.9rem; font-weight: 800; color: var(--gold);
+    }
+    .kpi-group-hdr img { width: 20px; height: 20px; }
+    .kpi-group-row {
+      display: flex; align-items: center; justify-content: space-between; gap: 10px;
+      padding: 6px 8px; border-radius: 10px; background: rgba(255,255,255,0.03);
+    }
+    .kpi-group-left { display: flex; align-items: center; gap: 9px; font-size: 0.82rem; font-weight: 700; color: #cbd5e1; }
+    .kpi-group-left img { width: 20px; height: 20px; }
+    .kpi-group-val { font-size: 1.02rem; font-weight: 800; color: #fff; font-family: 'JetBrains Mono', monospace; }
     .panel {
       background: var(--card-bg); border: 1px solid var(--border-card); border-radius: 16px;
       padding: 20px; margin-bottom: 18px; backdrop-filter: blur(12px);
@@ -379,6 +396,6 @@
 
   <div id="mcTooltip" class="mc-tooltip"></div>
   <script src="assets/js/enchants_data.js"></script>
-  <script src="assets/pages/stats.js?v=20261207e"></script>
+  <script src="assets/pages/stats.js?v=20261207f"></script>
 </body>
 </html>
