@@ -703,7 +703,7 @@ window.ALL_ENCHANTMENTS = [
     "table": false,
     "table_weight": 1,
     "tradeable": false,
-    "loot": true,
+    "loot": false,
     "source_pack": "enchantments_encore",
     "supported_items": "#minecraft:enchantable/durability",
     "gear_categories": [
@@ -727,9 +727,9 @@ window.ALL_ENCHANTMENTS = [
         "name": "Sacrifice"
       }
     ],
-    "description": "Completely prevents the item from losing durability on use. [ULTIMATE]",
+    "description": "Completely prevents the item from losing durability on use. How to obtain: Mystery (???). [ULTIMATE]",
     "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:infinity_durability\":1}}] 1",
-    "desc_vi": "Ngăn vật phẩm bị hao hụt độ bền hoàn toàn khi sử dụng. [ULTIMATE]",
+    "desc_vi": "Ngăn vật phẩm bị hao hụt độ bền hoàn toàn khi sử dụng. Cách sở hữu: Bí ẩn (???). [ULTIMATE]",
     "item_cats": [
       "tools",
       "universal"
