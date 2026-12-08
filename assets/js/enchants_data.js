@@ -132,32 +132,32 @@ window.ALL_ENCHANTMENTS = [
     ]
   },
   {
-    "id": "enchantencore:aurora",
-    "namespace": "enchantencore",
+    "id": "expedition:aurora",
+    "namespace": "expedition",
     "raw_name": "aurora",
     "name": "Aurora",
     "name_vi": "Aurora",
     "tier": "ultimate",
     "tier_order": 1,
-    "max_level": 1,
+    "max_level": 3,
     "anvil_cost": 8,
     "table": false,
     "table_weight": 1,
     "tradeable": false,
-    "loot": true,
-    "source_pack": "enchantments_encore",
-    "supported_items": "#minecraft:enchantable/head_armor",
+    "loot": false,
+    "source_pack": "expedition",
+    "supported_items": "#minecraft:enchantable/chest_armor",
     "gear_categories": [
       "armor"
     ],
-    "supported_display": "Helmets",
+    "supported_display": "Chestplates",
     "exclusive_groups": [
       "Ultimate (Max 1/item)"
     ],
     "conflicts": [],
-    "description": "Periodically grants Regeneration II for 5s and summons soothing aurora particles around the wearer. [ULTIMATE]",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:aurora\":1}}] 1",
-    "desc_vi": "Định kỳ hồi phục (Regeneration II trong 5s) và tạo hạt ánh sáng cực quang dịu mắt quanh người mặc. [ULTIMATE]",
+    "description": "Grants 1 hidden Totem of Undying charge per level (up to 3 at Lv III) that triggers automatically before death. Charges reset upon true death. How to obtain: Mystery (???). [ULTIMATE]",
+    "desc_vi": "Ban cho 1 Totem of Undying ngầm mỗi cấp (tối đa 3 lần ở Lv III) tự động kích hoạt cứu mạng trước khi chết. Số lần sẽ reset lại khi người chơi thực sự chết. Cách sở hữu: Bí ẩn (???). [ULTIMATE]",
+    "give_command": "/give @p enchanted_book[stored_enchantments={\"expedition:aurora\":3}] 1",
     "item_cats": [
       "armor"
     ]
@@ -6894,46 +6894,6 @@ window.ALL_ENCHANTMENTS = [
     ]
   },
   {
-    "id": "enchantencore:gluttony",
-    "namespace": "enchantencore",
-    "raw_name": "gluttony",
-    "name": "Gluttony",
-    "name_vi": "Gluttony",
-    "tier": "common",
-    "tier_order": 4,
-    "max_level": 5,
-    "anvil_cost": 2,
-    "table": true,
-    "table_weight": 3,
-    "tradeable": true,
-    "loot": true,
-    "source_pack": "enchantments_encore",
-    "supported_items": "#enchantencore:all_tools",
-    "gear_categories": [
-      "tool"
-    ],
-    "supported_display": "Tools",
-    "exclusive_groups": [
-      "Tool Utility (Crab Claw / Gluttony)"
-    ],
-    "conflicts": [
-      {
-        "id": "enchantencore:crab_claw",
-        "name": "Crab Claw"
-      },
-      {
-        "id": "enchantencore:welfare_curse",
-        "name": "Curse of Welfare"
-      }
-    ],
-    "description": "Pulls nearby dropped items toward the holder within a 2 to 10 block radius (+2 blocks per level).",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:gluttony\":5}}] 1",
-    "desc_vi": "Hút các vật phẩm rơi xung quanh về phía người cầm trong bán kính 2 đến 10 khối (+2 khối mỗi cấp).",
-    "item_cats": [
-      "tools"
-    ]
-  },
-  {
     "id": "nova_structures:gravity",
     "namespace": "nova_structures",
     "raw_name": "gravity",
@@ -11439,6 +11399,36 @@ window.ALL_ENCHANTMENTS = [
     ]
   },
   {
+    "id": "enchantsplus:pyrolysis",
+    "namespace": "enchantsplus",
+    "raw_name": "pyrolysis",
+    "name": "Auto-Smelt (Pyrolysis)",
+    "name_vi": "Auto-Smelt (Pyrolysis)",
+    "tier": "common",
+    "tier_order": 4,
+    "max_level": 1,
+    "anvil_cost": 6,
+    "table": true,
+    "table_weight": 1,
+    "tradeable": true,
+    "loot": true,
+    "source_pack": "Enchants Plus v2.1 26.3",
+    "supported_items": "#minecraft:enchantable/mining_loot",
+    "gear_categories": [
+      "tool"
+    ],
+    "supported_display": "Pickaxes",
+    "exclusive_groups": [],
+    "conflicts": [],
+    "description": "Automatically smelts mined ores directly into ingots upon breaking.",
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantsplus:pyrolysis\":1}}] 1",
+    "desc_vi": "Auto-Smelt: Tự động nung chảy các khối và quặng vừa đào thành thành phẩm.",
+    "item_cats": [
+      "pickaxe",
+      "tools"
+    ]
+  },
+  {
     "id": "expedition_fishing:bait_saver",
     "namespace": "expedition_fishing",
     "raw_name": "bait_saver",
@@ -15134,6 +15124,46 @@ window.ALL_ENCHANTMENTS = [
     ]
   },
   {
+    "id": "enchantencore:gluttony",
+    "namespace": "enchantencore",
+    "raw_name": "gluttony",
+    "name": "Gluttony",
+    "name_vi": "Gluttony",
+    "tier": "common",
+    "tier_order": 4,
+    "max_level": 5,
+    "anvil_cost": 2,
+    "table": true,
+    "table_weight": 3,
+    "tradeable": true,
+    "loot": true,
+    "source_pack": "enchantments_encore",
+    "supported_items": "#enchantencore:all_tools",
+    "gear_categories": [
+      "tool"
+    ],
+    "supported_display": "Tools",
+    "exclusive_groups": [
+      "Tool Utility (Crab Claw / Gluttony)"
+    ],
+    "conflicts": [
+      {
+        "id": "enchantencore:crab_claw",
+        "name": "Crab Claw"
+      },
+      {
+        "id": "enchantencore:welfare_curse",
+        "name": "Curse of Welfare"
+      }
+    ],
+    "description": "Pulls nearby dropped items toward the holder within a 2 to 10 block radius (+2 blocks per level).",
+    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:gluttony\":5}}] 1",
+    "desc_vi": "Hút các vật phẩm rơi xung quanh về phía người cầm trong bán kính 2 đến 10 khối (+2 khối mỗi cấp).",
+    "item_cats": [
+      "tools"
+    ]
+  },
+  {
     "id": "enchantencore:grass_walker",
     "namespace": "enchantencore",
     "raw_name": "grass_walker",
@@ -17881,36 +17911,6 @@ window.ALL_ENCHANTMENTS = [
     "desc_vi": "Đinh Ba ném ra thanh lọc vùng nước xung quanh hoặc giải trừ hiệu ứng nước khi trúng.",
     "item_cats": [
       "trident_spear"
-    ]
-  },
-  {
-    "id": "enchantsplus:pyrolysis",
-    "namespace": "enchantsplus",
-    "raw_name": "pyrolysis",
-    "name": "Auto-Smelt (Pyrolysis)",
-    "name_vi": "Auto-Smelt (Pyrolysis)",
-    "tier": "common",
-    "tier_order": 4,
-    "max_level": 1,
-    "anvil_cost": 6,
-    "table": true,
-    "table_weight": 1,
-    "tradeable": true,
-    "loot": true,
-    "source_pack": "Enchants Plus v2.1 26.3",
-    "supported_items": "#minecraft:enchantable/mining_loot",
-    "gear_categories": [
-      "tool"
-    ],
-    "supported_display": "Pickaxes",
-    "exclusive_groups": [],
-    "conflicts": [],
-    "description": "Automatically smelts mined ores directly into ingots upon breaking.",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantsplus:pyrolysis\":1}}] 1",
-    "desc_vi": "Auto-Smelt: Tự động nung chảy các khối và quặng vừa đào thành thành phẩm.",
-    "item_cats": [
-      "pickaxe",
-      "tools"
     ]
   },
   {
