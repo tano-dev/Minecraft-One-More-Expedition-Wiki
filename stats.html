@@ -372,6 +372,10 @@
           <img class="mc-pixel" src="assets/icons/beacon.png" alt=""/>
           <span id="tabLblServer">Server</span>
         </button>
+        <button type="button" class="main-tab-btn" id="tabBtnEvents" onclick="switchMainTab('events')">
+          <img class="mc-pixel" src="assets/icons/nether_star.png" alt=""/>
+          <span id="tabLblEvents">Events</span>
+        </button>
         <button type="button" class="main-tab-btn" id="tabBtnPlayers" onclick="switchMainTab('players')">
           <img class="mc-pixel" src="assets/icons/spyglass.png" alt=""/>
           <span id="tabLblPlayers">Players</span>
@@ -392,7 +396,6 @@
         </div>
         <div class="charts-grid" id="serverEcoCharts" style="margin-bottom:0;"></div>
       </div>
-      <div class="panel" id="serverChristmasPanel"></div>
       <div class="panel">
         <div class="panel-title">
           <img class="mc-pixel" src="assets/icons/nether_star.png" alt=""/>
@@ -416,7 +419,10 @@
       </div>
     </section>
 
-    <!-- TAB 2: PLAYERS -->
+    <!-- TAB 2: EVENTS -->
+    <section id="viewEvents" class="hidden"></section>
+
+    <!-- TAB 3: PLAYERS -->
     <section id="viewPlayers" class="hidden">
       <div class="panel">
         <div class="panel-title">
@@ -436,6 +442,6 @@
 
   <div id="mcTooltip" class="mc-tooltip"></div>
   <script src="assets/js/enchants_data.js"></script>
-  <script src="assets/pages/stats.js?v=20261212a"></script>
+  <script src="assets/pages/stats.js?v=20261212b"></script>
 </body>
 </html>
