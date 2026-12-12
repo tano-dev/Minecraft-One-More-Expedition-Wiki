@@ -970,7 +970,7 @@
         <div class="hero-eyebrow" id="fishEyebrow">🎣 HỆ THỐNG CÂU CÁ RPG TOÀN DIỆN (LV.1 → LV.50)</div>
         <h2 class="hero-title" id="fishHeroTitle">Bách Khoa Toàn Thư Câu Cá & Thủy Quái</h2>
         <p class="hero-desc" id="fishHeroDesc">
-          Tra cứu toàn bộ <strong>112 Thủy Quái & Bosses</strong> (Overworld, Nether Lava & End Void), <strong>147 Vật Phẩm & Trang Bị</strong>, <strong>23 Cổ Vật (Artifacts)</strong>, <strong>94 Công Thức Chế Tạo</strong>, <strong>34 Quần Xã (Biomes)</strong> và <strong>43 Phù Phép Câu Cá</strong>.
+          Tra cứu toàn bộ <strong>112 Thủy Quái & Bosses</strong> (Overworld, Nether Lava & End Void), <strong>180 Vật Phẩm & Trang Bị</strong>, <strong>50 Cổ Vật (Artifacts)</strong>, <strong>78 Công Thức Chế Tạo</strong>, <strong>34 Quần Xã (Biomes)</strong>, <strong>44 Phù Phép Câu Cá</strong> và <strong>12 Nhiệm Vụ</strong>.
         </p>
       </div>
 
@@ -999,31 +999,38 @@
           <span class="num" style="color:#a78bfa;" id="statEnchants">44</span>
           <span class="lbl" id="lblEnchants">Enchants</span>
         </div>
+        <div class="stat-pill" onclick="switchMainTab('quests')">
+          <span class="num" style="color:#f472b6;" id="statQuests">12</span>
+          <span class="lbl" id="lblQuests">Nhiệm Vụ</span>
+        </div>
       </div>
     </section>
 
-    <!-- 7 Main Mode Tabs -->
+    <!-- 8 Main Mode Tabs -->
     <nav class="main-tabs-bar" id="mainTabsBar">
       <button class="mode-tab-btn active" data-tab="mobs" onclick="switchMainTab('mobs')">
-        🐙 <span id="tabMobsLbl">Thủy Quái & Bosses</span> <span class="badge-cnt">112</span>
+        🐙 <span id="tabMobsLbl">Thủy Quái & Bosses</span> <span class="badge-cnt" id="cntMobs">112</span>
       </button>
       <button class="mode-tab-btn" data-tab="items" onclick="switchMainTab('items')">
-        🎣 <span id="tabItemsLbl">Cần Câu, Vũ Khí & Giáp</span> <span class="badge-cnt">180</span>
+        🎣 <span id="tabItemsLbl">Cần Câu, Vũ Khí & Giáp</span> <span class="badge-cnt" id="cntItems">180</span>
       </button>
       <button class="mode-tab-btn" data-tab="artifacts" onclick="switchMainTab('artifacts')">
-        🏺 <span id="tabArtifactsLbl">Cổ Vật (Artifacts)</span> <span class="badge-cnt">50</span>
+        🏺 <span id="tabArtifactsLbl">Cổ Vật (Artifacts)</span> <span class="badge-cnt" id="cntArtifacts">50</span>
       </button>
       <button class="mode-tab-btn" data-tab="enchants" onclick="switchMainTab('enchants')">
-        ✨ <span id="tabEnchantsLbl">Phù Phép Câu Cá</span> <span class="badge-cnt">44</span>
+        ✨ <span id="tabEnchantsLbl">Phù Phép & Shop Sách</span> <span class="badge-cnt" id="cntEnchants">44</span>
       </button>
       <button class="mode-tab-btn" data-tab="recipes" onclick="switchMainTab('recipes')">
-        ⚒️ <span id="tabRecipesLbl">Công Thức Chế Tạo</span> <span class="badge-cnt">78</span>
+        ⚒️ <span id="tabRecipesLbl">Công Thức Chế Tạo</span> <span class="badge-cnt" id="cntRecipes">78</span>
       </button>
       <button class="mode-tab-btn" data-tab="biomes" onclick="switchMainTab('biomes')">
-        🌍 <span id="tabBiomesLbl">Bảng Tỉ Lệ Biomes</span> <span class="badge-cnt">34</span>
+        🌍 <span id="tabBiomesLbl">Bảng Tỉ Lệ Biomes</span> <span class="badge-cnt" id="cntBiomes">34</span>
+      </button>
+      <button class="mode-tab-btn" data-tab="quests" onclick="switchMainTab('quests')">
+        📜 <span id="tabQuestsLbl">Nhiệm Vụ Câu Cá</span> <span class="badge-cnt" id="cntQuests">12</span>
       </button>
       <button class="mode-tab-btn" data-tab="guide" onclick="switchMainTab('guide')">
-        ⚙️ <span id="tabGuideLbl">Cơ Chế & Config Độ Khó</span>
+        ⚙️ <span id="tabGuideLbl">Cơ Chế, Trần & Công Thức</span>
       </button>
     </nav>
 
@@ -1071,8 +1078,8 @@
     <div class="modal-dialog" id="modalDialogContent"></div>
   </div>
 
-  <script src="assets/js/fishing_data.js?v=20261212a"></script>
-  <script src="assets/js/enchants_data.js?v=20261212a"></script>
-  <script src="assets/pages/fishing.js?v=20261212a"></script>
+  <script src="assets/js/fishing_data.js?v=20261212b"></script>
+  <script src="assets/js/enchants_data.js?v=20261212b"></script>
+  <script src="assets/pages/fishing.js?v=20261212b"></script>
 </body>
 </html>

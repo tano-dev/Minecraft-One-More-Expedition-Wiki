@@ -20,9 +20,12 @@ window.FISHING_WIKI_DATA = {
       "is_mounted": false,
       "mount_info": null,
       "hp_val": 20.0,
+      "hp_effective": 20.0,
       "hp_display": "20 HP",
       "dmg_val": 0.0,
+      "dmg_effective": 0.0,
       "dmg_display": "0",
+      "dmg_eff_display": "0",
       "abilities": [],
       "drops": [
         {
@@ -103,9 +106,12 @@ window.FISHING_WIKI_DATA = {
       "is_mounted": false,
       "mount_info": null,
       "hp_val": 3.0,
+      "hp_effective": 3.0,
       "hp_display": "3 HP",
       "dmg_val": 0.0,
+      "dmg_effective": 0.0,
       "dmg_display": "0",
+      "dmg_eff_display": "0",
       "abilities": [],
       "drops": [
         {
@@ -236,9 +242,12 @@ window.FISHING_WIKI_DATA = {
       "is_mounted": false,
       "mount_info": null,
       "hp_val": 20.0,
+      "hp_effective": 20.0,
       "hp_display": "20 HP",
       "dmg_val": 0.0,
+      "dmg_effective": 0.0,
       "dmg_display": "0",
+      "dmg_eff_display": "0",
       "abilities": [],
       "drops": [
         {
@@ -304,9 +313,12 @@ window.FISHING_WIKI_DATA = {
       "is_mounted": false,
       "mount_info": null,
       "hp_val": 20.0,
+      "hp_effective": 20.0,
       "hp_display": "20 HP",
       "dmg_val": 0.0,
+      "dmg_effective": 0.0,
       "dmg_display": "0",
+      "dmg_eff_display": "0",
       "abilities": [],
       "drops": [
         {
@@ -356,9 +368,12 @@ window.FISHING_WIKI_DATA = {
       "is_mounted": false,
       "mount_info": null,
       "hp_val": 3.0,
+      "hp_effective": 3.0,
       "hp_display": "3 HP",
       "dmg_val": 0.0,
+      "dmg_effective": 0.0,
       "dmg_display": "0",
+      "dmg_eff_display": "0",
       "abilities": [],
       "drops": [
         {
@@ -489,9 +504,12 @@ window.FISHING_WIKI_DATA = {
       "is_mounted": false,
       "mount_info": null,
       "hp_val": 20.0,
+      "hp_effective": 20.0,
       "hp_display": "20 HP",
       "dmg_val": 0.0,
+      "dmg_effective": 0.0,
       "dmg_display": "0",
+      "dmg_eff_display": "0",
       "abilities": [],
       "drops": [
         {
@@ -562,9 +580,12 @@ window.FISHING_WIKI_DATA = {
       "is_mounted": false,
       "mount_info": null,
       "hp_val": 3.0,
+      "hp_effective": 3.0,
       "hp_display": "3 HP",
       "dmg_val": 0.0,
+      "dmg_effective": 0.0,
       "dmg_display": "0",
+      "dmg_eff_display": "0",
       "abilities": [],
       "drops": [
         {
@@ -695,9 +716,12 @@ window.FISHING_WIKI_DATA = {
       "is_mounted": false,
       "mount_info": null,
       "hp_val": 20.0,
+      "hp_effective": 20.0,
       "hp_display": "20 HP",
       "dmg_val": 0.0,
+      "dmg_effective": 0.0,
       "dmg_display": "0",
+      "dmg_eff_display": "0",
       "abilities": [],
       "drops": [
         {
@@ -758,9 +782,12 @@ window.FISHING_WIKI_DATA = {
       "is_mounted": false,
       "mount_info": null,
       "hp_val": 10.0,
+      "hp_effective": 10.0,
       "hp_display": "10 HP",
       "dmg_val": 0.0,
+      "dmg_effective": 0.0,
       "dmg_display": "0",
+      "dmg_eff_display": "0",
       "abilities": [],
       "drops": [
         {
@@ -891,9 +918,12 @@ window.FISHING_WIKI_DATA = {
       "is_mounted": false,
       "mount_info": null,
       "hp_val": 20.0,
+      "hp_effective": 20.0,
       "hp_display": "20 HP",
       "dmg_val": 0.0,
+      "dmg_effective": 0.0,
       "dmg_display": "0",
+      "dmg_eff_display": "0",
       "abilities": [],
       "drops": [
         {
@@ -927,9 +957,12 @@ window.FISHING_WIKI_DATA = {
       "is_mounted": false,
       "mount_info": null,
       "hp_val": 20.0,
+      "hp_effective": 20.0,
       "hp_display": "20 HP",
       "dmg_val": 0.0,
+      "dmg_effective": 0.0,
       "dmg_display": "0",
+      "dmg_eff_display": "0",
       "abilities": [],
       "drops": [
         {
@@ -969,9 +1002,12 @@ window.FISHING_WIKI_DATA = {
       "is_mounted": false,
       "mount_info": null,
       "hp_val": 10.0,
+      "hp_effective": 10.0,
       "hp_display": "10 HP",
       "dmg_val": 0.0,
+      "dmg_effective": 0.0,
       "dmg_display": "0",
+      "dmg_eff_display": "0",
       "abilities": [],
       "drops": [
         {
@@ -1021,9 +1057,12 @@ window.FISHING_WIKI_DATA = {
       "is_mounted": false,
       "mount_info": null,
       "hp_val": 20.0,
+      "hp_effective": 20.0,
       "hp_display": "20 HP",
       "dmg_val": 0.0,
+      "dmg_effective": 0.0,
       "dmg_display": "0",
+      "dmg_eff_display": "0",
       "abilities": [],
       "drops": [],
       "biomes": [
@@ -1056,9 +1095,12 @@ window.FISHING_WIKI_DATA = {
       "is_mounted": false,
       "mount_info": null,
       "hp_val": 10.0,
+      "hp_effective": 10.0,
       "hp_display": "10 HP",
       "dmg_val": 0.0,
+      "dmg_effective": 0.0,
       "dmg_display": "0",
+      "dmg_eff_display": "0",
       "abilities": [],
       "drops": [
         {
@@ -1103,9 +1145,12 @@ window.FISHING_WIKI_DATA = {
       "is_mounted": false,
       "mount_info": null,
       "hp_val": 10.0,
+      "hp_effective": 10.0,
       "hp_display": "10 HP",
       "dmg_val": 0.0,
+      "dmg_effective": 0.0,
       "dmg_display": "0",
+      "dmg_eff_display": "0",
       "abilities": [],
       "drops": [
         {
@@ -1156,9 +1201,12 @@ window.FISHING_WIKI_DATA = {
       "is_mounted": false,
       "mount_info": null,
       "hp_val": 20.0,
+      "hp_effective": 20.0,
       "hp_display": "20 HP",
       "dmg_val": 0.0,
+      "dmg_effective": 0.0,
       "dmg_display": "0",
+      "dmg_eff_display": "0",
       "abilities": [],
       "drops": [],
       "biomes": [
@@ -1191,9 +1239,12 @@ window.FISHING_WIKI_DATA = {
       "is_mounted": false,
       "mount_info": null,
       "hp_val": 20.0,
+      "hp_effective": 20.0,
       "hp_display": "20 HP",
       "dmg_val": 0.0,
+      "dmg_effective": 0.0,
       "dmg_display": "0",
+      "dmg_eff_display": "0",
       "abilities": [],
       "drops": [
         {
@@ -1233,9 +1284,12 @@ window.FISHING_WIKI_DATA = {
       "is_mounted": false,
       "mount_info": null,
       "hp_val": 14.0,
+      "hp_effective": 14.0,
       "hp_display": "14 HP",
       "dmg_val": 0.0,
+      "dmg_effective": 0.0,
       "dmg_display": "0",
+      "dmg_eff_display": "0",
       "abilities": [],
       "drops": [
         {
@@ -1295,9 +1349,12 @@ window.FISHING_WIKI_DATA = {
       "is_mounted": false,
       "mount_info": null,
       "hp_val": 20.0,
+      "hp_effective": 20.0,
       "hp_display": "20 HP",
       "dmg_val": 0.0,
+      "dmg_effective": 0.0,
       "dmg_display": "0",
+      "dmg_eff_display": "0",
       "abilities": [],
       "drops": [],
       "biomes": [
@@ -1330,9 +1387,12 @@ window.FISHING_WIKI_DATA = {
       "is_mounted": false,
       "mount_info": null,
       "hp_val": 20.0,
+      "hp_effective": 20.0,
       "hp_display": "20 HP",
       "dmg_val": 0.0,
+      "dmg_effective": 0.0,
       "dmg_display": "0",
+      "dmg_eff_display": "0",
       "abilities": [],
       "drops": [
         {
@@ -1372,9 +1432,12 @@ window.FISHING_WIKI_DATA = {
       "is_mounted": false,
       "mount_info": null,
       "hp_val": 30.0,
+      "hp_effective": 30.0,
       "hp_display": "30 HP",
       "dmg_val": 0.0,
+      "dmg_effective": 0.0,
       "dmg_display": "0",
+      "dmg_eff_display": "0",
       "abilities": [],
       "drops": [
         {
@@ -1419,9 +1482,12 @@ window.FISHING_WIKI_DATA = {
       "is_mounted": false,
       "mount_info": null,
       "hp_val": 20.0,
+      "hp_effective": 20.0,
       "hp_display": "20 HP",
       "dmg_val": 0.0,
+      "dmg_effective": 0.0,
       "dmg_display": "0",
+      "dmg_eff_display": "0",
       "abilities": [],
       "drops": [
         {
@@ -1455,9 +1521,12 @@ window.FISHING_WIKI_DATA = {
       "is_mounted": false,
       "mount_info": null,
       "hp_val": 3.0,
+      "hp_effective": 3.0,
       "hp_display": "3 HP",
       "dmg_val": 0.0,
+      "dmg_effective": 0.0,
       "dmg_display": "0",
+      "dmg_eff_display": "0",
       "abilities": [],
       "drops": [
         {
@@ -1538,9 +1607,12 @@ window.FISHING_WIKI_DATA = {
       "is_mounted": false,
       "mount_info": null,
       "hp_val": 30.0,
+      "hp_effective": 30.0,
       "hp_display": "30 HP",
       "dmg_val": 0.0,
+      "dmg_effective": 0.0,
       "dmg_display": "0",
+      "dmg_eff_display": "0",
       "abilities": [],
       "drops": [
         {
@@ -1590,9 +1662,12 @@ window.FISHING_WIKI_DATA = {
       "is_mounted": false,
       "mount_info": null,
       "hp_val": 20.0,
+      "hp_effective": 20.0,
       "hp_display": "20 HP",
       "dmg_val": 0.0,
+      "dmg_effective": 0.0,
       "dmg_display": "0",
+      "dmg_eff_display": "0",
       "abilities": [],
       "drops": [],
       "biomes": [
@@ -1630,9 +1705,12 @@ window.FISHING_WIKI_DATA = {
       "is_mounted": false,
       "mount_info": null,
       "hp_val": 14.0,
+      "hp_effective": 14.0,
       "hp_display": "14 HP",
       "dmg_val": 0.0,
+      "dmg_effective": 0.0,
       "dmg_display": "0",
+      "dmg_eff_display": "0",
       "abilities": [],
       "drops": [
         {
@@ -1678,9 +1756,12 @@ window.FISHING_WIKI_DATA = {
       "is_mounted": false,
       "mount_info": null,
       "hp_val": 20.0,
+      "hp_effective": 20.0,
       "hp_display": "20 HP",
       "dmg_val": 0.0,
+      "dmg_effective": 0.0,
       "dmg_display": "0",
+      "dmg_eff_display": "0",
       "abilities": [],
       "drops": [
         {
@@ -1720,9 +1801,12 @@ window.FISHING_WIKI_DATA = {
       "is_mounted": false,
       "mount_info": null,
       "hp_val": 20.0,
+      "hp_effective": 20.0,
       "hp_display": "20 HP",
       "dmg_val": 0.0,
+      "dmg_effective": 0.0,
       "dmg_display": "0",
+      "dmg_eff_display": "0",
       "abilities": [],
       "drops": [
         {
@@ -1762,9 +1846,12 @@ window.FISHING_WIKI_DATA = {
       "is_mounted": false,
       "mount_info": null,
       "hp_val": 20.0,
+      "hp_effective": 20.0,
       "hp_display": "20 HP",
       "dmg_val": 0.0,
+      "dmg_effective": 0.0,
       "dmg_display": "0",
+      "dmg_eff_display": "0",
       "abilities": [],
       "drops": [
         {
@@ -1798,9 +1885,12 @@ window.FISHING_WIKI_DATA = {
       "is_mounted": false,
       "mount_info": null,
       "hp_val": 20.0,
+      "hp_effective": 20.0,
       "hp_display": "20 HP",
       "dmg_val": 0.0,
+      "dmg_effective": 0.0,
       "dmg_display": "0",
+      "dmg_eff_display": "0",
       "abilities": [],
       "drops": [
         {
@@ -1834,9 +1924,12 @@ window.FISHING_WIKI_DATA = {
       "is_mounted": false,
       "mount_info": null,
       "hp_val": 20.0,
+      "hp_effective": 20.0,
       "hp_display": "20 HP",
       "dmg_val": 0.0,
+      "dmg_effective": 0.0,
       "dmg_display": "0",
+      "dmg_eff_display": "0",
       "abilities": [],
       "drops": [
         {
@@ -1870,9 +1963,12 @@ window.FISHING_WIKI_DATA = {
       "is_mounted": false,
       "mount_info": null,
       "hp_val": 20.0,
+      "hp_effective": 20.0,
       "hp_display": "20 HP (1x)",
       "dmg_val": 4.199999999999999,
+      "dmg_effective": 3.1,
       "dmg_display": "0.7x Vanilla",
+      "dmg_eff_display": "3.1 (Gốc 4.2)",
       "abilities": [],
       "drops": [
         {
@@ -2023,9 +2119,12 @@ window.FISHING_WIKI_DATA = {
       "is_mounted": false,
       "mount_info": null,
       "hp_val": 16.0,
+      "hp_effective": 16.0,
       "hp_display": "16 HP",
       "dmg_val": 6.0,
+      "dmg_effective": 4.5,
       "dmg_display": "Vanilla",
+      "dmg_eff_display": "4.5 (Gốc 6)",
       "abilities": [],
       "drops": [
         {
@@ -2065,9 +2164,12 @@ window.FISHING_WIKI_DATA = {
       "is_mounted": false,
       "mount_info": null,
       "hp_val": 20.0,
+      "hp_effective": 20.0,
       "hp_display": "20 HP",
       "dmg_val": 9.0,
+      "dmg_effective": 6.8,
       "dmg_display": "1.5x Vanilla",
+      "dmg_eff_display": "6.8 (Gốc 9)",
       "abilities": [],
       "drops": [
         {
@@ -2112,9 +2214,12 @@ window.FISHING_WIKI_DATA = {
       "is_mounted": false,
       "mount_info": null,
       "hp_val": 16.0,
+      "hp_effective": 16.0,
       "hp_display": "16 HP",
       "dmg_val": 6.0,
+      "dmg_effective": 4.5,
       "dmg_display": "Vanilla",
+      "dmg_eff_display": "4.5 (Gốc 6)",
       "abilities": [],
       "drops": [
         {
@@ -2154,9 +2259,12 @@ window.FISHING_WIKI_DATA = {
       "is_mounted": false,
       "mount_info": null,
       "hp_val": 20.0,
+      "hp_effective": 20.0,
       "hp_display": "20 HP",
       "dmg_val": 12.0,
+      "dmg_effective": 9.0,
       "dmg_display": "2x Vanilla",
+      "dmg_eff_display": "9 (Gốc 12)",
       "abilities": [],
       "drops": [
         {
@@ -2206,9 +2314,12 @@ window.FISHING_WIKI_DATA = {
       "is_mounted": false,
       "mount_info": null,
       "hp_val": 40.0,
+      "hp_effective": 40.0,
       "hp_display": "40 HP",
       "dmg_val": 8.4,
+      "dmg_effective": 6.3,
       "dmg_display": "8.4 (Aggro)",
+      "dmg_eff_display": "6.3 (Gốc 8.4)",
       "abilities": [],
       "drops": [],
       "biomes": [
@@ -2241,9 +2352,12 @@ window.FISHING_WIKI_DATA = {
       "is_mounted": false,
       "mount_info": null,
       "hp_val": 24.0,
+      "hp_effective": 24.0,
       "hp_display": "24 HP (2x)",
       "dmg_val": 9.0,
+      "dmg_effective": 6.8,
       "dmg_display": "1.5x Vanilla",
+      "dmg_eff_display": "6.8 (Gốc 9)",
       "abilities": [],
       "drops": [
         {
@@ -2289,9 +2403,12 @@ window.FISHING_WIKI_DATA = {
       "is_mounted": false,
       "mount_info": null,
       "hp_val": 30.0,
+      "hp_effective": 30.0,
       "hp_display": "30 HP (1x)",
       "dmg_val": 4.199999999999999,
+      "dmg_effective": 3.1,
       "dmg_display": "0.7x Vanilla",
+      "dmg_eff_display": "3.1 (Gốc 4.2)",
       "abilities": [],
       "drops": [
         {
@@ -2442,9 +2559,12 @@ window.FISHING_WIKI_DATA = {
       "is_mounted": false,
       "mount_info": null,
       "hp_val": 45.0,
+      "hp_effective": 45.0,
       "hp_display": "45 HP",
       "dmg_val": 7.0,
+      "dmg_effective": 5.2,
       "dmg_display": "7 (Aggro)",
+      "dmg_eff_display": "5.2 (Gốc 7)",
       "abilities": [],
       "drops": [
         {
@@ -2490,9 +2610,12 @@ window.FISHING_WIKI_DATA = {
       "is_mounted": false,
       "mount_info": null,
       "hp_val": 40.0,
+      "hp_effective": 40.0,
       "hp_display": "40 HP (2x)",
       "dmg_val": 12.600000000000001,
+      "dmg_effective": 9.5,
       "dmg_display": "2.1x Vanilla",
+      "dmg_eff_display": "9.5 (Gốc 12.6)",
       "abilities": [],
       "drops": [
         {
@@ -2537,9 +2660,12 @@ window.FISHING_WIKI_DATA = {
       "is_mounted": false,
       "mount_info": null,
       "hp_val": 75.0,
+      "hp_effective": 75.0,
       "hp_display": "75 HP",
       "dmg_val": 9.0,
+      "dmg_effective": 6.8,
       "dmg_display": "9",
+      "dmg_eff_display": "6.8 (Gốc 9)",
       "abilities": [
         {
           "id": "INK_CLOUD",
@@ -2586,9 +2712,12 @@ window.FISHING_WIKI_DATA = {
       "is_mounted": false,
       "mount_info": null,
       "hp_val": 24.0,
+      "hp_effective": 24.0,
       "hp_display": "24 HP (3x)",
       "dmg_val": 12.600000000000001,
+      "dmg_effective": 9.5,
       "dmg_display": "2.1x Vanilla",
+      "dmg_eff_display": "9.5 (Gốc 12.6)",
       "abilities": [],
       "drops": [
         {
@@ -2634,9 +2763,12 @@ window.FISHING_WIKI_DATA = {
       "is_mounted": false,
       "mount_info": null,
       "hp_val": 20.0,
+      "hp_effective": 20.0,
       "hp_display": "20 HP",
       "dmg_val": 6.0,
+      "dmg_effective": 4.5,
       "dmg_display": "Vanilla",
+      "dmg_eff_display": "4.5 (Gốc 6)",
       "abilities": [
         {
           "id": "MINI_BLAST",
@@ -2683,9 +2815,12 @@ window.FISHING_WIKI_DATA = {
       "is_mounted": false,
       "mount_info": null,
       "hp_val": 40.0,
+      "hp_effective": 40.0,
       "hp_display": "40 HP (2x)",
       "dmg_val": 4.199999999999999,
+      "dmg_effective": 3.1,
       "dmg_display": "0.7x Vanilla",
+      "dmg_eff_display": "3.1 (Gốc 4.2)",
       "abilities": [],
       "drops": [
         {
@@ -2731,9 +2866,12 @@ window.FISHING_WIKI_DATA = {
       "is_mounted": false,
       "mount_info": null,
       "hp_val": 16.0,
+      "hp_effective": 16.0,
       "hp_display": "16 HP",
       "dmg_val": 12.600000000000001,
+      "dmg_effective": 9.5,
       "dmg_display": "2.1x Vanilla",
+      "dmg_eff_display": "9.5 (Gốc 12.6)",
       "abilities": [],
       "drops": [
         {
@@ -2773,9 +2911,12 @@ window.FISHING_WIKI_DATA = {
       "is_mounted": false,
       "mount_info": null,
       "hp_val": 60.0,
+      "hp_effective": 60.0,
       "hp_display": "60 HP",
       "dmg_val": 8.399999999999999,
+      "dmg_effective": 6.3,
       "dmg_display": "1.4x Vanilla",
+      "dmg_eff_display": "6.3 (Gốc 8.4)",
       "abilities": [],
       "drops": [
         {
@@ -2846,9 +2987,12 @@ window.FISHING_WIKI_DATA = {
       "is_mounted": false,
       "mount_info": null,
       "hp_val": 42.0,
+      "hp_effective": 42.0,
       "hp_display": "42 HP",
       "dmg_val": 6.0,
+      "dmg_effective": 4.5,
       "dmg_display": "Vanilla",
+      "dmg_eff_display": "4.5 (Gốc 6)",
       "abilities": [],
       "drops": [
         {
@@ -2918,9 +3062,12 @@ window.FISHING_WIKI_DATA = {
       "is_mounted": false,
       "mount_info": null,
       "hp_val": 60.0,
+      "hp_effective": 60.0,
       "hp_display": "2x PILLAGER (20 HP) + 1x VINDICATOR (20 HP)",
       "dmg_val": 6.0,
+      "dmg_effective": 4.5,
       "dmg_display": "Vanilla",
+      "dmg_eff_display": "4.5 (Gốc 6)",
       "abilities": [],
       "drops": [
         {
@@ -2975,9 +3122,12 @@ window.FISHING_WIKI_DATA = {
       "is_mounted": false,
       "mount_info": null,
       "hp_val": 45.0,
+      "hp_effective": 45.0,
       "hp_display": "45 HP (1.5x)",
       "dmg_val": 12.600000000000001,
+      "dmg_effective": 9.5,
       "dmg_display": "2.1x Vanilla",
+      "dmg_eff_display": "9.5 (Gốc 12.6)",
       "abilities": [],
       "drops": [
         {
@@ -3027,9 +3177,12 @@ window.FISHING_WIKI_DATA = {
       "is_mounted": false,
       "mount_info": null,
       "hp_val": 95.0,
+      "hp_effective": 95.0,
       "hp_display": "95 HP",
       "dmg_val": 11.0,
+      "dmg_effective": 8.2,
       "dmg_display": "11",
+      "dmg_eff_display": "8.2 (Gốc 11)",
       "abilities": [
         {
           "id": "FROST_BEAM",
@@ -3086,9 +3239,12 @@ window.FISHING_WIKI_DATA = {
       "is_mounted": false,
       "mount_info": null,
       "hp_val": 300.0,
+      "hp_effective": 300.0,
       "hp_display": "300 HP",
       "dmg_val": 5.25,
+      "dmg_effective": 3.9,
       "dmg_display": "0.875x Vanilla",
+      "dmg_eff_display": "3.9 (Gốc 5.25)",
       "abilities": [
         {
           "id": "GROUND_SLAM",
@@ -3150,9 +3306,12 @@ window.FISHING_WIKI_DATA = {
       "is_mounted": false,
       "mount_info": null,
       "hp_val": 52.0,
+      "hp_effective": 52.0,
       "hp_display": "52 HP (2x)",
       "dmg_val": 8.4,
+      "dmg_effective": 6.3,
       "dmg_display": "8.4 (Aggro)",
+      "dmg_eff_display": "6.3 (Gốc 8.4)",
       "abilities": [],
       "drops": [
         {
@@ -3192,9 +3351,12 @@ window.FISHING_WIKI_DATA = {
       "is_mounted": false,
       "mount_info": null,
       "hp_val": 67.2,
+      "hp_effective": 67.2,
       "hp_display": "67.2 HP (0.84x)",
       "dmg_val": 13.200000000000001,
+      "dmg_effective": 9.9,
       "dmg_display": "2.2x Vanilla",
+      "dmg_eff_display": "9.9 (Gốc 13.2)",
       "abilities": [],
       "drops": [
         {
@@ -3345,9 +3507,12 @@ window.FISHING_WIKI_DATA = {
       "is_mounted": false,
       "mount_info": null,
       "hp_val": 130.0,
+      "hp_effective": 130.0,
       "hp_display": "130 HP (1.3x)",
       "dmg_val": 9.899999999999999,
+      "dmg_effective": 7.4,
       "dmg_display": "1.65x Vanilla",
+      "dmg_eff_display": "7.4 (Gốc 9.9)",
       "abilities": [],
       "drops": [
         {
@@ -3387,9 +3552,12 @@ window.FISHING_WIKI_DATA = {
       "is_mounted": false,
       "mount_info": null,
       "hp_val": 255.0,
+      "hp_effective": 255.0,
       "hp_display": "3x CREAKING (85 HP)",
       "dmg_val": 6.0,
+      "dmg_effective": 4.5,
       "dmg_display": "Vanilla",
+      "dmg_eff_display": "4.5 (Gốc 6)",
       "abilities": [
         {
           "id": "INK_CLOUD",
@@ -3441,9 +3609,12 @@ window.FISHING_WIKI_DATA = {
         "mount_hp": 80
       },
       "hp_val": 400.0,
+      "hp_effective": 400.0,
       "hp_display": "400 HP (Boss 320 / Thú cưỡi 80)",
       "dmg_val": 13.200000000000001,
+      "dmg_effective": 9.9,
       "dmg_display": "2.2x Vanilla",
+      "dmg_eff_display": "9.9 (Gốc 13.2)",
       "abilities": [
         {
           "id": "DUNE_BEAM",
@@ -3495,9 +3666,12 @@ window.FISHING_WIKI_DATA = {
       "is_mounted": false,
       "mount_info": null,
       "hp_val": 80.0,
+      "hp_effective": 80.0,
       "hp_display": "2x PILLAGER (20 HP) + 1x VINDICATOR (20 HP) + 1x EVOKER (20 HP)",
       "dmg_val": 6.0,
+      "dmg_effective": 4.5,
       "dmg_display": "Vanilla",
+      "dmg_eff_display": "4.5 (Gốc 6)",
       "abilities": [],
       "drops": [
         {
@@ -3552,9 +3726,12 @@ window.FISHING_WIKI_DATA = {
       "is_mounted": false,
       "mount_info": null,
       "hp_val": 220.0,
+      "hp_effective": 220.0,
       "hp_display": "220 HP",
       "dmg_val": 14.0,
+      "dmg_effective": 10.5,
       "dmg_display": "14",
+      "dmg_eff_display": "10.5 (Gốc 14)",
       "abilities": [
         {
           "id": "VULTURE_MISSILE",
@@ -3601,9 +3778,12 @@ window.FISHING_WIKI_DATA = {
       "is_mounted": false,
       "mount_info": null,
       "hp_val": 180.0,
+      "hp_effective": 180.0,
       "hp_display": "180 HP",
       "dmg_val": 12.0,
+      "dmg_effective": 9.0,
       "dmg_display": "12 (Aggro)",
+      "dmg_eff_display": "9 (Gốc 12)",
       "abilities": [],
       "drops": [
         {
@@ -3673,9 +3853,12 @@ window.FISHING_WIKI_DATA = {
         "mount_hp": 61
       },
       "hp_val": 304.0,
+      "hp_effective": 304.0,
       "hp_display": "304 HP (Boss 243 / Thú cưỡi 61)",
       "dmg_val": 6.0,
+      "dmg_effective": 4.5,
       "dmg_display": "Vanilla",
+      "dmg_eff_display": "4.5 (Gốc 6)",
       "abilities": [
         {
           "id": "TEMPLE_RITUAL",
@@ -3728,9 +3911,12 @@ window.FISHING_WIKI_DATA = {
       "is_mounted": false,
       "mount_info": null,
       "hp_val": 580.0,
+      "hp_effective": 580.0,
       "hp_display": "580 HP",
       "dmg_val": 12.600000000000001,
+      "dmg_effective": 9.5,
       "dmg_display": "2.1x Vanilla",
+      "dmg_eff_display": "9.5 (Gốc 12.6)",
       "abilities": [
         {
           "id": "KING_SLIME_SPLASH",
@@ -3794,9 +3980,12 @@ window.FISHING_WIKI_DATA = {
         "mount_hp": 100
       },
       "hp_val": 500.0,
+      "hp_effective": 500.0,
       "hp_display": "500 HP (Boss 400 / Thú cưỡi 100)",
       "dmg_val": 6.0,
+      "dmg_effective": 4.5,
       "dmg_display": "Vanilla",
+      "dmg_eff_display": "4.5 (Gốc 6)",
       "abilities": [
         {
           "id": "INK_CLOUD",
@@ -3849,9 +4038,12 @@ window.FISHING_WIKI_DATA = {
       "is_mounted": false,
       "mount_info": null,
       "hp_val": 6.0,
+      "hp_effective": 6.0,
       "hp_display": "6 HP (2x)",
       "dmg_val": 0.0,
+      "dmg_effective": 0.0,
       "dmg_display": "0",
+      "dmg_eff_display": "0",
       "abilities": [],
       "drops": [
         {
@@ -3891,9 +4083,12 @@ window.FISHING_WIKI_DATA = {
       "is_mounted": false,
       "mount_info": null,
       "hp_val": 6.0,
+      "hp_effective": 6.0,
       "hp_display": "6 HP (2x)",
       "dmg_val": 0.0,
+      "dmg_effective": 0.0,
       "dmg_display": "0",
+      "dmg_eff_display": "0",
       "abilities": [],
       "drops": [
         {
@@ -3953,9 +4148,12 @@ window.FISHING_WIKI_DATA = {
       "is_mounted": false,
       "mount_info": null,
       "hp_val": 32.0,
+      "hp_effective": 32.0,
       "hp_display": "32 HP (2x)",
       "dmg_val": 0.0,
+      "dmg_effective": 0.0,
       "dmg_display": "0",
+      "dmg_eff_display": "0",
       "abilities": [],
       "drops": [
         {
@@ -4015,9 +4213,12 @@ window.FISHING_WIKI_DATA = {
       "is_mounted": false,
       "mount_info": null,
       "hp_val": 50.0,
+      "hp_effective": 50.0,
       "hp_display": "50 HP (2.5x)",
       "dmg_val": 0.0,
+      "dmg_effective": 0.0,
       "dmg_display": "0",
+      "dmg_eff_display": "0",
       "abilities": [],
       "drops": [
         {
@@ -4057,9 +4258,12 @@ window.FISHING_WIKI_DATA = {
       "is_mounted": false,
       "mount_info": null,
       "hp_val": 24.0,
+      "hp_effective": 24.0,
       "hp_display": "24 HP (3x)",
       "dmg_val": 0.0,
+      "dmg_effective": 0.0,
       "dmg_display": "0",
+      "dmg_eff_display": "0",
       "abilities": [],
       "drops": [
         {
@@ -4099,9 +4303,12 @@ window.FISHING_WIKI_DATA = {
       "is_mounted": false,
       "mount_info": null,
       "hp_val": 70.0,
+      "hp_effective": 70.0,
       "hp_display": "70 HP (3.5x)",
       "dmg_val": 12.600000000000001,
+      "dmg_effective": 9.5,
       "dmg_display": "2.1x Vanilla",
+      "dmg_eff_display": "9.5 (Gốc 12.6)",
       "abilities": [
         {
           "id": "EMBER_VOLLEY",
@@ -4174,9 +4381,12 @@ window.FISHING_WIKI_DATA = {
       "is_mounted": false,
       "mount_info": null,
       "hp_val": 50.0,
+      "hp_effective": 50.0,
       "hp_display": "50 HP (2.5x)",
       "dmg_val": 0.0,
+      "dmg_effective": 0.0,
       "dmg_display": "0",
+      "dmg_eff_display": "0",
       "abilities": [],
       "drops": [
         {
@@ -4216,9 +4426,12 @@ window.FISHING_WIKI_DATA = {
       "is_mounted": false,
       "mount_info": null,
       "hp_val": 20.0,
+      "hp_effective": 20.0,
       "hp_display": "20 HP (2x)",
       "dmg_val": 0.0,
+      "dmg_effective": 0.0,
       "dmg_display": "0",
+      "dmg_eff_display": "0",
       "abilities": [],
       "drops": [
         {
@@ -4258,9 +4471,12 @@ window.FISHING_WIKI_DATA = {
       "is_mounted": false,
       "mount_info": null,
       "hp_val": 40.0,
+      "hp_effective": 40.0,
       "hp_display": "40 HP (2x)",
       "dmg_val": 0.0,
+      "dmg_effective": 0.0,
       "dmg_display": "0",
+      "dmg_eff_display": "0",
       "abilities": [],
       "drops": [
         {
@@ -4300,9 +4516,12 @@ window.FISHING_WIKI_DATA = {
       "is_mounted": false,
       "mount_info": null,
       "hp_val": 64.0,
+      "hp_effective": 64.0,
       "hp_display": "64 HP (4x)",
       "dmg_val": 21.0,
+      "dmg_effective": 15.8,
       "dmg_display": "3.5x Vanilla",
+      "dmg_eff_display": "15.8 (Gốc 21)",
       "abilities": [
         {
           "id": "MAGMA_BURST",
@@ -4381,9 +4600,12 @@ window.FISHING_WIKI_DATA = {
       "is_mounted": false,
       "mount_info": null,
       "hp_val": 6.0,
+      "hp_effective": 6.0,
       "hp_display": "6 HP (2x)",
       "dmg_val": 0.0,
+      "dmg_effective": 0.0,
       "dmg_display": "0",
+      "dmg_eff_display": "0",
       "abilities": [],
       "drops": [
         {
@@ -4423,9 +4645,12 @@ window.FISHING_WIKI_DATA = {
       "is_mounted": false,
       "mount_info": null,
       "hp_val": 20.0,
+      "hp_effective": 20.0,
       "hp_display": "20 HP (2.5x)",
       "dmg_val": 0.0,
+      "dmg_effective": 0.0,
       "dmg_display": "0",
+      "dmg_eff_display": "0",
       "abilities": [],
       "drops": [
         {
@@ -4465,9 +4690,12 @@ window.FISHING_WIKI_DATA = {
       "is_mounted": false,
       "mount_info": null,
       "hp_val": 140.0,
+      "hp_effective": 140.0,
       "hp_display": "140 HP (3.5x)",
       "dmg_val": 10.5,
+      "dmg_effective": 7.9,
       "dmg_display": "1.75x Vanilla",
+      "dmg_eff_display": "7.9 (Gốc 10.5)",
       "abilities": [
         {
           "id": "HOGLIN_FLAMETHROWER",
@@ -4520,9 +4748,12 @@ window.FISHING_WIKI_DATA = {
       "is_mounted": false,
       "mount_info": null,
       "hp_val": 60.0,
+      "hp_effective": 60.0,
       "hp_display": "60 HP (3x)",
       "dmg_val": 14.700000000000001,
+      "dmg_effective": 11.0,
       "dmg_display": "2.45x Vanilla",
+      "dmg_eff_display": "11 (Gốc 14.7)",
       "abilities": [],
       "drops": [
         {
@@ -4567,9 +4798,12 @@ window.FISHING_WIKI_DATA = {
         "mount_hp": 136
       },
       "hp_val": 680.0,
+      "hp_effective": 680.0,
       "hp_display": "680 HP (Boss 544 / Thú cưỡi 136)",
       "dmg_val": 14.0,
+      "dmg_effective": 10.5,
       "dmg_display": "14",
+      "dmg_eff_display": "10.5 (Gốc 14)",
       "abilities": [
         {
           "id": "SPECTRAL_CHARGE",
@@ -4655,9 +4889,12 @@ window.FISHING_WIKI_DATA = {
       "is_mounted": false,
       "mount_info": null,
       "hp_val": 135.0,
+      "hp_effective": 135.0,
       "hp_display": "135 HP (6.75x)",
       "dmg_val": 9.45,
+      "dmg_effective": 7.1,
       "dmg_display": "1.575x Vanilla",
+      "dmg_eff_display": "7.1 (Gốc 9.45)",
       "abilities": [
         {
           "id": "SOUL_RUPTURE",
@@ -4716,9 +4953,12 @@ window.FISHING_WIKI_DATA = {
       "is_mounted": false,
       "mount_info": null,
       "hp_val": 120.0,
+      "hp_effective": 120.0,
       "hp_display": "120 HP (3x)",
       "dmg_val": 7.14,
+      "dmg_effective": 5.4,
       "dmg_display": "1.19x Vanilla",
+      "dmg_eff_display": "5.4 (Gốc 7.14)",
       "abilities": [
         {
           "id": "WARPED_ENDERMAN_GAZE",
@@ -4771,9 +5011,12 @@ window.FISHING_WIKI_DATA = {
       "is_mounted": false,
       "mount_info": null,
       "hp_val": 450.0,
+      "hp_effective": 450.0,
       "hp_display": "450 HP",
       "dmg_val": 16.0,
+      "dmg_effective": 12.0,
       "dmg_display": "16 (Aggro)",
+      "dmg_eff_display": "12 (Gốc 16)",
       "abilities": [
         {
           "id": "TIDAL_PULL",
@@ -4863,9 +5106,12 @@ window.FISHING_WIKI_DATA = {
       "is_mounted": false,
       "mount_info": null,
       "hp_val": 100.0,
+      "hp_effective": 100.0,
       "hp_display": "2x PILLAGER (20 HP) + 1x VINDICATOR (20 HP) + 1x EVOKER (20 HP) + 1x RAVAGER (20 HP)",
       "dmg_val": 6.0,
+      "dmg_effective": 4.5,
       "dmg_display": "Vanilla",
+      "dmg_eff_display": "4.5 (Gốc 6)",
       "abilities": [],
       "drops": [
         {
@@ -4926,9 +5172,12 @@ window.FISHING_WIKI_DATA = {
       "is_mounted": false,
       "mount_info": null,
       "hp_val": 850.0,
+      "hp_effective": 850.0,
       "hp_display": "850 HP",
       "dmg_val": 18.0,
+      "dmg_effective": 13.5,
       "dmg_display": "18",
+      "dmg_eff_display": "13.5 (Gốc 18)",
       "abilities": [
         {
           "id": "DARK_RITUAL",
@@ -4993,9 +5242,12 @@ window.FISHING_WIKI_DATA = {
       "is_mounted": false,
       "mount_info": null,
       "hp_val": 200.0,
+      "hp_effective": 200.0,
       "hp_display": "200 HP (2x)",
       "dmg_val": 4.199999999999999,
+      "dmg_effective": 3.1,
       "dmg_display": "0.7x Vanilla",
+      "dmg_eff_display": "3.1 (Gốc 4.2)",
       "abilities": [
         {
           "id": "MAGMA_EYE_LASERS",
@@ -5048,9 +5300,12 @@ window.FISHING_WIKI_DATA = {
       "is_mounted": false,
       "mount_info": null,
       "hp_val": 80.0,
+      "hp_effective": 80.0,
       "hp_display": "3x PIGLIN (20 HP) + 1x PIGLIN_BRUTE (20 HP)",
       "dmg_val": 6.0,
+      "dmg_effective": 4.5,
       "dmg_display": "Vanilla",
+      "dmg_eff_display": "4.5 (Gốc 6)",
       "abilities": [],
       "drops": [
         {
@@ -5096,9 +5351,12 @@ window.FISHING_WIKI_DATA = {
       "is_mounted": false,
       "mount_info": null,
       "hp_val": 600.0,
+      "hp_effective": 600.0,
       "hp_display": "600 HP",
       "dmg_val": 6.0,
+      "dmg_effective": 4.5,
       "dmg_display": "Vanilla",
+      "dmg_eff_display": "4.5 (Gốc 6)",
       "abilities": [
         {
           "id": "BLOOD_TONGUE",
@@ -5162,9 +5420,12 @@ window.FISHING_WIKI_DATA = {
         "mount_hp": 180
       },
       "hp_val": 900.0,
+      "hp_effective": 900.0,
       "hp_display": "900 HP (Boss 720 / Thú cưỡi 180)",
       "dmg_val": 20.0,
+      "dmg_effective": 15.0,
       "dmg_display": "20",
+      "dmg_eff_display": "15 (Gốc 20)",
       "abilities": [
         {
           "id": "POSEIDON_WAVE",
@@ -5266,9 +5527,12 @@ window.FISHING_WIKI_DATA = {
       "is_mounted": false,
       "mount_info": null,
       "hp_val": 910.0,
+      "hp_effective": 910.0,
       "hp_display": "2x GHAST (455 HP)",
       "dmg_val": 6.0,
+      "dmg_effective": 4.5,
       "dmg_display": "Vanilla",
+      "dmg_eff_display": "4.5 (Gốc 6)",
       "abilities": [
         {
           "id": "WAILING_TWIN_LASER",
@@ -5327,9 +5591,12 @@ window.FISHING_WIKI_DATA = {
       "is_mounted": false,
       "mount_info": null,
       "hp_val": 3.0,
+      "hp_effective": 3.0,
       "hp_display": "3 HP",
       "dmg_val": 0.0,
+      "dmg_effective": 0.0,
       "dmg_display": "0",
+      "dmg_eff_display": "0",
       "abilities": [],
       "drops": [
         {
@@ -5400,9 +5667,12 @@ window.FISHING_WIKI_DATA = {
       "is_mounted": false,
       "mount_info": null,
       "hp_val": 3.0,
+      "hp_effective": 3.0,
       "hp_display": "3 HP",
       "dmg_val": 0.0,
+      "dmg_effective": 0.0,
       "dmg_display": "0",
+      "dmg_eff_display": "0",
       "abilities": [],
       "drops": [
         {
@@ -5473,9 +5743,12 @@ window.FISHING_WIKI_DATA = {
       "is_mounted": false,
       "mount_info": null,
       "hp_val": 110.0,
+      "hp_effective": 110.0,
       "hp_display": "110 HP",
       "dmg_val": 11.0,
+      "dmg_effective": 8.2,
       "dmg_display": "11 (Aggro)",
+      "dmg_eff_display": "8.2 (Gốc 11)",
       "abilities": [
         {
           "id": "EVENT_HORIZON_PULL",
@@ -5533,9 +5806,12 @@ window.FISHING_WIKI_DATA = {
       "is_mounted": false,
       "mount_info": null,
       "hp_val": 80.0,
+      "hp_effective": 80.0,
       "hp_display": "80 HP",
       "dmg_val": 9.0,
+      "dmg_effective": 6.8,
       "dmg_display": "9",
+      "dmg_eff_display": "6.8 (Gốc 9)",
       "abilities": [],
       "drops": [
         {
@@ -5580,9 +5856,12 @@ window.FISHING_WIKI_DATA = {
       "is_mounted": false,
       "mount_info": null,
       "hp_val": 285.0,
+      "hp_effective": 285.0,
       "hp_display": "3x ENDERMITE (95 HP)",
       "dmg_val": 6.0,
+      "dmg_effective": 4.5,
       "dmg_display": "Vanilla",
+      "dmg_eff_display": "4.5 (Gốc 6)",
       "abilities": [],
       "drops": [
         {
@@ -5628,9 +5907,12 @@ window.FISHING_WIKI_DATA = {
       "is_mounted": false,
       "mount_info": null,
       "hp_val": 120.0,
+      "hp_effective": 120.0,
       "hp_display": "120 HP",
       "dmg_val": 12.0,
+      "dmg_effective": 9.0,
       "dmg_display": "12",
+      "dmg_eff_display": "9 (Gốc 12)",
       "abilities": [
         {
           "id": "VULTURE_MISSILE",
@@ -5693,9 +5975,12 @@ window.FISHING_WIKI_DATA = {
       "is_mounted": false,
       "mount_info": null,
       "hp_val": 700.0,
+      "hp_effective": 700.0,
       "hp_display": "700 HP",
       "dmg_val": 4.2504,
+      "dmg_effective": 3.2,
       "dmg_display": "0.7084x Vanilla",
+      "dmg_eff_display": "3.2 (Gốc 4.2504)",
       "abilities": [
         {
           "id": "RIFTBOUND_GAZE",
@@ -5754,9 +6039,12 @@ window.FISHING_WIKI_DATA = {
       "is_mounted": false,
       "mount_info": null,
       "hp_val": 280.0,
+      "hp_effective": 280.0,
       "hp_display": "280 HP",
       "dmg_val": 15.0,
+      "dmg_effective": 11.2,
       "dmg_display": "15 (Aggro)",
+      "dmg_eff_display": "11.2 (Gốc 15)",
       "abilities": [
         {
           "id": "FROST_BEAM",
@@ -5815,9 +6103,12 @@ window.FISHING_WIKI_DATA = {
       "is_mounted": false,
       "mount_info": null,
       "hp_val": 240.0,
+      "hp_effective": 240.0,
       "hp_display": "240 HP",
       "dmg_val": 15.0,
+      "dmg_effective": 11.2,
       "dmg_display": "15",
+      "dmg_eff_display": "11.2 (Gốc 15)",
       "abilities": [
         {
           "id": "CRYSTAL_SHARD_VOLLEY",
@@ -5886,9 +6177,12 @@ window.FISHING_WIKI_DATA = {
         "mount_hp": 130
       },
       "hp_val": 650.0,
+      "hp_effective": 650.0,
       "hp_display": "650 HP (Boss 520 / Thú cưỡi 130)",
       "dmg_val": 6.300000000000001,
+      "dmg_effective": 4.7,
       "dmg_display": "1.05x Vanilla",
+      "dmg_eff_display": "4.7 (Gốc 6.3)",
       "abilities": [
         {
           "id": "BLOOD_YOKE",
@@ -5953,9 +6247,12 @@ window.FISHING_WIKI_DATA = {
       "is_mounted": false,
       "mount_info": null,
       "hp_val": 380.0,
+      "hp_effective": 380.0,
       "hp_display": "380 HP",
       "dmg_val": 17.0,
+      "dmg_effective": 12.8,
       "dmg_display": "17",
+      "dmg_eff_display": "12.8 (Gốc 17)",
       "abilities": [
         {
           "id": "FIRE_GEYSERS",
@@ -6014,9 +6311,12 @@ window.FISHING_WIKI_DATA = {
       "is_mounted": false,
       "mount_info": null,
       "hp_val": 260.0,
+      "hp_effective": 260.0,
       "hp_display": "260 HP",
       "dmg_val": 14.0,
+      "dmg_effective": 10.5,
       "dmg_display": "14",
+      "dmg_eff_display": "10.5 (Gốc 14)",
       "abilities": [
         {
           "id": "CRYSTAL_SHARD_VOLLEY",
@@ -6085,9 +6385,12 @@ window.FISHING_WIKI_DATA = {
       "is_mounted": false,
       "mount_info": null,
       "hp_val": 350.0,
+      "hp_effective": 350.0,
       "hp_display": "350 HP",
       "dmg_val": 18.0,
+      "dmg_effective": 13.5,
       "dmg_display": "18",
+      "dmg_eff_display": "13.5 (Gốc 18)",
       "abilities": [
         {
           "id": "VOID_CORRUPTION",
@@ -6151,9 +6454,12 @@ window.FISHING_WIKI_DATA = {
         "mount_hp": 124
       },
       "hp_val": 620.0,
+      "hp_effective": 620.0,
       "hp_display": "620 HP (Boss 496 / Thú cưỡi 124)",
       "dmg_val": 20.0,
+      "dmg_effective": 15.0,
       "dmg_display": "20",
+      "dmg_eff_display": "15 (Gốc 20)",
       "abilities": [
         {
           "id": "STARLIGHT_PILLAR",
@@ -6234,9 +6540,12 @@ window.FISHING_WIKI_DATA = {
       "is_mounted": false,
       "mount_info": null,
       "hp_val": 580.0,
+      "hp_effective": 580.0,
       "hp_display": "580 HP",
       "dmg_val": 21.0,
+      "dmg_effective": 15.8,
       "dmg_display": "21",
+      "dmg_eff_display": "15.8 (Gốc 21)",
       "abilities": [
         {
           "id": "DIMENSIONAL_SLASH",
@@ -6322,9 +6631,12 @@ window.FISHING_WIKI_DATA = {
         "mount_hp": 210
       },
       "hp_val": 1050.0,
+      "hp_effective": 1050.0,
       "hp_display": "1050 HP (Boss 840 / Thú cưỡi 210)",
       "dmg_val": 22.0,
+      "dmg_effective": 16.5,
       "dmg_display": "22",
+      "dmg_eff_display": "16.5 (Gốc 22)",
       "abilities": [
         {
           "id": "FIRE_GEYSERS",
@@ -6409,9 +6721,12 @@ window.FISHING_WIKI_DATA = {
       "is_mounted": false,
       "mount_info": null,
       "hp_val": 760.0,
+      "hp_effective": 760.0,
       "hp_display": "760 HP",
       "dmg_val": 24.0,
+      "dmg_effective": 18.0,
       "dmg_display": "24",
+      "dmg_eff_display": "18 (Gốc 24)",
       "abilities": [
         {
           "id": "GRAVITY_SINGULARITY",
@@ -6492,9 +6807,12 @@ window.FISHING_WIKI_DATA = {
       "is_mounted": false,
       "mount_info": null,
       "hp_val": 720.0,
+      "hp_effective": 720.0,
       "hp_display": "720 HP",
       "dmg_val": 24.0,
+      "dmg_effective": 18.0,
       "dmg_display": "24",
+      "dmg_eff_display": "18 (Gốc 24)",
       "abilities": [
         {
           "id": "GRAVITY_SINGULARITY",
@@ -6574,9 +6892,12 @@ window.FISHING_WIKI_DATA = {
       "is_mounted": false,
       "mount_info": null,
       "hp_val": 1250.0,
+      "hp_effective": 1250.0,
       "hp_display": "1250 HP",
       "dmg_val": 22.0,
+      "dmg_effective": 16.5,
       "dmg_display": "22",
+      "dmg_eff_display": "16.5 (Gốc 22)",
       "abilities": [
         {
           "id": "TORSO_TENTACLES",
@@ -6653,9 +6974,12 @@ window.FISHING_WIKI_DATA = {
       "is_mounted": false,
       "mount_info": null,
       "hp_val": 980.0,
+      "hp_effective": 980.0,
       "hp_display": "980 HP",
       "dmg_val": 28.0,
+      "dmg_effective": 21.0,
       "dmg_display": "28",
+      "dmg_eff_display": "21 (Gốc 28)",
       "abilities": [
         {
           "id": "GRAVITY_SINGULARITY",
@@ -6736,9 +7060,12 @@ window.FISHING_WIKI_DATA = {
       "is_mounted": false,
       "mount_info": null,
       "hp_val": 1080.0,
+      "hp_effective": 1080.0,
       "hp_display": "1080 HP",
       "dmg_val": 27.0,
+      "dmg_effective": 20.2,
       "dmg_display": "27",
+      "dmg_eff_display": "20.2 (Gốc 27)",
       "abilities": [
         {
           "id": "TIME_DILATION_FIELD",
@@ -6825,9 +7152,12 @@ window.FISHING_WIKI_DATA = {
         "mount_hp": 220
       },
       "hp_val": 1100.0,
+      "hp_effective": 1100.0,
       "hp_display": "1100 HP (Boss 880 / Thú cưỡi 220)",
       "dmg_val": 26.0,
+      "dmg_effective": 19.5,
       "dmg_display": "26",
+      "dmg_eff_display": "19.5 (Gốc 26)",
       "abilities": [
         {
           "id": "VOID_METEOR_SHOWER",
@@ -6908,9 +7238,12 @@ window.FISHING_WIKI_DATA = {
       "is_mounted": false,
       "mount_info": null,
       "hp_val": 1350.0,
+      "hp_effective": 1350.0,
       "hp_display": "1350 HP",
       "dmg_val": 32.0,
+      "dmg_effective": 24.0,
       "dmg_display": "32",
+      "dmg_eff_display": "24 (Gốc 32)",
       "abilities": [
         {
           "id": "STARLIGHT_PILLAR",
@@ -7002,9 +7335,12 @@ window.FISHING_WIKI_DATA = {
         "mount_hp": 290
       },
       "hp_val": 1450.0,
+      "hp_effective": 1450.0,
       "hp_display": "1450 HP (Boss 1160 / Thú cưỡi 290)",
       "dmg_val": 34.0,
+      "dmg_effective": 25.5,
       "dmg_display": "34",
+      "dmg_eff_display": "25.5 (Gốc 34)",
       "abilities": [
         {
           "id": "GRAVITY_SINGULARITY",
@@ -7091,9 +7427,17 @@ window.FISHING_WIKI_DATA = {
       "sea_creature_defense": 0.0,
       "double_catch": 0.0,
       "treasure_bonus": 0.0,
+      "heat_resistance": 0,
+      "durability": 195,
       "armor": 1,
       "toughness": 0,
       "attack_damage": 0,
+      "set_bonus_name": "Tidal Scale",
+      "set_bonus_trigger": "FULL SET BONUS",
+      "set_bonus_desc": [
+        "§7Grants steady footing and crisp",
+        "§7angling control in coastal waters."
+      ],
       "description": "",
       "lore": [],
       "recipes": [
@@ -7137,9 +7481,17 @@ window.FISHING_WIKI_DATA = {
       "sea_creature_defense": 0.0,
       "double_catch": 0.0,
       "treasure_bonus": 0.0,
+      "heat_resistance": 0,
+      "durability": 240,
       "armor": 6,
       "toughness": 0,
       "attack_damage": 0,
+      "set_bonus_name": "Tidal Scale",
+      "set_bonus_trigger": "FULL SET BONUS",
+      "set_bonus_desc": [
+        "§7Grants steady footing and crisp",
+        "§7angling control in coastal waters."
+      ],
       "description": "",
       "lore": [],
       "recipes": [
@@ -7183,9 +7535,17 @@ window.FISHING_WIKI_DATA = {
       "sea_creature_defense": 0.0,
       "double_catch": 0.0,
       "treasure_bonus": 0.0,
+      "heat_resistance": 0,
+      "durability": 165,
       "armor": 2,
       "toughness": 0,
       "attack_damage": 0,
+      "set_bonus_name": "Tidal Scale",
+      "set_bonus_trigger": "FULL SET BONUS",
+      "set_bonus_desc": [
+        "§7Grants steady footing and crisp",
+        "§7angling control in coastal waters."
+      ],
       "description": "",
       "lore": [],
       "recipes": [
@@ -7229,9 +7589,17 @@ window.FISHING_WIKI_DATA = {
       "sea_creature_defense": 0.0,
       "double_catch": 0.0,
       "treasure_bonus": 0.0,
+      "heat_resistance": 0,
+      "durability": 225,
       "armor": 5,
       "toughness": 0,
       "attack_damage": 0,
+      "set_bonus_name": "Tidal Scale",
+      "set_bonus_trigger": "FULL SET BONUS",
+      "set_bonus_desc": [
+        "§7Grants steady footing and crisp",
+        "§7angling control in coastal waters."
+      ],
       "description": "",
       "lore": [],
       "recipes": [
@@ -7275,9 +7643,14 @@ window.FISHING_WIKI_DATA = {
       "sea_creature_defense": 0.0,
       "double_catch": 0.0,
       "treasure_bonus": 0.0,
+      "heat_resistance": 0,
+      "durability": 495,
       "armor": 6,
       "toughness": 2,
       "attack_damage": 0,
+      "set_bonus_name": "",
+      "set_bonus_trigger": "",
+      "set_bonus_desc": "",
       "description": "",
       "lore": [],
       "recipes": [],
@@ -7307,9 +7680,17 @@ window.FISHING_WIKI_DATA = {
       "sea_creature_defense": 2.5,
       "double_catch": 0.0,
       "treasure_bonus": 0.0,
+      "heat_resistance": 0,
+      "durability": 240,
       "armor": 2,
       "toughness": 1,
       "attack_damage": 0,
+      "set_bonus_name": "Ironclad Bulwark",
+      "set_bonus_trigger": "FULL SET BONUS",
+      "set_bonus_desc": [
+        "§7Reinforced plates absorb heavy",
+        "§7blows from Overworld Sea Creatures."
+      ],
       "description": "",
       "lore": [],
       "recipes": [
@@ -7354,9 +7735,17 @@ window.FISHING_WIKI_DATA = {
       "sea_creature_defense": 2.5,
       "double_catch": 0.0,
       "treasure_bonus": 0.0,
+      "heat_resistance": 0,
+      "durability": 300,
       "armor": 7,
       "toughness": 1,
       "attack_damage": 0,
+      "set_bonus_name": "Ironclad Bulwark",
+      "set_bonus_trigger": "FULL SET BONUS",
+      "set_bonus_desc": [
+        "§7Reinforced plates absorb heavy",
+        "§7blows from Overworld Sea Creatures."
+      ],
       "description": "",
       "lore": [],
       "recipes": [
@@ -7401,9 +7790,17 @@ window.FISHING_WIKI_DATA = {
       "sea_creature_defense": 2.5,
       "double_catch": 0.0,
       "treasure_bonus": 0.0,
+      "heat_resistance": 0,
+      "durability": 220,
       "armor": 3,
       "toughness": 1,
       "attack_damage": 0,
+      "set_bonus_name": "Ironclad Bulwark",
+      "set_bonus_trigger": "FULL SET BONUS",
+      "set_bonus_desc": [
+        "§7Reinforced plates absorb heavy",
+        "§7blows from Overworld Sea Creatures."
+      ],
       "description": "",
       "lore": [],
       "recipes": [
@@ -7448,9 +7845,17 @@ window.FISHING_WIKI_DATA = {
       "sea_creature_defense": 2.5,
       "double_catch": 0.0,
       "treasure_bonus": 0.0,
+      "heat_resistance": 0,
+      "durability": 280,
       "armor": 6,
       "toughness": 1,
       "attack_damage": 0,
+      "set_bonus_name": "Ironclad Bulwark",
+      "set_bonus_trigger": "FULL SET BONUS",
+      "set_bonus_desc": [
+        "§7Reinforced plates absorb heavy",
+        "§7blows from Overworld Sea Creatures."
+      ],
       "description": "",
       "lore": [],
       "recipes": [
@@ -7495,9 +7900,17 @@ window.FISHING_WIKI_DATA = {
       "sea_creature_defense": 3.0,
       "double_catch": 0.0,
       "treasure_bonus": 0.0,
+      "heat_resistance": 0,
+      "durability": 340,
       "armor": 3,
       "toughness": 2,
       "attack_damage": 0,
+      "set_bonus_name": "Phantom Tide",
+      "set_bonus_trigger": "FULL SET BONUS",
+      "set_bonus_desc": [
+        "§7Channels sunken sea-wraith energy",
+        "§7to boost §3Sea Creature Chance§7."
+      ],
       "description": "",
       "lore": [],
       "recipes": [],
@@ -7520,9 +7933,17 @@ window.FISHING_WIKI_DATA = {
       "sea_creature_defense": 3.0,
       "double_catch": 0.0,
       "treasure_bonus": 0.0,
+      "heat_resistance": 0,
+      "durability": 420,
       "armor": 8,
       "toughness": 2,
       "attack_damage": 0,
+      "set_bonus_name": "Phantom Tide",
+      "set_bonus_trigger": "FULL SET BONUS",
+      "set_bonus_desc": [
+        "§7Channels sunken sea-wraith energy",
+        "§7to boost §3Sea Creature Chance§7."
+      ],
       "description": "",
       "lore": [],
       "recipes": [],
@@ -7545,9 +7966,17 @@ window.FISHING_WIKI_DATA = {
       "sea_creature_defense": 3.0,
       "double_catch": 0.0,
       "treasure_bonus": 0.0,
+      "heat_resistance": 0,
+      "durability": 300,
       "armor": 3,
       "toughness": 2,
       "attack_damage": 0,
+      "set_bonus_name": "Phantom Tide",
+      "set_bonus_trigger": "FULL SET BONUS",
+      "set_bonus_desc": [
+        "§7Channels sunken sea-wraith energy",
+        "§7to boost §3Sea Creature Chance§7."
+      ],
       "description": "",
       "lore": [],
       "recipes": [],
@@ -7570,9 +7999,17 @@ window.FISHING_WIKI_DATA = {
       "sea_creature_defense": 3.0,
       "double_catch": 0.0,
       "treasure_bonus": 0.0,
+      "heat_resistance": 0,
+      "durability": 390,
       "armor": 6,
       "toughness": 2,
       "attack_damage": 0,
+      "set_bonus_name": "Phantom Tide",
+      "set_bonus_trigger": "FULL SET BONUS",
+      "set_bonus_desc": [
+        "§7Channels sunken sea-wraith energy",
+        "§7to boost §3Sea Creature Chance§7."
+      ],
       "description": "",
       "lore": [],
       "recipes": [],
@@ -7595,9 +8032,17 @@ window.FISHING_WIKI_DATA = {
       "sea_creature_defense": 2.0,
       "double_catch": 0.0,
       "treasure_bonus": 0.0,
+      "heat_resistance": 5.0,
+      "durability": 429,
       "armor": 3,
       "toughness": 2,
       "attack_damage": 0,
+      "set_bonus_name": "Magma Carapace",
+      "set_bonus_trigger": "FULL SET BONUS",
+      "set_bonus_desc": [
+        "§7Shields against scorching lava",
+        "§7sprays and boosts §6Heat Resistance§7."
+      ],
       "description": "",
       "lore": [],
       "recipes": [
@@ -7642,9 +8087,17 @@ window.FISHING_WIKI_DATA = {
       "sea_creature_defense": 2.0,
       "double_catch": 0.0,
       "treasure_bonus": 0.0,
+      "heat_resistance": 5.0,
+      "durability": 528,
       "armor": 8,
       "toughness": 2,
       "attack_damage": 0,
+      "set_bonus_name": "Magma Carapace",
+      "set_bonus_trigger": "FULL SET BONUS",
+      "set_bonus_desc": [
+        "§7Shields against scorching lava",
+        "§7sprays and boosts §6Heat Resistance§7."
+      ],
       "description": "",
       "lore": [],
       "recipes": [
@@ -7689,9 +8142,17 @@ window.FISHING_WIKI_DATA = {
       "sea_creature_defense": 2.0,
       "double_catch": 0.0,
       "treasure_bonus": 0.0,
+      "heat_resistance": 5.0,
+      "durability": 363,
       "armor": 3,
       "toughness": 2,
       "attack_damage": 0,
+      "set_bonus_name": "Magma Carapace",
+      "set_bonus_trigger": "FULL SET BONUS",
+      "set_bonus_desc": [
+        "§7Shields against scorching lava",
+        "§7sprays and boosts §6Heat Resistance§7."
+      ],
       "description": "",
       "lore": [],
       "recipes": [
@@ -7736,9 +8197,17 @@ window.FISHING_WIKI_DATA = {
       "sea_creature_defense": 2.0,
       "double_catch": 0.0,
       "treasure_bonus": 0.0,
+      "heat_resistance": 5.0,
+      "durability": 495,
       "armor": 6,
       "toughness": 2,
       "attack_damage": 0,
+      "set_bonus_name": "Magma Carapace",
+      "set_bonus_trigger": "FULL SET BONUS",
+      "set_bonus_desc": [
+        "§7Shields against scorching lava",
+        "§7sprays and boosts §6Heat Resistance§7."
+      ],
       "description": "",
       "lore": [],
       "recipes": [
@@ -7783,9 +8252,17 @@ window.FISHING_WIKI_DATA = {
       "sea_creature_defense": 3.75,
       "double_catch": 0.5,
       "treasure_bonus": 0.0,
+      "heat_resistance": 0,
+      "durability": 429,
       "armor": 3,
       "toughness": 3,
       "attack_damage": 0,
+      "set_bonus_name": "Abyssal Tempest",
+      "set_bonus_trigger": "FULL SET BONUS",
+      "set_bonus_desc": [
+        "§7Storm-forged armor built for",
+        "§7deep-sea raids and boss hunts."
+      ],
       "description": "",
       "lore": [],
       "recipes": [
@@ -7830,9 +8307,17 @@ window.FISHING_WIKI_DATA = {
       "sea_creature_defense": 3.75,
       "double_catch": 0.5,
       "treasure_bonus": 0.0,
+      "heat_resistance": 0,
+      "durability": 528,
       "armor": 8,
       "toughness": 3,
       "attack_damage": 0,
+      "set_bonus_name": "Abyssal Tempest",
+      "set_bonus_trigger": "FULL SET BONUS",
+      "set_bonus_desc": [
+        "§7Storm-forged armor built for",
+        "§7deep-sea raids and boss hunts."
+      ],
       "description": "",
       "lore": [],
       "recipes": [
@@ -7877,9 +8362,17 @@ window.FISHING_WIKI_DATA = {
       "sea_creature_defense": 3.75,
       "double_catch": 0.5,
       "treasure_bonus": 0.0,
+      "heat_resistance": 0,
+      "durability": 363,
       "armor": 3,
       "toughness": 3,
       "attack_damage": 0,
+      "set_bonus_name": "Abyssal Tempest",
+      "set_bonus_trigger": "FULL SET BONUS",
+      "set_bonus_desc": [
+        "§7Storm-forged armor built for",
+        "§7deep-sea raids and boss hunts."
+      ],
       "description": "",
       "lore": [],
       "recipes": [
@@ -7924,9 +8417,17 @@ window.FISHING_WIKI_DATA = {
       "sea_creature_defense": 3.75,
       "double_catch": 0.5,
       "treasure_bonus": 0.0,
+      "heat_resistance": 0,
+      "durability": 495,
       "armor": 6,
       "toughness": 3,
       "attack_damage": 0,
+      "set_bonus_name": "Abyssal Tempest",
+      "set_bonus_trigger": "FULL SET BONUS",
+      "set_bonus_desc": [
+        "§7Storm-forged armor built for",
+        "§7deep-sea raids and boss hunts."
+      ],
       "description": "",
       "lore": [],
       "recipes": [
@@ -7971,9 +8472,14 @@ window.FISHING_WIKI_DATA = {
       "sea_creature_defense": 0.0,
       "double_catch": 0.0,
       "treasure_bonus": 4.0,
+      "heat_resistance": 0,
+      "durability": 363,
       "armor": 4,
       "toughness": 3,
       "attack_damage": 0,
+      "set_bonus_name": "",
+      "set_bonus_trigger": "",
+      "set_bonus_desc": "",
       "description": "",
       "lore": [],
       "recipes": [],
@@ -8003,9 +8509,17 @@ window.FISHING_WIKI_DATA = {
       "sea_creature_defense": 3.5,
       "double_catch": 0.5,
       "treasure_bonus": 0.0,
+      "heat_resistance": 8.75,
+      "durability": 450,
       "armor": 3,
       "toughness": 3,
       "attack_damage": 0,
+      "set_bonus_name": "Infernal Bastion",
+      "set_bonus_trigger": "FULL SET BONUS",
+      "set_bonus_desc": [
+        "§7Nether-tempered plating forged",
+        "§7to endure Crimson Isle bosses."
+      ],
       "description": "",
       "lore": [],
       "recipes": [
@@ -8050,9 +8564,17 @@ window.FISHING_WIKI_DATA = {
       "sea_creature_defense": 3.5,
       "double_catch": 0.5,
       "treasure_bonus": 0.0,
+      "heat_resistance": 8.75,
+      "durability": 550,
       "armor": 8,
       "toughness": 3,
       "attack_damage": 0,
+      "set_bonus_name": "Infernal Bastion",
+      "set_bonus_trigger": "FULL SET BONUS",
+      "set_bonus_desc": [
+        "§7Nether-tempered plating forged",
+        "§7to endure Crimson Isle bosses."
+      ],
       "description": "",
       "lore": [],
       "recipes": [
@@ -8097,9 +8619,17 @@ window.FISHING_WIKI_DATA = {
       "sea_creature_defense": 3.5,
       "double_catch": 0.5,
       "treasure_bonus": 0.0,
+      "heat_resistance": 8.75,
+      "durability": 385,
       "armor": 3,
       "toughness": 3,
       "attack_damage": 0,
+      "set_bonus_name": "Infernal Bastion",
+      "set_bonus_trigger": "FULL SET BONUS",
+      "set_bonus_desc": [
+        "§7Nether-tempered plating forged",
+        "§7to endure Crimson Isle bosses."
+      ],
       "description": "",
       "lore": [],
       "recipes": [
@@ -8144,9 +8674,17 @@ window.FISHING_WIKI_DATA = {
       "sea_creature_defense": 3.5,
       "double_catch": 0.5,
       "treasure_bonus": 0.0,
+      "heat_resistance": 8.75,
+      "durability": 515,
       "armor": 6,
       "toughness": 3,
       "attack_damage": 0,
+      "set_bonus_name": "Infernal Bastion",
+      "set_bonus_trigger": "FULL SET BONUS",
+      "set_bonus_desc": [
+        "§7Nether-tempered plating forged",
+        "§7to endure Crimson Isle bosses."
+      ],
       "description": "",
       "lore": [],
       "recipes": [
@@ -8191,9 +8729,17 @@ window.FISHING_WIKI_DATA = {
       "sea_creature_defense": 6.0,
       "double_catch": 1.5,
       "treasure_bonus": 0.0,
+      "heat_resistance": 10.0,
+      "durability": 481,
       "armor": 4,
       "toughness": 4,
       "attack_damage": 0,
+      "set_bonus_name": "Twilight Resonance",
+      "set_bonus_trigger": "FULL SET BONUS",
+      "set_bonus_desc": [
+        "§7Weaves End Void currents for",
+        "§7maximum §dArtifact §7and §3SCC §7power."
+      ],
       "description": "",
       "lore": [],
       "recipes": [
@@ -8238,9 +8784,17 @@ window.FISHING_WIKI_DATA = {
       "sea_creature_defense": 6.0,
       "double_catch": 1.5,
       "treasure_bonus": 0.0,
+      "heat_resistance": 10.0,
+      "durability": 592,
       "armor": 9,
       "toughness": 4,
       "attack_damage": 0,
+      "set_bonus_name": "Twilight Resonance",
+      "set_bonus_trigger": "FULL SET BONUS",
+      "set_bonus_desc": [
+        "§7Weaves End Void currents for",
+        "§7maximum §dArtifact §7and §3SCC §7power."
+      ],
       "description": "",
       "lore": [],
       "recipes": [
@@ -8285,9 +8839,17 @@ window.FISHING_WIKI_DATA = {
       "sea_creature_defense": 6.0,
       "double_catch": 1.5,
       "treasure_bonus": 0.0,
+      "heat_resistance": 10.0,
+      "durability": 407,
       "armor": 4,
       "toughness": 4,
       "attack_damage": 0,
+      "set_bonus_name": "Twilight Resonance",
+      "set_bonus_trigger": "FULL SET BONUS",
+      "set_bonus_desc": [
+        "§7Weaves End Void currents for",
+        "§7maximum §dArtifact §7and §3SCC §7power."
+      ],
       "description": "",
       "lore": [],
       "recipes": [
@@ -8332,9 +8894,17 @@ window.FISHING_WIKI_DATA = {
       "sea_creature_defense": 6.0,
       "double_catch": 1.5,
       "treasure_bonus": 0.0,
+      "heat_resistance": 10.0,
+      "durability": 555,
       "armor": 7,
       "toughness": 4,
       "attack_damage": 0,
+      "set_bonus_name": "Twilight Resonance",
+      "set_bonus_trigger": "FULL SET BONUS",
+      "set_bonus_desc": [
+        "§7Weaves End Void currents for",
+        "§7maximum §dArtifact §7and §3SCC §7power."
+      ],
       "description": "",
       "lore": [],
       "recipes": [
@@ -8379,9 +8949,17 @@ window.FISHING_WIKI_DATA = {
       "sea_creature_defense": 5.0,
       "double_catch": 1.0,
       "treasure_bonus": 0.0,
+      "heat_resistance": 12.5,
+      "durability": 481,
       "armor": 4,
       "toughness": 3,
       "attack_damage": 0,
+      "set_bonus_name": "Volcanic Sovereign",
+      "set_bonus_trigger": "FULL SET BONUS",
+      "set_bonus_desc": [
+        "§7Endgame molten armor granting",
+        "§7elite §6Heat Resistance §7and §9Defense§7."
+      ],
       "description": "",
       "lore": [],
       "recipes": [
@@ -8426,9 +9004,17 @@ window.FISHING_WIKI_DATA = {
       "sea_creature_defense": 5.0,
       "double_catch": 1.0,
       "treasure_bonus": 0.0,
+      "heat_resistance": 12.5,
+      "durability": 592,
       "armor": 9,
       "toughness": 3,
       "attack_damage": 0,
+      "set_bonus_name": "Volcanic Sovereign",
+      "set_bonus_trigger": "FULL SET BONUS",
+      "set_bonus_desc": [
+        "§7Endgame molten armor granting",
+        "§7elite §6Heat Resistance §7and §9Defense§7."
+      ],
       "description": "",
       "lore": [],
       "recipes": [
@@ -8473,9 +9059,17 @@ window.FISHING_WIKI_DATA = {
       "sea_creature_defense": 5.0,
       "double_catch": 1.0,
       "treasure_bonus": 0.0,
+      "heat_resistance": 12.5,
+      "durability": 407,
       "armor": 4,
       "toughness": 3,
       "attack_damage": 0,
+      "set_bonus_name": "Volcanic Sovereign",
+      "set_bonus_trigger": "FULL SET BONUS",
+      "set_bonus_desc": [
+        "§7Endgame molten armor granting",
+        "§7elite §6Heat Resistance §7and §9Defense§7."
+      ],
       "description": "",
       "lore": [],
       "recipes": [
@@ -8520,9 +9114,17 @@ window.FISHING_WIKI_DATA = {
       "sea_creature_defense": 5.0,
       "double_catch": 1.0,
       "treasure_bonus": 0.0,
+      "heat_resistance": 12.5,
+      "durability": 555,
       "armor": 7,
       "toughness": 3,
       "attack_damage": 0,
+      "set_bonus_name": "Volcanic Sovereign",
+      "set_bonus_trigger": "FULL SET BONUS",
+      "set_bonus_desc": [
+        "§7Endgame molten armor granting",
+        "§7elite §6Heat Resistance §7and §9Defense§7."
+      ],
       "description": "",
       "lore": [],
       "recipes": [
@@ -8567,9 +9169,14 @@ window.FISHING_WIKI_DATA = {
       "sea_creature_defense": 0.0,
       "double_catch": 0.0,
       "treasure_bonus": 0.0,
+      "heat_resistance": 0,
+      "durability": 0,
       "armor": 0,
       "toughness": 0,
       "attack_damage": 0,
+      "set_bonus_name": "",
+      "set_bonus_trigger": "",
+      "set_bonus_desc": "",
       "description": "Hold in off-hand: +20% Fishing Speed & +4% SCC in The End.",
       "lore": [
         "Hold in off-hand: +20% Fishing Speed & +4% SCC in The End."
@@ -8615,9 +9222,14 @@ window.FISHING_WIKI_DATA = {
       "sea_creature_defense": 0.0,
       "double_catch": 0.0,
       "treasure_bonus": 0.0,
+      "heat_resistance": 0,
+      "durability": 0,
       "armor": 0,
       "toughness": 0,
       "attack_damage": 0,
+      "set_bonus_name": "",
+      "set_bonus_trigger": "",
+      "set_bonus_desc": "",
       "description": "Hold in off-hand: +30% Fishing Speed, +8% SCC & attunes to End Void pools.",
       "lore": [
         "Hold in off-hand: +30% Fishing Speed, +8% SCC & attunes to End Void pools."
@@ -8665,9 +9277,14 @@ window.FISHING_WIKI_DATA = {
       "sea_creature_defense": 0.0,
       "double_catch": 0.0,
       "treasure_bonus": 0.0,
+      "heat_resistance": 0,
+      "durability": 0,
       "armor": 0,
       "toughness": 0,
       "attack_damage": 0,
+      "set_bonus_name": "",
+      "set_bonus_trigger": "",
+      "set_bonus_desc": "",
       "description": "Dropped by Shadow Stalker (65%), Hallowed Seraph (65%), Abyssal Leviathan (75%) & Nullscape Devourer (75%).",
       "lore": [
         "Used to craft high-tier End & Specialist Rods."
@@ -8717,9 +9334,14 @@ window.FISHING_WIKI_DATA = {
       "sea_creature_defense": 0.0,
       "double_catch": 0.0,
       "treasure_bonus": 0.0,
+      "heat_resistance": 0,
+      "durability": 0,
       "armor": 0,
       "toughness": 0,
       "attack_damage": 0,
+      "set_bonus_name": "",
+      "set_bonus_trigger": "",
+      "set_bonus_desc": "",
       "description": "Volatile core dropped by Crimson Abomination (75%) & Riftbound Colossus (75%).",
       "lore": [
         "Used to craft Hellfire, Void Walker & Abyssal Predator Rods."
@@ -8757,9 +9379,14 @@ window.FISHING_WIKI_DATA = {
       "sea_creature_defense": 0.0,
       "double_catch": 0.0,
       "treasure_bonus": 0.0,
+      "heat_resistance": 0,
+      "durability": 0,
       "armor": 0,
       "toughness": 0,
       "attack_damage": 0,
+      "set_bonus_name": "",
+      "set_bonus_trigger": "",
+      "set_bonus_desc": "",
       "description": "Molten heart dropped by Ghast Broodmother (65%) & Wailing Ghast Duo (65%).",
       "lore": [
         "Used to craft Epic Nether & Specialist Rods."
@@ -8797,9 +9424,14 @@ window.FISHING_WIKI_DATA = {
       "sea_creature_defense": 0.0,
       "double_catch": 0.0,
       "treasure_bonus": 0.0,
+      "heat_resistance": 0,
+      "durability": 0,
       "armor": 0,
       "toughness": 0,
       "attack_damage": 0,
+      "set_bonus_name": "",
+      "set_bonus_trigger": "",
+      "set_bonus_desc": "",
       "description": "Cursed iron anchor dropped by Dead Rider (65%), Temple Guardian (55%) & Illager Warband (50%).",
       "lore": [
         "Used to craft Epic Biome, Chill & Specialist Rods."
@@ -8843,9 +9475,14 @@ window.FISHING_WIKI_DATA = {
       "sea_creature_defense": 0.0,
       "double_catch": 0.0,
       "treasure_bonus": 0.0,
+      "heat_resistance": 0,
+      "durability": 0,
       "armor": 0,
       "toughness": 0,
       "attack_damage": 0,
+      "set_bonus_name": "",
+      "set_bonus_trigger": "",
+      "set_bonus_desc": "",
       "description": "Pulsing core dropped by King Slime (55%) & Megalodon (70%).",
       "lore": [
         "Used to craft Epic Overworld Fishing Rods."
@@ -8883,9 +9520,14 @@ window.FISHING_WIKI_DATA = {
       "sea_creature_defense": 0.0,
       "double_catch": 0.0,
       "treasure_bonus": 0.0,
+      "heat_resistance": 0,
+      "durability": 0,
       "armor": 0,
       "toughness": 0,
       "attack_damage": 0,
+      "set_bonus_name": "",
+      "set_bonus_trigger": "",
+      "set_bonus_desc": "",
       "description": "Guaranteed Boss Drop from Legendary End Bosses (Void Kraken, Ender Hydra, Chronos Archon, Starlight Wyrm, Void Emperor).",
       "lore": [
         "Used to forge Legendary End & Cosmic Fishing Rods."
@@ -8941,9 +9583,14 @@ window.FISHING_WIKI_DATA = {
       "sea_creature_defense": 0.0,
       "double_catch": 0.0,
       "treasure_bonus": 0.0,
+      "heat_resistance": 0,
+      "durability": 0,
       "armor": 0,
       "toughness": 0,
       "attack_damage": 0,
+      "set_bonus_name": "",
+      "set_bonus_trigger": "",
+      "set_bonus_desc": "",
       "description": "Guaranteed Boss Drop from Poseidon (100%) & The Warden (100%).",
       "lore": [
         "Used to forge Legendary Overworld Fishing Rods."
@@ -8981,9 +9628,14 @@ window.FISHING_WIKI_DATA = {
       "sea_creature_defense": 0.0,
       "double_catch": 0.0,
       "treasure_bonus": 0.0,
+      "heat_resistance": 0,
+      "durability": 0,
       "armor": 0,
       "toughness": 0,
       "attack_damage": 0,
+      "set_bonus_name": "",
+      "set_bonus_trigger": "",
+      "set_bonus_desc": "",
       "description": "Guaranteed Boss Drop from Nether Lord (100%) & The Cinder Eclipse (100%).",
       "lore": [
         "Used to forge Legendary Nether Fishing Rods."
@@ -9021,9 +9673,14 @@ window.FISHING_WIKI_DATA = {
       "sea_creature_defense": 0.0,
       "double_catch": 0.0,
       "treasure_bonus": 0.0,
+      "heat_resistance": 0,
+      "durability": 0,
       "armor": 0,
       "toughness": 0,
       "attack_damage": 0,
+      "set_bonus_name": "",
+      "set_bonus_trigger": "",
+      "set_bonus_desc": "",
       "description": "Empowered putrid flesh.",
       "lore": [],
       "recipes": [],
@@ -9046,9 +9703,14 @@ window.FISHING_WIKI_DATA = {
       "sea_creature_defense": 0.0,
       "double_catch": 0.0,
       "treasure_bonus": 0.0,
+      "heat_resistance": 0,
+      "durability": 0,
       "armor": 0,
       "toughness": 0,
       "attack_damage": 0,
+      "set_bonus_name": "",
+      "set_bonus_trigger": "",
+      "set_bonus_desc": "",
       "description": "Empowered molten residue.",
       "lore": [],
       "recipes": [],
@@ -9071,9 +9733,14 @@ window.FISHING_WIKI_DATA = {
       "sea_creature_defense": 0.0,
       "double_catch": 0.0,
       "treasure_bonus": 0.0,
+      "heat_resistance": 0,
+      "durability": 0,
       "armor": 0,
       "toughness": 0,
       "attack_damage": 0,
+      "set_bonus_name": "",
+      "set_bonus_trigger": "",
+      "set_bonus_desc": "",
       "description": "An enchanted waterlogged bone.",
       "lore": [],
       "recipes": [],
@@ -9096,9 +9763,14 @@ window.FISHING_WIKI_DATA = {
       "sea_creature_defense": 0.0,
       "double_catch": 0.0,
       "treasure_bonus": 0.0,
+      "heat_resistance": 0,
+      "durability": 0,
       "armor": 0,
       "toughness": 0,
       "attack_damage": 0,
+      "set_bonus_name": "",
+      "set_bonus_trigger": "",
+      "set_bonus_desc": "",
       "description": "Battle scrap reinforced with enchantment.",
       "lore": [],
       "recipes": [],
@@ -9121,9 +9793,14 @@ window.FISHING_WIKI_DATA = {
       "sea_creature_defense": 0.0,
       "double_catch": 0.0,
       "treasure_bonus": 0.0,
+      "heat_resistance": 0,
+      "durability": 0,
       "armor": 0,
       "toughness": 0,
       "attack_damage": 0,
+      "set_bonus_name": "",
+      "set_bonus_trigger": "",
+      "set_bonus_desc": "",
       "description": "Gold refined by nether corruption.",
       "lore": [],
       "recipes": [],
@@ -9146,9 +9823,14 @@ window.FISHING_WIKI_DATA = {
       "sea_creature_defense": 0.0,
       "double_catch": 0.0,
       "treasure_bonus": 0.0,
+      "heat_resistance": 0,
+      "durability": 0,
       "armor": 0,
       "toughness": 0,
       "attack_damage": 0,
+      "set_bonus_name": "",
+      "set_bonus_trigger": "",
+      "set_bonus_desc": "",
       "description": "A scale infused with crimson power.",
       "lore": [],
       "recipes": [],
@@ -9171,9 +9853,14 @@ window.FISHING_WIKI_DATA = {
       "sea_creature_defense": 0.0,
       "double_catch": 0.0,
       "treasure_bonus": 0.0,
+      "heat_resistance": 0,
+      "durability": 0,
       "armor": 0,
       "toughness": 0,
       "attack_damage": 0,
+      "set_bonus_name": "",
+      "set_bonus_trigger": "",
+      "set_bonus_desc": "",
       "description": "A membrane shimmering with spectral energy.",
       "lore": [],
       "recipes": [],
@@ -9196,9 +9883,14 @@ window.FISHING_WIKI_DATA = {
       "sea_creature_defense": 0.0,
       "double_catch": 0.0,
       "treasure_bonus": 0.0,
+      "heat_resistance": 0,
+      "durability": 0,
       "armor": 0,
       "toughness": 0,
       "attack_damage": 0,
+      "set_bonus_name": "",
+      "set_bonus_trigger": "",
+      "set_bonus_desc": "",
       "description": "A magically hardened guardian scale.",
       "lore": [],
       "recipes": [],
@@ -9221,9 +9913,14 @@ window.FISHING_WIKI_DATA = {
       "sea_creature_defense": 0.0,
       "double_catch": 0.0,
       "treasure_bonus": 0.0,
+      "heat_resistance": 0,
+      "durability": 0,
       "armor": 0,
       "toughness": 0,
       "attack_damage": 0,
+      "set_bonus_name": "",
+      "set_bonus_trigger": "",
+      "set_bonus_desc": "",
       "description": "Magically enhanced hyena fur.",
       "lore": [],
       "recipes": [],
@@ -9246,9 +9943,14 @@ window.FISHING_WIKI_DATA = {
       "sea_creature_defense": 0.0,
       "double_catch": 0.0,
       "treasure_bonus": 0.0,
+      "heat_resistance": 0,
+      "durability": 0,
       "armor": 0,
       "toughness": 0,
       "attack_damage": 0,
+      "set_bonus_name": "",
+      "set_bonus_trigger": "",
+      "set_bonus_desc": "",
       "description": "A pulsing mossy vine from the jungle depths.",
       "lore": [],
       "recipes": [],
@@ -9271,9 +9973,14 @@ window.FISHING_WIKI_DATA = {
       "sea_creature_defense": 0.0,
       "double_catch": 0.0,
       "treasure_bonus": 0.0,
+      "heat_resistance": 0,
+      "durability": 0,
       "armor": 0,
       "toughness": 0,
       "attack_damage": 0,
+      "set_bonus_name": "",
+      "set_bonus_trigger": "",
+      "set_bonus_desc": "",
       "description": "A rod pulsing with concentrated flame.",
       "lore": [],
       "recipes": [],
@@ -9296,9 +10003,14 @@ window.FISHING_WIKI_DATA = {
       "sea_creature_defense": 0.0,
       "double_catch": 0.0,
       "treasure_bonus": 0.0,
+      "heat_resistance": 0,
+      "durability": 0,
       "armor": 0,
       "toughness": 0,
       "attack_damage": 0,
+      "set_bonus_name": "",
+      "set_bonus_trigger": "",
+      "set_bonus_desc": "",
       "description": "Fine spider silk woven through with magic.",
       "lore": [],
       "recipes": [],
@@ -9321,9 +10033,14 @@ window.FISHING_WIKI_DATA = {
       "sea_creature_defense": 0.0,
       "double_catch": 0.0,
       "treasure_bonus": 0.0,
+      "heat_resistance": 0,
+      "durability": 0,
       "armor": 0,
       "toughness": 0,
       "attack_damage": 0,
+      "set_bonus_name": "",
+      "set_bonus_trigger": "",
+      "set_bonus_desc": "",
       "description": "Strider hide reinforced with heatproof enchantment.",
       "lore": [],
       "recipes": [],
@@ -9346,9 +10063,14 @@ window.FISHING_WIKI_DATA = {
       "sea_creature_defense": 0.0,
       "double_catch": 0.0,
       "treasure_bonus": 0.0,
+      "heat_resistance": 0,
+      "durability": 0,
       "armor": 0,
       "toughness": 0,
       "attack_damage": 0,
+      "set_bonus_name": "",
+      "set_bonus_trigger": "",
+      "set_bonus_desc": "",
       "description": "A warped tendril saturated with unstable magic.",
       "lore": [],
       "recipes": [],
@@ -9371,9 +10093,14 @@ window.FISHING_WIKI_DATA = {
       "sea_creature_defense": 0.0,
       "double_catch": 0.0,
       "treasure_bonus": 0.0,
+      "heat_resistance": 0,
+      "durability": 0,
       "armor": 0,
       "toughness": 0,
       "attack_damage": 0,
+      "set_bonus_name": "",
+      "set_bonus_trigger": "",
+      "set_bonus_desc": "",
       "description": "A shell hardened by volcanic enchantment.",
       "lore": [],
       "recipes": [],
@@ -9396,9 +10123,14 @@ window.FISHING_WIKI_DATA = {
       "sea_creature_defense": 0.0,
       "double_catch": 0.0,
       "treasure_bonus": 0.0,
+      "heat_resistance": 0,
+      "durability": 0,
       "armor": 0,
       "toughness": 0,
       "attack_damage": 0,
+      "set_bonus_name": "",
+      "set_bonus_trigger": "",
+      "set_bonus_desc": "",
       "description": "A soul amplified by dark magic.",
       "lore": [],
       "recipes": [],
@@ -9421,9 +10153,14 @@ window.FISHING_WIKI_DATA = {
       "sea_creature_defense": 0.0,
       "double_catch": 0.0,
       "treasure_bonus": 0.0,
+      "heat_resistance": 0,
+      "durability": 0,
       "armor": 0,
       "toughness": 0,
       "attack_damage": 0,
+      "set_bonus_name": "",
+      "set_bonus_trigger": "",
+      "set_bonus_desc": "",
       "description": "A jagged tusk empowered by nether war magic.",
       "lore": [],
       "recipes": [],
@@ -9446,9 +10183,14 @@ window.FISHING_WIKI_DATA = {
       "sea_creature_defense": 0.0,
       "double_catch": 0.0,
       "treasure_bonus": 0.0,
+      "heat_resistance": 0,
+      "durability": 0,
       "armor": 0,
       "toughness": 0,
       "attack_damage": 0,
+      "set_bonus_name": "",
+      "set_bonus_trigger": "",
+      "set_bonus_desc": "",
       "description": "A tusk resonating with brute force.",
       "lore": [],
       "recipes": [],
@@ -9471,9 +10213,14 @@ window.FISHING_WIKI_DATA = {
       "sea_creature_defense": 0.0,
       "double_catch": 0.0,
       "treasure_bonus": 0.0,
+      "heat_resistance": 0,
+      "durability": 0,
       "armor": 0,
       "toughness": 0,
       "attack_damage": 0,
+      "set_bonus_name": "",
+      "set_bonus_trigger": "",
+      "set_bonus_desc": "",
       "description": "A dense ironclad plate strengthened by enchantment.",
       "lore": [],
       "recipes": [],
@@ -9496,9 +10243,14 @@ window.FISHING_WIKI_DATA = {
       "sea_creature_defense": 0.0,
       "double_catch": 0.0,
       "treasure_bonus": 0.0,
+      "heat_resistance": 0,
+      "durability": 0,
       "armor": 0,
       "toughness": 0,
       "attack_damage": 0,
+      "set_bonus_name": "",
+      "set_bonus_trigger": "",
+      "set_bonus_desc": "",
       "description": "Magically enhanced polar fur.",
       "lore": [],
       "recipes": [],
@@ -9521,9 +10273,14 @@ window.FISHING_WIKI_DATA = {
       "sea_creature_defense": 0.0,
       "double_catch": 0.0,
       "treasure_bonus": 0.0,
+      "heat_resistance": 0,
+      "durability": 0,
       "armor": 0,
       "toughness": 0,
       "attack_damage": 0,
+      "set_bonus_name": "",
+      "set_bonus_trigger": "",
+      "set_bonus_desc": "",
       "description": "Ravager scales hardened with battle magic.",
       "lore": [],
       "recipes": [],
@@ -9546,9 +10303,14 @@ window.FISHING_WIKI_DATA = {
       "sea_creature_defense": 0.0,
       "double_catch": 0.0,
       "treasure_bonus": 0.0,
+      "heat_resistance": 0,
+      "durability": 0,
       "armor": 0,
       "toughness": 0,
       "attack_damage": 0,
+      "set_bonus_name": "",
+      "set_bonus_trigger": "",
+      "set_bonus_desc": "",
       "description": "A sticky slime chunk saturated with magic.",
       "lore": [],
       "recipes": [],
@@ -9571,9 +10333,14 @@ window.FISHING_WIKI_DATA = {
       "sea_creature_defense": 0.0,
       "double_catch": 0.0,
       "treasure_bonus": 0.0,
+      "heat_resistance": 0,
+      "durability": 0,
       "armor": 0,
       "toughness": 0,
       "attack_damage": 0,
+      "set_bonus_name": "",
+      "set_bonus_trigger": "",
+      "set_bonus_desc": "",
       "description": "A soul fragment amplified by dark magic.",
       "lore": [],
       "recipes": [],
@@ -9596,9 +10363,14 @@ window.FISHING_WIKI_DATA = {
       "sea_creature_defense": 0.0,
       "double_catch": 0.0,
       "treasure_bonus": 0.0,
+      "heat_resistance": 0,
+      "durability": 0,
       "armor": 0,
       "toughness": 0,
       "attack_damage": 0,
+      "set_bonus_name": "",
+      "set_bonus_trigger": "",
+      "set_bonus_desc": "",
       "description": "A withered relic infused with soulfire decay.",
       "lore": [],
       "recipes": [],
@@ -9621,9 +10393,14 @@ window.FISHING_WIKI_DATA = {
       "sea_creature_defense": 0.0,
       "double_catch": 0.0,
       "treasure_bonus": 0.0,
+      "heat_resistance": 0,
+      "durability": 0,
       "armor": 0,
       "toughness": 0,
       "attack_damage": 0,
+      "set_bonus_name": "",
+      "set_bonus_trigger": "",
+      "set_bonus_desc": "",
       "description": "A compact mass of battle scrap humming with war magic.",
       "lore": [],
       "recipes": [],
@@ -9646,9 +10423,14 @@ window.FISHING_WIKI_DATA = {
       "sea_creature_defense": 0.0,
       "double_catch": 0.0,
       "treasure_bonus": 0.0,
+      "heat_resistance": 0,
+      "durability": 0,
       "armor": 0,
       "toughness": 0,
       "attack_damage": 0,
+      "set_bonus_name": "",
+      "set_bonus_trigger": "",
+      "set_bonus_desc": "",
       "description": "A frigid wing pulsing with power.",
       "lore": [],
       "recipes": [],
@@ -9671,9 +10453,14 @@ window.FISHING_WIKI_DATA = {
       "sea_creature_defense": 0.0,
       "double_catch": 0.0,
       "treasure_bonus": 0.0,
+      "heat_resistance": 0,
+      "durability": 0,
       "armor": 0,
       "toughness": 0,
       "attack_damage": 0,
+      "set_bonus_name": "",
+      "set_bonus_trigger": "",
+      "set_bonus_desc": "",
       "description": "A mossy slab humming with stored magic.",
       "lore": [],
       "recipes": [],
@@ -9696,9 +10483,14 @@ window.FISHING_WIKI_DATA = {
       "sea_creature_defense": 0.0,
       "double_catch": 0.0,
       "treasure_bonus": 0.0,
+      "heat_resistance": 0,
+      "durability": 0,
       "armor": 0,
       "toughness": 0,
       "attack_damage": 0,
+      "set_bonus_name": "",
+      "set_bonus_trigger": "",
+      "set_bonus_desc": "",
       "description": "Putrid flesh from the undead.",
       "lore": [],
       "recipes": [],
@@ -9740,9 +10532,14 @@ window.FISHING_WIKI_DATA = {
       "sea_creature_defense": 0.0,
       "double_catch": 0.0,
       "treasure_bonus": 0.0,
+      "heat_resistance": 0,
+      "durability": 0,
       "armor": 0,
       "toughness": 0,
       "attack_damage": 0,
+      "set_bonus_name": "",
+      "set_bonus_trigger": "",
+      "set_bonus_desc": "",
       "description": "A blood-red scale from crimson waters.",
       "lore": [],
       "recipes": [],
@@ -9772,9 +10569,14 @@ window.FISHING_WIKI_DATA = {
       "sea_creature_defense": 0.0,
       "double_catch": 0.0,
       "treasure_bonus": 0.0,
+      "heat_resistance": 0,
+      "durability": 0,
       "armor": 0,
       "toughness": 0,
       "attack_damage": 0,
+      "set_bonus_name": "",
+      "set_bonus_trigger": "",
+      "set_bonus_desc": "",
       "description": "A charred fish pulled from molten lava.",
       "lore": [],
       "recipes": [],
@@ -9804,9 +10606,14 @@ window.FISHING_WIKI_DATA = {
       "sea_creature_defense": 0.0,
       "double_catch": 0.0,
       "treasure_bonus": 0.0,
+      "heat_resistance": 0,
+      "durability": 0,
       "armor": 0,
       "toughness": 0,
       "attack_damage": 0,
+      "set_bonus_name": "",
+      "set_bonus_trigger": "",
+      "set_bonus_desc": "",
       "description": "Molten residue from the lava depths.",
       "lore": [],
       "recipes": [],
@@ -9848,9 +10655,14 @@ window.FISHING_WIKI_DATA = {
       "sea_creature_defense": 0.0,
       "double_catch": 0.0,
       "treasure_bonus": 0.0,
+      "heat_resistance": 0,
+      "durability": 0,
       "armor": 0,
       "toughness": 0,
       "attack_damage": 0,
+      "set_bonus_name": "",
+      "set_bonus_trigger": "",
+      "set_bonus_desc": "",
       "description": "Glowing residue from the depths.",
       "lore": [],
       "recipes": [],
@@ -9886,9 +10698,14 @@ window.FISHING_WIKI_DATA = {
       "sea_creature_defense": 0.0,
       "double_catch": 0.0,
       "treasure_bonus": 0.0,
+      "heat_resistance": 0,
+      "durability": 0,
       "armor": 0,
       "toughness": 0,
       "attack_damage": 0,
+      "set_bonus_name": "",
+      "set_bonus_trigger": "",
+      "set_bonus_desc": "",
       "description": "A shimmering dark scale shed by Void fish.",
       "lore": [
         "A shimmering dark scale shed by Void fish."
@@ -9944,9 +10761,14 @@ window.FISHING_WIKI_DATA = {
       "sea_creature_defense": 0.0,
       "double_catch": 0.0,
       "treasure_bonus": 0.0,
+      "heat_resistance": 0,
+      "durability": 0,
       "armor": 0,
       "toughness": 0,
       "attack_damage": 0,
+      "set_bonus_name": "",
+      "set_bonus_trigger": "",
+      "set_bonus_desc": "",
       "description": "A waterlogged bone.",
       "lore": [],
       "recipes": [],
@@ -9988,9 +10810,14 @@ window.FISHING_WIKI_DATA = {
       "sea_creature_defense": 0.0,
       "double_catch": 0.0,
       "treasure_bonus": 0.0,
+      "heat_resistance": 0,
+      "durability": 0,
       "armor": 0,
       "toughness": 0,
       "attack_damage": 0,
+      "set_bonus_name": "",
+      "set_bonus_trigger": "",
+      "set_bonus_desc": "",
       "description": "A hardened shell formed from volcanic basalt.",
       "lore": [],
       "recipes": [],
@@ -10026,9 +10853,14 @@ window.FISHING_WIKI_DATA = {
       "sea_creature_defense": 0.0,
       "double_catch": 0.0,
       "treasure_bonus": 0.0,
+      "heat_resistance": 0,
+      "durability": 0,
       "armor": 0,
       "toughness": 0,
       "attack_damage": 0,
+      "set_bonus_name": "",
+      "set_bonus_trigger": "",
+      "set_bonus_desc": "",
       "description": "Scrap metal from a skirmish.",
       "lore": [],
       "recipes": [],
@@ -10070,9 +10902,14 @@ window.FISHING_WIKI_DATA = {
       "sea_creature_defense": 0.0,
       "double_catch": 0.0,
       "treasure_bonus": 0.0,
+      "heat_resistance": 0,
+      "durability": 0,
       "armor": 0,
       "toughness": 0,
       "attack_damage": 0,
+      "set_bonus_name": "",
+      "set_bonus_trigger": "",
+      "set_bonus_desc": "",
       "description": "Gold tainted by nether corruption.",
       "lore": [],
       "recipes": [],
@@ -10108,9 +10945,14 @@ window.FISHING_WIKI_DATA = {
       "sea_creature_defense": 0.0,
       "double_catch": 0.0,
       "treasure_bonus": 0.0,
+      "heat_resistance": 0,
+      "durability": 0,
       "armor": 0,
       "toughness": 0,
       "attack_damage": 0,
+      "set_bonus_name": "",
+      "set_bonus_trigger": "",
+      "set_bonus_desc": "",
       "description": "A translucent membrane from a ghast.",
       "lore": [],
       "recipes": [],
@@ -10152,9 +10994,14 @@ window.FISHING_WIKI_DATA = {
       "sea_creature_defense": 0.0,
       "double_catch": 0.0,
       "treasure_bonus": 0.0,
+      "heat_resistance": 0,
+      "durability": 0,
       "armor": 0,
       "toughness": 0,
       "attack_damage": 0,
+      "set_bonus_name": "",
+      "set_bonus_trigger": "",
+      "set_bonus_desc": "",
       "description": "A tough scale from a guardian.",
       "lore": [],
       "recipes": [],
@@ -10196,9 +11043,14 @@ window.FISHING_WIKI_DATA = {
       "sea_creature_defense": 0.0,
       "double_catch": 0.0,
       "treasure_bonus": 0.0,
+      "heat_resistance": 0,
+      "durability": 0,
       "armor": 0,
       "toughness": 0,
       "attack_damage": 0,
+      "set_bonus_name": "",
+      "set_bonus_trigger": "",
+      "set_bonus_desc": "",
       "description": "Coarse fur from a savanna hunter.",
       "lore": [],
       "recipes": [],
@@ -10228,9 +11080,14 @@ window.FISHING_WIKI_DATA = {
       "sea_creature_defense": 0.0,
       "double_catch": 0.0,
       "treasure_bonus": 0.0,
+      "heat_resistance": 0,
+      "durability": 0,
       "armor": 0,
       "toughness": 0,
       "attack_damage": 0,
+      "set_bonus_name": "",
+      "set_bonus_trigger": "",
+      "set_bonus_desc": "",
       "description": "A moss-covered vine, dripping with jungle humidity.",
       "lore": [],
       "recipes": [],
@@ -10260,9 +11117,14 @@ window.FISHING_WIKI_DATA = {
       "sea_creature_defense": 0.0,
       "double_catch": 0.0,
       "treasure_bonus": 0.0,
+      "heat_resistance": 0,
+      "durability": 0,
       "armor": 0,
       "toughness": 0,
       "attack_damage": 0,
+      "set_bonus_name": "",
+      "set_bonus_trigger": "",
+      "set_bonus_desc": "",
       "description": "A rod still radiating infernal heat.",
       "lore": [],
       "recipes": [],
@@ -10292,9 +11154,14 @@ window.FISHING_WIKI_DATA = {
       "sea_creature_defense": 0.0,
       "double_catch": 0.0,
       "treasure_bonus": 0.0,
+      "heat_resistance": 0,
+      "durability": 0,
       "armor": 0,
       "toughness": 0,
       "attack_damage": 0,
+      "set_bonus_name": "",
+      "set_bonus_trigger": "",
+      "set_bonus_desc": "",
       "description": "Fine silk from spiders.",
       "lore": [],
       "recipes": [],
@@ -10336,9 +11203,14 @@ window.FISHING_WIKI_DATA = {
       "sea_creature_defense": 0.0,
       "double_catch": 0.0,
       "treasure_bonus": 0.0,
+      "heat_resistance": 0,
+      "durability": 0,
       "armor": 0,
       "toughness": 0,
       "attack_damage": 0,
+      "set_bonus_name": "",
+      "set_bonus_trigger": "",
+      "set_bonus_desc": "",
       "description": "Heat-resistant hide from a strider.",
       "lore": [],
       "recipes": [],
@@ -10368,9 +11240,14 @@ window.FISHING_WIKI_DATA = {
       "sea_creature_defense": 0.0,
       "double_catch": 0.0,
       "treasure_bonus": 0.0,
+      "heat_resistance": 0,
+      "durability": 0,
       "armor": 0,
       "toughness": 0,
       "attack_damage": 0,
+      "set_bonus_name": "",
+      "set_bonus_trigger": "",
+      "set_bonus_desc": "",
       "description": "A twisted tendril from the warped forest.",
       "lore": [],
       "recipes": [],
@@ -10406,9 +11283,14 @@ window.FISHING_WIKI_DATA = {
       "sea_creature_defense": 0.0,
       "double_catch": 0.0,
       "treasure_bonus": 0.0,
+      "heat_resistance": 0,
+      "durability": 0,
       "armor": 0,
       "toughness": 0,
       "attack_damage": 0,
+      "set_bonus_name": "",
+      "set_bonus_trigger": "",
+      "set_bonus_desc": "",
       "description": "Condensed spatial energy from the End abyss.",
       "lore": [
         "Condensed spatial energy from the End abyss."
@@ -10464,9 +11346,14 @@ window.FISHING_WIKI_DATA = {
       "sea_creature_defense": 0.0,
       "double_catch": 0.0,
       "treasure_bonus": 0.0,
+      "heat_resistance": 0,
+      "durability": 0,
       "armor": 0,
       "toughness": 0,
       "attack_damage": 0,
+      "set_bonus_name": "",
+      "set_bonus_trigger": "",
+      "set_bonus_desc": "",
       "description": "A tormented soul from the pale garden.",
       "lore": [],
       "recipes": [],
@@ -10514,9 +11401,14 @@ window.FISHING_WIKI_DATA = {
       "sea_creature_defense": 0.0,
       "double_catch": 0.0,
       "treasure_bonus": 0.0,
+      "heat_resistance": 0,
+      "durability": 0,
       "armor": 0,
       "toughness": 0,
       "attack_damage": 0,
+      "set_bonus_name": "",
+      "set_bonus_trigger": "",
+      "set_bonus_desc": "",
       "description": "A shard of ender energy found in the nether.",
       "lore": [],
       "recipes": [],
@@ -10588,9 +11480,14 @@ window.FISHING_WIKI_DATA = {
       "sea_creature_defense": 0.0,
       "double_catch": 0.0,
       "treasure_bonus": 0.0,
+      "heat_resistance": 0,
+      "durability": 0,
       "armor": 0,
       "toughness": 0,
       "attack_damage": 0,
+      "set_bonus_name": "",
+      "set_bonus_trigger": "",
+      "set_bonus_desc": "",
       "description": "A massive tusk from a hoglin brute.",
       "lore": [],
       "recipes": [],
@@ -10620,9 +11517,14 @@ window.FISHING_WIKI_DATA = {
       "sea_creature_defense": 0.0,
       "double_catch": 0.0,
       "treasure_bonus": 0.0,
+      "heat_resistance": 0,
+      "durability": 0,
       "armor": 0,
       "toughness": 0,
       "attack_damage": 0,
+      "set_bonus_name": "",
+      "set_bonus_trigger": "",
+      "set_bonus_desc": "",
       "description": "A dense plate of hardened iron.",
       "lore": [],
       "recipes": [],
@@ -10652,9 +11554,14 @@ window.FISHING_WIKI_DATA = {
       "sea_creature_defense": 0.0,
       "double_catch": 0.0,
       "treasure_bonus": 0.0,
+      "heat_resistance": 0,
+      "durability": 0,
       "armor": 0,
       "toughness": 0,
       "attack_damage": 0,
+      "set_bonus_name": "",
+      "set_bonus_trigger": "",
+      "set_bonus_desc": "",
       "description": "Thick fur from a glacial beast.",
       "lore": [],
       "recipes": [],
@@ -10684,9 +11591,14 @@ window.FISHING_WIKI_DATA = {
       "sea_creature_defense": 0.0,
       "double_catch": 0.0,
       "treasure_bonus": 0.0,
+      "heat_resistance": 0,
+      "durability": 0,
       "armor": 0,
       "toughness": 0,
       "attack_damage": 0,
+      "set_bonus_name": "",
+      "set_bonus_trigger": "",
+      "set_bonus_desc": "",
       "description": "Tough scales from a stampeding beast.",
       "lore": [],
       "recipes": [],
@@ -10716,9 +11628,14 @@ window.FISHING_WIKI_DATA = {
       "sea_creature_defense": 0.0,
       "double_catch": 0.0,
       "treasure_bonus": 0.0,
+      "heat_resistance": 0,
+      "durability": 0,
       "armor": 0,
       "toughness": 0,
       "attack_damage": 0,
+      "set_bonus_name": "",
+      "set_bonus_trigger": "",
+      "set_bonus_desc": "",
       "description": "A razor-sharp tooth.",
       "lore": [],
       "recipes": [],
@@ -10748,9 +11665,14 @@ window.FISHING_WIKI_DATA = {
       "sea_creature_defense": 0.0,
       "double_catch": 0.0,
       "treasure_bonus": 0.0,
+      "heat_resistance": 0,
+      "durability": 0,
       "armor": 0,
       "toughness": 0,
       "attack_damage": 0,
+      "set_bonus_name": "",
+      "set_bonus_trigger": "",
+      "set_bonus_desc": "",
       "description": "A sticky lump from a slime.",
       "lore": [],
       "recipes": [],
@@ -10786,9 +11708,14 @@ window.FISHING_WIKI_DATA = {
       "sea_creature_defense": 0.0,
       "double_catch": 0.0,
       "treasure_bonus": 0.0,
+      "heat_resistance": 0,
+      "durability": 0,
       "armor": 0,
       "toughness": 0,
       "attack_damage": 0,
+      "set_bonus_name": "",
+      "set_bonus_trigger": "",
+      "set_bonus_desc": "",
       "description": "Concentrated soul energy from the valley.",
       "lore": [],
       "recipes": [],
@@ -10824,9 +11751,14 @@ window.FISHING_WIKI_DATA = {
       "sea_creature_defense": 0.0,
       "double_catch": 0.0,
       "treasure_bonus": 0.0,
+      "heat_resistance": 0,
+      "durability": 0,
       "armor": 0,
       "toughness": 0,
       "attack_damage": 0,
+      "set_bonus_name": "",
+      "set_bonus_trigger": "",
+      "set_bonus_desc": "",
       "description": "A blackened bone radiating decay.",
       "lore": [],
       "recipes": [],
@@ -10862,9 +11794,14 @@ window.FISHING_WIKI_DATA = {
       "sea_creature_defense": 0.0,
       "double_catch": 0.0,
       "treasure_bonus": 0.0,
+      "heat_resistance": 0,
+      "durability": 0,
       "armor": 0,
       "toughness": 0,
       "attack_damage": 0,
+      "set_bonus_name": "",
+      "set_bonus_trigger": "",
+      "set_bonus_desc": "",
       "description": "A massive tooth from an ancient predator.",
       "lore": [],
       "recipes": [],
@@ -10900,9 +11837,14 @@ window.FISHING_WIKI_DATA = {
       "sea_creature_defense": 0.0,
       "double_catch": 0.0,
       "treasure_bonus": 0.0,
+      "heat_resistance": 0,
+      "durability": 0,
       "armor": 0,
       "toughness": 0,
       "attack_damage": 0,
+      "set_bonus_name": "",
+      "set_bonus_trigger": "",
+      "set_bonus_desc": "",
       "description": "The pulsing heart of a crimson abomination.",
       "lore": [],
       "recipes": [],
@@ -10932,9 +11874,14 @@ window.FISHING_WIKI_DATA = {
       "sea_creature_defense": 0.0,
       "double_catch": 0.0,
       "treasure_bonus": 0.0,
+      "heat_resistance": 0,
+      "durability": 0,
       "armor": 0,
       "toughness": 0,
       "attack_damage": 0,
+      "set_bonus_name": "",
+      "set_bonus_trigger": "",
+      "set_bonus_desc": "",
       "description": "Rare spice from the scorched sands.",
       "lore": [],
       "recipes": [],
@@ -10964,9 +11911,14 @@ window.FISHING_WIKI_DATA = {
       "sea_creature_defense": 0.0,
       "double_catch": 0.0,
       "treasure_bonus": 0.0,
+      "heat_resistance": 0,
+      "durability": 0,
       "armor": 0,
       "toughness": 0,
       "attack_damage": 0,
+      "set_bonus_name": "",
+      "set_bonus_trigger": "",
+      "set_bonus_desc": "",
       "description": "A frozen wing fragment.",
       "lore": [],
       "recipes": [],
@@ -11002,9 +11954,14 @@ window.FISHING_WIKI_DATA = {
       "sea_creature_defense": 0.0,
       "double_catch": 0.0,
       "treasure_bonus": 0.0,
+      "heat_resistance": 0,
+      "durability": 0,
       "armor": 0,
       "toughness": 0,
       "attack_damage": 0,
+      "set_bonus_name": "",
+      "set_bonus_trigger": "",
+      "set_bonus_desc": "",
       "description": "A glowing eye from a massive phantom.",
       "lore": [],
       "recipes": [],
@@ -11040,9 +11997,14 @@ window.FISHING_WIKI_DATA = {
       "sea_creature_defense": 0.0,
       "double_catch": 0.0,
       "treasure_bonus": 0.0,
+      "heat_resistance": 0,
+      "durability": 0,
       "armor": 0,
       "toughness": 0,
       "attack_damage": 0,
+      "set_bonus_name": "",
+      "set_bonus_trigger": "",
+      "set_bonus_desc": "",
       "description": "A heavy mossy stone slab from an ancient jungle temple.",
       "lore": [],
       "recipes": [],
@@ -11072,9 +12034,14 @@ window.FISHING_WIKI_DATA = {
       "sea_creature_defense": 0.0,
       "double_catch": 0.0,
       "treasure_bonus": 0.0,
+      "heat_resistance": 0,
+      "durability": 0,
       "armor": 0,
       "toughness": 0,
       "attack_damage": 0,
+      "set_bonus_name": "",
+      "set_bonus_trigger": "",
+      "set_bonus_desc": "",
       "description": "The beating heart of a legendary Void leviathan.",
       "lore": [
         "The beating heart of a legendary Void leviathan."
@@ -11136,9 +12103,14 @@ window.FISHING_WIKI_DATA = {
       "sea_creature_defense": 0.0,
       "double_catch": 0.0,
       "treasure_bonus": 0.0,
+      "heat_resistance": 0,
+      "durability": 0,
       "armor": 0,
       "toughness": 0,
       "attack_damage": 0,
+      "set_bonus_name": "",
+      "set_bonus_trigger": "",
+      "set_bonus_desc": "",
       "description": "Used to repair items in the anvil.",
       "lore": [],
       "recipes": [],
@@ -11161,9 +12133,14 @@ window.FISHING_WIKI_DATA = {
       "sea_creature_defense": 0.0,
       "double_catch": 0.0,
       "treasure_bonus": 0.0,
+      "heat_resistance": 0,
+      "durability": 0,
       "armor": 0,
       "toughness": 0,
       "attack_damage": 0,
+      "set_bonus_name": "",
+      "set_bonus_trigger": "",
+      "set_bonus_desc": "",
       "description": "A legendary sigil forged from the Wither's cinder eclipse.",
       "lore": [],
       "recipes": [],
@@ -11193,9 +12170,14 @@ window.FISHING_WIKI_DATA = {
       "sea_creature_defense": 0.0,
       "double_catch": 0.0,
       "treasure_bonus": 0.0,
+      "heat_resistance": 0,
+      "durability": 0,
       "armor": 0,
       "toughness": 0,
       "attack_damage": 0,
+      "set_bonus_name": "",
+      "set_bonus_trigger": "",
+      "set_bonus_desc": "",
       "description": "Crown of the King Slime.",
       "lore": [],
       "recipes": [],
@@ -11225,9 +12207,14 @@ window.FISHING_WIKI_DATA = {
       "sea_creature_defense": 0.0,
       "double_catch": 0.0,
       "treasure_bonus": 0.0,
+      "heat_resistance": 0,
+      "durability": 0,
       "armor": 0,
       "toughness": 0,
       "attack_damage": 0,
+      "set_bonus_name": "",
+      "set_bonus_trigger": "",
+      "set_bonus_desc": "",
       "description": "A heatproof fin linked to effortless movement through lava.",
       "lore": [],
       "recipes": [],
@@ -11257,9 +12244,14 @@ window.FISHING_WIKI_DATA = {
       "sea_creature_defense": 0.0,
       "double_catch": 0.0,
       "treasure_bonus": 0.0,
+      "heat_resistance": 0,
+      "durability": 0,
       "armor": 0,
       "toughness": 0,
       "attack_damage": 0,
+      "set_bonus_name": "",
+      "set_bonus_trigger": "",
+      "set_bonus_desc": "",
       "description": "The crown of the ocean's ruler.",
       "lore": [],
       "recipes": [],
@@ -11289,9 +12281,14 @@ window.FISHING_WIKI_DATA = {
       "sea_creature_defense": 0.0,
       "double_catch": 0.0,
       "treasure_bonus": 0.0,
+      "heat_resistance": 0,
+      "durability": 0,
       "armor": 0,
       "toughness": 0,
       "attack_damage": 0,
+      "set_bonus_name": "",
+      "set_bonus_trigger": "",
+      "set_bonus_desc": "",
       "description": "A crystallized tear of the sea god.",
       "lore": [],
       "recipes": [],
@@ -11321,9 +12318,14 @@ window.FISHING_WIKI_DATA = {
       "sea_creature_defense": 0.0,
       "double_catch": 0.0,
       "treasure_bonus": 0.0,
+      "heat_resistance": 0,
+      "durability": 0,
       "armor": 0,
       "toughness": 0,
       "attack_damage": 0,
+      "set_bonus_name": "",
+      "set_bonus_trigger": "",
+      "set_bonus_desc": "",
       "description": "Radiates cosmic power from Stellarity's deepest skies.",
       "lore": [
         "Radiates cosmic power from Stellarity's deepest skies."
@@ -11373,9 +12375,14 @@ window.FISHING_WIKI_DATA = {
       "sea_creature_defense": 0.0,
       "double_catch": 0.0,
       "treasure_bonus": 0.0,
+      "heat_resistance": 0,
+      "durability": 0,
       "armor": 0,
       "toughness": 0,
       "attack_damage": 0,
+      "set_bonus_name": "",
+      "set_bonus_trigger": "",
+      "set_bonus_desc": "",
       "description": "A molten core from the depths of the basalt deltas.",
       "lore": [],
       "recipes": [],
@@ -11405,9 +12412,14 @@ window.FISHING_WIKI_DATA = {
       "sea_creature_defense": 0.0,
       "double_catch": 0.0,
       "treasure_bonus": 0.0,
+      "heat_resistance": 0,
+      "durability": 0,
       "armor": 0,
       "toughness": 0,
       "attack_damage": 0,
+      "set_bonus_name": "",
+      "set_bonus_trigger": "",
+      "set_bonus_desc": "",
       "description": "Reverberations of the deep dark.",
       "lore": [],
       "recipes": [],
@@ -11443,9 +12455,14 @@ window.FISHING_WIKI_DATA = {
       "sea_creature_defense": 0.0,
       "double_catch": 0.0,
       "treasure_bonus": 0.0,
+      "heat_resistance": 0,
+      "durability": 256,
       "armor": 0,
       "toughness": 0,
       "attack_damage": 0,
+      "set_bonus_name": "",
+      "set_bonus_trigger": "",
+      "set_bonus_desc": "",
       "description": "",
       "lore": [],
       "recipes": [
@@ -11491,9 +12508,14 @@ window.FISHING_WIKI_DATA = {
       "sea_creature_defense": 0.0,
       "double_catch": 4,
       "treasure_bonus": 0.0,
+      "heat_resistance": 0,
+      "durability": 384,
       "armor": 0,
       "toughness": 0,
       "attack_damage": 0,
+      "set_bonus_name": "",
+      "set_bonus_trigger": "",
+      "set_bonus_desc": "",
       "description": "",
       "lore": [],
       "recipes": [
@@ -11540,9 +12562,14 @@ window.FISHING_WIKI_DATA = {
       "sea_creature_defense": 0.0,
       "double_catch": 0.0,
       "treasure_bonus": 10,
+      "heat_resistance": 0,
+      "durability": 384,
       "armor": 0,
       "toughness": 0,
       "attack_damage": 0,
+      "set_bonus_name": "",
+      "set_bonus_trigger": "",
+      "set_bonus_desc": "",
       "description": "",
       "lore": [],
       "recipes": [
@@ -11589,9 +12616,14 @@ window.FISHING_WIKI_DATA = {
       "sea_creature_defense": 0.0,
       "double_catch": 0.0,
       "treasure_bonus": 0.0,
+      "heat_resistance": 0,
+      "durability": 512,
       "armor": 0,
       "toughness": 0,
       "attack_damage": 0,
+      "set_bonus_name": "",
+      "set_bonus_trigger": "",
+      "set_bonus_desc": "",
       "description": "",
       "lore": [],
       "recipes": [
@@ -11637,9 +12669,14 @@ window.FISHING_WIKI_DATA = {
       "sea_creature_defense": 0.0,
       "double_catch": 0.0,
       "treasure_bonus": 8,
+      "heat_resistance": 0,
+      "durability": 512,
       "armor": 0,
       "toughness": 0,
       "attack_damage": 0,
+      "set_bonus_name": "",
+      "set_bonus_trigger": "",
+      "set_bonus_desc": "",
       "description": "",
       "lore": [],
       "recipes": [
@@ -11685,9 +12722,14 @@ window.FISHING_WIKI_DATA = {
       "sea_creature_defense": 0.0,
       "double_catch": 5,
       "treasure_bonus": 0.0,
+      "heat_resistance": 0,
+      "durability": 512,
       "armor": 0,
       "toughness": 0,
       "attack_damage": 0,
+      "set_bonus_name": "",
+      "set_bonus_trigger": "",
+      "set_bonus_desc": "",
       "description": "",
       "lore": [],
       "recipes": [
@@ -11735,9 +12777,14 @@ window.FISHING_WIKI_DATA = {
       "sea_creature_defense": 0.0,
       "double_catch": 0.0,
       "treasure_bonus": 0.0,
+      "heat_resistance": 0,
+      "durability": 512,
       "armor": 0,
       "toughness": 0,
       "attack_damage": 0,
+      "set_bonus_name": "",
+      "set_bonus_trigger": "",
+      "set_bonus_desc": "",
       "description": "",
       "lore": [],
       "recipes": [
@@ -11784,9 +12831,14 @@ window.FISHING_WIKI_DATA = {
       "sea_creature_defense": 0.0,
       "double_catch": 3,
       "treasure_bonus": 2,
+      "heat_resistance": 0,
+      "durability": 1024,
       "armor": 0,
       "toughness": 0,
       "attack_damage": 0,
+      "set_bonus_name": "",
+      "set_bonus_trigger": "",
+      "set_bonus_desc": "",
       "description": "",
       "lore": [],
       "recipes": [
@@ -11833,9 +12885,14 @@ window.FISHING_WIKI_DATA = {
       "sea_creature_defense": 0.0,
       "double_catch": 4,
       "treasure_bonus": 18,
+      "heat_resistance": 0,
+      "durability": 1024,
       "armor": 0,
       "toughness": 0,
       "attack_damage": 0,
+      "set_bonus_name": "",
+      "set_bonus_trigger": "",
+      "set_bonus_desc": "",
       "description": "",
       "lore": [],
       "recipes": [
@@ -11883,9 +12940,14 @@ window.FISHING_WIKI_DATA = {
       "sea_creature_defense": 0.0,
       "double_catch": 6,
       "treasure_bonus": 14,
+      "heat_resistance": 15,
+      "durability": 1024,
       "armor": 0,
       "toughness": 0,
       "attack_damage": 0,
+      "set_bonus_name": "",
+      "set_bonus_trigger": "",
+      "set_bonus_desc": "",
       "description": "",
       "lore": [],
       "recipes": [
@@ -11933,9 +12995,14 @@ window.FISHING_WIKI_DATA = {
       "sea_creature_defense": 0.0,
       "double_catch": 0.0,
       "treasure_bonus": 0.0,
+      "heat_resistance": 15,
+      "durability": 1024,
       "armor": 0,
       "toughness": 0,
       "attack_damage": 0,
+      "set_bonus_name": "",
+      "set_bonus_trigger": "",
+      "set_bonus_desc": "",
       "description": "",
       "lore": [],
       "recipes": [
@@ -11982,9 +13049,14 @@ window.FISHING_WIKI_DATA = {
       "sea_creature_defense": 0.0,
       "double_catch": 0.0,
       "treasure_bonus": 0.0,
+      "heat_resistance": 0,
+      "durability": 1024,
       "armor": 0,
       "toughness": 0,
       "attack_damage": 0,
+      "set_bonus_name": "",
+      "set_bonus_trigger": "",
+      "set_bonus_desc": "",
       "description": "",
       "lore": [],
       "recipes": [
@@ -12032,9 +13104,14 @@ window.FISHING_WIKI_DATA = {
       "sea_creature_defense": 0.0,
       "double_catch": 0.0,
       "treasure_bonus": 0.0,
+      "heat_resistance": 0,
+      "durability": 1024,
       "armor": 0,
       "toughness": 0,
       "attack_damage": 0,
+      "set_bonus_name": "",
+      "set_bonus_trigger": "",
+      "set_bonus_desc": "",
       "description": "",
       "lore": [],
       "recipes": [
@@ -12081,9 +13158,14 @@ window.FISHING_WIKI_DATA = {
       "sea_creature_defense": 0.0,
       "double_catch": 0.0,
       "treasure_bonus": 0.0,
+      "heat_resistance": 25,
+      "durability": 1024,
       "armor": 0,
       "toughness": 0,
       "attack_damage": 0,
+      "set_bonus_name": "",
+      "set_bonus_trigger": "",
+      "set_bonus_desc": "",
       "description": "",
       "lore": [],
       "recipes": [
@@ -12131,9 +13213,14 @@ window.FISHING_WIKI_DATA = {
       "sea_creature_defense": 0.0,
       "double_catch": 0.0,
       "treasure_bonus": 0.0,
+      "heat_resistance": 0,
+      "durability": 1024,
       "armor": 0,
       "toughness": 0,
       "attack_damage": 0,
+      "set_bonus_name": "",
+      "set_bonus_trigger": "",
+      "set_bonus_desc": "",
       "description": "",
       "lore": [],
       "recipes": [
@@ -12181,9 +13268,14 @@ window.FISHING_WIKI_DATA = {
       "sea_creature_defense": 0.0,
       "double_catch": 3,
       "treasure_bonus": 2,
+      "heat_resistance": 10,
+      "durability": 512,
       "armor": 0,
       "toughness": 0,
       "attack_damage": 0,
+      "set_bonus_name": "",
+      "set_bonus_trigger": "",
+      "set_bonus_desc": "",
       "description": "",
       "lore": [],
       "recipes": [
@@ -12229,9 +13321,14 @@ window.FISHING_WIKI_DATA = {
       "sea_creature_defense": 0.0,
       "double_catch": 12,
       "treasure_bonus": 0.0,
+      "heat_resistance": 25,
+      "durability": 1024,
       "armor": 0,
       "toughness": 0,
       "attack_damage": 0,
+      "set_bonus_name": "",
+      "set_bonus_trigger": "",
+      "set_bonus_desc": "",
       "description": "",
       "lore": [],
       "recipes": [
@@ -12279,9 +13376,14 @@ window.FISHING_WIKI_DATA = {
       "sea_creature_defense": 0.0,
       "double_catch": 6,
       "treasure_bonus": 0.0,
+      "heat_resistance": 0,
+      "durability": 1024,
       "armor": 0,
       "toughness": 0,
       "attack_damage": 0,
+      "set_bonus_name": "",
+      "set_bonus_trigger": "",
+      "set_bonus_desc": "",
       "description": "",
       "lore": [],
       "recipes": [
@@ -12330,9 +13432,14 @@ window.FISHING_WIKI_DATA = {
       "sea_creature_defense": 0.0,
       "double_catch": 0.0,
       "treasure_bonus": 0.0,
+      "heat_resistance": 15,
+      "durability": 1024,
       "armor": 0,
       "toughness": 0,
       "attack_damage": 0,
+      "set_bonus_name": "",
+      "set_bonus_trigger": "",
+      "set_bonus_desc": "",
       "description": "",
       "lore": [],
       "recipes": [
@@ -12379,9 +13486,14 @@ window.FISHING_WIKI_DATA = {
       "sea_creature_defense": 0.0,
       "double_catch": 5,
       "treasure_bonus": 3,
+      "heat_resistance": 20,
+      "durability": 1024,
       "armor": 0,
       "toughness": 0,
       "attack_damage": 0,
+      "set_bonus_name": "",
+      "set_bonus_trigger": "",
+      "set_bonus_desc": "",
       "description": "",
       "lore": [],
       "recipes": [
@@ -12429,9 +13541,14 @@ window.FISHING_WIKI_DATA = {
       "sea_creature_defense": 0.0,
       "double_catch": 0.0,
       "treasure_bonus": 0.0,
+      "heat_resistance": 15,
+      "durability": 1024,
       "armor": 0,
       "toughness": 0,
       "attack_damage": 0,
+      "set_bonus_name": "",
+      "set_bonus_trigger": "",
+      "set_bonus_desc": "",
       "description": "",
       "lore": [],
       "recipes": [
@@ -12479,9 +13596,14 @@ window.FISHING_WIKI_DATA = {
       "sea_creature_defense": 0.0,
       "double_catch": 10,
       "treasure_bonus": 6,
+      "heat_resistance": 15,
+      "durability": 1561,
       "armor": 0,
       "toughness": 0,
       "attack_damage": 0,
+      "set_bonus_name": "",
+      "set_bonus_trigger": "",
+      "set_bonus_desc": "",
       "description": "",
       "lore": [],
       "recipes": [
@@ -12528,9 +13650,14 @@ window.FISHING_WIKI_DATA = {
       "sea_creature_defense": 0.0,
       "double_catch": 0.0,
       "treasure_bonus": 0.0,
+      "heat_resistance": 20,
+      "durability": 1024,
       "armor": 0,
       "toughness": 0,
       "attack_damage": 0,
+      "set_bonus_name": "",
+      "set_bonus_trigger": "",
+      "set_bonus_desc": "",
       "description": "",
       "lore": [],
       "recipes": [
@@ -12578,9 +13705,14 @@ window.FISHING_WIKI_DATA = {
       "sea_creature_defense": 0.0,
       "double_catch": 0.0,
       "treasure_bonus": 0.0,
+      "heat_resistance": 25,
+      "durability": 1024,
       "armor": 0,
       "toughness": 0,
       "attack_damage": 0,
+      "set_bonus_name": "",
+      "set_bonus_trigger": "",
+      "set_bonus_desc": "",
       "description": "",
       "lore": [],
       "recipes": [
@@ -12631,9 +13763,14 @@ window.FISHING_WIKI_DATA = {
       "sea_creature_defense": 0.0,
       "double_catch": 0.0,
       "treasure_bonus": 0.0,
+      "heat_resistance": 20,
+      "durability": 1024,
       "armor": 0,
       "toughness": 0,
       "attack_damage": 0,
+      "set_bonus_name": "",
+      "set_bonus_trigger": "",
+      "set_bonus_desc": "",
       "description": "",
       "lore": [],
       "recipes": [
@@ -12680,9 +13817,14 @@ window.FISHING_WIKI_DATA = {
       "sea_creature_defense": 0.0,
       "double_catch": 10,
       "treasure_bonus": 24,
+      "heat_resistance": 0,
+      "durability": 1561,
       "armor": 0,
       "toughness": 0,
       "attack_damage": 0,
+      "set_bonus_name": "",
+      "set_bonus_trigger": "",
+      "set_bonus_desc": "",
       "description": "",
       "lore": [],
       "recipes": [
@@ -12730,9 +13872,14 @@ window.FISHING_WIKI_DATA = {
       "sea_creature_defense": 0.0,
       "double_catch": 8,
       "treasure_bonus": 4,
+      "heat_resistance": 35,
+      "durability": 1024,
       "armor": 0,
       "toughness": 0,
       "attack_damage": 0,
+      "set_bonus_name": "",
+      "set_bonus_trigger": "",
+      "set_bonus_desc": "",
       "description": "",
       "lore": [],
       "recipes": [
@@ -12780,9 +13927,14 @@ window.FISHING_WIKI_DATA = {
       "sea_creature_defense": 0.0,
       "double_catch": 8,
       "treasure_bonus": 5,
+      "heat_resistance": 25,
+      "durability": 1024,
       "armor": 0,
       "toughness": 0,
       "attack_damage": 0,
+      "set_bonus_name": "",
+      "set_bonus_trigger": "",
+      "set_bonus_desc": "",
       "description": "",
       "lore": [],
       "recipes": [
@@ -12832,9 +13984,14 @@ window.FISHING_WIKI_DATA = {
       "sea_creature_defense": 0.0,
       "double_catch": 12,
       "treasure_bonus": 18,
+      "heat_resistance": 30,
+      "durability": 1561,
       "armor": 0,
       "toughness": 0,
       "attack_damage": 0,
+      "set_bonus_name": "",
+      "set_bonus_trigger": "",
+      "set_bonus_desc": "",
       "description": "",
       "lore": [],
       "recipes": [
@@ -12884,9 +14041,14 @@ window.FISHING_WIKI_DATA = {
       "sea_creature_defense": 0.0,
       "double_catch": 10,
       "treasure_bonus": 0.0,
+      "heat_resistance": 45,
+      "durability": 1561,
       "armor": 0,
       "toughness": 0,
       "attack_damage": 0,
+      "set_bonus_name": "",
+      "set_bonus_trigger": "",
+      "set_bonus_desc": "",
       "description": "",
       "lore": [],
       "recipes": [
@@ -12935,9 +14097,14 @@ window.FISHING_WIKI_DATA = {
       "sea_creature_defense": 0.0,
       "double_catch": 12,
       "treasure_bonus": 6,
+      "heat_resistance": 50,
+      "durability": 1561,
       "armor": 0,
       "toughness": 0,
       "attack_damage": 0,
+      "set_bonus_name": "",
+      "set_bonus_trigger": "",
+      "set_bonus_desc": "",
       "description": "",
       "lore": [],
       "recipes": [
@@ -12984,9 +14151,14 @@ window.FISHING_WIKI_DATA = {
       "sea_creature_defense": 0.0,
       "double_catch": 0.0,
       "treasure_bonus": 0.0,
+      "heat_resistance": 40,
+      "durability": 1561,
       "armor": 0,
       "toughness": 0,
       "attack_damage": 0,
+      "set_bonus_name": "",
+      "set_bonus_trigger": "",
+      "set_bonus_desc": "",
       "description": "",
       "lore": [],
       "recipes": [
@@ -13037,9 +14209,14 @@ window.FISHING_WIKI_DATA = {
       "sea_creature_defense": 0.0,
       "double_catch": 15,
       "treasure_bonus": 10,
+      "heat_resistance": 45,
+      "durability": 1561,
       "armor": 0,
       "toughness": 0,
       "attack_damage": 0,
+      "set_bonus_name": "",
+      "set_bonus_trigger": "",
+      "set_bonus_desc": "",
       "description": "",
       "lore": [],
       "recipes": [
@@ -13086,9 +14263,14 @@ window.FISHING_WIKI_DATA = {
       "sea_creature_defense": 0.0,
       "double_catch": 12,
       "treasure_bonus": 0.0,
+      "heat_resistance": 35,
+      "durability": 1561,
       "armor": 0,
       "toughness": 0,
       "attack_damage": 0,
+      "set_bonus_name": "",
+      "set_bonus_trigger": "",
+      "set_bonus_desc": "",
       "description": "",
       "lore": [],
       "recipes": [
@@ -13137,9 +14319,14 @@ window.FISHING_WIKI_DATA = {
       "sea_creature_defense": 0.0,
       "double_catch": 0.0,
       "treasure_bonus": 0.0,
+      "heat_resistance": 0,
+      "durability": 0,
       "armor": 0,
       "toughness": 0,
       "attack_damage": 0,
+      "set_bonus_name": "",
+      "set_bonus_trigger": "",
+      "set_bonus_desc": "",
       "description": "A bucket used for catching fish. Right-click on water to catch nearby fish!",
       "lore": [
         "A bucket used for catching fish.",
@@ -13165,9 +14352,14 @@ window.FISHING_WIKI_DATA = {
       "sea_creature_defense": 0.0,
       "double_catch": 0.0,
       "treasure_bonus": 0.0,
+      "heat_resistance": 0,
+      "durability": 0,
       "armor": 0,
       "toughness": 0,
       "attack_damage": 0,
+      "set_bonus_name": "",
+      "set_bonus_trigger": "",
+      "set_bonus_desc": "",
       "description": "A record of your fishing discoveries. Right-click to open Encyclopedia.",
       "lore": [
         "A record of your fishing discoveries.",
@@ -13215,9 +14407,14 @@ window.FISHING_WIKI_DATA = {
       "sea_creature_defense": 0.0,
       "double_catch": 0.0,
       "treasure_bonus": 0.0,
+      "heat_resistance": 0,
+      "durability": 0,
       "armor": 0,
       "toughness": 0,
       "attack_damage": 0,
+      "set_bonus_name": "",
+      "set_bonus_trigger": "",
+      "set_bonus_desc": "",
       "description": "Right-click to reduce heat by 25. Consumed on use.",
       "lore": [
         "Right-click to reduce heat by 25.",
@@ -13265,9 +14462,14 @@ window.FISHING_WIKI_DATA = {
       "sea_creature_defense": 0.0,
       "double_catch": 0.0,
       "treasure_bonus": 0.0,
+      "heat_resistance": 0,
+      "durability": 0,
       "armor": 0,
       "toughness": 0,
       "attack_damage": 0,
+      "set_bonus_name": "",
+      "set_bonus_trigger": "",
+      "set_bonus_desc": "",
       "description": "Right-click to study and gain +150 Fishing XP.",
       "lore": [
         "Dropped by Swamp Hag.",
@@ -13300,9 +14502,14 @@ window.FISHING_WIKI_DATA = {
       "sea_creature_defense": 0.0,
       "double_catch": 0.0,
       "treasure_bonus": 0.0,
+      "heat_resistance": 0,
+      "durability": 0,
       "armor": 0,
       "toughness": 0,
       "attack_damage": 0,
+      "set_bonus_name": "",
+      "set_bonus_trigger": "",
+      "set_bonus_desc": "",
       "description": "Place to grant nearby players +1 Sea Creature Attack Modifier within 10 blocks.",
       "lore": [
         "Place to grant nearby players",
@@ -13350,9 +14557,14 @@ window.FISHING_WIKI_DATA = {
       "sea_creature_defense": 0.0,
       "double_catch": 0.0,
       "treasure_bonus": 0.0,
+      "heat_resistance": 0,
+      "durability": 0,
       "armor": 0,
       "toughness": 0,
       "attack_damage": 0,
+      "set_bonus_name": "",
+      "set_bonus_trigger": "",
+      "set_bonus_desc": "",
       "description": "Place to display an item inside. Right-click with an item to place it. Right-click again to swap.",
       "lore": [
         "Place to display an item inside.",
@@ -13379,9 +14591,14 @@ window.FISHING_WIKI_DATA = {
       "sea_creature_defense": 0.0,
       "double_catch": 0.0,
       "treasure_bonus": 0.0,
+      "heat_resistance": 0,
+      "durability": 0,
       "armor": 0,
       "toughness": 0,
       "attack_damage": 0,
+      "set_bonus_name": "",
+      "set_bonus_trigger": "",
+      "set_bonus_desc": "",
       "description": "Right-click to reduce heat by 50. Grants heat resistance for 300s. Consumed on use.",
       "lore": [
         "Right-click to reduce heat by 50.",
@@ -13431,9 +14648,14 @@ window.FISHING_WIKI_DATA = {
       "sea_creature_defense": 0.0,
       "double_catch": 0.0,
       "treasure_bonus": 0.0,
+      "heat_resistance": 0,
+      "durability": 0,
       "armor": 0,
       "toughness": 0,
       "attack_damage": 0,
+      "set_bonus_name": "",
+      "set_bonus_trigger": "",
+      "set_bonus_desc": "",
       "description": "Place to grant nearby players +2 Sea Creature Attack Modifier within 10 blocks.",
       "lore": [
         "Place to grant nearby players",
@@ -13482,9 +14704,14 @@ window.FISHING_WIKI_DATA = {
       "sea_creature_defense": 0.0,
       "double_catch": 0.0,
       "treasure_bonus": 0.0,
+      "heat_resistance": 0,
+      "durability": 0,
       "armor": 0,
       "toughness": 0,
       "attack_damage": 0,
+      "set_bonus_name": "",
+      "set_bonus_trigger": "",
+      "set_bonus_desc": "",
       "description": "Place to open the Upgrade Gear menu. Requires Fishing Level 20 to use.",
       "lore": [
         "Place to open the Upgrade Gear menu.",
@@ -13510,9 +14737,14 @@ window.FISHING_WIKI_DATA = {
       "sea_creature_defense": 0.0,
       "double_catch": 0.0,
       "treasure_bonus": 0.0,
+      "heat_resistance": 0,
+      "durability": 0,
       "armor": 0,
       "toughness": 0,
       "attack_damage": 0,
+      "set_bonus_name": "",
+      "set_bonus_trigger": "",
+      "set_bonus_desc": "",
       "description": "Place to grant nearby players +3 Sea Creature Attack Modifier within 10 blocks.",
       "lore": [
         "Place to grant nearby players",
@@ -13562,9 +14794,14 @@ window.FISHING_WIKI_DATA = {
       "sea_creature_defense": 0.0,
       "double_catch": 0.0,
       "treasure_bonus": 0.0,
+      "heat_resistance": 0,
+      "durability": 0,
       "armor": 0,
       "toughness": 0,
       "attack_damage": 0,
+      "set_bonus_name": "",
+      "set_bonus_trigger": "",
+      "set_bonus_desc": "",
       "description": "A majestic statue depicting a legendary gladiator. Place to display this imposing monument.",
       "lore": [
         "A majestic statue depicting a legendary gladiator.",
@@ -13590,9 +14827,14 @@ window.FISHING_WIKI_DATA = {
       "sea_creature_defense": 0.0,
       "double_catch": 0.0,
       "treasure_bonus": 0.0,
+      "heat_resistance": 0,
+      "durability": 0,
       "armor": 0,
       "toughness": 0,
       "attack_damage": 0,
+      "set_bonus_name": "",
+      "set_bonus_trigger": "",
+      "set_bonus_desc": "",
       "description": "Place to grant nearby players +5 Treasure Chance within 10 blocks.",
       "lore": [
         "Place to grant nearby players",
@@ -13642,9 +14884,14 @@ window.FISHING_WIKI_DATA = {
       "sea_creature_defense": 0.0,
       "double_catch": 0.0,
       "treasure_bonus": 0.0,
+      "heat_resistance": 0,
+      "durability": 1200,
       "armor": 0,
       "toughness": 0,
       "attack_damage": 7,
+      "set_bonus_name": "",
+      "set_bonus_trigger": "",
+      "set_bonus_desc": "",
       "description": "",
       "lore": [],
       "recipes": [
@@ -13689,9 +14936,14 @@ window.FISHING_WIKI_DATA = {
       "sea_creature_defense": 0.0,
       "double_catch": 0.0,
       "treasure_bonus": 0.0,
+      "heat_resistance": 0,
+      "durability": 1600,
       "armor": 0,
       "toughness": 0,
       "attack_damage": 7,
+      "set_bonus_name": "",
+      "set_bonus_trigger": "",
+      "set_bonus_desc": "",
       "description": "",
       "lore": [],
       "recipes": [
@@ -13737,9 +14989,14 @@ window.FISHING_WIKI_DATA = {
       "sea_creature_defense": 0.0,
       "double_catch": 0.0,
       "treasure_bonus": 0.0,
+      "heat_resistance": 0,
+      "durability": 1200,
       "armor": 0,
       "toughness": 0,
       "attack_damage": 0,
+      "set_bonus_name": "",
+      "set_bonus_trigger": "",
+      "set_bonus_desc": "",
       "description": "",
       "lore": [],
       "recipes": [],
@@ -13762,9 +15019,14 @@ window.FISHING_WIKI_DATA = {
       "sea_creature_defense": 0.0,
       "double_catch": 0.0,
       "treasure_bonus": 0.0,
+      "heat_resistance": 0,
+      "durability": 1200,
       "armor": 0,
       "toughness": 0,
       "attack_damage": 0,
+      "set_bonus_name": "",
+      "set_bonus_trigger": "",
+      "set_bonus_desc": "",
       "description": "",
       "lore": [],
       "recipes": [],
@@ -13787,9 +15049,14 @@ window.FISHING_WIKI_DATA = {
       "sea_creature_defense": 0.0,
       "double_catch": 0.0,
       "treasure_bonus": 0.0,
+      "heat_resistance": 0,
+      "durability": 1200,
       "armor": 0,
       "toughness": 0,
       "attack_damage": 7,
+      "set_bonus_name": "",
+      "set_bonus_trigger": "",
+      "set_bonus_desc": "",
       "description": "",
       "lore": [],
       "recipes": [
@@ -13835,9 +15102,14 @@ window.FISHING_WIKI_DATA = {
       "sea_creature_defense": 0.0,
       "double_catch": 0.0,
       "treasure_bonus": 0.0,
+      "heat_resistance": 0,
+      "durability": 1600,
       "armor": 0,
       "toughness": 0,
       "attack_damage": 0,
+      "set_bonus_name": "",
+      "set_bonus_trigger": "",
+      "set_bonus_desc": "",
       "description": "",
       "lore": [],
       "recipes": [],
@@ -13860,9 +15132,14 @@ window.FISHING_WIKI_DATA = {
       "sea_creature_defense": 0.0,
       "double_catch": 0.0,
       "treasure_bonus": 0.0,
+      "heat_resistance": 0,
+      "durability": 1600,
       "armor": 0,
       "toughness": 0,
       "attack_damage": 0,
+      "set_bonus_name": "",
+      "set_bonus_trigger": "",
+      "set_bonus_desc": "",
       "description": "",
       "lore": [],
       "recipes": [],
@@ -13885,9 +15162,14 @@ window.FISHING_WIKI_DATA = {
       "sea_creature_defense": 0.0,
       "double_catch": 0.0,
       "treasure_bonus": 0.0,
+      "heat_resistance": 0,
+      "durability": 1600,
       "armor": 0,
       "toughness": 0,
       "attack_damage": 7,
+      "set_bonus_name": "",
+      "set_bonus_trigger": "",
+      "set_bonus_desc": "",
       "description": "",
       "lore": [],
       "recipes": [
@@ -13934,9 +15216,14 @@ window.FISHING_WIKI_DATA = {
       "sea_creature_defense": 0.0,
       "double_catch": 0.0,
       "treasure_bonus": 0.0,
+      "heat_resistance": 0,
+      "durability": 2000,
       "armor": 0,
       "toughness": 0,
       "attack_damage": 0,
+      "set_bonus_name": "",
+      "set_bonus_trigger": "",
+      "set_bonus_desc": "",
       "description": "",
       "lore": [],
       "recipes": [],
@@ -13959,9 +15246,14 @@ window.FISHING_WIKI_DATA = {
       "sea_creature_defense": 0.0,
       "double_catch": 0.0,
       "treasure_bonus": 0.0,
+      "heat_resistance": 0,
+      "durability": 2000,
       "armor": 0,
       "toughness": 0,
       "attack_damage": 0,
+      "set_bonus_name": "",
+      "set_bonus_trigger": "",
+      "set_bonus_desc": "",
       "description": "",
       "lore": [],
       "recipes": [],
@@ -13984,9 +15276,14 @@ window.FISHING_WIKI_DATA = {
       "sea_creature_defense": 0.0,
       "double_catch": 0.0,
       "treasure_bonus": 0.0,
+      "heat_resistance": 0,
+      "durability": 2000,
       "armor": 0,
       "toughness": 0,
       "attack_damage": 7,
+      "set_bonus_name": "",
+      "set_bonus_trigger": "",
+      "set_bonus_desc": "",
       "description": "",
       "lore": [],
       "recipes": [
@@ -14033,9 +15330,14 @@ window.FISHING_WIKI_DATA = {
       "sea_creature_defense": 0.0,
       "double_catch": 0.0,
       "treasure_bonus": 0.0,
+      "heat_resistance": 0,
+      "durability": 1561,
       "armor": 0,
       "toughness": 0,
       "attack_damage": 8.0,
+      "set_bonus_name": "",
+      "set_bonus_trigger": "",
+      "set_bonus_desc": "",
       "description": "",
       "lore": [],
       "recipes": [],
@@ -14065,9 +15367,14 @@ window.FISHING_WIKI_DATA = {
       "sea_creature_defense": 0.0,
       "double_catch": 0.0,
       "treasure_bonus": 0.0,
+      "heat_resistance": 0,
+      "durability": 2500,
       "armor": 0,
       "toughness": 0,
       "attack_damage": 0,
+      "set_bonus_name": "",
+      "set_bonus_trigger": "",
+      "set_bonus_desc": "",
       "description": "",
       "lore": [],
       "recipes": [],
@@ -14090,9 +15397,14 @@ window.FISHING_WIKI_DATA = {
       "sea_creature_defense": 0.0,
       "double_catch": 0.0,
       "treasure_bonus": 0.0,
+      "heat_resistance": 0,
+      "durability": 2500,
       "armor": 0,
       "toughness": 0,
       "attack_damage": 7,
+      "set_bonus_name": "",
+      "set_bonus_trigger": "",
+      "set_bonus_desc": "",
       "description": "",
       "lore": [],
       "recipes": [
@@ -14146,9 +15458,14 @@ window.FISHING_WIKI_DATA = {
       "sea_creature_defense": 0.0,
       "double_catch": 0.0,
       "treasure_bonus": 0.0,
+      "heat_resistance": 0,
+      "durability": 2500,
       "armor": 0,
       "toughness": 0,
       "attack_damage": 0,
+      "set_bonus_name": "",
+      "set_bonus_trigger": "",
+      "set_bonus_desc": "",
       "description": "",
       "lore": [],
       "recipes": [],
@@ -14171,9 +15488,14 @@ window.FISHING_WIKI_DATA = {
       "sea_creature_defense": 0.0,
       "double_catch": 0.0,
       "treasure_bonus": 0.0,
+      "heat_resistance": 0,
+      "durability": 3200,
       "armor": 0,
       "toughness": 0,
       "attack_damage": 0,
+      "set_bonus_name": "",
+      "set_bonus_trigger": "",
+      "set_bonus_desc": "",
       "description": "",
       "lore": [],
       "recipes": [],
@@ -14196,9 +15518,14 @@ window.FISHING_WIKI_DATA = {
       "sea_creature_defense": 0.0,
       "double_catch": 0.0,
       "treasure_bonus": 0.0,
+      "heat_resistance": 0,
+      "durability": 3200,
       "armor": 0,
       "toughness": 0,
       "attack_damage": 0,
+      "set_bonus_name": "",
+      "set_bonus_trigger": "",
+      "set_bonus_desc": "",
       "description": "",
       "lore": [],
       "recipes": [],
@@ -14221,9 +15548,14 @@ window.FISHING_WIKI_DATA = {
       "sea_creature_defense": 0.0,
       "double_catch": 0.0,
       "treasure_bonus": 0.0,
+      "heat_resistance": 0,
+      "durability": 3200,
       "armor": 0,
       "toughness": 0,
       "attack_damage": 7,
+      "set_bonus_name": "",
+      "set_bonus_trigger": "",
+      "set_bonus_desc": "",
       "description": "",
       "lore": [],
       "recipes": [
@@ -14262,13 +15594,17 @@ window.FISHING_WIKI_DATA = {
       "description": "Evidence of a summer vacation gone wrong.",
       "rarity": "COMMON",
       "rarity_rank": 1,
+      "dimension": "OVERWORLD",
+      "duplicate_essence_value": 25,
       "effects": [
         {
           "type": "stat_bonus",
           "stat": "fishing_speed",
           "value": 2.5
         }
-      ]
+      ],
+      "recipes": [],
+      "dropped_by": []
     },
     {
       "id": "book",
@@ -14276,13 +15612,17 @@ window.FISHING_WIKI_DATA = {
       "description": "The ink has run, but the knowledge within feels heavy.",
       "rarity": "COMMON",
       "rarity_rank": 1,
+      "dimension": "OVERWORLD",
+      "duplicate_essence_value": 25,
       "effects": [
         {
           "type": "stat_bonus",
           "stat": "fishing_xp_bonus",
           "value": 3.0
         }
-      ]
+      ],
+      "recipes": [],
+      "dropped_by": []
     },
     {
       "id": "charred_scale",
@@ -14290,13 +15630,17 @@ window.FISHING_WIKI_DATA = {
       "description": "Warm even in freezing rain.",
       "rarity": "COMMON",
       "rarity_rank": 1,
+      "dimension": "NETHER",
+      "duplicate_essence_value": 25,
       "effects": [
         {
           "type": "stat_bonus",
           "stat": "heat_resistance",
           "value": 4.0
         }
-      ]
+      ],
+      "recipes": [],
+      "dropped_by": []
     },
     {
       "id": "clover",
@@ -14304,13 +15648,17 @@ window.FISHING_WIKI_DATA = {
       "description": "A symbol of luck, though it hasn't helped you much yet.",
       "rarity": "COMMON",
       "rarity_rank": 1,
+      "dimension": "OVERWORLD",
+      "duplicate_essence_value": 25,
       "effects": [
         {
           "type": "stat_bonus",
           "stat": "rare_creature_chance",
           "value": 1.5
         }
-      ]
+      ],
+      "recipes": [],
+      "dropped_by": []
     },
     {
       "id": "driftwood_charm",
@@ -14318,13 +15666,17 @@ window.FISHING_WIKI_DATA = {
       "description": "Whittled by a patient riverbank hermit.",
       "rarity": "COMMON",
       "rarity_rank": 1,
+      "dimension": "OVERWORLD",
+      "duplicate_essence_value": 25,
       "effects": [
         {
           "type": "stat_bonus",
           "stat": "bait_save_chance",
           "value": 4.0
         }
-      ]
+      ],
+      "recipes": [],
+      "dropped_by": []
     },
     {
       "id": "eraser",
@@ -14332,13 +15684,17 @@ window.FISHING_WIKI_DATA = {
       "description": "Used to correct the mistakes of the past. It's mostly worn down.",
       "rarity": "COMMON",
       "rarity_rank": 1,
+      "dimension": "OVERWORLD",
+      "duplicate_essence_value": 25,
       "effects": [
         {
           "type": "stat_bonus",
           "stat": "fishing_xp_bonus",
           "value": 2.0
         }
-      ]
+      ],
+      "recipes": [],
+      "dropped_by": []
     },
     {
       "id": "heavy_pebble",
@@ -14346,13 +15702,17 @@ window.FISHING_WIKI_DATA = {
       "description": "Sinks straight to the bottom where big fish hide.",
       "rarity": "COMMON",
       "rarity_rank": 1,
+      "dimension": "OVERWORLD",
+      "duplicate_essence_value": 25,
       "effects": [
         {
           "type": "stat_bonus",
           "stat": "weight_bonus",
           "value": 5.0
         }
-      ]
+      ],
+      "recipes": [],
+      "dropped_by": []
     },
     {
       "id": "rubiks",
@@ -14360,13 +15720,17 @@ window.FISHING_WIKI_DATA = {
       "description": "A colorful cube fused in a solved state. Or is it?",
       "rarity": "COMMON",
       "rarity_rank": 1,
+      "dimension": "OVERWORLD",
+      "duplicate_essence_value": 25,
       "effects": [
         {
           "type": "stat_bonus",
           "stat": "double_catch_chance",
           "value": 1.0
         }
-      ]
+      ],
+      "recipes": [],
+      "dropped_by": []
     },
     {
       "id": "rusty_coin",
@@ -14374,13 +15738,17 @@ window.FISHING_WIKI_DATA = {
       "description": "Still accepted by greedy merchants.",
       "rarity": "COMMON",
       "rarity_rank": 1,
+      "dimension": "OVERWORLD",
+      "duplicate_essence_value": 25,
       "effects": [
         {
           "type": "stat_bonus",
           "stat": "coin_bonus",
           "value": 4.0
         }
-      ]
+      ],
+      "recipes": [],
+      "dropped_by": []
     },
     {
       "id": "sea_glass",
@@ -14388,13 +15756,17 @@ window.FISHING_WIKI_DATA = {
       "description": "Smoothed by a thousand tides.",
       "rarity": "COMMON",
       "rarity_rank": 1,
+      "dimension": "OVERWORLD",
+      "duplicate_essence_value": 25,
       "effects": [
         {
           "type": "stat_bonus",
           "stat": "fishing_speed",
           "value": 2.0
         }
-      ]
+      ],
+      "recipes": [],
+      "dropped_by": []
     },
     {
       "id": "angler_lantern",
@@ -14402,6 +15774,8 @@ window.FISHING_WIKI_DATA = {
       "description": "Cuts through the darkest midnight waters.",
       "rarity": "UNCOMMON",
       "rarity_rank": 2,
+      "dimension": "OVERWORLD",
+      "duplicate_essence_value": 50,
       "effects": [
         {
           "type": "stat_bonus",
@@ -14414,7 +15788,9 @@ window.FISHING_WIKI_DATA = {
           "amplifier": 0,
           "duration_ticks": 300
         }
-      ]
+      ],
+      "recipes": [],
+      "dropped_by": []
     },
     {
       "id": "ash_vial",
@@ -14422,6 +15798,8 @@ window.FISHING_WIKI_DATA = {
       "description": "Absorbs stray sparks from molten pools.",
       "rarity": "UNCOMMON",
       "rarity_rank": 2,
+      "dimension": "NETHER",
+      "duplicate_essence_value": 50,
       "effects": [
         {
           "type": "stat_bonus",
@@ -14433,7 +15811,9 @@ window.FISHING_WIKI_DATA = {
           "stat": "essence_bonus",
           "value": 3.0
         }
-      ]
+      ],
+      "recipes": [],
+      "dropped_by": []
     },
     {
       "id": "chorus_chime",
@@ -14441,6 +15821,8 @@ window.FISHING_WIKI_DATA = {
       "description": "Rings softly when a void fish approaches.",
       "rarity": "UNCOMMON",
       "rarity_rank": 2,
+      "dimension": "END",
+      "duplicate_essence_value": 50,
       "effects": [
         {
           "type": "stat_bonus",
@@ -14452,7 +15834,9 @@ window.FISHING_WIKI_DATA = {
           "stat": "bait_save_chance",
           "value": 5.0
         }
-      ]
+      ],
+      "recipes": [],
+      "dropped_by": []
     },
     {
       "id": "coral_brooch",
@@ -14460,6 +15844,8 @@ window.FISHING_WIKI_DATA = {
       "description": "Hums faintly near warm reefs.",
       "rarity": "UNCOMMON",
       "rarity_rank": 2,
+      "dimension": "OVERWORLD",
+      "duplicate_essence_value": 50,
       "effects": [
         {
           "type": "stat_bonus",
@@ -14472,7 +15858,9 @@ window.FISHING_WIKI_DATA = {
           "amplifier": 0,
           "duration_ticks": 120
         }
-      ]
+      ],
+      "recipes": [],
+      "dropped_by": []
     },
     {
       "id": "endstone_fossil",
@@ -14480,13 +15868,17 @@ window.FISHING_WIKI_DATA = {
       "description": "Impossibly ancient life from before the Void.",
       "rarity": "UNCOMMON",
       "rarity_rank": 2,
+      "dimension": "END",
+      "duplicate_essence_value": 50,
       "effects": [
         {
           "type": "stat_bonus",
           "stat": "fishing_xp_bonus",
           "value": 4.0
         }
-      ]
+      ],
+      "recipes": [],
+      "dropped_by": []
     },
     {
       "id": "evoker_plushie",
@@ -14494,13 +15886,17 @@ window.FISHING_WIKI_DATA = {
       "description": "It feels warm to the touch. Best not to poke it.",
       "rarity": "UNCOMMON",
       "rarity_rank": 2,
+      "dimension": "OVERWORLD",
+      "duplicate_essence_value": 50,
       "effects": [
         {
           "type": "stat_bonus",
           "stat": "rare_creature_chance",
           "value": 2.5
         }
-      ]
+      ],
+      "recipes": [],
+      "dropped_by": []
     },
     {
       "id": "monster_plushie",
@@ -14508,13 +15904,17 @@ window.FISHING_WIKI_DATA = {
       "description": "A strange little doll. It's kinda cute, in a weird way.",
       "rarity": "UNCOMMON",
       "rarity_rank": 2,
+      "dimension": "OVERWORLD",
+      "duplicate_essence_value": 50,
       "effects": [
         {
           "type": "stat_bonus",
           "stat": "sea_creature_defense",
           "value": 3.0
         }
-      ]
+      ],
+      "recipes": [],
+      "dropped_by": []
     },
     {
       "id": "piglin_talisman",
@@ -14522,6 +15922,8 @@ window.FISHING_WIKI_DATA = {
       "description": "Forged in bastion foundries for lucky barters.",
       "rarity": "UNCOMMON",
       "rarity_rank": 2,
+      "dimension": "NETHER",
+      "duplicate_essence_value": 50,
       "effects": [
         {
           "type": "stat_bonus",
@@ -14533,7 +15935,9 @@ window.FISHING_WIKI_DATA = {
           "stat": "treasure_chance",
           "value": 2.0
         }
-      ]
+      ],
+      "recipes": [],
+      "dropped_by": []
     },
     {
       "id": "ring",
@@ -14541,13 +15945,17 @@ window.FISHING_WIKI_DATA = {
       "description": "The seal is worn, but the gold still glimmers beneath the grime.",
       "rarity": "UNCOMMON",
       "rarity_rank": 2,
+      "dimension": "OVERWORLD",
+      "duplicate_essence_value": 50,
       "effects": [
         {
           "type": "stat_bonus",
           "stat": "treasure_chance",
           "value": 2.5
         }
-      ]
+      ],
+      "recipes": [],
+      "dropped_by": []
     },
     {
       "id": "silver_locket",
@@ -14555,13 +15963,17 @@ window.FISHING_WIKI_DATA = {
       "description": "Clinks with phantom coins.",
       "rarity": "UNCOMMON",
       "rarity_rank": 2,
+      "dimension": "OVERWORLD",
+      "duplicate_essence_value": 50,
       "effects": [
         {
           "type": "stat_bonus",
           "stat": "coin_bonus",
           "value": 7.0
         }
-      ]
+      ],
+      "recipes": [],
+      "dropped_by": []
     },
     {
       "id": "skull",
@@ -14569,13 +15981,17 @@ window.FISHING_WIKI_DATA = {
       "description": "Alas, poor Yorick! He probably shouldn't have sailed here.",
       "rarity": "UNCOMMON",
       "rarity_rank": 2,
+      "dimension": "OVERWORLD",
+      "duplicate_essence_value": 50,
       "effects": [
         {
           "type": "stat_bonus",
           "stat": "sea_creature_attack",
           "value": 3.5
         }
-      ]
+      ],
+      "recipes": [],
+      "dropped_by": []
     },
     {
       "id": "trial_vault",
@@ -14583,13 +15999,17 @@ window.FISHING_WIKI_DATA = {
       "description": "Rattles when shaken. Sadly, you left the key at home.",
       "rarity": "UNCOMMON",
       "rarity_rank": 2,
+      "dimension": "OVERWORLD",
+      "duplicate_essence_value": 50,
       "effects": [
         {
           "type": "stat_bonus",
           "stat": "double_catch_chance",
           "value": 2.0
         }
-      ]
+      ],
+      "recipes": [],
+      "dropped_by": []
     },
     {
       "id": "amber_gem",
@@ -14597,13 +16017,17 @@ window.FISHING_WIKI_DATA = {
       "description": "Trapped time within a golden cage.",
       "rarity": "RARE",
       "rarity_rank": 3,
+      "dimension": "OVERWORLD",
+      "duplicate_essence_value": 120,
       "effects": [
         {
           "type": "stat_bonus",
           "stat": "treasure_chance",
           "value": 3.5
         }
-      ]
+      ],
+      "recipes": [],
+      "dropped_by": []
     },
     {
       "id": "blaze_capacitor",
@@ -14611,6 +16035,8 @@ window.FISHING_WIKI_DATA = {
       "description": "Turns excess magma heat into rapid casts.",
       "rarity": "RARE",
       "rarity_rank": 3,
+      "dimension": "NETHER",
+      "duplicate_essence_value": 120,
       "effects": [
         {
           "type": "stat_bonus",
@@ -14622,7 +16048,9 @@ window.FISHING_WIKI_DATA = {
           "stat": "heat_resistance",
           "value": 8.0
         }
-      ]
+      ],
+      "recipes": [],
+      "dropped_by": []
     },
     {
       "id": "citrine_gem",
@@ -14630,13 +16058,17 @@ window.FISHING_WIKI_DATA = {
       "description": "A fragment of light, solid and warm.",
       "rarity": "RARE",
       "rarity_rank": 3,
+      "dimension": "OVERWORLD",
+      "duplicate_essence_value": 120,
       "effects": [
         {
           "type": "stat_bonus",
           "stat": "fishing_speed",
           "value": 4.5
         }
-      ]
+      ],
+      "recipes": [],
+      "dropped_by": []
     },
     {
       "id": "golden_scales",
@@ -14644,6 +16076,8 @@ window.FISHING_WIKI_DATA = {
       "description": "Weighs every catch in pure gold.",
       "rarity": "RARE",
       "rarity_rank": 3,
+      "dimension": "OVERWORLD",
+      "duplicate_essence_value": 120,
       "effects": [
         {
           "type": "stat_bonus",
@@ -14655,7 +16089,9 @@ window.FISHING_WIKI_DATA = {
           "stat": "weight_bonus",
           "value": 8.0
         }
-      ]
+      ],
+      "recipes": [],
+      "dropped_by": []
     },
     {
       "id": "jasper_gem",
@@ -14663,13 +16099,17 @@ window.FISHING_WIKI_DATA = {
       "description": "Rough and unrefined, yet unmistakably powerful.",
       "rarity": "RARE",
       "rarity_rank": 3,
+      "dimension": "OVERWORLD",
+      "duplicate_essence_value": 120,
       "effects": [
         {
           "type": "stat_bonus",
           "stat": "double_catch_chance",
           "value": 3.0
         }
-      ]
+      ],
+      "recipes": [],
+      "dropped_by": []
     },
     {
       "id": "kraken_fang",
@@ -14677,6 +16117,8 @@ window.FISHING_WIKI_DATA = {
       "description": "Still drips with salty ichor.",
       "rarity": "RARE",
       "rarity_rank": 3,
+      "dimension": "OVERWORLD",
+      "duplicate_essence_value": 120,
       "effects": [
         {
           "type": "stat_bonus",
@@ -14688,7 +16130,9 @@ window.FISHING_WIKI_DATA = {
           "stat": "boss_weight_bonus",
           "value": 4.0
         }
-      ]
+      ],
+      "recipes": [],
+      "dropped_by": []
     },
     {
       "id": "onyx",
@@ -14696,13 +16140,17 @@ window.FISHING_WIKI_DATA = {
       "description": "It seems to absorb the light around it.",
       "rarity": "RARE",
       "rarity_rank": 3,
+      "dimension": "OVERWORLD",
+      "duplicate_essence_value": 120,
       "effects": [
         {
           "type": "stat_bonus",
           "stat": "rare_creature_chance",
           "value": 3.5
         }
-      ]
+      ],
+      "recipes": [],
+      "dropped_by": []
     },
     {
       "id": "ruby_gem",
@@ -14710,6 +16158,8 @@ window.FISHING_WIKI_DATA = {
       "description": "A gem pulsating with the heat of the earth.",
       "rarity": "RARE",
       "rarity_rank": 3,
+      "dimension": "NETHER",
+      "duplicate_essence_value": 120,
       "effects": [
         {
           "type": "stat_bonus",
@@ -14721,7 +16171,9 @@ window.FISHING_WIKI_DATA = {
           "stat": "sea_creature_attack",
           "value": 4.0
         }
-      ]
+      ],
+      "recipes": [],
+      "dropped_by": []
     },
     {
       "id": "sapphire_gem",
@@ -14729,13 +16181,17 @@ window.FISHING_WIKI_DATA = {
       "description": "Cold deeper than the abyss from which it came.",
       "rarity": "RARE",
       "rarity_rank": 3,
+      "dimension": "OVERWORLD",
+      "duplicate_essence_value": 120,
       "effects": [
         {
           "type": "stat_bonus",
           "stat": "sea_creature_defense",
           "value": 5.0
         }
-      ]
+      ],
+      "recipes": [],
+      "dropped_by": []
     },
     {
       "id": "shulker_gyro",
@@ -14743,6 +16199,8 @@ window.FISHING_WIKI_DATA = {
       "description": "Steadies your stance above the endless End abyss.",
       "rarity": "RARE",
       "rarity_rank": 3,
+      "dimension": "END",
+      "duplicate_essence_value": 120,
       "effects": [
         {
           "type": "stat_bonus",
@@ -14755,7 +16213,9 @@ window.FISHING_WIKI_DATA = {
           "amplifier": 0,
           "duration_ticks": 100
         }
-      ]
+      ],
+      "recipes": [],
+      "dropped_by": []
     },
     {
       "id": "soul_hourglass",
@@ -14763,6 +16223,8 @@ window.FISHING_WIKI_DATA = {
       "description": "Blue sand flows upward against gravity.",
       "rarity": "RARE",
       "rarity_rank": 3,
+      "dimension": "NETHER",
+      "duplicate_essence_value": 120,
       "effects": [
         {
           "type": "stat_bonus",
@@ -14774,7 +16236,9 @@ window.FISHING_WIKI_DATA = {
           "stat": "fishing_xp_bonus",
           "value": 4.5
         }
-      ]
+      ],
+      "recipes": [],
+      "dropped_by": []
     },
     {
       "id": "void_compass",
@@ -14782,6 +16246,8 @@ window.FISHING_WIKI_DATA = {
       "description": "Points toward unseen ripples in the End abyss.",
       "rarity": "RARE",
       "rarity_rank": 3,
+      "dimension": "END",
+      "duplicate_essence_value": 120,
       "effects": [
         {
           "type": "stat_bonus",
@@ -14793,7 +16259,9 @@ window.FISHING_WIKI_DATA = {
           "stat": "fishing_speed",
           "value": 3.0
         }
-      ]
+      ],
+      "recipes": [],
+      "dropped_by": []
     },
     {
       "id": "abyssal_compass",
@@ -14801,6 +16269,8 @@ window.FISHING_WIKI_DATA = {
       "description": "Its needle spins wildly whenever an apex beast nears.",
       "rarity": "EPIC",
       "rarity_rank": 4,
+      "dimension": "OVERWORLD",
+      "duplicate_essence_value": 280,
       "effects": [
         {
           "type": "stat_bonus",
@@ -14812,7 +16282,9 @@ window.FISHING_WIKI_DATA = {
           "stat": "rare_creature_chance",
           "value": 3.5
         }
-      ]
+      ],
+      "recipes": [],
+      "dropped_by": []
     },
     {
       "id": "amethyst_metronome",
@@ -14820,6 +16292,8 @@ window.FISHING_WIKI_DATA = {
       "description": "Keeps your casts in flawless, hypnotic rhythm.",
       "rarity": "EPIC",
       "rarity_rank": 4,
+      "dimension": "END",
+      "duplicate_essence_value": 280,
       "effects": [
         {
           "type": "stat_bonus",
@@ -14837,7 +16311,9 @@ window.FISHING_WIKI_DATA = {
           "amplifier": 0,
           "duration_ticks": 120
         }
-      ]
+      ],
+      "recipes": [],
+      "dropped_by": []
     },
     {
       "id": "magma_crown_fragment",
@@ -14845,6 +16321,8 @@ window.FISHING_WIKI_DATA = {
       "description": "Radiates sovereign wealth from the Nether core.",
       "rarity": "EPIC",
       "rarity_rank": 4,
+      "dimension": "NETHER",
+      "duplicate_essence_value": 280,
       "effects": [
         {
           "type": "stat_bonus",
@@ -14856,7 +16334,9 @@ window.FISHING_WIKI_DATA = {
           "stat": "treasure_chance",
           "value": 3.5
         }
-      ]
+      ],
+      "recipes": [],
+      "dropped_by": []
     },
     {
       "id": "moonlight_crystal",
@@ -14864,6 +16344,8 @@ window.FISHING_WIKI_DATA = {
       "description": "Captures the ghost of a moonbeam in solid form.",
       "rarity": "EPIC",
       "rarity_rank": 4,
+      "dimension": "OVERWORLD",
+      "duplicate_essence_value": 280,
       "effects": [
         {
           "type": "stat_bonus",
@@ -14875,7 +16357,9 @@ window.FISHING_WIKI_DATA = {
           "stat": "fishing_xp_bonus",
           "value": 5.0
         }
-      ]
+      ],
+      "recipes": [],
+      "dropped_by": []
     },
     {
       "id": "obsidian_crucible",
@@ -14883,6 +16367,8 @@ window.FISHING_WIKI_DATA = {
       "description": "Condenses slain sea beasts into pure essence.",
       "rarity": "EPIC",
       "rarity_rank": 4,
+      "dimension": "NETHER",
+      "duplicate_essence_value": 280,
       "effects": [
         {
           "type": "stat_bonus",
@@ -14894,7 +16380,9 @@ window.FISHING_WIKI_DATA = {
           "stat": "heat_resistance",
           "value": 10.0
         }
-      ]
+      ],
+      "recipes": [],
+      "dropped_by": []
     },
     {
       "id": "prismatic_pearl",
@@ -14902,6 +16390,8 @@ window.FISHING_WIKI_DATA = {
       "description": "Refracts cosmic light from Stellarity's crystal crags.",
       "rarity": "EPIC",
       "rarity_rank": 4,
+      "dimension": "END",
+      "duplicate_essence_value": 280,
       "effects": [
         {
           "type": "stat_bonus",
@@ -14913,7 +16403,9 @@ window.FISHING_WIKI_DATA = {
           "stat": "double_catch_chance",
           "value": 3.0
         }
-      ]
+      ],
+      "recipes": [],
+      "dropped_by": []
     },
     {
       "id": "rift_lens",
@@ -14921,6 +16413,8 @@ window.FISHING_WIKI_DATA = {
       "description": "Reveals hidden voids where cosmic leviathans swim.",
       "rarity": "EPIC",
       "rarity_rank": 4,
+      "dimension": "END",
+      "duplicate_essence_value": 280,
       "effects": [
         {
           "type": "stat_bonus",
@@ -14932,7 +16426,9 @@ window.FISHING_WIKI_DATA = {
           "stat": "essence_bonus",
           "value": 8.0
         }
-      ]
+      ],
+      "recipes": [],
+      "dropped_by": []
     },
     {
       "id": "sirens_harp",
@@ -14940,6 +16436,8 @@ window.FISHING_WIKI_DATA = {
       "description": "Lures twin catches with a haunting melody.",
       "rarity": "EPIC",
       "rarity_rank": 4,
+      "dimension": "OVERWORLD",
+      "duplicate_essence_value": 280,
       "effects": [
         {
           "type": "stat_bonus",
@@ -14951,7 +16449,9 @@ window.FISHING_WIKI_DATA = {
           "stat": "fishing_speed",
           "value": 5.0
         }
-      ]
+      ],
+      "recipes": [],
+      "dropped_by": []
     },
     {
       "id": "sunstone",
@@ -14959,6 +16459,8 @@ window.FISHING_WIKI_DATA = {
       "description": "It burns with an eternal, smokeless fire.",
       "rarity": "EPIC",
       "rarity_rank": 4,
+      "dimension": "NETHER",
+      "duplicate_essence_value": 280,
       "effects": [
         {
           "type": "stat_bonus",
@@ -14971,7 +16473,9 @@ window.FISHING_WIKI_DATA = {
           "amplifier": 0,
           "duration_ticks": 120
         }
-      ]
+      ],
+      "recipes": [],
+      "dropped_by": []
     },
     {
       "id": "withered_chalice",
@@ -14979,6 +16483,8 @@ window.FISHING_WIKI_DATA = {
       "description": "Grants fierce strike power against Nether horrors.",
       "rarity": "EPIC",
       "rarity_rank": 4,
+      "dimension": "NETHER",
+      "duplicate_essence_value": 280,
       "effects": [
         {
           "type": "stat_bonus",
@@ -14990,7 +16496,9 @@ window.FISHING_WIKI_DATA = {
           "stat": "boss_weight_bonus",
           "value": 7.0
         }
-      ]
+      ],
+      "recipes": [],
+      "dropped_by": []
     },
     {
       "id": "companion_cube",
@@ -14998,6 +16506,8 @@ window.FISHING_WIKI_DATA = {
       "description": "It will never threaten to stab you, and in fact, cannot speak.",
       "rarity": "LEGENDARY",
       "rarity_rank": 5,
+      "dimension": "OVERWORLD",
+      "duplicate_essence_value": 600,
       "effects": [
         {
           "type": "stat_bonus",
@@ -15009,7 +16519,9 @@ window.FISHING_WIKI_DATA = {
           "stat": "sea_creature_defense",
           "value": 8.0
         }
-      ]
+      ],
+      "recipes": [],
+      "dropped_by": []
     },
     {
       "id": "heart_of_leviathan",
@@ -15017,6 +16529,8 @@ window.FISHING_WIKI_DATA = {
       "description": "The undying heart of an oceanic titan.",
       "rarity": "LEGENDARY",
       "rarity_rank": 5,
+      "dimension": "OVERWORLD",
+      "duplicate_essence_value": 600,
       "effects": [
         {
           "type": "stat_bonus",
@@ -15033,7 +16547,9 @@ window.FISHING_WIKI_DATA = {
           "stat": "weight_bonus",
           "value": 15.0
         }
-      ]
+      ],
+      "recipes": [],
+      "dropped_by": []
     },
     {
       "id": "kirby",
@@ -15041,6 +16557,8 @@ window.FISHING_WIKI_DATA = {
       "description": "Poyo!",
       "rarity": "LEGENDARY",
       "rarity_rank": 5,
+      "dimension": "OVERWORLD",
+      "duplicate_essence_value": 600,
       "effects": [
         {
           "type": "stat_bonus",
@@ -15058,7 +16576,9 @@ window.FISHING_WIKI_DATA = {
           "amplifier": 0,
           "duration_ticks": 80
         }
-      ]
+      ],
+      "recipes": [],
+      "dropped_by": []
     },
     {
       "id": "nihility_monolith",
@@ -15066,6 +16586,8 @@ window.FISHING_WIKI_DATA = {
       "description": "Bends probability itself around your fishing line.",
       "rarity": "LEGENDARY",
       "rarity_rank": 5,
+      "dimension": "END",
+      "duplicate_essence_value": 600,
       "effects": [
         {
           "type": "stat_bonus",
@@ -15082,7 +16604,9 @@ window.FISHING_WIKI_DATA = {
           "stat": "fishing_xp_bonus",
           "value": 10.0
         }
-      ]
+      ],
+      "recipes": [],
+      "dropped_by": []
     },
     {
       "id": "phoenix_ember_orb",
@@ -15090,6 +16614,8 @@ window.FISHING_WIKI_DATA = {
       "description": "Born from the hottest volcano in Incendium.",
       "rarity": "LEGENDARY",
       "rarity_rank": 5,
+      "dimension": "NETHER",
+      "duplicate_essence_value": 600,
       "effects": [
         {
           "type": "stat_bonus",
@@ -15106,7 +16632,9 @@ window.FISHING_WIKI_DATA = {
           "stat": "boss_weight_bonus",
           "value": 12.0
         }
-      ]
+      ],
+      "recipes": [],
+      "dropped_by": []
     },
     {
       "id": "starlight_crown",
@@ -15114,6 +16642,8 @@ window.FISHING_WIKI_DATA = {
       "description": "Worn by ancient anglers who fished above the void.",
       "rarity": "LEGENDARY",
       "rarity_rank": 5,
+      "dimension": "END",
+      "duplicate_essence_value": 600,
       "effects": [
         {
           "type": "stat_bonus",
@@ -15130,7 +16660,9 @@ window.FISHING_WIKI_DATA = {
           "stat": "essence_bonus",
           "value": 5.0
         }
-      ]
+      ],
+      "recipes": [],
+      "dropped_by": []
     }
   ],
   "recipes": [
