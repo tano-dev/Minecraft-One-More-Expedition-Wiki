@@ -10,6 +10,8 @@ window.FISHING_WIKI_DATA = {
       "is_boss": false,
       "required_level": 0,
       "xp": 5.0,
+      "essence_type": "WATER",
+      "essence_reward": 0,
       "weight": 1.0,
       "entity_type": "CHICKEN",
       "spawn_type": "SINGLE",
@@ -91,6 +93,8 @@ window.FISHING_WIKI_DATA = {
       "is_boss": false,
       "required_level": 0,
       "xp": 10.0,
+      "essence_type": "WATER",
+      "essence_reward": 0,
       "weight": 1.0,
       "entity_type": "COD",
       "spawn_type": "SINGLE",
@@ -222,6 +226,8 @@ window.FISHING_WIKI_DATA = {
       "is_boss": false,
       "required_level": 0,
       "xp": 8.0,
+      "essence_type": "WATER",
+      "essence_reward": 0,
       "weight": 1.0,
       "entity_type": "COW",
       "spawn_type": "SINGLE",
@@ -288,6 +294,8 @@ window.FISHING_WIKI_DATA = {
       "is_boss": false,
       "required_level": 0,
       "xp": 8.0,
+      "essence_type": "WATER",
+      "essence_reward": 0,
       "weight": 1.0,
       "entity_type": "PIG",
       "spawn_type": "SINGLE",
@@ -338,6 +346,8 @@ window.FISHING_WIKI_DATA = {
       "is_boss": false,
       "required_level": 0,
       "xp": 30.0,
+      "essence_type": "WATER",
+      "essence_reward": 0,
       "weight": 1.0,
       "entity_type": "PUFFERFISH",
       "spawn_type": "SINGLE",
@@ -469,6 +479,8 @@ window.FISHING_WIKI_DATA = {
       "is_boss": false,
       "required_level": 0,
       "xp": 5.0,
+      "essence_type": "WATER",
+      "essence_reward": 0,
       "weight": 1.0,
       "entity_type": "RABBIT",
       "spawn_type": "SINGLE",
@@ -540,6 +552,8 @@ window.FISHING_WIKI_DATA = {
       "is_boss": false,
       "required_level": 0,
       "xp": 15.0,
+      "essence_type": "WATER",
+      "essence_reward": 0,
       "weight": 1.0,
       "entity_type": "SALMON",
       "spawn_type": "SINGLE",
@@ -671,6 +685,8 @@ window.FISHING_WIKI_DATA = {
       "is_boss": false,
       "required_level": 0,
       "xp": 8.0,
+      "essence_type": "WATER",
+      "essence_reward": 0,
       "weight": 1.0,
       "entity_type": "SHEEP",
       "spawn_type": "SINGLE",
@@ -732,6 +748,8 @@ window.FISHING_WIKI_DATA = {
       "is_boss": false,
       "required_level": 0,
       "xp": 20.0,
+      "essence_type": "WATER",
+      "essence_reward": 0,
       "weight": 1.0,
       "entity_type": "SQUID",
       "spawn_type": "SINGLE",
@@ -863,6 +881,8 @@ window.FISHING_WIKI_DATA = {
       "is_boss": false,
       "required_level": 0,
       "xp": 50.0,
+      "essence_type": "WATER",
+      "essence_reward": 0,
       "weight": 1.0,
       "entity_type": "ARMOR_STAND",
       "spawn_type": "SINGLE",
@@ -897,6 +917,8 @@ window.FISHING_WIKI_DATA = {
       "is_boss": false,
       "required_level": 0,
       "xp": 10.0,
+      "essence_type": "WATER",
+      "essence_reward": 0,
       "weight": 1.0,
       "entity_type": "ARMADILLO",
       "spawn_type": "SINGLE",
@@ -937,6 +959,8 @@ window.FISHING_WIKI_DATA = {
       "is_boss": false,
       "required_level": 0,
       "xp": 35.0,
+      "essence_type": "WATER",
+      "essence_reward": 0,
       "weight": 1.0,
       "entity_type": "DOLPHIN",
       "spawn_type": "SINGLE",
@@ -987,6 +1011,8 @@ window.FISHING_WIKI_DATA = {
       "is_boss": false,
       "required_level": 0,
       "xp": 12.0,
+      "essence_type": "WATER",
+      "essence_reward": 0,
       "weight": 1.0,
       "entity_type": "FOX",
       "spawn_type": "SINGLE",
@@ -1020,6 +1046,8 @@ window.FISHING_WIKI_DATA = {
       "is_boss": false,
       "required_level": 0,
       "xp": 15.0,
+      "essence_type": "WATER",
+      "essence_reward": 0,
       "weight": 1.0,
       "entity_type": "FROG",
       "spawn_type": "SINGLE",
@@ -1065,6 +1093,8 @@ window.FISHING_WIKI_DATA = {
       "is_boss": false,
       "required_level": 0,
       "xp": 25.0,
+      "essence_type": "WATER",
+      "essence_reward": 0,
       "weight": 1.0,
       "entity_type": "GLOW_SQUID",
       "spawn_type": "SINGLE",
@@ -1116,6 +1146,8 @@ window.FISHING_WIKI_DATA = {
       "is_boss": false,
       "required_level": 0,
       "xp": 15.0,
+      "essence_type": "WATER",
+      "essence_reward": 0,
       "weight": 1.0,
       "entity_type": "GOAT",
       "spawn_type": "SINGLE",
@@ -1149,6 +1181,8 @@ window.FISHING_WIKI_DATA = {
       "is_boss": false,
       "required_level": 0,
       "xp": 15.0,
+      "essence_type": "WATER",
+      "essence_reward": 0,
       "weight": 1.0,
       "entity_type": "LLAMA",
       "spawn_type": "SINGLE",
@@ -1189,6 +1223,8 @@ window.FISHING_WIKI_DATA = {
       "is_boss": false,
       "required_level": 0,
       "xp": 35.0,
+      "essence_type": "WATER",
+      "essence_reward": 0,
       "weight": 1.0,
       "entity_type": "NAUTILUS",
       "spawn_type": "SINGLE",
@@ -1249,6 +1285,8 @@ window.FISHING_WIKI_DATA = {
       "is_boss": false,
       "required_level": 0,
       "xp": 15.0,
+      "essence_type": "WATER",
+      "essence_reward": 0,
       "weight": 1.0,
       "entity_type": "OCELOT",
       "spawn_type": "SINGLE",
@@ -1282,6 +1320,8 @@ window.FISHING_WIKI_DATA = {
       "is_boss": false,
       "required_level": 0,
       "xp": 15.0,
+      "essence_type": "WATER",
+      "essence_reward": 0,
       "weight": 1.0,
       "entity_type": "PARROT",
       "spawn_type": "SINGLE",
@@ -1322,6 +1362,8 @@ window.FISHING_WIKI_DATA = {
       "is_boss": false,
       "required_level": 0,
       "xp": 20.0,
+      "essence_type": "WATER",
+      "essence_reward": 0,
       "weight": 1.0,
       "entity_type": "POLAR_BEAR",
       "spawn_type": "SINGLE",
@@ -1366,7 +1408,9 @@ window.FISHING_WIKI_DATA = {
       "category": "TREASURE",
       "is_boss": false,
       "required_level": 0,
-      "xp": 100.0,
+      "xp": 120.0,
+      "essence_type": "WATER",
+      "essence_reward": 0,
       "weight": 1.0,
       "entity_type": "ARMOR_STAND",
       "spawn_type": "SINGLE",
@@ -1401,6 +1445,8 @@ window.FISHING_WIKI_DATA = {
       "is_boss": false,
       "required_level": 0,
       "xp": 25.0,
+      "essence_type": "WATER",
+      "essence_reward": 0,
       "weight": 1.0,
       "entity_type": "TROPICAL_FISH",
       "spawn_type": "SINGLE",
@@ -1482,6 +1528,8 @@ window.FISHING_WIKI_DATA = {
       "is_boss": false,
       "required_level": 0,
       "xp": 30.0,
+      "essence_type": "WATER",
+      "essence_reward": 0,
       "weight": 1.0,
       "entity_type": "TURTLE",
       "spawn_type": "SINGLE",
@@ -1532,6 +1580,8 @@ window.FISHING_WIKI_DATA = {
       "is_boss": false,
       "required_level": 0,
       "xp": 15.0,
+      "essence_type": "WATER",
+      "essence_reward": 0,
       "weight": 1.0,
       "entity_type": "WOLF",
       "spawn_type": "SINGLE",
@@ -1570,6 +1620,8 @@ window.FISHING_WIKI_DATA = {
       "is_boss": false,
       "required_level": 0,
       "xp": 40.0,
+      "essence_type": "WATER",
+      "essence_reward": 0,
       "weight": 1.0,
       "entity_type": "AXOLOTL",
       "spawn_type": "SINGLE",
@@ -1616,6 +1668,8 @@ window.FISHING_WIKI_DATA = {
       "is_boss": false,
       "required_level": 0,
       "xp": 25.0,
+      "essence_type": "WATER",
+      "essence_reward": 0,
       "weight": 1.0,
       "entity_type": "MOOSHROOM",
       "spawn_type": "SINGLE",
@@ -1656,6 +1710,8 @@ window.FISHING_WIKI_DATA = {
       "is_boss": false,
       "required_level": 0,
       "xp": 20.0,
+      "essence_type": "WATER",
+      "essence_reward": 0,
       "weight": 1.0,
       "entity_type": "PANDA",
       "spawn_type": "SINGLE",
@@ -1695,7 +1751,9 @@ window.FISHING_WIKI_DATA = {
       "category": "TREASURE",
       "is_boss": false,
       "required_level": 0,
-      "xp": 250.0,
+      "xp": 280.0,
+      "essence_type": "WATER",
+      "essence_reward": 0,
       "weight": 1.0,
       "entity_type": "ARMOR_STAND",
       "spawn_type": "SINGLE",
@@ -1729,7 +1787,9 @@ window.FISHING_WIKI_DATA = {
       "category": "TREASURE",
       "is_boss": false,
       "required_level": 0,
-      "xp": 500.0,
+      "xp": 600.0,
+      "essence_type": "WATER",
+      "essence_reward": 0,
       "weight": 1.0,
       "entity_type": "ARMOR_STAND",
       "spawn_type": "SINGLE",
@@ -1763,7 +1823,9 @@ window.FISHING_WIKI_DATA = {
       "category": "TREASURE",
       "is_boss": false,
       "required_level": 0,
-      "xp": 1000.0,
+      "xp": 1200.0,
+      "essence_type": "WATER",
+      "essence_reward": 0,
       "weight": 1.0,
       "entity_type": "ARMOR_STAND",
       "spawn_type": "SINGLE",
@@ -1797,7 +1859,9 @@ window.FISHING_WIKI_DATA = {
       "category": "HOSTILE",
       "is_boss": false,
       "required_level": 2,
-      "xp": 50.0,
+      "xp": 60.0,
+      "essence_type": "WATER",
+      "essence_reward": 17,
       "weight": 1.0,
       "entity_type": "DROWNED",
       "spawn_type": "SINGLE",
@@ -1949,6 +2013,8 @@ window.FISHING_WIKI_DATA = {
       "is_boss": false,
       "required_level": 3,
       "xp": 70.0,
+      "essence_type": "WATER",
+      "essence_reward": 18,
       "weight": 1.0,
       "entity_type": "BOGGED",
       "spawn_type": "SINGLE",
@@ -1988,7 +2054,9 @@ window.FISHING_WIKI_DATA = {
       "category": "HOSTILE",
       "is_boss": false,
       "required_level": 3,
-      "xp": 60.0,
+      "xp": 65.0,
+      "essence_type": "WATER",
+      "essence_reward": 18,
       "weight": 1.0,
       "entity_type": "HUSK",
       "spawn_type": "SINGLE",
@@ -2033,7 +2101,9 @@ window.FISHING_WIKI_DATA = {
       "category": "HOSTILE",
       "is_boss": false,
       "required_level": 3,
-      "xp": 90.0,
+      "xp": 75.0,
+      "essence_type": "WATER",
+      "essence_reward": 18,
       "weight": 1.0,
       "entity_type": "SPIDER",
       "spawn_type": "SINGLE",
@@ -2073,7 +2143,9 @@ window.FISHING_WIKI_DATA = {
       "category": "HOSTILE",
       "is_boss": false,
       "required_level": 3,
-      "xp": 70.0,
+      "xp": 75.0,
+      "essence_type": "WATER",
+      "essence_reward": 18,
       "weight": 1.0,
       "entity_type": "STRAY",
       "spawn_type": "SINGLE",
@@ -2123,7 +2195,9 @@ window.FISHING_WIKI_DATA = {
       "category": "HOSTILE",
       "is_boss": false,
       "required_level": 3,
-      "xp": 200.0,
+      "xp": 160.0,
+      "essence_type": "WATER",
+      "essence_reward": 46,
       "weight": 1.0,
       "entity_type": "MOOSHROOM",
       "spawn_type": "SINGLE",
@@ -2157,6 +2231,8 @@ window.FISHING_WIKI_DATA = {
       "is_boss": false,
       "required_level": 4,
       "xp": 80.0,
+      "essence_type": "WATER",
+      "essence_reward": 20,
       "weight": 1.0,
       "entity_type": "CAVE_SPIDER",
       "spawn_type": "SINGLE",
@@ -2202,7 +2278,9 @@ window.FISHING_WIKI_DATA = {
       "category": "HOSTILE",
       "is_boss": false,
       "required_level": 4,
-      "xp": 150.0,
+      "xp": 90.0,
+      "essence_type": "WATER",
+      "essence_reward": 20,
       "weight": 1.0,
       "entity_type": "GUARDIAN",
       "spawn_type": "SINGLE",
@@ -2353,7 +2431,9 @@ window.FISHING_WIKI_DATA = {
       "category": "HOSTILE",
       "is_boss": false,
       "required_level": 6,
-      "xp": 100.0,
+      "xp": 95.0,
+      "essence_type": "WATER",
+      "essence_reward": 23,
       "weight": 1.0,
       "entity_type": "GLOW_SQUID",
       "spawn_type": "SINGLE",
@@ -2361,10 +2441,10 @@ window.FISHING_WIKI_DATA = {
       "slime_size": null,
       "is_mounted": false,
       "mount_info": null,
-      "hp_val": 40.0,
-      "hp_display": "40 HP",
-      "dmg_val": 16.8,
-      "dmg_display": "16.8 (Aggro)",
+      "hp_val": 45.0,
+      "hp_display": "45 HP",
+      "dmg_val": 7.0,
+      "dmg_display": "7 (Aggro)",
       "abilities": [],
       "drops": [
         {
@@ -2399,7 +2479,9 @@ window.FISHING_WIKI_DATA = {
       "category": "HOSTILE",
       "is_boss": false,
       "required_level": 6,
-      "xp": 120.0,
+      "xp": 95.0,
+      "essence_type": "WATER",
+      "essence_reward": 23,
       "weight": 1.0,
       "entity_type": "PARCHED",
       "spawn_type": "SINGLE",
@@ -2444,7 +2526,9 @@ window.FISHING_WIKI_DATA = {
       "category": "HOSTILE",
       "is_boss": false,
       "required_level": 7,
-      "xp": 150.0,
+      "xp": 110.0,
+      "essence_type": "WATER",
+      "essence_reward": 24,
       "weight": 1.0,
       "entity_type": "CREAKING",
       "spawn_type": "SINGLE",
@@ -2452,10 +2536,10 @@ window.FISHING_WIKI_DATA = {
       "slime_size": null,
       "is_mounted": false,
       "mount_info": null,
-      "hp_val": 120.0,
-      "hp_display": "120 HP (6x)",
-      "dmg_val": 46.2,
-      "dmg_display": "7.7x Vanilla",
+      "hp_val": 75.0,
+      "hp_display": "75 HP",
+      "dmg_val": 9.0,
+      "dmg_display": "9",
       "abilities": [
         {
           "id": "INK_CLOUD",
@@ -2491,7 +2575,9 @@ window.FISHING_WIKI_DATA = {
       "category": "HOSTILE",
       "is_boss": false,
       "required_level": 7,
-      "xp": 40.0,
+      "xp": 85.0,
+      "essence_type": "WATER",
+      "essence_reward": 24,
       "weight": 1.0,
       "entity_type": "SILVERFISH",
       "spawn_type": "SINGLE",
@@ -2537,7 +2623,9 @@ window.FISHING_WIKI_DATA = {
       "category": "HOSTILE",
       "is_boss": false,
       "required_level": 7,
-      "xp": 200.0,
+      "xp": 180.0,
+      "essence_type": "WATER",
+      "essence_reward": 52,
       "weight": 1.0,
       "entity_type": "CREEPER",
       "spawn_type": "SINGLE",
@@ -2584,7 +2672,9 @@ window.FISHING_WIKI_DATA = {
       "category": "HOSTILE",
       "is_boss": false,
       "required_level": 8,
-      "xp": 80.0,
+      "xp": 105.0,
+      "essence_type": "WATER",
+      "essence_reward": 26,
       "weight": 1.0,
       "entity_type": "WOLF",
       "spawn_type": "SINGLE",
@@ -2630,7 +2720,9 @@ window.FISHING_WIKI_DATA = {
       "category": "HOSTILE",
       "is_boss": false,
       "required_level": 8,
-      "xp": 50.0,
+      "xp": 100.0,
+      "essence_type": "WATER",
+      "essence_reward": 26,
       "weight": 1.0,
       "entity_type": "SLIME",
       "spawn_type": "SCALED",
@@ -2670,7 +2762,9 @@ window.FISHING_WIKI_DATA = {
       "category": "HOSTILE",
       "is_boss": false,
       "required_level": 9,
-      "xp": 100.0,
+      "xp": 115.0,
+      "essence_type": "WATER",
+      "essence_reward": 28,
       "weight": 1.0,
       "entity_type": "ZOMBIE_NAUTILUS",
       "spawn_type": "SINGLE",
@@ -2741,7 +2835,9 @@ window.FISHING_WIKI_DATA = {
       "category": "HOSTILE",
       "is_boss": false,
       "required_level": 11,
-      "xp": 180.0,
+      "xp": 130.0,
+      "essence_type": "WATER",
+      "essence_reward": 30,
       "weight": 1.0,
       "entity_type": "SULFUR_CUBE",
       "spawn_type": "SINGLE",
@@ -2811,7 +2907,9 @@ window.FISHING_WIKI_DATA = {
       "category": "HOSTILE",
       "is_boss": false,
       "required_level": 11,
-      "xp": 300.0,
+      "xp": 220.0,
+      "essence_type": "WATER",
+      "essence_reward": 58,
       "weight": 1.0,
       "entity_type": "PILLAGER",
       "spawn_type": "GROUP",
@@ -2866,7 +2964,9 @@ window.FISHING_WIKI_DATA = {
       "category": "HOSTILE",
       "is_boss": false,
       "required_level": 12,
-      "xp": 150.0,
+      "xp": 230.0,
+      "essence_type": "WATER",
+      "essence_reward": 60,
       "weight": 1.0,
       "entity_type": "POLAR_BEAR",
       "spawn_type": "SINGLE",
@@ -2916,7 +3016,9 @@ window.FISHING_WIKI_DATA = {
       "category": "HOSTILE",
       "is_boss": false,
       "required_level": 12,
-      "xp": 300.0,
+      "xp": 250.0,
+      "essence_type": "WATER",
+      "essence_reward": 60,
       "weight": 1.0,
       "entity_type": "PHANTOM",
       "spawn_type": "SINGLE",
@@ -2924,10 +3026,10 @@ window.FISHING_WIKI_DATA = {
       "slime_size": null,
       "is_mounted": false,
       "mount_info": null,
-      "hp_val": 40.0,
-      "hp_display": "40 HP (2x)",
-      "dmg_val": 33.599999999999994,
-      "dmg_display": "5.6x Vanilla",
+      "hp_val": 95.0,
+      "hp_display": "95 HP",
+      "dmg_val": 11.0,
+      "dmg_display": "11",
       "abilities": [
         {
           "id": "FROST_BEAM",
@@ -2973,7 +3075,9 @@ window.FISHING_WIKI_DATA = {
       "category": "HOSTILE",
       "is_boss": false,
       "required_level": 13,
-      "xp": 200.0,
+      "xp": 150.0,
+      "essence_type": "WATER",
+      "essence_reward": 34,
       "weight": 1.0,
       "entity_type": "IRON_GOLEM",
       "spawn_type": "SINGLE",
@@ -3035,7 +3139,9 @@ window.FISHING_WIKI_DATA = {
       "category": "HOSTILE",
       "is_boss": false,
       "required_level": 14,
-      "xp": 180.0,
+      "xp": 260.0,
+      "essence_type": "WATER",
+      "essence_reward": 63,
       "weight": 1.0,
       "entity_type": "WITCH",
       "spawn_type": "SINGLE",
@@ -3075,7 +3181,9 @@ window.FISHING_WIKI_DATA = {
       "category": "HOSTILE",
       "is_boss": false,
       "required_level": 17,
-      "xp": 500.0,
+      "xp": 310.0,
+      "essence_type": "WATER",
+      "essence_reward": 68,
       "weight": 1.0,
       "entity_type": "ELDER_GUARDIAN",
       "spawn_type": "SINGLE",
@@ -3226,7 +3334,9 @@ window.FISHING_WIKI_DATA = {
       "category": "HOSTILE",
       "is_boss": false,
       "required_level": 17,
-      "xp": 250.0,
+      "xp": 310.0,
+      "essence_type": "WATER",
+      "essence_reward": 68,
       "weight": 1.0,
       "entity_type": "RAVAGER",
       "spawn_type": "SINGLE",
@@ -3266,7 +3376,9 @@ window.FISHING_WIKI_DATA = {
       "category": "HOSTILE",
       "is_boss": false,
       "required_level": 18,
-      "xp": 500.0,
+      "xp": 340.0,
+      "essence_type": "WATER",
+      "essence_reward": 69,
       "weight": 1.0,
       "entity_type": "CREAKING",
       "spawn_type": "GROUP",
@@ -3274,8 +3386,8 @@ window.FISHING_WIKI_DATA = {
       "slime_size": null,
       "is_mounted": false,
       "mount_info": null,
-      "hp_val": 260.0,
-      "hp_display": "3x CREAKING (80 HP) + 1x MOB (20 HP)",
+      "hp_val": 255.0,
+      "hp_display": "3x CREAKING (85 HP)",
       "dmg_val": 6.0,
       "dmg_display": "Vanilla",
       "abilities": [
@@ -3313,7 +3425,9 @@ window.FISHING_WIKI_DATA = {
       "category": "HOSTILE",
       "is_boss": false,
       "required_level": 21,
-      "xp": 350.0,
+      "xp": 380.0,
+      "essence_type": "WATER",
+      "essence_reward": 74,
       "weight": 1.0,
       "entity_type": "PARCHED",
       "spawn_type": "MOUNTED",
@@ -3370,7 +3484,9 @@ window.FISHING_WIKI_DATA = {
       "category": "HOSTILE",
       "is_boss": false,
       "required_level": 21,
-      "xp": 500.0,
+      "xp": 370.0,
+      "essence_type": "WATER",
+      "essence_reward": 74,
       "weight": 1.0,
       "entity_type": "PILLAGER",
       "spawn_type": "GROUP",
@@ -3425,7 +3541,9 @@ window.FISHING_WIKI_DATA = {
       "category": "HOSTILE",
       "is_boss": false,
       "required_level": 21,
-      "xp": 400.0,
+      "xp": 390.0,
+      "essence_type": "WATER",
+      "essence_reward": 74,
       "weight": 1.0,
       "entity_type": "PHANTOM",
       "spawn_type": "SINGLE",
@@ -3433,15 +3551,15 @@ window.FISHING_WIKI_DATA = {
       "slime_size": null,
       "is_mounted": false,
       "mount_info": null,
-      "hp_val": 104.0,
-      "hp_display": "104 HP",
-      "dmg_val": 24.0,
-      "dmg_display": "24",
+      "hp_val": 220.0,
+      "hp_display": "220 HP",
+      "dmg_val": 14.0,
+      "dmg_display": "14",
       "abilities": [
         {
           "id": "VULTURE_MISSILE",
-          "cooldown_ticks": 240,
-          "cooldown_sec": 12.0,
+          "cooldown_ticks": 160,
+          "cooldown_sec": 8.0,
           "description": "Lao vút hoặc phóng luồng đạn khí xoáy truy đuổi mục tiêu từ trên không."
         }
       ],
@@ -3472,7 +3590,9 @@ window.FISHING_WIKI_DATA = {
       "category": "HOSTILE",
       "is_boss": false,
       "required_level": 22,
-      "xp": 250.0,
+      "xp": 410.0,
+      "essence_type": "WATER",
+      "essence_reward": 75,
       "weight": 1.0,
       "entity_type": "DOLPHIN",
       "spawn_type": "SINGLE",
@@ -3480,10 +3600,10 @@ window.FISHING_WIKI_DATA = {
       "slime_size": null,
       "is_mounted": false,
       "mount_info": null,
-      "hp_val": 60.0,
-      "hp_display": "60 HP",
-      "dmg_val": 16.8,
-      "dmg_display": "16.8 (Aggro)",
+      "hp_val": 180.0,
+      "hp_display": "180 HP",
+      "dmg_val": 12.0,
+      "dmg_display": "12 (Aggro)",
       "abilities": [],
       "drops": [
         {
@@ -3537,7 +3657,9 @@ window.FISHING_WIKI_DATA = {
       "category": "HOSTILE",
       "is_boss": true,
       "required_level": 22,
-      "xp": 450.0,
+      "xp": 720.0,
+      "essence_type": "WATER",
+      "essence_reward": 153,
       "weight": 1.0,
       "entity_type": "EVOKER",
       "spawn_type": "MOUNTED",
@@ -3564,6 +3686,12 @@ window.FISHING_WIKI_DATA = {
       ],
       "drops": [
         {
+          "item": "spectral_anchor",
+          "min": 1,
+          "max": 1,
+          "chance": 55.0
+        },
+        {
           "item": "temple_slab",
           "min": 1,
           "max": 1,
@@ -3589,7 +3717,9 @@ window.FISHING_WIKI_DATA = {
       "category": "HOSTILE",
       "is_boss": true,
       "required_level": 24,
-      "xp": 500.0,
+      "xp": 780.0,
+      "essence_type": "WATER",
+      "essence_reward": 156,
       "weight": 1.0,
       "entity_type": "SLIME",
       "spawn_type": "SCALED",
@@ -3597,19 +3727,31 @@ window.FISHING_WIKI_DATA = {
       "slime_size": 8,
       "is_mounted": false,
       "mount_info": null,
-      "hp_val": 600.0,
-      "hp_display": "600 HP",
+      "hp_val": 580.0,
+      "hp_display": "580 HP",
       "dmg_val": 12.600000000000001,
       "dmg_display": "2.1x Vanilla",
       "abilities": [
         {
           "id": "KING_SLIME_SPLASH",
-          "cooldown_ticks": 20,
-          "cooldown_sec": 1.0,
+          "cooldown_ticks": 100,
+          "cooldown_sec": 5.0,
           "description": "Nhảy cao và dậm mạnh tạo cơn mưa dịch nhờn gây sát thương diện rộng."
+        },
+        {
+          "id": "SLIME_SPLIT",
+          "cooldown_ticks": 240,
+          "cooldown_sec": 12.0,
+          "description": "Kỹ năng đặc biệt của thủy quái."
         }
       ],
       "drops": [
+        {
+          "item": "tidal_heart",
+          "min": 1,
+          "max": 1,
+          "chance": 55.0
+        },
         {
           "item": "kings_crown",
           "min": 1,
@@ -3636,7 +3778,9 @@ window.FISHING_WIKI_DATA = {
       "category": "HOSTILE",
       "is_boss": false,
       "required_level": 26,
-      "xp": 250.0,
+      "xp": 450.0,
+      "essence_type": "WATER",
+      "essence_reward": 81,
       "weight": 1.0,
       "entity_type": "SKELETON",
       "spawn_type": "MOUNTED",
@@ -3694,7 +3838,9 @@ window.FISHING_WIKI_DATA = {
       "category": "PASSIVE",
       "is_boss": false,
       "required_level": 27,
-      "xp": 20.0,
+      "xp": 55.0,
+      "essence_type": "WATER",
+      "essence_reward": 0,
       "weight": 1.0,
       "entity_type": "SALMON",
       "spawn_type": "SINGLE",
@@ -3704,8 +3850,8 @@ window.FISHING_WIKI_DATA = {
       "mount_info": null,
       "hp_val": 6.0,
       "hp_display": "6 HP (2x)",
-      "dmg_val": 12.0,
-      "dmg_display": "12 (Aggro)",
+      "dmg_val": 0.0,
+      "dmg_display": "0",
       "abilities": [],
       "drops": [
         {
@@ -3734,7 +3880,9 @@ window.FISHING_WIKI_DATA = {
       "category": "PASSIVE",
       "is_boss": false,
       "required_level": 27,
-      "xp": 20.0,
+      "xp": 55.0,
+      "essence_type": "WATER",
+      "essence_reward": 0,
       "weight": 1.0,
       "entity_type": "COD",
       "spawn_type": "SINGLE",
@@ -3744,8 +3892,8 @@ window.FISHING_WIKI_DATA = {
       "mount_info": null,
       "hp_val": 6.0,
       "hp_display": "6 HP (2x)",
-      "dmg_val": 8.0,
-      "dmg_display": "8 (Aggro)",
+      "dmg_val": 0.0,
+      "dmg_display": "0",
       "abilities": [],
       "drops": [
         {
@@ -3794,7 +3942,9 @@ window.FISHING_WIKI_DATA = {
       "category": "PASSIVE",
       "is_boss": false,
       "required_level": 27,
-      "xp": 15.0,
+      "xp": 50.0,
+      "essence_type": "WATER",
+      "essence_reward": 0,
       "weight": 1.0,
       "entity_type": "MAGMA_CUBE",
       "spawn_type": "SCALED",
@@ -3804,8 +3954,8 @@ window.FISHING_WIKI_DATA = {
       "mount_info": null,
       "hp_val": 32.0,
       "hp_display": "32 HP (2x)",
-      "dmg_val": 18.0,
-      "dmg_display": "3x Vanilla",
+      "dmg_val": 0.0,
+      "dmg_display": "0",
       "abilities": [],
       "drops": [
         {
@@ -3854,7 +4004,9 @@ window.FISHING_WIKI_DATA = {
       "category": "PASSIVE",
       "is_boss": false,
       "required_level": 27,
-      "xp": 20.0,
+      "xp": 55.0,
+      "essence_type": "WATER",
+      "essence_reward": 0,
       "weight": 1.0,
       "entity_type": "ZOMBIFIED_PIGLIN",
       "spawn_type": "SINGLE",
@@ -3864,8 +4016,8 @@ window.FISHING_WIKI_DATA = {
       "mount_info": null,
       "hp_val": 50.0,
       "hp_display": "50 HP (2.5x)",
-      "dmg_val": 15.0,
-      "dmg_display": "2.5x Vanilla",
+      "dmg_val": 0.0,
+      "dmg_display": "0",
       "abilities": [],
       "drops": [
         {
@@ -3894,7 +4046,9 @@ window.FISHING_WIKI_DATA = {
       "category": "PASSIVE",
       "is_boss": false,
       "required_level": 27,
-      "xp": 30.0,
+      "xp": 65.0,
+      "essence_type": "WATER",
+      "essence_reward": 0,
       "weight": 1.0,
       "entity_type": "SILVERFISH",
       "spawn_type": "SINGLE",
@@ -3904,8 +4058,8 @@ window.FISHING_WIKI_DATA = {
       "mount_info": null,
       "hp_val": 24.0,
       "hp_display": "24 HP (3x)",
-      "dmg_val": 15.0,
-      "dmg_display": "2.5x Vanilla",
+      "dmg_val": 0.0,
+      "dmg_display": "0",
       "abilities": [],
       "drops": [
         {
@@ -3934,7 +4088,9 @@ window.FISHING_WIKI_DATA = {
       "category": "HOSTILE",
       "is_boss": false,
       "required_level": 27,
-      "xp": 110.0,
+      "xp": 190.0,
+      "essence_type": "MAGMA",
+      "essence_reward": 20,
       "weight": 1.0,
       "entity_type": "BLAZE",
       "spawn_type": "SINGLE",
@@ -4007,7 +4163,9 @@ window.FISHING_WIKI_DATA = {
       "category": "PASSIVE",
       "is_boss": false,
       "required_level": 27,
-      "xp": 30.0,
+      "xp": 65.0,
+      "essence_type": "WATER",
+      "essence_reward": 0,
       "weight": 1.0,
       "entity_type": "STRIDER",
       "spawn_type": "SINGLE",
@@ -4017,8 +4175,8 @@ window.FISHING_WIKI_DATA = {
       "mount_info": null,
       "hp_val": 50.0,
       "hp_display": "50 HP (2.5x)",
-      "dmg_val": 15.0,
-      "dmg_display": "15 (Aggro)",
+      "dmg_val": 0.0,
+      "dmg_display": "0",
       "abilities": [],
       "drops": [
         {
@@ -4047,7 +4205,9 @@ window.FISHING_WIKI_DATA = {
       "category": "PASSIVE",
       "is_boss": false,
       "required_level": 27,
-      "xp": 30.0,
+      "xp": 65.0,
+      "essence_type": "WATER",
+      "essence_reward": 0,
       "weight": 1.0,
       "entity_type": "GHAST",
       "spawn_type": "SINGLE",
@@ -4057,8 +4217,8 @@ window.FISHING_WIKI_DATA = {
       "mount_info": null,
       "hp_val": 20.0,
       "hp_display": "20 HP (2x)",
-      "dmg_val": 4.0,
-      "dmg_display": "4 (Aggro)",
+      "dmg_val": 0.0,
+      "dmg_display": "0",
       "abilities": [],
       "drops": [
         {
@@ -4087,7 +4247,9 @@ window.FISHING_WIKI_DATA = {
       "category": "PASSIVE",
       "is_boss": false,
       "required_level": 27,
-      "xp": 30.0,
+      "xp": 65.0,
+      "essence_type": "WATER",
+      "essence_reward": 0,
       "weight": 1.0,
       "entity_type": "VEX",
       "spawn_type": "SINGLE",
@@ -4127,7 +4289,9 @@ window.FISHING_WIKI_DATA = {
       "category": "HOSTILE",
       "is_boss": false,
       "required_level": 27,
-      "xp": 170.0,
+      "xp": 220.0,
+      "essence_type": "MAGMA",
+      "essence_reward": 20,
       "weight": 1.0,
       "entity_type": "MAGMA_CUBE",
       "spawn_type": "SCALED",
@@ -4206,7 +4370,9 @@ window.FISHING_WIKI_DATA = {
       "category": "PASSIVE",
       "is_boss": false,
       "required_level": 27,
-      "xp": 25.0,
+      "xp": 65.0,
+      "essence_type": "WATER",
+      "essence_reward": 0,
       "weight": 1.0,
       "entity_type": "TROPICAL_FISH",
       "spawn_type": "SINGLE",
@@ -4216,8 +4382,8 @@ window.FISHING_WIKI_DATA = {
       "mount_info": null,
       "hp_val": 6.0,
       "hp_display": "6 HP (2x)",
-      "dmg_val": 10.0,
-      "dmg_display": "10 (Aggro)",
+      "dmg_val": 0.0,
+      "dmg_display": "0",
       "abilities": [],
       "drops": [
         {
@@ -4246,7 +4412,9 @@ window.FISHING_WIKI_DATA = {
       "category": "PASSIVE",
       "is_boss": false,
       "required_level": 27,
-      "xp": 40.0,
+      "xp": 80.0,
+      "essence_type": "WATER",
+      "essence_reward": 0,
       "weight": 1.0,
       "entity_type": "ENDERMITE",
       "spawn_type": "SINGLE",
@@ -4256,8 +4424,8 @@ window.FISHING_WIKI_DATA = {
       "mount_info": null,
       "hp_val": 20.0,
       "hp_display": "20 HP (2.5x)",
-      "dmg_val": 15.0,
-      "dmg_display": "2.5x Vanilla",
+      "dmg_val": 0.0,
+      "dmg_display": "0",
       "abilities": [],
       "drops": [
         {
@@ -4286,7 +4454,9 @@ window.FISHING_WIKI_DATA = {
       "category": "HOSTILE",
       "is_boss": false,
       "required_level": 27,
-      "xp": 420.0,
+      "xp": 490.0,
+      "essence_type": "MAGMA",
+      "essence_reward": 54,
       "weight": 1.0,
       "entity_type": "HOGLIN",
       "spawn_type": "SINGLE",
@@ -4339,7 +4509,9 @@ window.FISHING_WIKI_DATA = {
       "category": "HOSTILE",
       "is_boss": false,
       "required_level": 27,
-      "xp": 350.0,
+      "xp": 460.0,
+      "essence_type": "MAGMA",
+      "essence_reward": 54,
       "weight": 1.0,
       "entity_type": "WITHER_SKELETON",
       "spawn_type": "SINGLE",
@@ -4379,7 +4551,9 @@ window.FISHING_WIKI_DATA = {
       "category": "HOSTILE",
       "is_boss": true,
       "required_level": 27,
-      "xp": 2500.0,
+      "xp": 920.0,
+      "essence_type": "WATER",
+      "essence_reward": 160,
       "weight": 1.0,
       "entity_type": "STRAY",
       "spawn_type": "MOUNTED",
@@ -4389,34 +4563,46 @@ window.FISHING_WIKI_DATA = {
       "mount_info": {
         "entity_type": "ELDER_GUARDIAN",
         "scale": 1.0,
-        "rider_hp": 640,
-        "mount_hp": 160
+        "rider_hp": 544,
+        "mount_hp": 136
       },
-      "hp_val": 800.0,
-      "hp_display": "800 HP (Boss 640 / Thú cưỡi 160)",
-      "dmg_val": 8.4,
-      "dmg_display": "8.4",
+      "hp_val": 680.0,
+      "hp_display": "680 HP (Boss 544 / Thú cưỡi 136)",
+      "dmg_val": 14.0,
+      "dmg_display": "14",
       "abilities": [
         {
-          "id": "GROUND_SLAM",
-          "cooldown_ticks": 120,
-          "cooldown_sec": 6.0,
-          "description": "Đập mạnh xuống mặt đất, tạo sóng chấn động hất tung người chơi lên không trung."
+          "id": "SPECTRAL_CHARGE",
+          "cooldown_ticks": 110,
+          "cooldown_sec": 5.5,
+          "description": "Kỹ năng đặc biệt của thủy quái."
         },
         {
           "id": "TIDAL_PULL",
-          "cooldown_ticks": 100,
-          "cooldown_sec": 5.0,
+          "cooldown_ticks": 120,
+          "cooldown_sec": 6.0,
           "description": "Tạo xoáy nước đại dương cuốn hút toàn bộ người chơi về phía Boss."
         },
         {
+          "id": "GROUND_SLAM",
+          "cooldown_ticks": 130,
+          "cooldown_sec": 6.5,
+          "description": "Đập mạnh xuống mặt đất, tạo sóng chấn động hất tung người chơi lên không trung."
+        },
+        {
           "id": "INK_CLOUD",
-          "cooldown_ticks": 140,
-          "cooldown_sec": 7.0,
+          "cooldown_ticks": 160,
+          "cooldown_sec": 8.0,
           "description": "Phun đám mây mực đen làm mù (Blindness) và làm chậm mục tiêu xung quanh."
         }
       ],
       "drops": [
+        {
+          "item": "spectral_anchor",
+          "min": 1,
+          "max": 1,
+          "chance": 65.0
+        },
         {
           "item": "loot",
           "min": 1,
@@ -4458,7 +4644,9 @@ window.FISHING_WIKI_DATA = {
       "category": "HOSTILE",
       "is_boss": false,
       "required_level": 28,
-      "xp": 490.0,
+      "xp": 540.0,
+      "essence_type": "MAGMA",
+      "essence_reward": 56,
       "weight": 1.0,
       "entity_type": "WITHER_SKELETON",
       "spawn_type": "SINGLE",
@@ -4517,7 +4705,9 @@ window.FISHING_WIKI_DATA = {
       "category": "HOSTILE",
       "is_boss": false,
       "required_level": 28,
-      "xp": 490.0,
+      "xp": 520.0,
+      "essence_type": "MAGMA",
+      "essence_reward": 56,
       "weight": 1.0,
       "entity_type": "ENDERMAN",
       "spawn_type": "SINGLE",
@@ -4570,7 +4760,9 @@ window.FISHING_WIKI_DATA = {
       "category": "HOSTILE",
       "is_boss": true,
       "required_level": 29,
-      "xp": 600.0,
+      "xp": 950.0,
+      "essence_type": "WATER",
+      "essence_reward": 164,
       "weight": 1.0,
       "entity_type": "DOLPHIN",
       "spawn_type": "SINGLE",
@@ -4578,19 +4770,31 @@ window.FISHING_WIKI_DATA = {
       "slime_size": null,
       "is_mounted": false,
       "mount_info": null,
-      "hp_val": 150.0,
-      "hp_display": "150 HP",
-      "dmg_val": 15.75,
-      "dmg_display": "15.75 (Aggro)",
+      "hp_val": 450.0,
+      "hp_display": "450 HP",
+      "dmg_val": 16.0,
+      "dmg_display": "16 (Aggro)",
       "abilities": [
         {
           "id": "TIDAL_PULL",
-          "cooldown_ticks": 90,
-          "cooldown_sec": 4.5,
+          "cooldown_ticks": 110,
+          "cooldown_sec": 5.5,
           "description": "Tạo xoáy nước đại dương cuốn hút toàn bộ người chơi về phía Boss."
+        },
+        {
+          "id": "GROUND_SLAM",
+          "cooldown_ticks": 140,
+          "cooldown_sec": 7.0,
+          "description": "Đập mạnh xuống mặt đất, tạo sóng chấn động hất tung người chơi lên không trung."
         }
       ],
       "drops": [
+        {
+          "item": "tidal_heart",
+          "min": 1,
+          "max": 1,
+          "chance": 70.0
+        },
         {
           "item": "beast_scale",
           "min": 1,
@@ -4648,7 +4852,9 @@ window.FISHING_WIKI_DATA = {
       "category": "HOSTILE",
       "is_boss": true,
       "required_level": 29,
-      "xp": 1000.0,
+      "xp": 980.0,
+      "essence_type": "WATER",
+      "essence_reward": 164,
       "weight": 1.0,
       "entity_type": "PILLAGER",
       "spawn_type": "GROUP",
@@ -4662,6 +4868,12 @@ window.FISHING_WIKI_DATA = {
       "dmg_display": "Vanilla",
       "abilities": [],
       "drops": [
+        {
+          "item": "spectral_anchor",
+          "min": 1,
+          "max": 1,
+          "chance": 50.0
+        },
         {
           "item": "battle_scrap",
           "min": 1,
@@ -4703,7 +4915,9 @@ window.FISHING_WIKI_DATA = {
       "category": "HOSTILE",
       "is_boss": true,
       "required_level": 29,
-      "xp": 3000.0,
+      "xp": 1650.0,
+      "essence_type": "WATER",
+      "essence_reward": 344,
       "weight": 1.0,
       "entity_type": "WARDEN",
       "spawn_type": "SINGLE",
@@ -4711,25 +4925,37 @@ window.FISHING_WIKI_DATA = {
       "slime_size": null,
       "is_mounted": false,
       "mount_info": null,
-      "hp_val": 250.0,
-      "hp_display": "250 HP (0.5x)",
-      "dmg_val": 3.3600000000000003,
-      "dmg_display": "0.56x Vanilla",
+      "hp_val": 850.0,
+      "hp_display": "850 HP",
+      "dmg_val": 18.0,
+      "dmg_display": "18",
       "abilities": [
         {
           "id": "DARK_RITUAL",
-          "cooldown_ticks": 160,
-          "cooldown_sec": 8.0,
+          "cooldown_ticks": 140,
+          "cooldown_sec": 7.0,
           "description": "Bao phủ chiến trường trong bóng tối sâu thẳm (Darkness) và triệu hồi xung nhịp Sonic."
         },
         {
           "id": "WARDEN_PHASE_TWO",
-          "cooldown_ticks": 80,
-          "cooldown_sec": 4.0,
+          "cooldown_ticks": 120,
+          "cooldown_sec": 6.0,
           "description": "Cuồng nộ khi máu dưới 50%: tăng tốc độ, kháng hiệu ứng và cường hóa sóng âm."
+        },
+        {
+          "id": "GROUND_SLAM",
+          "cooldown_ticks": 150,
+          "cooldown_sec": 7.5,
+          "description": "Đập mạnh xuống mặt đất, tạo sóng chấn động hất tung người chơi lên không trung."
         }
       ],
       "drops": [
+        {
+          "item": "poseidons_pearl",
+          "min": 1,
+          "max": 1,
+          "chance": 100.0
+        },
         {
           "item": "wardens_echo",
           "min": 1,
@@ -4756,7 +4982,9 @@ window.FISHING_WIKI_DATA = {
       "category": "HOSTILE",
       "is_boss": false,
       "required_level": 30,
-      "xp": 560.0,
+      "xp": 620.0,
+      "essence_type": "MAGMA",
+      "essence_reward": 59,
       "weight": 1.0,
       "entity_type": "IRON_GOLEM",
       "spawn_type": "SINGLE",
@@ -4809,7 +5037,9 @@ window.FISHING_WIKI_DATA = {
       "category": "HOSTILE",
       "is_boss": false,
       "required_level": 30,
-      "xp": 700.0,
+      "xp": 600.0,
+      "essence_type": "MAGMA",
+      "essence_reward": 59,
       "weight": 1.0,
       "entity_type": "PIGLIN",
       "spawn_type": "GROUP",
@@ -4855,7 +5085,9 @@ window.FISHING_WIKI_DATA = {
       "category": "HOSTILE",
       "is_boss": true,
       "required_level": 31,
-      "xp": 1120.0,
+      "xp": 1250.0,
+      "essence_type": "MAGMA",
+      "essence_reward": 155,
       "weight": 1.0,
       "entity_type": "GHAST",
       "spawn_type": "SINGLE",
@@ -4883,6 +5115,12 @@ window.FISHING_WIKI_DATA = {
       ],
       "drops": [
         {
+          "item": "infernal_ember_core",
+          "min": 1,
+          "max": 1,
+          "chance": 65.0
+        },
+        {
           "item": "ghast_membrane",
           "min": 1,
           "max": 1,
@@ -4903,12 +5141,14 @@ window.FISHING_WIKI_DATA = {
     {
       "id": "poseidon",
       "name": "Poseidon",
-      "rarity": "EPIC",
-      "rarity_rank": 4,
+      "rarity": "LEGENDARY",
+      "rarity_rank": 5,
       "category": "HOSTILE",
       "is_boss": true,
       "required_level": 33,
-      "xp": 1200.0,
+      "xp": 1800.0,
+      "essence_type": "WATER",
+      "essence_reward": 350,
       "weight": 1.0,
       "entity_type": "DROWNED",
       "spawn_type": "MOUNTED",
@@ -4918,28 +5158,40 @@ window.FISHING_WIKI_DATA = {
       "mount_info": {
         "entity_type": "DOLPHIN",
         "scale": 6.0,
-        "rider_hp": 600,
-        "mount_hp": 150
+        "rider_hp": 720,
+        "mount_hp": 180
       },
-      "hp_val": 750.0,
-      "hp_display": "750 HP (Boss 600 / Thú cưỡi 150)",
-      "dmg_val": 28.0,
-      "dmg_display": "28",
+      "hp_val": 900.0,
+      "hp_display": "900 HP (Boss 720 / Thú cưỡi 180)",
+      "dmg_val": 20.0,
+      "dmg_display": "20",
       "abilities": [
         {
           "id": "POSEIDON_WAVE",
-          "cooldown_ticks": 120,
-          "cooldown_sec": 6.0,
+          "cooldown_ticks": 110,
+          "cooldown_sec": 5.5,
           "description": "Triệu hồi sóng thần đại dương cuốn phăng và gây sát thương thủy nguyên tố."
         },
         {
           "id": "POSEIDON_STORM_WAVE",
-          "cooldown_ticks": 60,
-          "cooldown_sec": 3.0,
+          "cooldown_ticks": 130,
+          "cooldown_sec": 6.5,
           "description": "Gọi giông bão sấm sét đánh liên hoàn kết hợp sóng xoáy diện rộng."
+        },
+        {
+          "id": "WHIRLPOOL_DOMAIN",
+          "cooldown_ticks": 220,
+          "cooldown_sec": 11.0,
+          "description": "Kỹ năng đặc biệt của thủy quái."
         }
       ],
       "drops": [
+        {
+          "item": "poseidons_pearl",
+          "min": 1,
+          "max": 1,
+          "chance": 100.0
+        },
         {
           "item": "poseidons_trident",
           "min": 1,
@@ -5003,7 +5255,9 @@ window.FISHING_WIKI_DATA = {
       "category": "HOSTILE",
       "is_boss": true,
       "required_level": 34,
-      "xp": 1344.0,
+      "xp": 1380.0,
+      "essence_type": "MAGMA",
+      "essence_reward": 160,
       "weight": 1.0,
       "entity_type": "GHAST",
       "spawn_type": "GROUP",
@@ -5031,6 +5285,12 @@ window.FISHING_WIKI_DATA = {
       ],
       "drops": [
         {
+          "item": "infernal_ember_core",
+          "min": 1,
+          "max": 1,
+          "chance": 65.0
+        },
+        {
           "item": "ghast_membrane",
           "min": 1,
           "max": 1,
@@ -5056,7 +5316,9 @@ window.FISHING_WIKI_DATA = {
       "category": "PASSIVE",
       "is_boss": false,
       "required_level": 35,
-      "xp": 80.0,
+      "xp": 115.0,
+      "essence_type": "WATER",
+      "essence_reward": 0,
       "weight": 1.0,
       "entity_type": "PUFFERFISH",
       "spawn_type": "SINGLE",
@@ -5127,7 +5389,9 @@ window.FISHING_WIKI_DATA = {
       "category": "PASSIVE",
       "is_boss": false,
       "required_level": 35,
-      "xp": 65.0,
+      "xp": 95.0,
+      "essence_type": "WATER",
+      "essence_reward": 0,
       "weight": 1.0,
       "entity_type": "COD",
       "spawn_type": "SINGLE",
@@ -5198,7 +5462,9 @@ window.FISHING_WIKI_DATA = {
       "category": "HOSTILE",
       "is_boss": false,
       "required_level": 35,
-      "xp": 140.0,
+      "xp": 300.0,
+      "essence_type": "VOID",
+      "essence_reward": 22,
       "weight": 1.0,
       "entity_type": "GLOW_SQUID",
       "spawn_type": "SINGLE",
@@ -5256,7 +5522,9 @@ window.FISHING_WIKI_DATA = {
       "category": "HOSTILE",
       "is_boss": false,
       "required_level": 35,
-      "xp": 120.0,
+      "xp": 280.0,
+      "essence_type": "VOID",
+      "essence_reward": 22,
       "weight": 1.0,
       "entity_type": "ENDERMITE",
       "spawn_type": "SINGLE",
@@ -5301,7 +5569,9 @@ window.FISHING_WIKI_DATA = {
       "category": "HOSTILE",
       "is_boss": false,
       "required_level": 36,
-      "xp": 160.0,
+      "xp": 350.0,
+      "essence_type": "VOID",
+      "essence_reward": 25,
       "weight": 1.0,
       "entity_type": "ENDERMITE",
       "spawn_type": "GROUP",
@@ -5347,7 +5617,9 @@ window.FISHING_WIKI_DATA = {
       "category": "HOSTILE",
       "is_boss": false,
       "required_level": 36,
-      "xp": 165.0,
+      "xp": 330.0,
+      "essence_type": "VOID",
+      "essence_reward": 25,
       "weight": 1.0,
       "entity_type": "PHANTOM",
       "spawn_type": "SINGLE",
@@ -5410,7 +5682,9 @@ window.FISHING_WIKI_DATA = {
       "category": "HOSTILE",
       "is_boss": true,
       "required_level": 36,
-      "xp": 1456.0,
+      "xp": 1480.0,
+      "essence_type": "MAGMA",
+      "essence_reward": 164,
       "weight": 1.0,
       "entity_type": "ENDERMAN",
       "spawn_type": "SINGLE",
@@ -5438,6 +5712,12 @@ window.FISHING_WIKI_DATA = {
       ],
       "drops": [
         {
+          "item": "crimson_abyss_heart",
+          "min": 1,
+          "max": 1,
+          "chance": 75.0
+        },
+        {
           "item": "ender_fragment",
           "min": 1,
           "max": 1,
@@ -5463,7 +5743,9 @@ window.FISHING_WIKI_DATA = {
       "category": "HOSTILE",
       "is_boss": false,
       "required_level": 38,
-      "xp": 310.0,
+      "xp": 750.0,
+      "essence_type": "VOID",
+      "essence_reward": 70,
       "weight": 1.0,
       "entity_type": "PHANTOM",
       "spawn_type": "SINGLE",
@@ -5522,7 +5804,9 @@ window.FISHING_WIKI_DATA = {
       "category": "HOSTILE",
       "is_boss": false,
       "required_level": 38,
-      "xp": 260.0,
+      "xp": 720.0,
+      "essence_type": "VOID",
+      "essence_reward": 70,
       "weight": 1.0,
       "entity_type": "GUARDIAN",
       "spawn_type": "SINGLE",
@@ -5586,7 +5870,9 @@ window.FISHING_WIKI_DATA = {
       "category": "HOSTILE",
       "is_boss": true,
       "required_level": 38,
-      "xp": 1344.0,
+      "xp": 1580.0,
+      "essence_type": "MAGMA",
+      "essence_reward": 167,
       "weight": 1.0,
       "entity_type": "ZOMBIFIED_PIGLIN",
       "spawn_type": "MOUNTED",
@@ -5596,34 +5882,40 @@ window.FISHING_WIKI_DATA = {
       "mount_info": {
         "entity_type": "HOGLIN",
         "scale": 2.0,
-        "rider_hp": 358,
-        "mount_hp": 90
+        "rider_hp": 520,
+        "mount_hp": 130
       },
-      "hp_val": 447.6,
-      "hp_display": "447.6 HP (Boss 358 / Thú cưỡi 90)",
+      "hp_val": 650.0,
+      "hp_display": "650 HP (Boss 520 / Thú cưỡi 130)",
       "dmg_val": 6.300000000000001,
       "dmg_display": "1.05x Vanilla",
       "abilities": [
         {
           "id": "BLOOD_YOKE",
-          "cooldown_ticks": 225,
-          "cooldown_sec": 11.2,
+          "cooldown_ticks": 160,
+          "cooldown_sec": 8.0,
           "description": "Xiềng xích huyết thệ rút máu người chơi để hồi phục cho Boss."
         },
         {
           "id": "WAR_DRUM",
-          "cooldown_ticks": 400,
-          "cooldown_sec": 20.0,
+          "cooldown_ticks": 220,
+          "cooldown_sec": 11.0,
           "description": "Gầm vang tiếng trống trận cường hóa tốc độ và sức tấn công."
         },
         {
           "id": "BLOOD_EXPLOSION",
-          "cooldown_ticks": 500,
-          "cooldown_sec": 25.0,
+          "cooldown_ticks": 220,
+          "cooldown_sec": 11.0,
           "description": "Tụ huyết độc và phát nổ diện rộng, gây sát thương lớn và hiệu ứng Wither."
         }
       ],
       "drops": [
+        {
+          "item": "crimson_abyss_heart",
+          "min": 1,
+          "max": 1,
+          "chance": 75.0
+        },
         {
           "item": "crimson_heart",
           "min": 1,
@@ -5650,7 +5942,9 @@ window.FISHING_WIKI_DATA = {
       "category": "HOSTILE",
       "is_boss": false,
       "required_level": 39,
-      "xp": 350.0,
+      "xp": 840.0,
+      "essence_type": "VOID",
+      "essence_reward": 72,
       "weight": 1.0,
       "entity_type": "MAGMA_CUBE",
       "spawn_type": "SCALED",
@@ -5709,7 +6003,9 @@ window.FISHING_WIKI_DATA = {
       "category": "HOSTILE",
       "is_boss": false,
       "required_level": 39,
-      "xp": 290.0,
+      "xp": 800.0,
+      "essence_type": "VOID",
+      "essence_reward": 72,
       "weight": 1.0,
       "entity_type": "SHULKER",
       "spawn_type": "SINGLE",
@@ -5778,7 +6074,9 @@ window.FISHING_WIKI_DATA = {
       "category": "HOSTILE",
       "is_boss": false,
       "required_level": 40,
-      "xp": 340.0,
+      "xp": 920.0,
+      "essence_type": "VOID",
+      "essence_reward": 74,
       "weight": 1.0,
       "entity_type": "ENDERMAN",
       "spawn_type": "SINGLE",
@@ -5837,7 +6135,9 @@ window.FISHING_WIKI_DATA = {
       "category": "HOSTILE",
       "is_boss": true,
       "required_level": 41,
-      "xp": 620.0,
+      "xp": 1850.0,
+      "essence_type": "VOID",
+      "essence_reward": 189,
       "weight": 1.0,
       "entity_type": "STRAY",
       "spawn_type": "MOUNTED",
@@ -5875,6 +6175,12 @@ window.FISHING_WIKI_DATA = {
         }
       ],
       "drops": [
+        {
+          "item": "abyssal_void_shard",
+          "min": 1,
+          "max": 1,
+          "chance": 65.0
+        },
         {
           "item": "abyssal_pearl",
           "min": 1,
@@ -5917,7 +6223,9 @@ window.FISHING_WIKI_DATA = {
       "category": "HOSTILE",
       "is_boss": true,
       "required_level": 42,
-      "xp": 520.0,
+      "xp": 1950.0,
+      "essence_type": "VOID",
+      "essence_reward": 191,
       "weight": 1.0,
       "entity_type": "ENDERMAN",
       "spawn_type": "SINGLE",
@@ -5950,6 +6258,12 @@ window.FISHING_WIKI_DATA = {
         }
       ],
       "drops": [
+        {
+          "item": "abyssal_void_shard",
+          "min": 1,
+          "max": 1,
+          "chance": 65.0
+        },
         {
           "item": "dread_soul",
           "min": 1,
@@ -5992,7 +6306,9 @@ window.FISHING_WIKI_DATA = {
       "category": "HOSTILE",
       "is_boss": true,
       "required_level": 42,
-      "xp": 2240.0,
+      "xp": 2600.0,
+      "essence_type": "MAGMA",
+      "essence_reward": 391,
       "weight": 1.0,
       "entity_type": "WITHER_SKELETON",
       "spawn_type": "MOUNTED",
@@ -6002,34 +6318,40 @@ window.FISHING_WIKI_DATA = {
       "mount_info": {
         "entity_type": "STRIDER",
         "scale": 2.0,
-        "rider_hp": 728,
-        "mount_hp": 182
+        "rider_hp": 840,
+        "mount_hp": 210
       },
-      "hp_val": 910.0,
-      "hp_display": "910 HP (Boss 728 / Thú cưỡi 182)",
-      "dmg_val": 11.2,
-      "dmg_display": "11.2",
+      "hp_val": 1050.0,
+      "hp_display": "1050 HP (Boss 840 / Thú cưỡi 210)",
+      "dmg_val": 22.0,
+      "dmg_display": "22",
       "abilities": [
         {
           "id": "FIRE_GEYSERS",
-          "cooldown_ticks": 180,
-          "cooldown_sec": 9.0,
+          "cooldown_ticks": 140,
+          "cooldown_sec": 7.0,
           "description": "Triệu hồi hàng loạt cột lửa địa ngục phun trào liên tiếp."
         },
         {
           "id": "STRIDER_LAVA_SPEW",
-          "cooldown_ticks": 130,
-          "cooldown_sec": 6.5,
+          "cooldown_ticks": 120,
+          "cooldown_sec": 6.0,
           "description": "Thú cưỡi Strider phun dung nham đặc quánh làm chậm và thiêu đốt."
         },
         {
           "id": "NETHER_REND",
-          "cooldown_ticks": 160,
-          "cooldown_sec": 8.0,
+          "cooldown_ticks": 150,
+          "cooldown_sec": 7.5,
           "description": "Bổ nhát chém địa ngục tạo vệt lửa dài trên mặt đất."
         }
       ],
       "drops": [
+        {
+          "item": "volcanic_sovereign_core",
+          "min": 1,
+          "max": 1,
+          "chance": 100.0
+        },
         {
           "item": "volcanic_core",
           "min": 1,
@@ -6076,7 +6398,9 @@ window.FISHING_WIKI_DATA = {
       "category": "HOSTILE",
       "is_boss": true,
       "required_level": 43,
-      "xp": 740.0,
+      "xp": 2150.0,
+      "essence_type": "VOID",
+      "essence_reward": 194,
       "weight": 1.0,
       "entity_type": "RAVAGER",
       "spawn_type": "SINGLE",
@@ -6109,6 +6433,12 @@ window.FISHING_WIKI_DATA = {
         }
       ],
       "drops": [
+        {
+          "item": "abyssal_void_shard",
+          "min": 1,
+          "max": 1,
+          "chance": 75.0
+        },
         {
           "item": "void_core",
           "min": 1,
@@ -6151,7 +6481,9 @@ window.FISHING_WIKI_DATA = {
       "category": "HOSTILE",
       "is_boss": true,
       "required_level": 44,
-      "xp": 680.0,
+      "xp": 2350.0,
+      "essence_type": "VOID",
+      "essence_reward": 196,
       "weight": 1.0,
       "entity_type": "ELDER_GUARDIAN",
       "spawn_type": "SINGLE",
@@ -6178,6 +6510,12 @@ window.FISHING_WIKI_DATA = {
         }
       ],
       "drops": [
+        {
+          "item": "abyssal_void_shard",
+          "min": 1,
+          "max": 1,
+          "chance": 75.0
+        },
         {
           "item": "abyssal_pearl",
           "min": 1,
@@ -6225,7 +6563,9 @@ window.FISHING_WIKI_DATA = {
       "category": "HOSTILE",
       "is_boss": true,
       "required_level": 45,
-      "xp": 3200.0,
+      "xp": 3000.0,
+      "essence_type": "MAGMA",
+      "essence_reward": 396,
       "weight": 1.0,
       "entity_type": "WITHER",
       "spawn_type": "SINGLE",
@@ -6233,43 +6573,49 @@ window.FISHING_WIKI_DATA = {
       "slime_size": null,
       "is_mounted": false,
       "mount_info": null,
-      "hp_val": 1170.0,
-      "hp_display": "1170 HP",
-      "dmg_val": 5.6,
-      "dmg_display": "5.6",
+      "hp_val": 1250.0,
+      "hp_display": "1250 HP",
+      "dmg_val": 22.0,
+      "dmg_display": "22",
       "abilities": [
         {
           "id": "TORSO_TENTACLES",
-          "cooldown_ticks": 90,
-          "cooldown_sec": 4.5,
+          "cooldown_ticks": 100,
+          "cooldown_sec": 5.0,
           "description": "Quất hàng loạt xúc tu bóng tối xung quanh thân thể."
         },
         {
-          "id": "ABYSSAL_NOVA",
-          "cooldown_ticks": 180,
-          "cooldown_sec": 9.0,
-          "description": "Giải phóng vụ nổ tân tinh vực thẳm ra 360 độ."
-        },
-        {
-          "id": "DARK_RITUAL",
-          "cooldown_ticks": 120,
-          "cooldown_sec": 6.0,
-          "description": "Bao phủ chiến trường trong bóng tối sâu thẳm (Darkness) và triệu hồi xung nhịp Sonic."
-        },
-        {
           "id": "SOUL_GEYSERS",
-          "cooldown_ticks": 140,
-          "cooldown_sec": 7.0,
+          "cooldown_ticks": 130,
+          "cooldown_sec": 6.5,
           "description": "Triệu hồi các cột mạch nước linh hồn phun trào dưới chân người chơi."
         },
         {
+          "id": "DARK_RITUAL",
+          "cooldown_ticks": 140,
+          "cooldown_sec": 7.0,
+          "description": "Bao phủ chiến trường trong bóng tối sâu thẳm (Darkness) và triệu hồi xung nhịp Sonic."
+        },
+        {
           "id": "VALLEY_DIRGE",
-          "cooldown_ticks": 170,
-          "cooldown_sec": 8.5,
+          "cooldown_ticks": 180,
+          "cooldown_sec": 9.0,
           "description": "Khúc cầu hồn thung lũng linh hồn triệu hồi đầu lâu Wither cường hóa."
+        },
+        {
+          "id": "ABYSSAL_NOVA",
+          "cooldown_ticks": 220,
+          "cooldown_sec": 11.0,
+          "description": "Giải phóng vụ nổ tân tinh vực thẳm ra 360 độ."
         }
       ],
       "drops": [
+        {
+          "item": "volcanic_sovereign_core",
+          "min": 1,
+          "max": 1,
+          "chance": 100.0
+        },
         {
           "item": "cinder_sigil",
           "min": 1,
@@ -6296,7 +6642,9 @@ window.FISHING_WIKI_DATA = {
       "category": "HOSTILE",
       "is_boss": true,
       "required_level": 46,
-      "xp": 1250.0,
+      "xp": 3600.0,
+      "essence_type": "VOID",
+      "essence_reward": 461,
       "weight": 1.0,
       "entity_type": "ELDER_GUARDIAN",
       "spawn_type": "SINGLE",
@@ -6329,6 +6677,12 @@ window.FISHING_WIKI_DATA = {
         }
       ],
       "drops": [
+        {
+          "item": "cosmic_singularity",
+          "min": 1,
+          "max": 1,
+          "chance": 100.0
+        },
         {
           "item": "void_core",
           "min": 1,
@@ -6371,7 +6725,9 @@ window.FISHING_WIKI_DATA = {
       "category": "HOSTILE",
       "is_boss": true,
       "required_level": 47,
-      "xp": 1400.0,
+      "xp": 3900.0,
+      "essence_type": "VOID",
+      "essence_reward": 463,
       "weight": 1.0,
       "entity_type": "WITHER_SKELETON",
       "spawn_type": "SINGLE",
@@ -6392,8 +6748,8 @@ window.FISHING_WIKI_DATA = {
         },
         {
           "id": "TEMPORAL_REWIND",
-          "cooldown_ticks": 180,
-          "cooldown_sec": 9.0,
+          "cooldown_ticks": 400,
+          "cooldown_sec": 20.0,
           "description": "Quay ngược thời gian để dịch chuyển về vị trí an toàn và hồi phục một phần máu."
         },
         {
@@ -6410,6 +6766,12 @@ window.FISHING_WIKI_DATA = {
         }
       ],
       "drops": [
+        {
+          "item": "cosmic_singularity",
+          "min": 1,
+          "max": 1,
+          "chance": 100.0
+        },
         {
           "item": "void_core",
           "min": 1,
@@ -6447,7 +6809,9 @@ window.FISHING_WIKI_DATA = {
       "category": "HOSTILE",
       "is_boss": true,
       "required_level": 48,
-      "xp": 1500.0,
+      "xp": 4200.0,
+      "essence_type": "VOID",
+      "essence_reward": 465,
       "weight": 1.0,
       "entity_type": "WITHER_SKELETON",
       "spawn_type": "MOUNTED",
@@ -6485,6 +6849,12 @@ window.FISHING_WIKI_DATA = {
         }
       ],
       "drops": [
+        {
+          "item": "cosmic_singularity",
+          "min": 1,
+          "max": 1,
+          "chance": 100.0
+        },
         {
           "item": "void_core",
           "min": 1,
@@ -6527,7 +6897,9 @@ window.FISHING_WIKI_DATA = {
       "category": "HOSTILE",
       "is_boss": true,
       "required_level": 50,
-      "xp": 2000.0,
+      "xp": 4800.0,
+      "essence_type": "VOID",
+      "essence_reward": 470,
       "weight": 1.0,
       "entity_type": "PHANTOM",
       "spawn_type": "SINGLE",
@@ -6566,6 +6938,12 @@ window.FISHING_WIKI_DATA = {
         }
       ],
       "drops": [
+        {
+          "item": "cosmic_singularity",
+          "min": 1,
+          "max": 1,
+          "chance": 100.0
+        },
         {
           "item": "starlight_relic",
           "min": 1,
@@ -6608,7 +6986,9 @@ window.FISHING_WIKI_DATA = {
       "category": "HOSTILE",
       "is_boss": true,
       "required_level": 50,
-      "xp": 2400.0,
+      "xp": 5000.0,
+      "essence_type": "VOID",
+      "essence_reward": 470,
       "weight": 1.0,
       "entity_type": "WITHER_SKELETON",
       "spawn_type": "MOUNTED",
@@ -6653,6 +7033,12 @@ window.FISHING_WIKI_DATA = {
       ],
       "drops": [
         {
+          "item": "cosmic_singularity",
+          "min": 1,
+          "max": 1,
+          "chance": 100.0
+        },
+        {
           "item": "starlight_relic",
           "min": 1,
           "max": 2,
@@ -6689,227 +7075,46 @@ window.FISHING_WIKI_DATA = {
   ],
   "items": [
     {
-      "id": "magma_scale_boots",
-      "name": "Magma Scale Boots",
-      "material": "LEATHER_BOOTS",
-      "rarity": "UNCOMMON",
-      "rarity_rank": 2,
-      "category": "ARMOR",
-      "required_level": 0,
-      "upgrade_tier": 0,
-      "lava_capable": false,
-      "void_capable": false,
-      "fishing_speed": 0.0,
-      "scc": 3.0,
-      "sea_creature_attack": 0.0,
-      "double_catch": 0.0,
-      "treasure_bonus": 0.0,
-      "armor": 3,
-      "toughness": 2,
-      "attack_damage": 0,
-      "description": "+3.0% Sea Creature Chance Set: Magma Scale Armor",
-      "lore": [
-        "+3.0% Sea Creature Chance",
-        "Set: Magma Scale Armor"
-      ],
-      "recipes": [
-        {
-          "id": "magma_scale_boots_recipe",
-          "result": "magma_scale_boots",
-          "count": 1,
-          "level": 27,
-          "advancement": "",
-          "recipe_type": "upgrade",
-          "pattern": [
-            "C C",
-            "M M",
-            "   "
-          ],
-          "ingredients": {
-            "M": "magma_residue",
-            "C": "crimson_scale"
-          }
-        }
-      ],
-      "dropped_by": []
-    },
-    {
-      "id": "magma_scale_chestplate",
-      "name": "Magma Scale Chestplate",
-      "material": "LEATHER_CHESTPLATE",
-      "rarity": "UNCOMMON",
-      "rarity_rank": 2,
-      "category": "ARMOR",
-      "required_level": 0,
-      "upgrade_tier": 0,
-      "lava_capable": false,
-      "void_capable": false,
-      "fishing_speed": 0.0,
-      "scc": 3.0,
-      "sea_creature_attack": 0.0,
-      "double_catch": 0.0,
-      "treasure_bonus": 0.0,
-      "armor": 8,
-      "toughness": 2,
-      "attack_damage": 0,
-      "description": "+3.0% Sea Creature Chance Set: Magma Scale Armor",
-      "lore": [
-        "+3.0% Sea Creature Chance",
-        "Set: Magma Scale Armor"
-      ],
-      "recipes": [
-        {
-          "id": "magma_scale_chestplate_recipe",
-          "result": "magma_scale_chestplate",
-          "count": 1,
-          "level": 27,
-          "advancement": "",
-          "recipe_type": "upgrade",
-          "pattern": [
-            "C C",
-            "MSM",
-            "MCM"
-          ],
-          "ingredients": {
-            "M": "magma_residue",
-            "S": "smoldering_rod",
-            "C": "crimson_scale"
-          }
-        }
-      ],
-      "dropped_by": []
-    },
-    {
-      "id": "magma_scale_helmet",
-      "name": "Magma Scale Helmet",
-      "material": "LEATHER_HELMET",
-      "rarity": "UNCOMMON",
-      "rarity_rank": 2,
-      "category": "ARMOR",
-      "required_level": 0,
-      "upgrade_tier": 0,
-      "lava_capable": false,
-      "void_capable": false,
-      "fishing_speed": 0.0,
-      "scc": 3.0,
-      "sea_creature_attack": 0.0,
-      "double_catch": 0.0,
-      "treasure_bonus": 0.0,
-      "armor": 3,
-      "toughness": 2,
-      "attack_damage": 0,
-      "description": "+3.0% Sea Creature Chance Set: Magma Scale Armor",
-      "lore": [
-        "+3.0% Sea Creature Chance",
-        "Set: Magma Scale Armor"
-      ],
-      "recipes": [
-        {
-          "id": "magma_scale_helmet_recipe",
-          "result": "magma_scale_helmet",
-          "count": 1,
-          "level": 27,
-          "advancement": "",
-          "recipe_type": "upgrade",
-          "pattern": [
-            "MSM",
-            "C C",
-            "   "
-          ],
-          "ingredients": {
-            "M": "magma_residue",
-            "S": "smoldering_rod",
-            "C": "crimson_scale"
-          }
-        }
-      ],
-      "dropped_by": []
-    },
-    {
-      "id": "magma_scale_leggings",
-      "name": "Magma Scale Leggings",
-      "material": "LEATHER_LEGGINGS",
-      "rarity": "UNCOMMON",
-      "rarity_rank": 2,
-      "category": "ARMOR",
-      "required_level": 0,
-      "upgrade_tier": 0,
-      "lava_capable": false,
-      "void_capable": false,
-      "fishing_speed": 0.0,
-      "scc": 3.0,
-      "sea_creature_attack": 0.0,
-      "double_catch": 0.0,
-      "treasure_bonus": 0.0,
-      "armor": 6,
-      "toughness": 2,
-      "attack_damage": 0,
-      "description": "+3.0% Sea Creature Chance Set: Magma Scale Armor",
-      "lore": [
-        "+3.0% Sea Creature Chance",
-        "Set: Magma Scale Armor"
-      ],
-      "recipes": [
-        {
-          "id": "magma_scale_leggings_recipe",
-          "result": "magma_scale_leggings",
-          "count": 1,
-          "level": 27,
-          "advancement": "",
-          "recipe_type": "upgrade",
-          "pattern": [
-            "MSM",
-            "C C",
-            "M M"
-          ],
-          "ingredients": {
-            "M": "magma_residue",
-            "S": "smoldering_rod",
-            "C": "crimson_scale"
-          }
-        }
-      ],
-      "dropped_by": []
-    },
-    {
       "id": "scale_boots",
       "name": "Scale Boots",
       "material": "LEATHER_BOOTS",
       "rarity": "UNCOMMON",
       "rarity_rank": 2,
       "category": "ARMOR",
-      "required_level": 0,
+      "required_level": 5,
       "upgrade_tier": 0,
       "lava_capable": false,
       "void_capable": false,
-      "fishing_speed": 0.0,
-      "scc": 1.25,
+      "fishing_speed": 2.0,
+      "scc": 1.5,
       "sea_creature_attack": 0.0,
+      "sea_creature_defense": 0.0,
       "double_catch": 0.0,
       "treasure_bonus": 0.0,
       "armor": 1,
       "toughness": 0,
       "attack_damage": 0,
-      "description": "+1.25% Sea Creature Chance Set: Scale Armor",
-      "lore": [
-        "+1.25% Sea Creature Chance",
-        "Set: Scale Armor"
-      ],
+      "description": "",
+      "lore": [],
       "recipes": [
         {
-          "id": "scale_boots_recipe",
+          "id": "scale_boots",
           "result": "scale_boots",
           "count": 1,
           "level": 5,
+          "gui_tab": "WEAPON_ARMOR",
           "advancement": "",
-          "recipe_type": "shapeless",
+          "recipe_type": "shaped_upgrade",
           "pattern": [
-            "C C",
-            "S S"
+            "   ",
+            "M M",
+            "M M"
           ],
           "ingredients": {
-            "S": "guardian_scale",
-            "C": "corrupted_flesh"
+            "M": "minecraft:prismarine_shard"
+          },
+          "essence_costs": {
+            "WATER": 100
           }
         }
       ],
@@ -6922,40 +7127,40 @@ window.FISHING_WIKI_DATA = {
       "rarity": "UNCOMMON",
       "rarity_rank": 2,
       "category": "ARMOR",
-      "required_level": 0,
+      "required_level": 5,
       "upgrade_tier": 0,
       "lava_capable": false,
       "void_capable": false,
-      "fishing_speed": 0.0,
-      "scc": 1.25,
+      "fishing_speed": 2.0,
+      "scc": 1.5,
       "sea_creature_attack": 0.0,
+      "sea_creature_defense": 0.0,
       "double_catch": 0.0,
       "treasure_bonus": 0.0,
       "armor": 6,
       "toughness": 0,
       "attack_damage": 0,
-      "description": "+1.25% Sea Creature Chance Set: Scale Armor",
-      "lore": [
-        "+1.25% Sea Creature Chance",
-        "Set: Scale Armor"
-      ],
+      "description": "",
+      "lore": [],
       "recipes": [
         {
-          "id": "scale_chestplate_recipe",
+          "id": "scale_chestplate",
           "result": "scale_chestplate",
           "count": 1,
           "level": 5,
+          "gui_tab": "WEAPON_ARMOR",
           "advancement": "",
-          "recipe_type": "shapeless",
+          "recipe_type": "shaped_upgrade",
           "pattern": [
-            "I I",
-            "GCG",
-            "GCG"
+            "M M",
+            "MMM",
+            "MMM"
           ],
           "ingredients": {
-            "G": "guardian_scale",
-            "I": "IRON_INGOT",
-            "C": "corrupted_flesh"
+            "M": "minecraft:prismarine_shard"
+          },
+          "essence_costs": {
+            "WATER": 100
           }
         }
       ],
@@ -6968,38 +7173,40 @@ window.FISHING_WIKI_DATA = {
       "rarity": "UNCOMMON",
       "rarity_rank": 2,
       "category": "ARMOR",
-      "required_level": 0,
+      "required_level": 5,
       "upgrade_tier": 0,
       "lava_capable": false,
       "void_capable": false,
-      "fishing_speed": 0.0,
-      "scc": 1.25,
+      "fishing_speed": 2.0,
+      "scc": 1.5,
       "sea_creature_attack": 0.0,
+      "sea_creature_defense": 0.0,
       "double_catch": 0.0,
       "treasure_bonus": 0.0,
       "armor": 2,
       "toughness": 0,
       "attack_damage": 0,
-      "description": "+1.25% Sea Creature Chance Set: Scale Armor",
-      "lore": [
-        "+1.25% Sea Creature Chance",
-        "Set: Scale Armor"
-      ],
+      "description": "",
+      "lore": [],
       "recipes": [
         {
-          "id": "scale_helmet_recipe",
+          "id": "scale_helmet",
           "result": "scale_helmet",
           "count": 1,
           "level": 5,
+          "gui_tab": "WEAPON_ARMOR",
           "advancement": "",
-          "recipe_type": "shapeless",
+          "recipe_type": "shaped_upgrade",
           "pattern": [
-            "CSC",
-            "S S"
+            "MMM",
+            "M M",
+            "   "
           ],
           "ingredients": {
-            "S": "guardian_scale",
-            "C": "corrupted_flesh"
+            "M": "minecraft:prismarine_shard"
+          },
+          "essence_costs": {
+            "WATER": 100
           }
         }
       ],
@@ -7012,900 +7219,40 @@ window.FISHING_WIKI_DATA = {
       "rarity": "UNCOMMON",
       "rarity_rank": 2,
       "category": "ARMOR",
-      "required_level": 0,
+      "required_level": 5,
       "upgrade_tier": 0,
       "lava_capable": false,
       "void_capable": false,
-      "fishing_speed": 0.0,
-      "scc": 1.25,
+      "fishing_speed": 2.0,
+      "scc": 1.5,
       "sea_creature_attack": 0.0,
+      "sea_creature_defense": 0.0,
       "double_catch": 0.0,
       "treasure_bonus": 0.0,
       "armor": 5,
       "toughness": 0,
       "attack_damage": 0,
-      "description": "+1.25% Sea Creature Chance Set: Scale Armor",
-      "lore": [
-        "+1.25% Sea Creature Chance",
-        "Set: Scale Armor"
-      ],
+      "description": "",
+      "lore": [],
       "recipes": [
         {
-          "id": "scale_leggings_recipe",
+          "id": "scale_leggings",
           "result": "scale_leggings",
           "count": 1,
           "level": 5,
+          "gui_tab": "WEAPON_ARMOR",
           "advancement": "",
-          "recipe_type": "shapeless",
+          "recipe_type": "shaped_upgrade",
           "pattern": [
-            "IGI",
-            "C C",
-            "G G"
+            "MMM",
+            "M M",
+            "M M"
           ],
           "ingredients": {
-            "G": "guardian_scale",
-            "I": "IRON_INGOT",
-            "C": "corrupted_flesh"
-          }
-        }
-      ],
-      "dropped_by": []
-    },
-    {
-      "id": "deadman_boots",
-      "name": "Deadman Boots",
-      "material": "LEATHER_BOOTS",
-      "rarity": "EPIC",
-      "rarity_rank": 4,
-      "category": "ARMOR",
-      "required_level": 0,
-      "upgrade_tier": 0,
-      "lava_capable": false,
-      "void_capable": false,
-      "fishing_speed": 0.0,
-      "scc": 5.0,
-      "sea_creature_attack": 0.0,
-      "double_catch": 0.0,
-      "treasure_bonus": 0.0,
-      "armor": 3,
-      "toughness": 2,
-      "attack_damage": 0,
-      "description": "+5.0% Sea Creature Chance Set: Deadman Armor",
-      "lore": [
-        "+5.0% Sea Creature Chance",
-        "Set: Deadman Armor"
-      ],
-      "recipes": [],
-      "dropped_by": []
-    },
-    {
-      "id": "deadman_chestplate",
-      "name": "Deadman Chestplate",
-      "material": "LEATHER_CHESTPLATE",
-      "rarity": "EPIC",
-      "rarity_rank": 4,
-      "category": "ARMOR",
-      "required_level": 0,
-      "upgrade_tier": 0,
-      "lava_capable": false,
-      "void_capable": false,
-      "fishing_speed": 0.0,
-      "scc": 5.0,
-      "sea_creature_attack": 0.0,
-      "double_catch": 0.0,
-      "treasure_bonus": 0.0,
-      "armor": 8,
-      "toughness": 2,
-      "attack_damage": 0,
-      "description": "+5.0% Sea Creature Chance Set: Deadman Armor",
-      "lore": [
-        "+5.0% Sea Creature Chance",
-        "Set: Deadman Armor"
-      ],
-      "recipes": [],
-      "dropped_by": []
-    },
-    {
-      "id": "deadman_helmet",
-      "name": "Dead Rider's Head",
-      "material": "LEATHER_HELMET",
-      "rarity": "EPIC",
-      "rarity_rank": 4,
-      "category": "ARMOR",
-      "required_level": 0,
-      "upgrade_tier": 0,
-      "lava_capable": false,
-      "void_capable": false,
-      "fishing_speed": 0.0,
-      "scc": 5.0,
-      "sea_creature_attack": 0.0,
-      "double_catch": 0.0,
-      "treasure_bonus": 0.0,
-      "armor": 3,
-      "toughness": 2,
-      "attack_damage": 0,
-      "description": "+5.0% Sea Creature Chance Set: Deadman Armor",
-      "lore": [
-        "+5.0% Sea Creature Chance",
-        "Set: Deadman Armor"
-      ],
-      "recipes": [],
-      "dropped_by": []
-    },
-    {
-      "id": "deadman_leggings",
-      "name": "Deadman Leggings",
-      "material": "LEATHER_LEGGINGS",
-      "rarity": "EPIC",
-      "rarity_rank": 4,
-      "category": "ARMOR",
-      "required_level": 0,
-      "upgrade_tier": 0,
-      "lava_capable": false,
-      "void_capable": false,
-      "fishing_speed": 0.0,
-      "scc": 5.0,
-      "sea_creature_attack": 0.0,
-      "double_catch": 0.0,
-      "treasure_bonus": 0.0,
-      "armor": 6,
-      "toughness": 2,
-      "attack_damage": 0,
-      "description": "+5.0% Sea Creature Chance Set: Deadman Armor",
-      "lore": [
-        "+5.0% Sea Creature Chance",
-        "Set: Deadman Armor"
-      ],
-      "recipes": [],
-      "dropped_by": []
-    },
-    {
-      "id": "infernal_plate_boots",
-      "name": "Infernal Plate Boots",
-      "material": "LEATHER_BOOTS",
-      "rarity": "EPIC",
-      "rarity_rank": 4,
-      "category": "ARMOR",
-      "required_level": 0,
-      "upgrade_tier": 0,
-      "lava_capable": false,
-      "void_capable": false,
-      "fishing_speed": 0.0,
-      "scc": 7.5,
-      "sea_creature_attack": 0.0,
-      "double_catch": 0.0,
-      "treasure_bonus": 0.0,
-      "armor": 3,
-      "toughness": 3,
-      "attack_damage": 0,
-      "description": "+7.5% Sea Creature Chance Set: Infernal Plate Armor",
-      "lore": [
-        "+7.5% Sea Creature Chance",
-        "Set: Infernal Plate Armor"
-      ],
-      "recipes": [
-        {
-          "id": "infernal_plate_boots_recipe",
-          "result": "infernal_plate_boots",
-          "count": 1,
-          "level": 34,
-          "advancement": "",
-          "recipe_type": "upgrade",
-          "pattern": [
-            "EHE",
-            "SGS",
-            "   "
-          ],
-          "ingredients": {
-            "H": "magma_scale_boots",
-            "E": "enchanted_smoldering_rod",
-            "G": "enchanted_corrupted_gold",
-            "S": "enchanted_strider_hide"
-          }
-        }
-      ],
-      "dropped_by": []
-    },
-    {
-      "id": "infernal_plate_chestplate",
-      "name": "Infernal Plate Chestplate",
-      "material": "LEATHER_CHESTPLATE",
-      "rarity": "EPIC",
-      "rarity_rank": 4,
-      "category": "ARMOR",
-      "required_level": 0,
-      "upgrade_tier": 0,
-      "lava_capable": false,
-      "void_capable": false,
-      "fishing_speed": 0.0,
-      "scc": 7.5,
-      "sea_creature_attack": 0.0,
-      "double_catch": 0.0,
-      "treasure_bonus": 0.0,
-      "armor": 8,
-      "toughness": 3,
-      "attack_damage": 0,
-      "description": "+7.5% Sea Creature Chance Set: Infernal Plate Armor",
-      "lore": [
-        "+7.5% Sea Creature Chance",
-        "Set: Infernal Plate Armor"
-      ],
-      "recipes": [
-        {
-          "id": "infernal_plate_chestplate_recipe",
-          "result": "infernal_plate_chestplate",
-          "count": 1,
-          "level": 34,
-          "advancement": "",
-          "recipe_type": "upgrade",
-          "pattern": [
-            "E E",
-            "EHE",
-            "SGS"
-          ],
-          "ingredients": {
-            "H": "magma_scale_chestplate",
-            "E": "enchanted_smoldering_rod",
-            "G": "enchanted_corrupted_gold",
-            "S": "enchanted_strider_hide"
-          }
-        }
-      ],
-      "dropped_by": []
-    },
-    {
-      "id": "infernal_plate_helmet",
-      "name": "Infernal Plate Helmet",
-      "material": "LEATHER_HELMET",
-      "rarity": "EPIC",
-      "rarity_rank": 4,
-      "category": "ARMOR",
-      "required_level": 0,
-      "upgrade_tier": 0,
-      "lava_capable": false,
-      "void_capable": false,
-      "fishing_speed": 0.0,
-      "scc": 7.5,
-      "sea_creature_attack": 0.0,
-      "double_catch": 0.0,
-      "treasure_bonus": 0.0,
-      "armor": 3,
-      "toughness": 3,
-      "attack_damage": 0,
-      "description": "+7.5% Sea Creature Chance Set: Infernal Plate Armor",
-      "lore": [
-        "+7.5% Sea Creature Chance",
-        "Set: Infernal Plate Armor"
-      ],
-      "recipes": [
-        {
-          "id": "infernal_plate_helmet_recipe",
-          "result": "infernal_plate_helmet",
-          "count": 1,
-          "level": 34,
-          "advancement": "",
-          "recipe_type": "upgrade",
-          "pattern": [
-            "SGS",
-            "EHE",
-            "   "
-          ],
-          "ingredients": {
-            "H": "magma_scale_helmet",
-            "E": "enchanted_smoldering_rod",
-            "G": "enchanted_corrupted_gold",
-            "S": "enchanted_strider_hide"
-          }
-        }
-      ],
-      "dropped_by": []
-    },
-    {
-      "id": "infernal_plate_leggings",
-      "name": "Infernal Plate Leggings",
-      "material": "LEATHER_LEGGINGS",
-      "rarity": "EPIC",
-      "rarity_rank": 4,
-      "category": "ARMOR",
-      "required_level": 0,
-      "upgrade_tier": 0,
-      "lava_capable": false,
-      "void_capable": false,
-      "fishing_speed": 0.0,
-      "scc": 7.5,
-      "sea_creature_attack": 0.0,
-      "double_catch": 0.0,
-      "treasure_bonus": 0.0,
-      "armor": 6,
-      "toughness": 3,
-      "attack_damage": 0,
-      "description": "+7.5% Sea Creature Chance Set: Infernal Plate Armor",
-      "lore": [
-        "+7.5% Sea Creature Chance",
-        "Set: Infernal Plate Armor"
-      ],
-      "recipes": [
-        {
-          "id": "infernal_plate_leggings_recipe",
-          "result": "infernal_plate_leggings",
-          "count": 1,
-          "level": 34,
-          "advancement": "",
-          "recipe_type": "upgrade",
-          "pattern": [
-            "SGS",
-            "EHE",
-            "E E"
-          ],
-          "ingredients": {
-            "H": "magma_scale_leggings",
-            "E": "enchanted_smoldering_rod",
-            "G": "enchanted_corrupted_gold",
-            "S": "enchanted_strider_hide"
-          }
-        }
-      ],
-      "dropped_by": []
-    },
-    {
-      "id": "ironclad_boots",
-      "name": "Ironclad Boots",
-      "material": "LEATHER_BOOTS",
-      "rarity": "EPIC",
-      "rarity_rank": 4,
-      "category": "ARMOR",
-      "required_level": 0,
-      "upgrade_tier": 0,
-      "lava_capable": false,
-      "void_capable": false,
-      "fishing_speed": 0.0,
-      "scc": 2.5,
-      "sea_creature_attack": 0.0,
-      "double_catch": 0.0,
-      "treasure_bonus": 0.0,
-      "armor": 3,
-      "toughness": 2,
-      "attack_damage": 0,
-      "description": "+2.5% Sea Creature Chance Set: Ironclad Armor",
-      "lore": [
-        "+2.5% Sea Creature Chance",
-        "Set: Ironclad Armor"
-      ],
-      "recipes": [
-        {
-          "id": "ironclad_boots_recipe",
-          "result": "ironclad_boots",
-          "count": 1,
-          "level": 15,
-          "advancement": "",
-          "recipe_type": "upgrade",
-          "pattern": [
-            "FHF",
-            "FIF",
-            "   "
-          ],
-          "ingredients": {
-            "H": "scale_boots",
-            "F": "enchanted_corrupted_flesh",
-            "I": "ironclad_plate"
-          }
-        }
-      ],
-      "dropped_by": []
-    },
-    {
-      "id": "ironclad_chestplate",
-      "name": "Ironclad Chestplate",
-      "material": "LEATHER_CHESTPLATE",
-      "rarity": "EPIC",
-      "rarity_rank": 4,
-      "category": "ARMOR",
-      "required_level": 0,
-      "upgrade_tier": 0,
-      "lava_capable": false,
-      "void_capable": false,
-      "fishing_speed": 0.0,
-      "scc": 2.5,
-      "sea_creature_attack": 0.0,
-      "double_catch": 0.0,
-      "treasure_bonus": 0.0,
-      "armor": 8,
-      "toughness": 2,
-      "attack_damage": 0,
-      "description": "+2.5% Sea Creature Chance Set: Ironclad Armor",
-      "lore": [
-        "+2.5% Sea Creature Chance",
-        "Set: Ironclad Armor"
-      ],
-      "recipes": [
-        {
-          "id": "ironclad_chestplate_recipe",
-          "result": "ironclad_chestplate",
-          "count": 1,
-          "level": 15,
-          "advancement": "",
-          "recipe_type": "upgrade",
-          "pattern": [
-            "F F",
-            "FHF",
-            "FIF"
-          ],
-          "ingredients": {
-            "H": "scale_chestplate",
-            "F": "enchanted_corrupted_flesh",
-            "I": "ironclad_plate"
-          }
-        }
-      ],
-      "dropped_by": []
-    },
-    {
-      "id": "ironclad_helmet",
-      "name": "Ironclad Helmet",
-      "material": "IRON_HELMET",
-      "rarity": "EPIC",
-      "rarity_rank": 4,
-      "category": "ARMOR",
-      "required_level": 0,
-      "upgrade_tier": 0,
-      "lava_capable": false,
-      "void_capable": false,
-      "fishing_speed": 0.0,
-      "scc": 2.5,
-      "sea_creature_attack": 0.0,
-      "double_catch": 0.0,
-      "treasure_bonus": 0.0,
-      "armor": 3,
-      "toughness": 2,
-      "attack_damage": 0,
-      "description": "+2.5% Sea Creature Chance Set: Ironclad Armor",
-      "lore": [
-        "+2.5% Sea Creature Chance",
-        "Set: Ironclad Armor"
-      ],
-      "recipes": [
-        {
-          "id": "ironclad_helmet_recipe",
-          "result": "ironclad_helmet",
-          "count": 1,
-          "level": 15,
-          "advancement": "",
-          "recipe_type": "upgrade",
-          "pattern": [
-            "FIF",
-            "FHF",
-            "   "
-          ],
-          "ingredients": {
-            "H": "scale_helmet",
-            "F": "enchanted_corrupted_flesh",
-            "I": "ironclad_plate"
-          }
-        }
-      ],
-      "dropped_by": []
-    },
-    {
-      "id": "ironclad_leggings",
-      "name": "Ironclad Leggings",
-      "material": "IRON_LEGGINGS",
-      "rarity": "EPIC",
-      "rarity_rank": 4,
-      "category": "ARMOR",
-      "required_level": 0,
-      "upgrade_tier": 0,
-      "lava_capable": false,
-      "void_capable": false,
-      "fishing_speed": 0.0,
-      "scc": 2.5,
-      "sea_creature_attack": 0.0,
-      "double_catch": 0.0,
-      "treasure_bonus": 0.0,
-      "armor": 6,
-      "toughness": 2,
-      "attack_damage": 0,
-      "description": "+2.5% Sea Creature Chance Set: Ironclad Armor",
-      "lore": [
-        "+2.5% Sea Creature Chance",
-        "Set: Ironclad Armor"
-      ],
-      "recipes": [
-        {
-          "id": "ironclad_leggings_recipe",
-          "result": "ironclad_leggings",
-          "count": 1,
-          "level": 15,
-          "advancement": "",
-          "recipe_type": "upgrade",
-          "pattern": [
-            "FIF",
-            "FHF",
-            "F F"
-          ],
-          "ingredients": {
-            "H": "scale_leggings",
-            "F": "enchanted_corrupted_flesh",
-            "I": "ironclad_plate"
-          }
-        }
-      ],
-      "dropped_by": []
-    },
-    {
-      "id": "dreadplate_boots",
-      "name": "Dreadplate Boots",
-      "material": "NETHERITE_BOOTS",
-      "rarity": "LEGENDARY",
-      "rarity_rank": 5,
-      "category": "ARMOR",
-      "required_level": 0,
-      "upgrade_tier": 0,
-      "lava_capable": false,
-      "void_capable": false,
-      "fishing_speed": 0.0,
-      "scc": 5.0,
-      "sea_creature_attack": 0.0,
-      "double_catch": 0.0,
-      "treasure_bonus": 0.0,
-      "armor": 3,
-      "toughness": 3,
-      "attack_damage": 0,
-      "description": "+5.0% Sea Creature Chance Set: Dreadplate Armor",
-      "lore": [
-        "+5.0% Sea Creature Chance",
-        "Set: Dreadplate Armor"
-      ],
-      "recipes": [
-        {
-          "id": "dreadplate_boots_recipe",
-          "result": "dreadplate_boots",
-          "count": 1,
-          "level": 30,
-          "advancement": "",
-          "recipe_type": "upgrade",
-          "pattern": [
-            "DHD",
-            "PSP",
-            " W "
-          ],
-          "ingredients": {
-            "H": "ironclad_boots",
-            "P": "enchanted_dread_soul",
-            "D": "NETHERITE_INGOT",
-            "S": "dune_spice",
-            "W": "enchanted_wet_bone"
-          }
-        }
-      ],
-      "dropped_by": []
-    },
-    {
-      "id": "dreadplate_chestplate",
-      "name": "Dreadplate Chestplate",
-      "material": "LEATHER_CHESTPLATE",
-      "rarity": "LEGENDARY",
-      "rarity_rank": 5,
-      "category": "ARMOR",
-      "required_level": 0,
-      "upgrade_tier": 0,
-      "lava_capable": false,
-      "void_capable": false,
-      "fishing_speed": 0.0,
-      "scc": 5.0,
-      "sea_creature_attack": 0.0,
-      "double_catch": 0.0,
-      "treasure_bonus": 0.0,
-      "armor": 8,
-      "toughness": 3,
-      "attack_damage": 0,
-      "description": "+5.0% Sea Creature Chance Set: Dreadplate Armor",
-      "lore": [
-        "+5.0% Sea Creature Chance",
-        "Set: Dreadplate Armor"
-      ],
-      "recipes": [
-        {
-          "id": "dreadplate_chestplate_recipe",
-          "result": "dreadplate_chestplate",
-          "count": 1,
-          "level": 30,
-          "advancement": "",
-          "recipe_type": "upgrade",
-          "pattern": [
-            "D D",
-            "PHP",
-            "WSW"
-          ],
-          "ingredients": {
-            "H": "ironclad_chestplate",
-            "P": "enchanted_dread_soul",
-            "D": "NETHERITE_INGOT",
-            "S": "dune_spice",
-            "W": "enchanted_wet_bone"
-          }
-        }
-      ],
-      "dropped_by": []
-    },
-    {
-      "id": "dreadplate_helmet",
-      "name": "Dreadplate Helmet",
-      "material": "LEATHER_HELMET",
-      "rarity": "LEGENDARY",
-      "rarity_rank": 5,
-      "category": "ARMOR",
-      "required_level": 0,
-      "upgrade_tier": 0,
-      "lava_capable": false,
-      "void_capable": false,
-      "fishing_speed": 0.0,
-      "scc": 5.0,
-      "sea_creature_attack": 0.0,
-      "double_catch": 0.0,
-      "treasure_bonus": 0.0,
-      "armor": 3,
-      "toughness": 3,
-      "attack_damage": 0,
-      "description": "+5.0% Sea Creature Chance Set: Dreadplate Armor",
-      "lore": [
-        "+5.0% Sea Creature Chance",
-        "Set: Dreadplate Armor"
-      ],
-      "recipes": [
-        {
-          "id": "dreadplate_helmet_recipe",
-          "result": "dreadplate_helmet",
-          "count": 1,
-          "level": 30,
-          "advancement": "",
-          "recipe_type": "upgrade",
-          "pattern": [
-            "DSD",
-            "PHP",
-            " W "
-          ],
-          "ingredients": {
-            "H": "ironclad_helmet",
-            "P": "enchanted_dread_soul",
-            "D": "NETHERITE_INGOT",
-            "S": "dune_spice",
-            "W": "enchanted_wet_bone"
-          }
-        }
-      ],
-      "dropped_by": []
-    },
-    {
-      "id": "dreadplate_leggings",
-      "name": "Dreadplate Leggings",
-      "material": "NETHERITE_LEGGINGS",
-      "rarity": "LEGENDARY",
-      "rarity_rank": 5,
-      "category": "ARMOR",
-      "required_level": 0,
-      "upgrade_tier": 0,
-      "lava_capable": false,
-      "void_capable": false,
-      "fishing_speed": 0.0,
-      "scc": 5.0,
-      "sea_creature_attack": 0.0,
-      "double_catch": 0.0,
-      "treasure_bonus": 0.0,
-      "armor": 6,
-      "toughness": 3,
-      "attack_damage": 0,
-      "description": "+5.0% Sea Creature Chance Set: Dreadplate Armor",
-      "lore": [
-        "+5.0% Sea Creature Chance",
-        "Set: Dreadplate Armor"
-      ],
-      "recipes": [
-        {
-          "id": "dreadplate_leggings_recipe",
-          "result": "dreadplate_leggings",
-          "count": 1,
-          "level": 30,
-          "advancement": "",
-          "recipe_type": "upgrade",
-          "pattern": [
-            "PSP",
-            "WHW",
-            "D D"
-          ],
-          "ingredients": {
-            "H": "ironclad_leggings",
-            "P": "enchanted_dread_soul",
-            "D": "NETHERITE_INGOT",
-            "S": "dune_spice",
-            "W": "enchanted_wet_bone"
-          }
-        }
-      ],
-      "dropped_by": []
-    },
-    {
-      "id": "volcanic_dreadplate_boots",
-      "name": "Volcanic Dreadplate Boots",
-      "material": "NETHERITE_BOOTS",
-      "rarity": "LEGENDARY",
-      "rarity_rank": 5,
-      "category": "ARMOR",
-      "required_level": 0,
-      "upgrade_tier": 0,
-      "lava_capable": false,
-      "void_capable": false,
-      "fishing_speed": 0.0,
-      "scc": 10.0,
-      "sea_creature_attack": 0.0,
-      "double_catch": 0.0,
-      "treasure_bonus": 0.0,
-      "armor": 4,
-      "toughness": 3,
-      "attack_damage": 0,
-      "description": "+10.0% Sea Creature Chance Set: Volcanic Dreadplate Armor",
-      "lore": [
-        "+10.0% Sea Creature Chance",
-        "Set: Volcanic Dreadplate Armor"
-      ],
-      "recipes": [
-        {
-          "id": "volcanic_dreadplate_boots_recipe",
-          "result": "volcanic_dreadplate_boots",
-          "count": 1,
-          "level": 42,
-          "advancement": "",
-          "recipe_type": "upgrade",
-          "pattern": [
-            "SHS",
-            "WVW",
-            "   "
-          ],
-          "ingredients": {
-            "H": "infernal_plate_boots",
-            "S": "enchanted_soul_essence",
-            "V": "volcanic_core",
-            "W": "enchanted_wither_bone"
-          }
-        }
-      ],
-      "dropped_by": []
-    },
-    {
-      "id": "volcanic_dreadplate_chestplate",
-      "name": "Volcanic Dreadplate Chestplate",
-      "material": "LEATHER_CHESTPLATE",
-      "rarity": "LEGENDARY",
-      "rarity_rank": 5,
-      "category": "ARMOR",
-      "required_level": 0,
-      "upgrade_tier": 0,
-      "lava_capable": false,
-      "void_capable": false,
-      "fishing_speed": 0.0,
-      "scc": 10.0,
-      "sea_creature_attack": 0.0,
-      "double_catch": 0.0,
-      "treasure_bonus": 0.0,
-      "armor": 9,
-      "toughness": 3,
-      "attack_damage": 0,
-      "description": "+10.0% Sea Creature Chance Set: Volcanic Dreadplate Armor",
-      "lore": [
-        "+10.0% Sea Creature Chance",
-        "Set: Volcanic Dreadplate Armor"
-      ],
-      "recipes": [
-        {
-          "id": "volcanic_dreadplate_chestplate_recipe",
-          "result": "volcanic_dreadplate_chestplate",
-          "count": 1,
-          "level": 42,
-          "advancement": "",
-          "recipe_type": "upgrade",
-          "pattern": [
-            "S S",
-            "LHL",
-            "SVS"
-          ],
-          "ingredients": {
-            "H": "infernal_plate_chestplate",
-            "S": "enchanted_soul_essence",
-            "V": "volcanic_core",
-            "L": "enchanted_ghast_membrane"
-          }
-        }
-      ],
-      "dropped_by": []
-    },
-    {
-      "id": "volcanic_dreadplate_helmet",
-      "name": "Volcanic Dreadplate Helmet",
-      "material": "LEATHER_HELMET",
-      "rarity": "LEGENDARY",
-      "rarity_rank": 5,
-      "category": "ARMOR",
-      "required_level": 0,
-      "upgrade_tier": 0,
-      "lava_capable": false,
-      "void_capable": false,
-      "fishing_speed": 0.0,
-      "scc": 10.0,
-      "sea_creature_attack": 0.0,
-      "double_catch": 0.0,
-      "treasure_bonus": 0.0,
-      "armor": 4,
-      "toughness": 3,
-      "attack_damage": 0,
-      "description": "+10.0% Sea Creature Chance Set: Volcanic Dreadplate Armor",
-      "lore": [
-        "+10.0% Sea Creature Chance",
-        "Set: Volcanic Dreadplate Armor"
-      ],
-      "recipes": [
-        {
-          "id": "volcanic_dreadplate_helmet_recipe",
-          "result": "volcanic_dreadplate_helmet",
-          "count": 1,
-          "level": 42,
-          "advancement": "",
-          "recipe_type": "upgrade",
-          "pattern": [
-            "EVE",
-            "SHS",
-            "   "
-          ],
-          "ingredients": {
-            "H": "infernal_plate_helmet",
-            "S": "enchanted_soul_essence",
-            "V": "volcanic_core",
-            "E": "enchanted_ghast_membrane"
-          }
-        }
-      ],
-      "dropped_by": []
-    },
-    {
-      "id": "volcanic_dreadplate_leggings",
-      "name": "Volcanic Dreadplate Leggings",
-      "material": "NETHERITE_LEGGINGS",
-      "rarity": "LEGENDARY",
-      "rarity_rank": 5,
-      "category": "ARMOR",
-      "required_level": 0,
-      "upgrade_tier": 0,
-      "lava_capable": false,
-      "void_capable": false,
-      "fishing_speed": 0.0,
-      "scc": 10.0,
-      "sea_creature_attack": 0.0,
-      "double_catch": 0.0,
-      "treasure_bonus": 0.0,
-      "armor": 7,
-      "toughness": 3,
-      "attack_damage": 0,
-      "description": "+10.0% Sea Creature Chance Set: Volcanic Dreadplate Armor",
-      "lore": [
-        "+10.0% Sea Creature Chance",
-        "Set: Volcanic Dreadplate Armor"
-      ],
-      "recipes": [
-        {
-          "id": "volcanic_dreadplate_leggings_recipe",
-          "result": "volcanic_dreadplate_leggings",
-          "count": 1,
-          "level": 42,
-          "advancement": "",
-          "recipe_type": "upgrade",
-          "pattern": [
-            "SVS",
-            "WHW",
-            "W W"
-          ],
-          "ingredients": {
-            "H": "infernal_plate_leggings",
-            "S": "enchanted_soul_essence",
-            "V": "volcanic_core",
-            "W": "enchanted_wither_bone"
+            "M": "minecraft:prismarine_shard"
+          },
+          "essence_costs": {
+            "WATER": 100
           }
         }
       ],
@@ -7918,23 +7265,21 @@ window.FISHING_WIKI_DATA = {
       "rarity": "SPECIAL",
       "rarity_rank": 7,
       "category": "ARMOR",
-      "required_level": 0,
+      "required_level": 12,
       "upgrade_tier": 0,
       "lava_capable": false,
       "void_capable": false,
-      "fishing_speed": 0.0,
-      "scc": 20.0,
+      "fishing_speed": 10.0,
+      "scc": 6.0,
       "sea_creature_attack": 0.0,
+      "sea_creature_defense": 0.0,
       "double_catch": 0.0,
       "treasure_bonus": 0.0,
       "armor": 6,
       "toughness": 2,
       "attack_damage": 0,
-      "description": "+20.0% Sea Creature Chance Set: Hyena Pants Armor",
-      "lore": [
-        "+20.0% Sea Creature Chance",
-        "Set: Hyena Pants Armor"
-      ],
+      "description": "",
+      "lore": [],
       "recipes": [],
       "dropped_by": [
         {
@@ -7946,29 +7291,691 @@ window.FISHING_WIKI_DATA = {
       ]
     },
     {
+      "id": "ironclad_boots",
+      "name": "Ironclad Boots",
+      "material": "LEATHER_BOOTS",
+      "rarity": "RARE",
+      "rarity_rank": 3,
+      "category": "ARMOR",
+      "required_level": 15,
+      "upgrade_tier": 0,
+      "lava_capable": false,
+      "void_capable": false,
+      "fishing_speed": 3.0,
+      "scc": 2.5,
+      "sea_creature_attack": 5.0,
+      "sea_creature_defense": 2.5,
+      "double_catch": 0.0,
+      "treasure_bonus": 0.0,
+      "armor": 2,
+      "toughness": 1,
+      "attack_damage": 0,
+      "description": "",
+      "lore": [],
+      "recipes": [
+        {
+          "id": "ironclad_boots",
+          "result": "ironclad_boots",
+          "count": 1,
+          "level": 15,
+          "gui_tab": "WEAPON_ARMOR",
+          "advancement": "",
+          "recipe_type": "shaped_upgrade",
+          "pattern": [
+            "   ",
+            "MBM",
+            "M M"
+          ],
+          "ingredients": {
+            "M": "minecraft:iron_ingot",
+            "B": "scale_boots"
+          },
+          "essence_costs": {
+            "WATER": 250
+          }
+        }
+      ],
+      "dropped_by": []
+    },
+    {
+      "id": "ironclad_chestplate",
+      "name": "Ironclad Chestplate",
+      "material": "LEATHER_CHESTPLATE",
+      "rarity": "RARE",
+      "rarity_rank": 3,
+      "category": "ARMOR",
+      "required_level": 15,
+      "upgrade_tier": 0,
+      "lava_capable": false,
+      "void_capable": false,
+      "fishing_speed": 3.0,
+      "scc": 2.5,
+      "sea_creature_attack": 5.0,
+      "sea_creature_defense": 2.5,
+      "double_catch": 0.0,
+      "treasure_bonus": 0.0,
+      "armor": 7,
+      "toughness": 1,
+      "attack_damage": 0,
+      "description": "",
+      "lore": [],
+      "recipes": [
+        {
+          "id": "ironclad_chestplate",
+          "result": "ironclad_chestplate",
+          "count": 1,
+          "level": 15,
+          "gui_tab": "WEAPON_ARMOR",
+          "advancement": "",
+          "recipe_type": "shaped_upgrade",
+          "pattern": [
+            "M M",
+            "MBM",
+            "MMM"
+          ],
+          "ingredients": {
+            "M": "minecraft:iron_ingot",
+            "B": "scale_chestplate"
+          },
+          "essence_costs": {
+            "WATER": 250
+          }
+        }
+      ],
+      "dropped_by": []
+    },
+    {
+      "id": "ironclad_helmet",
+      "name": "Ironclad Helmet",
+      "material": "LEATHER_HELMET",
+      "rarity": "RARE",
+      "rarity_rank": 3,
+      "category": "ARMOR",
+      "required_level": 15,
+      "upgrade_tier": 0,
+      "lava_capable": false,
+      "void_capable": false,
+      "fishing_speed": 3.0,
+      "scc": 2.5,
+      "sea_creature_attack": 5.0,
+      "sea_creature_defense": 2.5,
+      "double_catch": 0.0,
+      "treasure_bonus": 0.0,
+      "armor": 3,
+      "toughness": 1,
+      "attack_damage": 0,
+      "description": "",
+      "lore": [],
+      "recipes": [
+        {
+          "id": "ironclad_helmet",
+          "result": "ironclad_helmet",
+          "count": 1,
+          "level": 15,
+          "gui_tab": "WEAPON_ARMOR",
+          "advancement": "",
+          "recipe_type": "shaped_upgrade",
+          "pattern": [
+            "MMM",
+            "M M",
+            " B "
+          ],
+          "ingredients": {
+            "M": "minecraft:iron_ingot",
+            "B": "scale_helmet"
+          },
+          "essence_costs": {
+            "WATER": 250
+          }
+        }
+      ],
+      "dropped_by": []
+    },
+    {
+      "id": "ironclad_leggings",
+      "name": "Ironclad Leggings",
+      "material": "LEATHER_LEGGINGS",
+      "rarity": "RARE",
+      "rarity_rank": 3,
+      "category": "ARMOR",
+      "required_level": 15,
+      "upgrade_tier": 0,
+      "lava_capable": false,
+      "void_capable": false,
+      "fishing_speed": 3.0,
+      "scc": 2.5,
+      "sea_creature_attack": 5.0,
+      "sea_creature_defense": 2.5,
+      "double_catch": 0.0,
+      "treasure_bonus": 0.0,
+      "armor": 6,
+      "toughness": 1,
+      "attack_damage": 0,
+      "description": "",
+      "lore": [],
+      "recipes": [
+        {
+          "id": "ironclad_leggings",
+          "result": "ironclad_leggings",
+          "count": 1,
+          "level": 15,
+          "gui_tab": "WEAPON_ARMOR",
+          "advancement": "",
+          "recipe_type": "shaped_upgrade",
+          "pattern": [
+            "MMM",
+            "MBM",
+            "M M"
+          ],
+          "ingredients": {
+            "M": "minecraft:iron_ingot",
+            "B": "scale_leggings"
+          },
+          "essence_costs": {
+            "WATER": 250
+          }
+        }
+      ],
+      "dropped_by": []
+    },
+    {
+      "id": "deadman_boots",
+      "name": "Deadman Boots",
+      "material": "LEATHER_BOOTS",
+      "rarity": "EPIC",
+      "rarity_rank": 4,
+      "category": "ARMOR",
+      "required_level": 25,
+      "upgrade_tier": 0,
+      "lava_capable": false,
+      "void_capable": false,
+      "fishing_speed": 4.0,
+      "scc": 3.5,
+      "sea_creature_attack": 6.0,
+      "sea_creature_defense": 3.0,
+      "double_catch": 0.0,
+      "treasure_bonus": 0.0,
+      "armor": 3,
+      "toughness": 2,
+      "attack_damage": 0,
+      "description": "",
+      "lore": [],
+      "recipes": [],
+      "dropped_by": []
+    },
+    {
+      "id": "deadman_chestplate",
+      "name": "Deadman Chestplate",
+      "material": "LEATHER_CHESTPLATE",
+      "rarity": "EPIC",
+      "rarity_rank": 4,
+      "category": "ARMOR",
+      "required_level": 25,
+      "upgrade_tier": 0,
+      "lava_capable": false,
+      "void_capable": false,
+      "fishing_speed": 4.0,
+      "scc": 3.5,
+      "sea_creature_attack": 6.0,
+      "sea_creature_defense": 3.0,
+      "double_catch": 0.0,
+      "treasure_bonus": 0.0,
+      "armor": 8,
+      "toughness": 2,
+      "attack_damage": 0,
+      "description": "",
+      "lore": [],
+      "recipes": [],
+      "dropped_by": []
+    },
+    {
+      "id": "deadman_helmet",
+      "name": "Dead Rider's Head",
+      "material": "LEATHER_HELMET",
+      "rarity": "EPIC",
+      "rarity_rank": 4,
+      "category": "ARMOR",
+      "required_level": 25,
+      "upgrade_tier": 0,
+      "lava_capable": false,
+      "void_capable": false,
+      "fishing_speed": 4.0,
+      "scc": 3.5,
+      "sea_creature_attack": 6.0,
+      "sea_creature_defense": 3.0,
+      "double_catch": 0.0,
+      "treasure_bonus": 0.0,
+      "armor": 3,
+      "toughness": 2,
+      "attack_damage": 0,
+      "description": "",
+      "lore": [],
+      "recipes": [],
+      "dropped_by": []
+    },
+    {
+      "id": "deadman_leggings",
+      "name": "Deadman Leggings",
+      "material": "LEATHER_LEGGINGS",
+      "rarity": "EPIC",
+      "rarity_rank": 4,
+      "category": "ARMOR",
+      "required_level": 25,
+      "upgrade_tier": 0,
+      "lava_capable": false,
+      "void_capable": false,
+      "fishing_speed": 4.0,
+      "scc": 3.5,
+      "sea_creature_attack": 6.0,
+      "sea_creature_defense": 3.0,
+      "double_catch": 0.0,
+      "treasure_bonus": 0.0,
+      "armor": 6,
+      "toughness": 2,
+      "attack_damage": 0,
+      "description": "",
+      "lore": [],
+      "recipes": [],
+      "dropped_by": []
+    },
+    {
+      "id": "magma_scale_boots",
+      "name": "Magma Scale Boots",
+      "material": "LEATHER_BOOTS",
+      "rarity": "UNCOMMON",
+      "rarity_rank": 2,
+      "category": "ARMOR",
+      "required_level": 27,
+      "upgrade_tier": 0,
+      "lava_capable": false,
+      "void_capable": false,
+      "fishing_speed": 4.0,
+      "scc": 3.0,
+      "sea_creature_attack": 4.0,
+      "sea_creature_defense": 2.0,
+      "double_catch": 0.0,
+      "treasure_bonus": 0.0,
+      "armor": 3,
+      "toughness": 2,
+      "attack_damage": 0,
+      "description": "",
+      "lore": [],
+      "recipes": [
+        {
+          "id": "magma_scale_boots",
+          "result": "magma_scale_boots",
+          "count": 1,
+          "level": 27,
+          "gui_tab": "WEAPON_ARMOR",
+          "advancement": "",
+          "recipe_type": "shaped_upgrade",
+          "pattern": [
+            "   ",
+            "MBM",
+            "M M"
+          ],
+          "ingredients": {
+            "M": "minecraft:magma_cream",
+            "B": "ironclad_boots"
+          },
+          "essence_costs": {
+            "MAGMA": 300
+          }
+        }
+      ],
+      "dropped_by": []
+    },
+    {
+      "id": "magma_scale_chestplate",
+      "name": "Magma Scale Chestplate",
+      "material": "LEATHER_CHESTPLATE",
+      "rarity": "UNCOMMON",
+      "rarity_rank": 2,
+      "category": "ARMOR",
+      "required_level": 27,
+      "upgrade_tier": 0,
+      "lava_capable": false,
+      "void_capable": false,
+      "fishing_speed": 4.0,
+      "scc": 3.0,
+      "sea_creature_attack": 4.0,
+      "sea_creature_defense": 2.0,
+      "double_catch": 0.0,
+      "treasure_bonus": 0.0,
+      "armor": 8,
+      "toughness": 2,
+      "attack_damage": 0,
+      "description": "",
+      "lore": [],
+      "recipes": [
+        {
+          "id": "magma_scale_chestplate",
+          "result": "magma_scale_chestplate",
+          "count": 1,
+          "level": 27,
+          "gui_tab": "WEAPON_ARMOR",
+          "advancement": "",
+          "recipe_type": "shaped_upgrade",
+          "pattern": [
+            "M M",
+            "MBM",
+            "MMM"
+          ],
+          "ingredients": {
+            "M": "minecraft:magma_cream",
+            "B": "ironclad_chestplate"
+          },
+          "essence_costs": {
+            "MAGMA": 300
+          }
+        }
+      ],
+      "dropped_by": []
+    },
+    {
+      "id": "magma_scale_helmet",
+      "name": "Magma Scale Helmet",
+      "material": "LEATHER_HELMET",
+      "rarity": "UNCOMMON",
+      "rarity_rank": 2,
+      "category": "ARMOR",
+      "required_level": 27,
+      "upgrade_tier": 0,
+      "lava_capable": false,
+      "void_capable": false,
+      "fishing_speed": 4.0,
+      "scc": 3.0,
+      "sea_creature_attack": 4.0,
+      "sea_creature_defense": 2.0,
+      "double_catch": 0.0,
+      "treasure_bonus": 0.0,
+      "armor": 3,
+      "toughness": 2,
+      "attack_damage": 0,
+      "description": "",
+      "lore": [],
+      "recipes": [
+        {
+          "id": "magma_scale_helmet",
+          "result": "magma_scale_helmet",
+          "count": 1,
+          "level": 27,
+          "gui_tab": "WEAPON_ARMOR",
+          "advancement": "",
+          "recipe_type": "shaped_upgrade",
+          "pattern": [
+            "MMM",
+            "M M",
+            " B "
+          ],
+          "ingredients": {
+            "M": "minecraft:magma_cream",
+            "B": "ironclad_helmet"
+          },
+          "essence_costs": {
+            "MAGMA": 300
+          }
+        }
+      ],
+      "dropped_by": []
+    },
+    {
+      "id": "magma_scale_leggings",
+      "name": "Magma Scale Leggings",
+      "material": "LEATHER_LEGGINGS",
+      "rarity": "UNCOMMON",
+      "rarity_rank": 2,
+      "category": "ARMOR",
+      "required_level": 27,
+      "upgrade_tier": 0,
+      "lava_capable": false,
+      "void_capable": false,
+      "fishing_speed": 4.0,
+      "scc": 3.0,
+      "sea_creature_attack": 4.0,
+      "sea_creature_defense": 2.0,
+      "double_catch": 0.0,
+      "treasure_bonus": 0.0,
+      "armor": 6,
+      "toughness": 2,
+      "attack_damage": 0,
+      "description": "",
+      "lore": [],
+      "recipes": [
+        {
+          "id": "magma_scale_leggings",
+          "result": "magma_scale_leggings",
+          "count": 1,
+          "level": 27,
+          "gui_tab": "WEAPON_ARMOR",
+          "advancement": "",
+          "recipe_type": "shaped_upgrade",
+          "pattern": [
+            "MMM",
+            "MBM",
+            "M M"
+          ],
+          "ingredients": {
+            "M": "minecraft:magma_cream",
+            "B": "ironclad_leggings"
+          },
+          "essence_costs": {
+            "MAGMA": 300
+          }
+        }
+      ],
+      "dropped_by": []
+    },
+    {
+      "id": "dreadplate_boots",
+      "name": "Dreadplate Boots",
+      "material": "LEATHER_BOOTS",
+      "rarity": "LEGENDARY",
+      "rarity_rank": 5,
+      "category": "ARMOR",
+      "required_level": 28,
+      "upgrade_tier": 0,
+      "lava_capable": false,
+      "void_capable": false,
+      "fishing_speed": 5.0,
+      "scc": 4.0,
+      "sea_creature_attack": 7.5,
+      "sea_creature_defense": 3.75,
+      "double_catch": 0.5,
+      "treasure_bonus": 0.0,
+      "armor": 3,
+      "toughness": 3,
+      "attack_damage": 0,
+      "description": "",
+      "lore": [],
+      "recipes": [
+        {
+          "id": "dreadplate_boots",
+          "result": "dreadplate_boots",
+          "count": 1,
+          "level": 28,
+          "gui_tab": "WEAPON_ARMOR",
+          "advancement": "",
+          "recipe_type": "shaped_upgrade",
+          "pattern": [
+            "   ",
+            "MBM",
+            "M M"
+          ],
+          "ingredients": {
+            "M": "minecraft:diamond",
+            "B": "ironclad_boots"
+          },
+          "essence_costs": {
+            "WATER": 700
+          }
+        }
+      ],
+      "dropped_by": []
+    },
+    {
+      "id": "dreadplate_chestplate",
+      "name": "Dreadplate Chestplate",
+      "material": "LEATHER_CHESTPLATE",
+      "rarity": "LEGENDARY",
+      "rarity_rank": 5,
+      "category": "ARMOR",
+      "required_level": 28,
+      "upgrade_tier": 0,
+      "lava_capable": false,
+      "void_capable": false,
+      "fishing_speed": 5.0,
+      "scc": 4.0,
+      "sea_creature_attack": 7.5,
+      "sea_creature_defense": 3.75,
+      "double_catch": 0.5,
+      "treasure_bonus": 0.0,
+      "armor": 8,
+      "toughness": 3,
+      "attack_damage": 0,
+      "description": "",
+      "lore": [],
+      "recipes": [
+        {
+          "id": "dreadplate_chestplate",
+          "result": "dreadplate_chestplate",
+          "count": 1,
+          "level": 28,
+          "gui_tab": "WEAPON_ARMOR",
+          "advancement": "",
+          "recipe_type": "shaped_upgrade",
+          "pattern": [
+            "M M",
+            "MBM",
+            "MMM"
+          ],
+          "ingredients": {
+            "M": "minecraft:diamond",
+            "B": "ironclad_chestplate"
+          },
+          "essence_costs": {
+            "WATER": 700
+          }
+        }
+      ],
+      "dropped_by": []
+    },
+    {
+      "id": "dreadplate_helmet",
+      "name": "Dreadplate Helmet",
+      "material": "LEATHER_HELMET",
+      "rarity": "LEGENDARY",
+      "rarity_rank": 5,
+      "category": "ARMOR",
+      "required_level": 28,
+      "upgrade_tier": 0,
+      "lava_capable": false,
+      "void_capable": false,
+      "fishing_speed": 5.0,
+      "scc": 4.0,
+      "sea_creature_attack": 7.5,
+      "sea_creature_defense": 3.75,
+      "double_catch": 0.5,
+      "treasure_bonus": 0.0,
+      "armor": 3,
+      "toughness": 3,
+      "attack_damage": 0,
+      "description": "",
+      "lore": [],
+      "recipes": [
+        {
+          "id": "dreadplate_helmet",
+          "result": "dreadplate_helmet",
+          "count": 1,
+          "level": 28,
+          "gui_tab": "WEAPON_ARMOR",
+          "advancement": "",
+          "recipe_type": "shaped_upgrade",
+          "pattern": [
+            "MMM",
+            "M M",
+            " B "
+          ],
+          "ingredients": {
+            "M": "minecraft:diamond",
+            "B": "ironclad_helmet"
+          },
+          "essence_costs": {
+            "WATER": 700
+          }
+        }
+      ],
+      "dropped_by": []
+    },
+    {
+      "id": "dreadplate_leggings",
+      "name": "Dreadplate Leggings",
+      "material": "LEATHER_LEGGINGS",
+      "rarity": "LEGENDARY",
+      "rarity_rank": 5,
+      "category": "ARMOR",
+      "required_level": 28,
+      "upgrade_tier": 0,
+      "lava_capable": false,
+      "void_capable": false,
+      "fishing_speed": 5.0,
+      "scc": 4.0,
+      "sea_creature_attack": 7.5,
+      "sea_creature_defense": 3.75,
+      "double_catch": 0.5,
+      "treasure_bonus": 0.0,
+      "armor": 6,
+      "toughness": 3,
+      "attack_damage": 0,
+      "description": "",
+      "lore": [],
+      "recipes": [
+        {
+          "id": "dreadplate_leggings",
+          "result": "dreadplate_leggings",
+          "count": 1,
+          "level": 28,
+          "gui_tab": "WEAPON_ARMOR",
+          "advancement": "",
+          "recipe_type": "shaped_upgrade",
+          "pattern": [
+            "MMM",
+            "MBM",
+            "M M"
+          ],
+          "ingredients": {
+            "M": "minecraft:diamond",
+            "B": "ironclad_leggings"
+          },
+          "essence_costs": {
+            "WATER": 700
+          }
+        }
+      ],
+      "dropped_by": []
+    },
+    {
       "id": "piglin_crown_helmet",
       "name": "Piglin Crown",
       "material": "GOLDEN_HELMET",
       "rarity": "SPECIAL",
       "rarity_rank": 7,
       "category": "ARMOR",
-      "required_level": 0,
+      "required_level": 30,
       "upgrade_tier": 0,
       "lava_capable": false,
       "void_capable": false,
-      "fishing_speed": 0.0,
-      "scc": 8.0,
+      "fishing_speed": 8.0,
+      "scc": 6.0,
       "sea_creature_attack": 0.0,
+      "sea_creature_defense": 0.0,
       "double_catch": 0.0,
-      "treasure_bonus": 0.0,
+      "treasure_bonus": 4.0,
       "armor": 4,
       "toughness": 3,
       "attack_damage": 0,
-      "description": "+8.0% Sea Creature Chance Set: Piglin Crown Armor",
-      "lore": [
-        "+8.0% Sea Creature Chance",
-        "Set: Piglin Crown Armor"
-      ],
+      "description": "",
+      "lore": [],
       "recipes": [],
       "dropped_by": [
         {
@@ -7980,41 +7987,235 @@ window.FISHING_WIKI_DATA = {
       ]
     },
     {
-      "id": "voidweaver_boots",
-      "name": "Voidweaver Boots",
-      "material": "NETHERITE_BOOTS",
+      "id": "infernal_plate_boots",
+      "name": "Infernal Plate Boots",
+      "material": "LEATHER_BOOTS",
       "rarity": "EPIC",
       "rarity_rank": 4,
+      "category": "ARMOR",
+      "required_level": 32,
+      "upgrade_tier": 0,
+      "lava_capable": false,
+      "void_capable": false,
+      "fishing_speed": 6.0,
+      "scc": 4.5,
+      "sea_creature_attack": 8.75,
+      "sea_creature_defense": 3.5,
+      "double_catch": 0.5,
+      "treasure_bonus": 0.0,
+      "armor": 3,
+      "toughness": 3,
+      "attack_damage": 0,
+      "description": "",
+      "lore": [],
+      "recipes": [
+        {
+          "id": "infernal_plate_boots",
+          "result": "infernal_plate_boots",
+          "count": 1,
+          "level": 32,
+          "gui_tab": "WEAPON_ARMOR",
+          "advancement": "",
+          "recipe_type": "shaped_upgrade",
+          "pattern": [
+            "   ",
+            "MBM",
+            "M M"
+          ],
+          "ingredients": {
+            "M": "minecraft:blaze_rod",
+            "B": "magma_scale_boots"
+          },
+          "essence_costs": {
+            "MAGMA": 1100
+          }
+        }
+      ],
+      "dropped_by": []
+    },
+    {
+      "id": "infernal_plate_chestplate",
+      "name": "Infernal Plate Chestplate",
+      "material": "LEATHER_CHESTPLATE",
+      "rarity": "EPIC",
+      "rarity_rank": 4,
+      "category": "ARMOR",
+      "required_level": 32,
+      "upgrade_tier": 0,
+      "lava_capable": false,
+      "void_capable": false,
+      "fishing_speed": 6.0,
+      "scc": 4.5,
+      "sea_creature_attack": 8.75,
+      "sea_creature_defense": 3.5,
+      "double_catch": 0.5,
+      "treasure_bonus": 0.0,
+      "armor": 8,
+      "toughness": 3,
+      "attack_damage": 0,
+      "description": "",
+      "lore": [],
+      "recipes": [
+        {
+          "id": "infernal_plate_chestplate",
+          "result": "infernal_plate_chestplate",
+          "count": 1,
+          "level": 32,
+          "gui_tab": "WEAPON_ARMOR",
+          "advancement": "",
+          "recipe_type": "shaped_upgrade",
+          "pattern": [
+            "M M",
+            "MBM",
+            "MMM"
+          ],
+          "ingredients": {
+            "M": "minecraft:blaze_rod",
+            "B": "magma_scale_chestplate"
+          },
+          "essence_costs": {
+            "MAGMA": 1100
+          }
+        }
+      ],
+      "dropped_by": []
+    },
+    {
+      "id": "infernal_plate_helmet",
+      "name": "Infernal Plate Helmet",
+      "material": "LEATHER_HELMET",
+      "rarity": "EPIC",
+      "rarity_rank": 4,
+      "category": "ARMOR",
+      "required_level": 32,
+      "upgrade_tier": 0,
+      "lava_capable": false,
+      "void_capable": false,
+      "fishing_speed": 6.0,
+      "scc": 4.5,
+      "sea_creature_attack": 8.75,
+      "sea_creature_defense": 3.5,
+      "double_catch": 0.5,
+      "treasure_bonus": 0.0,
+      "armor": 3,
+      "toughness": 3,
+      "attack_damage": 0,
+      "description": "",
+      "lore": [],
+      "recipes": [
+        {
+          "id": "infernal_plate_helmet",
+          "result": "infernal_plate_helmet",
+          "count": 1,
+          "level": 32,
+          "gui_tab": "WEAPON_ARMOR",
+          "advancement": "",
+          "recipe_type": "shaped_upgrade",
+          "pattern": [
+            "MMM",
+            "M M",
+            " B "
+          ],
+          "ingredients": {
+            "M": "minecraft:blaze_rod",
+            "B": "magma_scale_helmet"
+          },
+          "essence_costs": {
+            "MAGMA": 1100
+          }
+        }
+      ],
+      "dropped_by": []
+    },
+    {
+      "id": "infernal_plate_leggings",
+      "name": "Infernal Plate Leggings",
+      "material": "LEATHER_LEGGINGS",
+      "rarity": "EPIC",
+      "rarity_rank": 4,
+      "category": "ARMOR",
+      "required_level": 32,
+      "upgrade_tier": 0,
+      "lava_capable": false,
+      "void_capable": false,
+      "fishing_speed": 6.0,
+      "scc": 4.5,
+      "sea_creature_attack": 8.75,
+      "sea_creature_defense": 3.5,
+      "double_catch": 0.5,
+      "treasure_bonus": 0.0,
+      "armor": 6,
+      "toughness": 3,
+      "attack_damage": 0,
+      "description": "",
+      "lore": [],
+      "recipes": [
+        {
+          "id": "infernal_plate_leggings",
+          "result": "infernal_plate_leggings",
+          "count": 1,
+          "level": 32,
+          "gui_tab": "WEAPON_ARMOR",
+          "advancement": "",
+          "recipe_type": "shaped_upgrade",
+          "pattern": [
+            "MMM",
+            "MBM",
+            "M M"
+          ],
+          "ingredients": {
+            "M": "minecraft:blaze_rod",
+            "B": "magma_scale_leggings"
+          },
+          "essence_costs": {
+            "MAGMA": 1100
+          }
+        }
+      ],
+      "dropped_by": []
+    },
+    {
+      "id": "voidweaver_boots",
+      "name": "Voidweaver Boots",
+      "material": "LEATHER_BOOTS",
+      "rarity": "LEGENDARY",
+      "rarity_rank": 5,
       "category": "ARMOR",
       "required_level": 38,
       "upgrade_tier": 0,
       "lava_capable": false,
       "void_capable": false,
-      "fishing_speed": 6.0,
-      "scc": 3.0,
-      "sea_creature_attack": 0.0,
-      "double_catch": 0.0,
+      "fishing_speed": 10.0,
+      "scc": 6.5,
+      "sea_creature_attack": 12.5,
+      "sea_creature_defense": 6.0,
+      "double_catch": 1.5,
       "treasure_bonus": 0.0,
-      "armor": 0,
-      "toughness": 0,
+      "armor": 4,
+      "toughness": 4,
       "attack_damage": 0,
-      "description": "Voidweaver Set Piece (+SCC & End Void stability).",
-      "lore": [
-        "Voidweaver Set Piece (+SCC & End Void stability)."
-      ],
+      "description": "",
+      "lore": [],
       "recipes": [
         {
-          "id": "voidweaver_boots_recipe",
+          "id": "voidweaver_boots",
           "result": "voidweaver_boots",
           "count": 1,
           "level": 38,
+          "gui_tab": "WEAPON_ARMOR",
           "advancement": "",
-          "recipe_type": "shaped",
-          "pattern": [],
+          "recipe_type": "shaped_upgrade",
+          "pattern": [
+            "   ",
+            "MBM",
+            "M M"
+          ],
           "ingredients": {
-            "void_scale": 4,
-            "abyssal_pearl": 2,
-            "ender_fragment": 2
+            "M": "minecraft:shulker_shell",
+            "B": "infernal_plate_boots"
+          },
+          "essence_costs": {
+            "VOID": 2400
           }
         }
       ],
@@ -8023,39 +8224,45 @@ window.FISHING_WIKI_DATA = {
     {
       "id": "voidweaver_chestplate",
       "name": "Voidweaver Chestplate",
-      "material": "NETHERITE_CHESTPLATE",
-      "rarity": "EPIC",
-      "rarity_rank": 4,
+      "material": "LEATHER_CHESTPLATE",
+      "rarity": "LEGENDARY",
+      "rarity_rank": 5,
       "category": "ARMOR",
       "required_level": 38,
       "upgrade_tier": 0,
       "lava_capable": false,
       "void_capable": false,
       "fishing_speed": 10.0,
-      "scc": 4.5,
-      "sea_creature_attack": 0.0,
-      "double_catch": 0.0,
+      "scc": 6.5,
+      "sea_creature_attack": 12.5,
+      "sea_creature_defense": 6.0,
+      "double_catch": 1.5,
       "treasure_bonus": 0.0,
-      "armor": 0,
-      "toughness": 0,
+      "armor": 9,
+      "toughness": 4,
       "attack_damage": 0,
-      "description": "Voidweaver Set Piece (+SCC & End Void stability).",
-      "lore": [
-        "Voidweaver Set Piece (+SCC & End Void stability)."
-      ],
+      "description": "",
+      "lore": [],
       "recipes": [
         {
-          "id": "voidweaver_chestplate_recipe",
+          "id": "voidweaver_chestplate",
           "result": "voidweaver_chestplate",
           "count": 1,
           "level": 38,
+          "gui_tab": "WEAPON_ARMOR",
           "advancement": "",
-          "recipe_type": "shaped",
-          "pattern": [],
+          "recipe_type": "shaped_upgrade",
+          "pattern": [
+            "M M",
+            "MBM",
+            "MMM"
+          ],
           "ingredients": {
-            "void_scale": 8,
-            "abyssal_pearl": 3,
-            "void_core": 1
+            "M": "minecraft:shulker_shell",
+            "B": "infernal_plate_chestplate"
+          },
+          "essence_costs": {
+            "VOID": 2400
           }
         }
       ],
@@ -8064,39 +8271,45 @@ window.FISHING_WIKI_DATA = {
     {
       "id": "voidweaver_helmet",
       "name": "Voidweaver Helmet",
-      "material": "NETHERITE_HELMET",
-      "rarity": "EPIC",
-      "rarity_rank": 4,
+      "material": "LEATHER_HELMET",
+      "rarity": "LEGENDARY",
+      "rarity_rank": 5,
       "category": "ARMOR",
       "required_level": 38,
       "upgrade_tier": 0,
       "lava_capable": false,
       "void_capable": false,
-      "fishing_speed": 8.0,
-      "scc": 3.5,
-      "sea_creature_attack": 0.0,
-      "double_catch": 0.0,
+      "fishing_speed": 10.0,
+      "scc": 6.5,
+      "sea_creature_attack": 12.5,
+      "sea_creature_defense": 6.0,
+      "double_catch": 1.5,
       "treasure_bonus": 0.0,
-      "armor": 0,
-      "toughness": 0,
+      "armor": 4,
+      "toughness": 4,
       "attack_damage": 0,
-      "description": "Voidweaver Set Piece (+SCC & End Void stability).",
-      "lore": [
-        "Voidweaver Set Piece (+SCC & End Void stability)."
-      ],
+      "description": "",
+      "lore": [],
       "recipes": [
         {
-          "id": "voidweaver_helmet_recipe",
+          "id": "voidweaver_helmet",
           "result": "voidweaver_helmet",
           "count": 1,
           "level": 38,
+          "gui_tab": "WEAPON_ARMOR",
           "advancement": "",
-          "recipe_type": "shaped",
-          "pattern": [],
+          "recipe_type": "shaped_upgrade",
+          "pattern": [
+            "MMM",
+            "M M",
+            " B "
+          ],
           "ingredients": {
-            "void_scale": 5,
-            "abyssal_pearl": 2,
-            "ender_fragment": 2
+            "M": "minecraft:shulker_shell",
+            "B": "infernal_plate_helmet"
+          },
+          "essence_costs": {
+            "VOID": 2400
           }
         }
       ],
@@ -8105,129 +8318,234 @@ window.FISHING_WIKI_DATA = {
     {
       "id": "voidweaver_leggings",
       "name": "Voidweaver Leggings",
-      "material": "NETHERITE_LEGGINGS",
-      "rarity": "EPIC",
-      "rarity_rank": 4,
+      "material": "LEATHER_LEGGINGS",
+      "rarity": "LEGENDARY",
+      "rarity_rank": 5,
       "category": "ARMOR",
       "required_level": 38,
       "upgrade_tier": 0,
       "lava_capable": false,
       "void_capable": false,
-      "fishing_speed": 8.0,
-      "scc": 4.0,
-      "sea_creature_attack": 0.0,
-      "double_catch": 0.0,
+      "fishing_speed": 10.0,
+      "scc": 6.5,
+      "sea_creature_attack": 12.5,
+      "sea_creature_defense": 6.0,
+      "double_catch": 1.5,
       "treasure_bonus": 0.0,
-      "armor": 0,
-      "toughness": 0,
+      "armor": 7,
+      "toughness": 4,
       "attack_damage": 0,
-      "description": "Voidweaver Set Piece (+SCC & End Void stability).",
-      "lore": [
-        "Voidweaver Set Piece (+SCC & End Void stability)."
-      ],
+      "description": "",
+      "lore": [],
       "recipes": [
         {
-          "id": "voidweaver_leggings_recipe",
+          "id": "voidweaver_leggings",
           "result": "voidweaver_leggings",
           "count": 1,
           "level": 38,
+          "gui_tab": "WEAPON_ARMOR",
           "advancement": "",
-          "recipe_type": "shaped",
-          "pattern": [],
+          "recipe_type": "shaped_upgrade",
+          "pattern": [
+            "MMM",
+            "MBM",
+            "M M"
+          ],
           "ingredients": {
-            "void_scale": 7,
-            "abyssal_pearl": 2,
-            "ender_fragment": 3
+            "M": "minecraft:shulker_shell",
+            "B": "infernal_plate_leggings"
+          },
+          "essence_costs": {
+            "VOID": 2400
           }
         }
       ],
       "dropped_by": []
     },
     {
-      "id": "fish_bucket",
-      "name": "Fish Bucket",
-      "material": "WATER_BUCKET",
-      "rarity": "COMMON",
-      "rarity_rank": 1,
-      "category": "BAIT",
-      "required_level": 0,
+      "id": "volcanic_dreadplate_boots",
+      "name": "Volcanic Dreadplate Boots",
+      "material": "LEATHER_BOOTS",
+      "rarity": "LEGENDARY",
+      "rarity_rank": 5,
+      "category": "ARMOR",
+      "required_level": 40,
       "upgrade_tier": 0,
       "lava_capable": false,
       "void_capable": false,
-      "fishing_speed": 0.0,
-      "scc": 0.0,
-      "sea_creature_attack": 0.0,
-      "double_catch": 0.0,
+      "fishing_speed": 8.0,
+      "scc": 5.5,
+      "sea_creature_attack": 11.25,
+      "sea_creature_defense": 5.0,
+      "double_catch": 1.0,
       "treasure_bonus": 0.0,
-      "armor": 0,
-      "toughness": 0,
+      "armor": 4,
+      "toughness": 3,
       "attack_damage": 0,
-      "description": "A bucket used for catching fish. Right-click on water to catch nearby fish!",
-      "lore": [
-        "A bucket used for catching fish.",
-        "Right-click on water to catch nearby fish!"
-      ],
+      "description": "",
+      "lore": [],
       "recipes": [
         {
-          "id": "fish_bucket_recipe",
-          "result": "fish_bucket",
+          "id": "volcanic_dreadplate_boots",
+          "result": "volcanic_dreadplate_boots",
           "count": 1,
-          "level": 0,
-          "advancement": "fishing/fishh",
-          "recipe_type": "shapeless",
-          "pattern": [],
-          "ingredients": [
-            "WATER_BUCKET",
-            "FISHING_ROD"
-          ]
+          "level": 40,
+          "gui_tab": "WEAPON_ARMOR",
+          "advancement": "",
+          "recipe_type": "shaped_upgrade",
+          "pattern": [
+            "   ",
+            "MBM",
+            "M M"
+          ],
+          "ingredients": {
+            "M": "minecraft:netherite_ingot",
+            "B": "infernal_plate_boots"
+          },
+          "essence_costs": {
+            "MAGMA": 2200
+          }
         }
       ],
       "dropped_by": []
     },
     {
-      "id": "fishing_journal",
-      "name": "Fishing Journal",
-      "material": "BOOK",
-      "rarity": "COMMON",
-      "rarity_rank": 1,
-      "category": "BAIT",
-      "required_level": 0,
+      "id": "volcanic_dreadplate_chestplate",
+      "name": "Volcanic Dreadplate Chestplate",
+      "material": "LEATHER_CHESTPLATE",
+      "rarity": "LEGENDARY",
+      "rarity_rank": 5,
+      "category": "ARMOR",
+      "required_level": 40,
       "upgrade_tier": 0,
       "lava_capable": false,
       "void_capable": false,
-      "fishing_speed": 0.0,
-      "scc": 0.0,
-      "sea_creature_attack": 0.0,
-      "double_catch": 0.0,
+      "fishing_speed": 8.0,
+      "scc": 5.5,
+      "sea_creature_attack": 11.25,
+      "sea_creature_defense": 5.0,
+      "double_catch": 1.0,
       "treasure_bonus": 0.0,
-      "armor": 0,
-      "toughness": 0,
+      "armor": 9,
+      "toughness": 3,
       "attack_damage": 0,
-      "description": "A record of your fishing discoveries. Right-click to open Encyclopedia.",
-      "lore": [
-        "A record of your fishing discoveries.",
-        "Right-click to open Encyclopedia."
-      ],
+      "description": "",
+      "lore": [],
       "recipes": [
         {
-          "id": "fishing_journal_recipe",
-          "result": "fishing_journal",
+          "id": "volcanic_dreadplate_chestplate",
+          "result": "volcanic_dreadplate_chestplate",
           "count": 1,
-          "level": 0,
-          "advancement": "fishing/root",
-          "recipe_type": "shapeless",
-          "pattern": [],
-          "ingredients": [
-            "BOOK",
-            {
-              "fish_choice": [
-                "COD",
-                "SALMON",
-                "PUFFERFISH",
-                "TROPICAL_FISH"
-              ]
-            }
-          ]
+          "level": 40,
+          "gui_tab": "WEAPON_ARMOR",
+          "advancement": "",
+          "recipe_type": "shaped_upgrade",
+          "pattern": [
+            "M M",
+            "MBM",
+            "MMM"
+          ],
+          "ingredients": {
+            "M": "minecraft:netherite_ingot",
+            "B": "infernal_plate_chestplate"
+          },
+          "essence_costs": {
+            "MAGMA": 2200
+          }
+        }
+      ],
+      "dropped_by": []
+    },
+    {
+      "id": "volcanic_dreadplate_helmet",
+      "name": "Volcanic Dreadplate Helmet",
+      "material": "LEATHER_HELMET",
+      "rarity": "LEGENDARY",
+      "rarity_rank": 5,
+      "category": "ARMOR",
+      "required_level": 40,
+      "upgrade_tier": 0,
+      "lava_capable": false,
+      "void_capable": false,
+      "fishing_speed": 8.0,
+      "scc": 5.5,
+      "sea_creature_attack": 11.25,
+      "sea_creature_defense": 5.0,
+      "double_catch": 1.0,
+      "treasure_bonus": 0.0,
+      "armor": 4,
+      "toughness": 3,
+      "attack_damage": 0,
+      "description": "",
+      "lore": [],
+      "recipes": [
+        {
+          "id": "volcanic_dreadplate_helmet",
+          "result": "volcanic_dreadplate_helmet",
+          "count": 1,
+          "level": 40,
+          "gui_tab": "WEAPON_ARMOR",
+          "advancement": "",
+          "recipe_type": "shaped_upgrade",
+          "pattern": [
+            "MMM",
+            "M M",
+            " B "
+          ],
+          "ingredients": {
+            "M": "minecraft:netherite_ingot",
+            "B": "infernal_plate_helmet"
+          },
+          "essence_costs": {
+            "MAGMA": 2200
+          }
+        }
+      ],
+      "dropped_by": []
+    },
+    {
+      "id": "volcanic_dreadplate_leggings",
+      "name": "Volcanic Dreadplate Leggings",
+      "material": "LEATHER_LEGGINGS",
+      "rarity": "LEGENDARY",
+      "rarity_rank": 5,
+      "category": "ARMOR",
+      "required_level": 40,
+      "upgrade_tier": 0,
+      "lava_capable": false,
+      "void_capable": false,
+      "fishing_speed": 8.0,
+      "scc": 5.5,
+      "sea_creature_attack": 11.25,
+      "sea_creature_defense": 5.0,
+      "double_catch": 1.0,
+      "treasure_bonus": 0.0,
+      "armor": 7,
+      "toughness": 3,
+      "attack_damage": 0,
+      "description": "",
+      "lore": [],
+      "recipes": [
+        {
+          "id": "volcanic_dreadplate_leggings",
+          "result": "volcanic_dreadplate_leggings",
+          "count": 1,
+          "level": 40,
+          "gui_tab": "WEAPON_ARMOR",
+          "advancement": "",
+          "recipe_type": "shaped_upgrade",
+          "pattern": [
+            "MMM",
+            "MBM",
+            "M M"
+          ],
+          "ingredients": {
+            "M": "minecraft:netherite_ingot",
+            "B": "infernal_plate_leggings"
+          },
+          "essence_costs": {
+            "MAGMA": 2200
+          }
         }
       ],
       "dropped_by": []
@@ -8246,6 +8564,7 @@ window.FISHING_WIKI_DATA = {
       "fishing_speed": 20.0,
       "scc": 4.0,
       "sea_creature_attack": 0.0,
+      "sea_creature_defense": 0.0,
       "double_catch": 0.0,
       "treasure_bonus": 0.0,
       "armor": 0,
@@ -8257,242 +8576,23 @@ window.FISHING_WIKI_DATA = {
       ],
       "recipes": [
         {
-          "id": "chorus_bait_recipe",
+          "id": "chorus_bait",
           "result": "chorus_bait",
-          "count": 1,
+          "count": 16,
           "level": 35,
+          "gui_tab": "UTILITY",
           "advancement": "",
-          "recipe_type": "shapeless",
-          "pattern": [],
-          "ingredients": {
-            "void_scale": 1,
-            "CHORUS_FRUIT": 2
-          }
-        }
-      ],
-      "dropped_by": []
-    },
-    {
-      "id": "frost_salve",
-      "name": "Frost Salve",
-      "material": "SNOWBALL",
-      "rarity": "UNCOMMON",
-      "rarity_rank": 2,
-      "category": "BAIT",
-      "required_level": 0,
-      "upgrade_tier": 0,
-      "lava_capable": false,
-      "void_capable": false,
-      "fishing_speed": 0.0,
-      "scc": 0.0,
-      "sea_creature_attack": 0.0,
-      "double_catch": 0.0,
-      "treasure_bonus": 0.0,
-      "armor": 0,
-      "toughness": 0,
-      "attack_damage": 0,
-      "description": "Right-click to reduce heat by 25. Consumed on use.",
-      "lore": [
-        "Right-click to reduce heat by 25.",
-        "Consumed on use."
-      ],
-      "recipes": [
-        {
-          "id": "frost_salve_recipe",
-          "result": "frost_salve",
-          "count": 1,
-          "level": 27,
-          "advancement": "",
-          "recipe_type": "upgrade",
+          "recipe_type": "shaped_upgrade",
           "pattern": [
-            "PPP",
-            "PMP",
-            "PPP"
+            "CCC",
+            "C C",
+            "CCC"
           ],
           "ingredients": {
-            "P": "PACKED_ICE",
-            "M": "magma_residue"
-          }
-        }
-      ],
-      "dropped_by": []
-    },
-    {
-      "id": "battle_totem_1",
-      "name": "Battle Totem I",
-      "material": "PLAYER_HEAD",
-      "rarity": "RARE",
-      "rarity_rank": 3,
-      "category": "BAIT",
-      "required_level": 0,
-      "upgrade_tier": 0,
-      "lava_capable": false,
-      "void_capable": false,
-      "fishing_speed": 0.0,
-      "scc": 0.0,
-      "sea_creature_attack": 0.0,
-      "double_catch": 0.0,
-      "treasure_bonus": 0.0,
-      "armor": 0,
-      "toughness": 0,
-      "attack_damage": 0,
-      "description": "Place to grant nearby players +1 Sea Creature Attack Modifier within 10 blocks.",
-      "lore": [
-        "Place to grant nearby players",
-        "+1 Sea Creature Attack Modifier within 10 blocks."
-      ],
-      "recipes": [
-        {
-          "id": "battle_totem_1_recipe",
-          "result": "battle_totem_1",
-          "count": 1,
-          "level": 13,
-          "advancement": "",
-          "recipe_type": "shaped",
-          "pattern": [
-            "BBB",
-            "BCB",
-            "BBB"
-          ],
-          "ingredients": {
-            "C": "CONDUIT",
-            "B": "battle_scrap"
-          }
-        }
-      ],
-      "dropped_by": []
-    },
-    {
-      "id": "display_case",
-      "name": "Display Case",
-      "material": "GLASS",
-      "rarity": "RARE",
-      "rarity_rank": 3,
-      "category": "BAIT",
-      "required_level": 0,
-      "upgrade_tier": 0,
-      "lava_capable": false,
-      "void_capable": false,
-      "fishing_speed": 0.0,
-      "scc": 0.0,
-      "sea_creature_attack": 0.0,
-      "double_catch": 0.0,
-      "treasure_bonus": 0.0,
-      "armor": 0,
-      "toughness": 0,
-      "attack_damage": 0,
-      "description": "Place to display an item inside. Right-click with an item to place it. Right-click again to swap.",
-      "lore": [
-        "Place to display an item inside.",
-        "Right-click with an item to place it.",
-        "Right-click again to swap."
-      ],
-      "recipes": [
-        {
-          "id": "display_case_recipe",
-          "result": "display_case",
-          "count": 1,
-          "level": 15,
-          "advancement": "",
-          "recipe_type": "shaped",
-          "pattern": [
-            "GGG",
-            "GCG",
-            "SSS"
-          ],
-          "ingredients": {
-            "G": [
-              "GLASS",
-              "WHITE_STAINED_GLASS",
-              "ORANGE_STAINED_GLASS",
-              "MAGENTA_STAINED_GLASS",
-              "LIGHT_BLUE_STAINED_GLASS",
-              "YELLOW_STAINED_GLASS",
-              "LIME_STAINED_GLASS",
-              "PINK_STAINED_GLASS",
-              "GRAY_STAINED_GLASS",
-              "LIGHT_GRAY_STAINED_GLASS",
-              "CYAN_STAINED_GLASS",
-              "PURPLE_STAINED_GLASS",
-              "BLUE_STAINED_GLASS",
-              "BROWN_STAINED_GLASS",
-              "GREEN_STAINED_GLASS",
-              "RED_STAINED_GLASS",
-              "BLACK_STAINED_GLASS"
-            ],
-            "C": [
-              "WHITE_CARPET",
-              "ORANGE_CARPET",
-              "MAGENTA_CARPET",
-              "LIGHT_BLUE_CARPET",
-              "YELLOW_CARPET",
-              "LIME_CARPET",
-              "PINK_CARPET",
-              "GRAY_CARPET",
-              "LIGHT_GRAY_CARPET",
-              "CYAN_CARPET",
-              "PURPLE_CARPET",
-              "BLUE_CARPET",
-              "BROWN_CARPET",
-              "GREEN_CARPET",
-              "RED_CARPET",
-              "BLACK_CARPET"
-            ],
-            "S": [
-              "POLISHED_ANDESITE_SLAB",
-              "ANDESITE_SLAB",
-              "POLISHED_DIORITE_SLAB",
-              "DIORITE_SLAB",
-              "POLISHED_GRANITE_SLAB",
-              "GRANITE_SLAB"
-            ]
-          }
-        }
-      ],
-      "dropped_by": []
-    },
-    {
-      "id": "magma_filter",
-      "name": "Magma Filter",
-      "material": "BREWING_STAND",
-      "rarity": "RARE",
-      "rarity_rank": 3,
-      "category": "BAIT",
-      "required_level": 0,
-      "upgrade_tier": 0,
-      "lava_capable": false,
-      "void_capable": false,
-      "fishing_speed": 0.0,
-      "scc": 0.0,
-      "sea_creature_attack": 0.0,
-      "double_catch": 0.0,
-      "treasure_bonus": 0.0,
-      "armor": 0,
-      "toughness": 0,
-      "attack_damage": 0,
-      "description": "Right-click to reduce heat by 50. Grants heat resistance for 300s. Consumed on use.",
-      "lore": [
-        "Right-click to reduce heat by 50.",
-        "Grants heat resistance for 300s.",
-        "Consumed on use."
-      ],
-      "recipes": [
-        {
-          "id": "magma_filter_recipe",
-          "result": "magma_filter",
-          "count": 1,
-          "level": 32,
-          "advancement": "",
-          "recipe_type": "upgrade",
-          "pattern": [
-            "FSF",
-            "WWW",
-            "FSF"
-          ],
-          "ingredients": {
-            "W": "enchanted_warped_tendril",
-            "S": "frost_salve",
-            "F": "lava_fish"
+            "C": "minecraft:chorus_fruit"
+          },
+          "essence_costs": {
+            "VOID": 90
           }
         }
       ],
@@ -8512,6 +8612,7 @@ window.FISHING_WIKI_DATA = {
       "fishing_speed": 30.0,
       "scc": 8.0,
       "sea_creature_attack": 0.0,
+      "sea_creature_defense": 0.0,
       "double_catch": 0.0,
       "treasure_bonus": 0.0,
       "armor": 0,
@@ -8523,29 +8624,37 @@ window.FISHING_WIKI_DATA = {
       ],
       "recipes": [
         {
-          "id": "void_lure_recipe",
+          "id": "void_lure",
           "result": "void_lure",
-          "count": 1,
-          "level": 40,
+          "count": 16,
+          "level": 38,
+          "gui_tab": "UTILITY",
           "advancement": "",
-          "recipe_type": "shapeless",
-          "pattern": [],
+          "recipe_type": "shaped_upgrade",
+          "pattern": [
+            "PEP",
+            "ECE",
+            "PEP"
+          ],
           "ingredients": {
-            "abyssal_pearl": 1,
-            "ender_fragment": 1,
-            "ENDER_EYE": 1
+            "P": "minecraft:popped_chorus_fruit",
+            "E": "minecraft:ender_eye",
+            "C": "minecraft:chorus_fruit"
+          },
+          "essence_costs": {
+            "VOID": 200
           }
         }
       ],
       "dropped_by": []
     },
     {
-      "id": "battle_totem_2",
-      "name": "Battle Totem II",
-      "material": "PLAYER_HEAD",
+      "id": "abyssal_void_shard",
+      "name": "Abyssal Void Shard",
+      "material": "NAUTILUS_SHELL",
       "rarity": "EPIC",
       "rarity_rank": 4,
-      "category": "BAIT",
+      "category": "BOSS_DROP",
       "required_level": 0,
       "upgrade_tier": 0,
       "lava_capable": false,
@@ -8553,44 +8662,51 @@ window.FISHING_WIKI_DATA = {
       "fishing_speed": 0.0,
       "scc": 0.0,
       "sea_creature_attack": 0.0,
+      "sea_creature_defense": 0.0,
       "double_catch": 0.0,
       "treasure_bonus": 0.0,
       "armor": 0,
       "toughness": 0,
       "attack_damage": 0,
-      "description": "Place to grant nearby players +2 Sea Creature Attack Modifier within 10 blocks.",
+      "description": "Dropped by Shadow Stalker (65%), Hallowed Seraph (65%), Abyssal Leviathan (75%) & Nullscape Devourer (75%).",
       "lore": [
-        "Place to grant nearby players",
-        "+2 Sea Creature Attack Modifier within 10 blocks."
+        "Used to craft high-tier End & Specialist Rods."
       ],
-      "recipes": [
+      "recipes": [],
+      "dropped_by": [
         {
-          "id": "battle_totem_2_recipe",
-          "result": "battle_totem_2",
-          "count": 1,
-          "level": 26,
-          "advancement": "",
-          "recipe_type": "shaped",
-          "pattern": [
-            "EEE",
-            "ETE",
-            "EEE"
-          ],
-          "ingredients": {
-            "T": "battle_totem_1",
-            "E": "enchanted_battle_scrap"
-          }
+          "mob_id": "shadow_stalker",
+          "mob_name": "Shadow Stalker",
+          "rarity": "EPIC",
+          "chance": 65.0
+        },
+        {
+          "mob_id": "abyssal_leviathan",
+          "mob_name": "Abyssal Leviathan",
+          "rarity": "EPIC",
+          "chance": 75.0
+        },
+        {
+          "mob_id": "hallowed_seraph",
+          "mob_name": "Hallowed Seraph",
+          "rarity": "EPIC",
+          "chance": 65.0
+        },
+        {
+          "mob_id": "null_devourer",
+          "mob_name": "Nullscape Devourer",
+          "rarity": "EPIC",
+          "chance": 75.0
         }
-      ],
-      "dropped_by": []
+      ]
     },
     {
-      "id": "upgrade_bench",
-      "name": "Upgrade Bench",
-      "material": "CRAFTER",
+      "id": "crimson_abyss_heart",
+      "name": "Crimson Abyss Heart",
+      "material": "NAUTILUS_SHELL",
       "rarity": "EPIC",
       "rarity_rank": 4,
-      "category": "BAIT",
+      "category": "BOSS_DROP",
       "required_level": 0,
       "upgrade_tier": 0,
       "lava_capable": false,
@@ -8598,47 +8714,39 @@ window.FISHING_WIKI_DATA = {
       "fishing_speed": 0.0,
       "scc": 0.0,
       "sea_creature_attack": 0.0,
+      "sea_creature_defense": 0.0,
       "double_catch": 0.0,
       "treasure_bonus": 0.0,
       "armor": 0,
       "toughness": 0,
       "attack_damage": 0,
-      "description": "Place to open the Upgrade Gear menu. Requires Fishing Level 20 to use.",
+      "description": "Volatile core dropped by Crimson Abomination (75%) & Riftbound Colossus (75%).",
       "lore": [
-        "Place to open the Upgrade Gear menu.",
-        "Requires Fishing Level 20 to use."
+        "Used to craft Hellfire, Void Walker & Abyssal Predator Rods."
       ],
-      "recipes": [
+      "recipes": [],
+      "dropped_by": [
         {
-          "id": "upgrade_bench_recipe",
-          "result": "upgrade_bench",
-          "count": 1,
-          "level": 20,
-          "advancement": "",
-          "recipe_type": "shaped",
-          "pattern": [
-            "III",
-            "EAE",
-            "WFW"
-          ],
-          "ingredients": {
-            "I": "ironclad_plate",
-            "E": "enchanted_battle_scrap",
-            "A": "ANVIL",
-            "W": "wet_bone",
-            "F": "CRAFTER"
-          }
+          "mob_id": "crimson_abomination",
+          "mob_name": "Crimson Abomination",
+          "rarity": "EPIC",
+          "chance": 75.0
+        },
+        {
+          "mob_id": "ender_angler",
+          "mob_name": "Riftbound Colossus",
+          "rarity": "EPIC",
+          "chance": 75.0
         }
-      ],
-      "dropped_by": []
+      ]
     },
     {
-      "id": "battle_totem_3",
-      "name": "Battle Totem III",
-      "material": "PLAYER_HEAD",
-      "rarity": "LEGENDARY",
-      "rarity_rank": 5,
-      "category": "BAIT",
+      "id": "infernal_ember_core",
+      "name": "Infernal Ember Core",
+      "material": "NAUTILUS_SHELL",
+      "rarity": "EPIC",
+      "rarity_rank": 4,
+      "category": "BOSS_DROP",
       "required_level": 0,
       "upgrade_tier": 0,
       "lava_capable": false,
@@ -8646,44 +8754,39 @@ window.FISHING_WIKI_DATA = {
       "fishing_speed": 0.0,
       "scc": 0.0,
       "sea_creature_attack": 0.0,
+      "sea_creature_defense": 0.0,
       "double_catch": 0.0,
       "treasure_bonus": 0.0,
       "armor": 0,
       "toughness": 0,
       "attack_damage": 0,
-      "description": "Place to grant nearby players +3 Sea Creature Attack Modifier within 10 blocks.",
+      "description": "Molten heart dropped by Ghast Broodmother (65%) & Wailing Ghast Duo (65%).",
       "lore": [
-        "Place to grant nearby players",
-        "+3 Sea Creature Attack Modifier within 10 blocks."
+        "Used to craft Epic Nether & Specialist Rods."
       ],
-      "recipes": [
+      "recipes": [],
+      "dropped_by": [
         {
-          "id": "battle_totem_3_recipe",
-          "result": "battle_totem_3",
-          "count": 1,
-          "level": 39,
-          "advancement": "",
-          "recipe_type": "shaped",
-          "pattern": [
-            "SSS",
-            "STS",
-            "SSS"
-          ],
-          "ingredients": {
-            "T": "battle_totem_2",
-            "S": "super_enchanted_battle_scrap"
-          }
+          "mob_id": "ghast_broodmother",
+          "mob_name": "Ghast Broodmother",
+          "rarity": "EPIC",
+          "chance": 65.0
+        },
+        {
+          "mob_id": "wailing_ghast_duo",
+          "mob_name": "Wailing Ghast Duo",
+          "rarity": "EPIC",
+          "chance": 65.0
         }
-      ],
-      "dropped_by": []
+      ]
     },
     {
-      "id": "netherite_relic",
-      "name": "Netherite Gladiator Statue",
-      "material": "NETHERITE_BLOCK",
-      "rarity": "LEGENDARY",
-      "rarity_rank": 5,
-      "category": "BAIT",
+      "id": "spectral_anchor",
+      "name": "Spectral Anchor",
+      "material": "NAUTILUS_SHELL",
+      "rarity": "EPIC",
+      "rarity_rank": 4,
+      "category": "BOSS_DROP",
       "required_level": 0,
       "upgrade_tier": 0,
       "lava_capable": false,
@@ -8691,46 +8794,45 @@ window.FISHING_WIKI_DATA = {
       "fishing_speed": 0.0,
       "scc": 0.0,
       "sea_creature_attack": 0.0,
+      "sea_creature_defense": 0.0,
       "double_catch": 0.0,
       "treasure_bonus": 0.0,
       "armor": 0,
       "toughness": 0,
       "attack_damage": 0,
-      "description": "A majestic statue depicting a legendary gladiator. Place to display this imposing monument.",
+      "description": "Cursed iron anchor dropped by Dead Rider (65%), Temple Guardian (55%) & Illager Warband (50%).",
       "lore": [
-        "A majestic statue depicting a legendary gladiator.",
-        "Place to display this imposing monument."
+        "Used to craft Epic Biome, Chill & Specialist Rods."
       ],
-      "recipes": [
+      "recipes": [],
+      "dropped_by": [
         {
-          "id": "netherite_relic_recipe",
-          "result": "netherite_relic",
-          "count": 1,
-          "level": 40,
-          "advancement": "",
-          "recipe_type": "shaped",
-          "pattern": [
-            "GNG",
-            " B ",
-            "SSS"
-          ],
-          "ingredients": {
-            "G": "GOLD_BLOCK",
-            "N": "NETHERITE_HELMET",
-            "B": "NETHERITE_BLOCK",
-            "S": "temple_slab"
-          }
+          "mob_id": "dead_rider",
+          "mob_name": "Dead Rider",
+          "rarity": "EPIC",
+          "chance": 65.0
+        },
+        {
+          "mob_id": "pillager_quintet",
+          "mob_name": "Illager Warband",
+          "rarity": "EPIC",
+          "chance": 50.0
+        },
+        {
+          "mob_id": "temple_guardian",
+          "mob_name": "Temple Guardian",
+          "rarity": "EPIC",
+          "chance": 55.0
         }
-      ],
-      "dropped_by": []
+      ]
     },
     {
-      "id": "treasure_totem",
-      "name": "Treasure Totem",
-      "material": "PLAYER_HEAD",
-      "rarity": "LEGENDARY",
-      "rarity_rank": 5,
-      "category": "BAIT",
+      "id": "tidal_heart",
+      "name": "Tidal Heart",
+      "material": "NAUTILUS_SHELL",
+      "rarity": "EPIC",
+      "rarity_rank": 4,
+      "category": "BOSS_DROP",
       "required_level": 0,
       "upgrade_tier": 0,
       "lava_capable": false,
@@ -8738,37 +8840,169 @@ window.FISHING_WIKI_DATA = {
       "fishing_speed": 0.0,
       "scc": 0.0,
       "sea_creature_attack": 0.0,
+      "sea_creature_defense": 0.0,
       "double_catch": 0.0,
       "treasure_bonus": 0.0,
       "armor": 0,
       "toughness": 0,
       "attack_damage": 0,
-      "description": "Place to grant nearby players +5 Treasure Chance within 10 blocks.",
+      "description": "Pulsing core dropped by King Slime (55%) & Megalodon (70%).",
       "lore": [
-        "Place to grant nearby players",
-        "+5 Treasure Chance within 10 blocks."
+        "Used to craft Epic Overworld Fishing Rods."
       ],
-      "recipes": [
+      "recipes": [],
+      "dropped_by": [
         {
-          "id": "treasure_totem_recipe",
-          "result": "treasure_totem",
-          "count": 1,
-          "level": 40,
-          "advancement": "",
-          "recipe_type": "shaped",
-          "pattern": [
-            "TGT",
-            "GCG",
-            "TGT"
-          ],
-          "ingredients": {
-            "C": "CONDUIT",
-            "T": "enchanted_table_slab",
-            "G": "enchanted_corrupted_gold"
-          }
+          "mob_id": "king_slime",
+          "mob_name": "King Slime",
+          "rarity": "EPIC",
+          "chance": 55.0
+        },
+        {
+          "mob_id": "megalodon",
+          "mob_name": "Megalodon",
+          "rarity": "EPIC",
+          "chance": 70.0
         }
+      ]
+    },
+    {
+      "id": "cosmic_singularity",
+      "name": "Cosmic Singularity",
+      "material": "NAUTILUS_SHELL",
+      "rarity": "LEGENDARY",
+      "rarity_rank": 5,
+      "category": "BOSS_DROP",
+      "required_level": 0,
+      "upgrade_tier": 0,
+      "lava_capable": false,
+      "void_capable": false,
+      "fishing_speed": 0.0,
+      "scc": 0.0,
+      "sea_creature_attack": 0.0,
+      "sea_creature_defense": 0.0,
+      "double_catch": 0.0,
+      "treasure_bonus": 0.0,
+      "armor": 0,
+      "toughness": 0,
+      "attack_damage": 0,
+      "description": "Guaranteed Boss Drop from Legendary End Bosses (Void Kraken, Ender Hydra, Chronos Archon, Starlight Wyrm, Void Emperor).",
+      "lore": [
+        "Used to forge Legendary End & Cosmic Fishing Rods."
       ],
-      "dropped_by": []
+      "recipes": [],
+      "dropped_by": [
+        {
+          "mob_id": "void_kraken",
+          "mob_name": "Void Kraken",
+          "rarity": "LEGENDARY",
+          "chance": 100.0
+        },
+        {
+          "mob_id": "ender_hydra",
+          "mob_name": "Ender Hydra",
+          "rarity": "LEGENDARY",
+          "chance": 100.0
+        },
+        {
+          "mob_id": "starlight_wyrm",
+          "mob_name": "Starlight Wyrm",
+          "rarity": "LEGENDARY",
+          "chance": 100.0
+        },
+        {
+          "mob_id": "chronos_archon",
+          "mob_name": "Chronos Archon",
+          "rarity": "LEGENDARY",
+          "chance": 100.0
+        },
+        {
+          "mob_id": "void_emperor",
+          "mob_name": "Emperor of the Nihility",
+          "rarity": "LEGENDARY",
+          "chance": 100.0
+        }
+      ]
+    },
+    {
+      "id": "poseidons_pearl",
+      "name": "Poseidon's Abyssal Pearl",
+      "material": "NAUTILUS_SHELL",
+      "rarity": "LEGENDARY",
+      "rarity_rank": 5,
+      "category": "BOSS_DROP",
+      "required_level": 0,
+      "upgrade_tier": 0,
+      "lava_capable": false,
+      "void_capable": false,
+      "fishing_speed": 0.0,
+      "scc": 0.0,
+      "sea_creature_attack": 0.0,
+      "sea_creature_defense": 0.0,
+      "double_catch": 0.0,
+      "treasure_bonus": 0.0,
+      "armor": 0,
+      "toughness": 0,
+      "attack_damage": 0,
+      "description": "Guaranteed Boss Drop from Poseidon (100%) & The Warden (100%).",
+      "lore": [
+        "Used to forge Legendary Overworld Fishing Rods."
+      ],
+      "recipes": [],
+      "dropped_by": [
+        {
+          "mob_id": "poseidon",
+          "mob_name": "Poseidon",
+          "rarity": "LEGENDARY",
+          "chance": 100.0
+        },
+        {
+          "mob_id": "warden",
+          "mob_name": "The Warden",
+          "rarity": "LEGENDARY",
+          "chance": 100.0
+        }
+      ]
+    },
+    {
+      "id": "volcanic_sovereign_core",
+      "name": "Volcanic Sovereign Core",
+      "material": "NAUTILUS_SHELL",
+      "rarity": "LEGENDARY",
+      "rarity_rank": 5,
+      "category": "BOSS_DROP",
+      "required_level": 0,
+      "upgrade_tier": 0,
+      "lava_capable": false,
+      "void_capable": false,
+      "fishing_speed": 0.0,
+      "scc": 0.0,
+      "sea_creature_attack": 0.0,
+      "sea_creature_defense": 0.0,
+      "double_catch": 0.0,
+      "treasure_bonus": 0.0,
+      "armor": 0,
+      "toughness": 0,
+      "attack_damage": 0,
+      "description": "Guaranteed Boss Drop from Nether Lord (100%) & The Cinder Eclipse (100%).",
+      "lore": [
+        "Used to forge Legendary Nether Fishing Rods."
+      ],
+      "recipes": [],
+      "dropped_by": [
+        {
+          "mob_id": "the_wither",
+          "mob_name": "The Cinder Eclipse",
+          "rarity": "LEGENDARY",
+          "chance": 100.0
+        },
+        {
+          "mob_id": "nether_lord",
+          "mob_name": "Nether Lord",
+          "rarity": "LEGENDARY",
+          "chance": 100.0
+        }
+      ]
     },
     {
       "id": "enchanted_corrupted_flesh",
@@ -8784,6 +9018,7 @@ window.FISHING_WIKI_DATA = {
       "fishing_speed": 0.0,
       "scc": 0.0,
       "sea_creature_attack": 0.0,
+      "sea_creature_defense": 0.0,
       "double_catch": 0.0,
       "treasure_bonus": 0.0,
       "armor": 0,
@@ -8791,18 +9026,7 @@ window.FISHING_WIKI_DATA = {
       "attack_damage": 0,
       "description": "Empowered putrid flesh.",
       "lore": [],
-      "recipes": [
-        {
-          "id": "enchanted_corrupted_flesh_recipe",
-          "result": "enchanted_corrupted_flesh",
-          "count": 1,
-          "level": 10,
-          "advancement": "",
-          "recipe_type": "enchanted_material",
-          "pattern": [],
-          "ingredients": {}
-        }
-      ],
+      "recipes": [],
       "dropped_by": []
     },
     {
@@ -8819,6 +9043,7 @@ window.FISHING_WIKI_DATA = {
       "fishing_speed": 0.0,
       "scc": 0.0,
       "sea_creature_attack": 0.0,
+      "sea_creature_defense": 0.0,
       "double_catch": 0.0,
       "treasure_bonus": 0.0,
       "armor": 0,
@@ -8826,18 +9051,7 @@ window.FISHING_WIKI_DATA = {
       "attack_damage": 0,
       "description": "Empowered molten residue.",
       "lore": [],
-      "recipes": [
-        {
-          "id": "enchanted_magma_residue_recipe",
-          "result": "enchanted_magma_residue",
-          "count": 1,
-          "level": 32,
-          "advancement": "",
-          "recipe_type": "enchanted_material",
-          "pattern": [],
-          "ingredients": {}
-        }
-      ],
+      "recipes": [],
       "dropped_by": []
     },
     {
@@ -8854,6 +9068,7 @@ window.FISHING_WIKI_DATA = {
       "fishing_speed": 0.0,
       "scc": 0.0,
       "sea_creature_attack": 0.0,
+      "sea_creature_defense": 0.0,
       "double_catch": 0.0,
       "treasure_bonus": 0.0,
       "armor": 0,
@@ -8861,18 +9076,7 @@ window.FISHING_WIKI_DATA = {
       "attack_damage": 0,
       "description": "An enchanted waterlogged bone.",
       "lore": [],
-      "recipes": [
-        {
-          "id": "enchanted_wet_bone_recipe",
-          "result": "enchanted_wet_bone",
-          "count": 1,
-          "level": 10,
-          "advancement": "",
-          "recipe_type": "enchanted_material",
-          "pattern": [],
-          "ingredients": {}
-        }
-      ],
+      "recipes": [],
       "dropped_by": []
     },
     {
@@ -8889,6 +9093,7 @@ window.FISHING_WIKI_DATA = {
       "fishing_speed": 0.0,
       "scc": 0.0,
       "sea_creature_attack": 0.0,
+      "sea_creature_defense": 0.0,
       "double_catch": 0.0,
       "treasure_bonus": 0.0,
       "armor": 0,
@@ -8896,18 +9101,7 @@ window.FISHING_WIKI_DATA = {
       "attack_damage": 0,
       "description": "Battle scrap reinforced with enchantment.",
       "lore": [],
-      "recipes": [
-        {
-          "id": "enchanted_battle_scrap_recipe",
-          "result": "enchanted_battle_scrap",
-          "count": 1,
-          "level": 10,
-          "advancement": "",
-          "recipe_type": "enchanted_material",
-          "pattern": [],
-          "ingredients": {}
-        }
-      ],
+      "recipes": [],
       "dropped_by": []
     },
     {
@@ -8924,6 +9118,7 @@ window.FISHING_WIKI_DATA = {
       "fishing_speed": 0.0,
       "scc": 0.0,
       "sea_creature_attack": 0.0,
+      "sea_creature_defense": 0.0,
       "double_catch": 0.0,
       "treasure_bonus": 0.0,
       "armor": 0,
@@ -8931,18 +9126,7 @@ window.FISHING_WIKI_DATA = {
       "attack_damage": 0,
       "description": "Gold refined by nether corruption.",
       "lore": [],
-      "recipes": [
-        {
-          "id": "enchanted_corrupted_gold_recipe",
-          "result": "enchanted_corrupted_gold",
-          "count": 1,
-          "level": 32,
-          "advancement": "",
-          "recipe_type": "enchanted_material",
-          "pattern": [],
-          "ingredients": {}
-        }
-      ],
+      "recipes": [],
       "dropped_by": []
     },
     {
@@ -8959,6 +9143,7 @@ window.FISHING_WIKI_DATA = {
       "fishing_speed": 0.0,
       "scc": 0.0,
       "sea_creature_attack": 0.0,
+      "sea_creature_defense": 0.0,
       "double_catch": 0.0,
       "treasure_bonus": 0.0,
       "armor": 0,
@@ -8966,18 +9151,7 @@ window.FISHING_WIKI_DATA = {
       "attack_damage": 0,
       "description": "A scale infused with crimson power.",
       "lore": [],
-      "recipes": [
-        {
-          "id": "enchanted_crimson_scale_recipe",
-          "result": "enchanted_crimson_scale",
-          "count": 1,
-          "level": 32,
-          "advancement": "",
-          "recipe_type": "enchanted_material",
-          "pattern": [],
-          "ingredients": {}
-        }
-      ],
+      "recipes": [],
       "dropped_by": []
     },
     {
@@ -8994,6 +9168,7 @@ window.FISHING_WIKI_DATA = {
       "fishing_speed": 0.0,
       "scc": 0.0,
       "sea_creature_attack": 0.0,
+      "sea_creature_defense": 0.0,
       "double_catch": 0.0,
       "treasure_bonus": 0.0,
       "armor": 0,
@@ -9001,18 +9176,7 @@ window.FISHING_WIKI_DATA = {
       "attack_damage": 0,
       "description": "A membrane shimmering with spectral energy.",
       "lore": [],
-      "recipes": [
-        {
-          "id": "enchanted_ghast_membrane_recipe",
-          "result": "enchanted_ghast_membrane",
-          "count": 1,
-          "level": 32,
-          "advancement": "",
-          "recipe_type": "enchanted_material",
-          "pattern": [],
-          "ingredients": {}
-        }
-      ],
+      "recipes": [],
       "dropped_by": []
     },
     {
@@ -9029,6 +9193,7 @@ window.FISHING_WIKI_DATA = {
       "fishing_speed": 0.0,
       "scc": 0.0,
       "sea_creature_attack": 0.0,
+      "sea_creature_defense": 0.0,
       "double_catch": 0.0,
       "treasure_bonus": 0.0,
       "armor": 0,
@@ -9036,18 +9201,7 @@ window.FISHING_WIKI_DATA = {
       "attack_damage": 0,
       "description": "A magically hardened guardian scale.",
       "lore": [],
-      "recipes": [
-        {
-          "id": "enchanted_guardian_scale_recipe",
-          "result": "enchanted_guardian_scale",
-          "count": 1,
-          "level": 10,
-          "advancement": "",
-          "recipe_type": "enchanted_material",
-          "pattern": [],
-          "ingredients": {}
-        }
-      ],
+      "recipes": [],
       "dropped_by": []
     },
     {
@@ -9064,6 +9218,7 @@ window.FISHING_WIKI_DATA = {
       "fishing_speed": 0.0,
       "scc": 0.0,
       "sea_creature_attack": 0.0,
+      "sea_creature_defense": 0.0,
       "double_catch": 0.0,
       "treasure_bonus": 0.0,
       "armor": 0,
@@ -9071,18 +9226,7 @@ window.FISHING_WIKI_DATA = {
       "attack_damage": 0,
       "description": "Magically enhanced hyena fur.",
       "lore": [],
-      "recipes": [
-        {
-          "id": "enchanted_hyena_fur_recipe",
-          "result": "enchanted_hyena_fur",
-          "count": 1,
-          "level": 10,
-          "advancement": "",
-          "recipe_type": "enchanted_material",
-          "pattern": [],
-          "ingredients": {}
-        }
-      ],
+      "recipes": [],
       "dropped_by": []
     },
     {
@@ -9099,6 +9243,7 @@ window.FISHING_WIKI_DATA = {
       "fishing_speed": 0.0,
       "scc": 0.0,
       "sea_creature_attack": 0.0,
+      "sea_creature_defense": 0.0,
       "double_catch": 0.0,
       "treasure_bonus": 0.0,
       "armor": 0,
@@ -9106,18 +9251,7 @@ window.FISHING_WIKI_DATA = {
       "attack_damage": 0,
       "description": "A pulsing mossy vine from the jungle depths.",
       "lore": [],
-      "recipes": [
-        {
-          "id": "enchanted_mossy_vine_recipe",
-          "result": "enchanted_mossy_vine",
-          "count": 1,
-          "level": 10,
-          "advancement": "",
-          "recipe_type": "enchanted_material",
-          "pattern": [],
-          "ingredients": {}
-        }
-      ],
+      "recipes": [],
       "dropped_by": []
     },
     {
@@ -9134,6 +9268,7 @@ window.FISHING_WIKI_DATA = {
       "fishing_speed": 0.0,
       "scc": 0.0,
       "sea_creature_attack": 0.0,
+      "sea_creature_defense": 0.0,
       "double_catch": 0.0,
       "treasure_bonus": 0.0,
       "armor": 0,
@@ -9141,18 +9276,7 @@ window.FISHING_WIKI_DATA = {
       "attack_damage": 0,
       "description": "A rod pulsing with concentrated flame.",
       "lore": [],
-      "recipes": [
-        {
-          "id": "enchanted_smoldering_rod_recipe",
-          "result": "enchanted_smoldering_rod",
-          "count": 1,
-          "level": 32,
-          "advancement": "",
-          "recipe_type": "enchanted_material",
-          "pattern": [],
-          "ingredients": {}
-        }
-      ],
+      "recipes": [],
       "dropped_by": []
     },
     {
@@ -9169,6 +9293,7 @@ window.FISHING_WIKI_DATA = {
       "fishing_speed": 0.0,
       "scc": 0.0,
       "sea_creature_attack": 0.0,
+      "sea_creature_defense": 0.0,
       "double_catch": 0.0,
       "treasure_bonus": 0.0,
       "armor": 0,
@@ -9176,18 +9301,7 @@ window.FISHING_WIKI_DATA = {
       "attack_damage": 0,
       "description": "Fine spider silk woven through with magic.",
       "lore": [],
-      "recipes": [
-        {
-          "id": "enchanted_spider_silk_recipe",
-          "result": "enchanted_spider_silk",
-          "count": 1,
-          "level": 10,
-          "advancement": "",
-          "recipe_type": "enchanted_material",
-          "pattern": [],
-          "ingredients": {}
-        }
-      ],
+      "recipes": [],
       "dropped_by": []
     },
     {
@@ -9204,6 +9318,7 @@ window.FISHING_WIKI_DATA = {
       "fishing_speed": 0.0,
       "scc": 0.0,
       "sea_creature_attack": 0.0,
+      "sea_creature_defense": 0.0,
       "double_catch": 0.0,
       "treasure_bonus": 0.0,
       "armor": 0,
@@ -9211,18 +9326,7 @@ window.FISHING_WIKI_DATA = {
       "attack_damage": 0,
       "description": "Strider hide reinforced with heatproof enchantment.",
       "lore": [],
-      "recipes": [
-        {
-          "id": "enchanted_strider_hide_recipe",
-          "result": "enchanted_strider_hide",
-          "count": 1,
-          "level": 32,
-          "advancement": "",
-          "recipe_type": "enchanted_material",
-          "pattern": [],
-          "ingredients": {}
-        }
-      ],
+      "recipes": [],
       "dropped_by": []
     },
     {
@@ -9239,6 +9343,7 @@ window.FISHING_WIKI_DATA = {
       "fishing_speed": 0.0,
       "scc": 0.0,
       "sea_creature_attack": 0.0,
+      "sea_creature_defense": 0.0,
       "double_catch": 0.0,
       "treasure_bonus": 0.0,
       "armor": 0,
@@ -9246,18 +9351,7 @@ window.FISHING_WIKI_DATA = {
       "attack_damage": 0,
       "description": "A warped tendril saturated with unstable magic.",
       "lore": [],
-      "recipes": [
-        {
-          "id": "enchanted_warped_tendril_recipe",
-          "result": "enchanted_warped_tendril",
-          "count": 1,
-          "level": 32,
-          "advancement": "",
-          "recipe_type": "enchanted_material",
-          "pattern": [],
-          "ingredients": {}
-        }
-      ],
+      "recipes": [],
       "dropped_by": []
     },
     {
@@ -9274,6 +9368,7 @@ window.FISHING_WIKI_DATA = {
       "fishing_speed": 0.0,
       "scc": 0.0,
       "sea_creature_attack": 0.0,
+      "sea_creature_defense": 0.0,
       "double_catch": 0.0,
       "treasure_bonus": 0.0,
       "armor": 0,
@@ -9281,18 +9376,7 @@ window.FISHING_WIKI_DATA = {
       "attack_damage": 0,
       "description": "A shell hardened by volcanic enchantment.",
       "lore": [],
-      "recipes": [
-        {
-          "id": "enchanted_basalt_shell_recipe",
-          "result": "enchanted_basalt_shell",
-          "count": 1,
-          "level": 32,
-          "advancement": "",
-          "recipe_type": "enchanted_material",
-          "pattern": [],
-          "ingredients": {}
-        }
-      ],
+      "recipes": [],
       "dropped_by": []
     },
     {
@@ -9309,6 +9393,7 @@ window.FISHING_WIKI_DATA = {
       "fishing_speed": 0.0,
       "scc": 0.0,
       "sea_creature_attack": 0.0,
+      "sea_creature_defense": 0.0,
       "double_catch": 0.0,
       "treasure_bonus": 0.0,
       "armor": 0,
@@ -9316,18 +9401,7 @@ window.FISHING_WIKI_DATA = {
       "attack_damage": 0,
       "description": "A soul amplified by dark magic.",
       "lore": [],
-      "recipes": [
-        {
-          "id": "enchanted_dread_soul_recipe",
-          "result": "enchanted_dread_soul",
-          "count": 1,
-          "level": 10,
-          "advancement": "",
-          "recipe_type": "enchanted_material",
-          "pattern": [],
-          "ingredients": {}
-        }
-      ],
+      "recipes": [],
       "dropped_by": []
     },
     {
@@ -9344,6 +9418,7 @@ window.FISHING_WIKI_DATA = {
       "fishing_speed": 0.0,
       "scc": 0.0,
       "sea_creature_attack": 0.0,
+      "sea_creature_defense": 0.0,
       "double_catch": 0.0,
       "treasure_bonus": 0.0,
       "armor": 0,
@@ -9351,18 +9426,7 @@ window.FISHING_WIKI_DATA = {
       "attack_damage": 0,
       "description": "A jagged tusk empowered by nether war magic.",
       "lore": [],
-      "recipes": [
-        {
-          "id": "enchanted_goblin_tusk_recipe",
-          "result": "enchanted_goblin_tusk",
-          "count": 1,
-          "level": 32,
-          "advancement": "",
-          "recipe_type": "enchanted_material",
-          "pattern": [],
-          "ingredients": {}
-        }
-      ],
+      "recipes": [],
       "dropped_by": []
     },
     {
@@ -9379,6 +9443,7 @@ window.FISHING_WIKI_DATA = {
       "fishing_speed": 0.0,
       "scc": 0.0,
       "sea_creature_attack": 0.0,
+      "sea_creature_defense": 0.0,
       "double_catch": 0.0,
       "treasure_bonus": 0.0,
       "armor": 0,
@@ -9386,18 +9451,7 @@ window.FISHING_WIKI_DATA = {
       "attack_damage": 0,
       "description": "A tusk resonating with brute force.",
       "lore": [],
-      "recipes": [
-        {
-          "id": "enchanted_hoglin_tusk_recipe",
-          "result": "enchanted_hoglin_tusk",
-          "count": 1,
-          "level": 32,
-          "advancement": "",
-          "recipe_type": "enchanted_material",
-          "pattern": [],
-          "ingredients": {}
-        }
-      ],
+      "recipes": [],
       "dropped_by": []
     },
     {
@@ -9414,6 +9468,7 @@ window.FISHING_WIKI_DATA = {
       "fishing_speed": 0.0,
       "scc": 0.0,
       "sea_creature_attack": 0.0,
+      "sea_creature_defense": 0.0,
       "double_catch": 0.0,
       "treasure_bonus": 0.0,
       "armor": 0,
@@ -9421,18 +9476,7 @@ window.FISHING_WIKI_DATA = {
       "attack_damage": 0,
       "description": "A dense ironclad plate strengthened by enchantment.",
       "lore": [],
-      "recipes": [
-        {
-          "id": "enchanted_ironclad_plate_recipe",
-          "result": "enchanted_ironclad_plate",
-          "count": 1,
-          "level": 10,
-          "advancement": "",
-          "recipe_type": "enchanted_material",
-          "pattern": [],
-          "ingredients": {}
-        }
-      ],
+      "recipes": [],
       "dropped_by": []
     },
     {
@@ -9449,6 +9493,7 @@ window.FISHING_WIKI_DATA = {
       "fishing_speed": 0.0,
       "scc": 0.0,
       "sea_creature_attack": 0.0,
+      "sea_creature_defense": 0.0,
       "double_catch": 0.0,
       "treasure_bonus": 0.0,
       "armor": 0,
@@ -9456,18 +9501,7 @@ window.FISHING_WIKI_DATA = {
       "attack_damage": 0,
       "description": "Magically enhanced polar fur.",
       "lore": [],
-      "recipes": [
-        {
-          "id": "enchanted_polar_fur_recipe",
-          "result": "enchanted_polar_fur",
-          "count": 1,
-          "level": 10,
-          "advancement": "",
-          "recipe_type": "enchanted_material",
-          "pattern": [],
-          "ingredients": {}
-        }
-      ],
+      "recipes": [],
       "dropped_by": []
     },
     {
@@ -9484,6 +9518,7 @@ window.FISHING_WIKI_DATA = {
       "fishing_speed": 0.0,
       "scc": 0.0,
       "sea_creature_attack": 0.0,
+      "sea_creature_defense": 0.0,
       "double_catch": 0.0,
       "treasure_bonus": 0.0,
       "armor": 0,
@@ -9491,18 +9526,7 @@ window.FISHING_WIKI_DATA = {
       "attack_damage": 0,
       "description": "Ravager scales hardened with battle magic.",
       "lore": [],
-      "recipes": [
-        {
-          "id": "enchanted_ravager_scales_recipe",
-          "result": "enchanted_ravager_scales",
-          "count": 1,
-          "level": 10,
-          "advancement": "",
-          "recipe_type": "enchanted_material",
-          "pattern": [],
-          "ingredients": {}
-        }
-      ],
+      "recipes": [],
       "dropped_by": []
     },
     {
@@ -9519,6 +9543,7 @@ window.FISHING_WIKI_DATA = {
       "fishing_speed": 0.0,
       "scc": 0.0,
       "sea_creature_attack": 0.0,
+      "sea_creature_defense": 0.0,
       "double_catch": 0.0,
       "treasure_bonus": 0.0,
       "armor": 0,
@@ -9526,18 +9551,7 @@ window.FISHING_WIKI_DATA = {
       "attack_damage": 0,
       "description": "A sticky slime chunk saturated with magic.",
       "lore": [],
-      "recipes": [
-        {
-          "id": "enchanted_slime_chunk_recipe",
-          "result": "enchanted_slime_chunk",
-          "count": 1,
-          "level": 10,
-          "advancement": "",
-          "recipe_type": "enchanted_material",
-          "pattern": [],
-          "ingredients": {}
-        }
-      ],
+      "recipes": [],
       "dropped_by": []
     },
     {
@@ -9554,6 +9568,7 @@ window.FISHING_WIKI_DATA = {
       "fishing_speed": 0.0,
       "scc": 0.0,
       "sea_creature_attack": 0.0,
+      "sea_creature_defense": 0.0,
       "double_catch": 0.0,
       "treasure_bonus": 0.0,
       "armor": 0,
@@ -9561,18 +9576,7 @@ window.FISHING_WIKI_DATA = {
       "attack_damage": 0,
       "description": "A soul fragment amplified by dark magic.",
       "lore": [],
-      "recipes": [
-        {
-          "id": "enchanted_soul_essence_recipe",
-          "result": "enchanted_soul_essence",
-          "count": 1,
-          "level": 32,
-          "advancement": "",
-          "recipe_type": "enchanted_material",
-          "pattern": [],
-          "ingredients": {}
-        }
-      ],
+      "recipes": [],
       "dropped_by": []
     },
     {
@@ -9589,6 +9593,7 @@ window.FISHING_WIKI_DATA = {
       "fishing_speed": 0.0,
       "scc": 0.0,
       "sea_creature_attack": 0.0,
+      "sea_creature_defense": 0.0,
       "double_catch": 0.0,
       "treasure_bonus": 0.0,
       "armor": 0,
@@ -9596,18 +9601,7 @@ window.FISHING_WIKI_DATA = {
       "attack_damage": 0,
       "description": "A withered relic infused with soulfire decay.",
       "lore": [],
-      "recipes": [
-        {
-          "id": "enchanted_wither_bone_recipe",
-          "result": "enchanted_wither_bone",
-          "count": 1,
-          "level": 32,
-          "advancement": "",
-          "recipe_type": "enchanted_material",
-          "pattern": [],
-          "ingredients": {}
-        }
-      ],
+      "recipes": [],
       "dropped_by": []
     },
     {
@@ -9624,6 +9618,7 @@ window.FISHING_WIKI_DATA = {
       "fishing_speed": 0.0,
       "scc": 0.0,
       "sea_creature_attack": 0.0,
+      "sea_creature_defense": 0.0,
       "double_catch": 0.0,
       "treasure_bonus": 0.0,
       "armor": 0,
@@ -9631,18 +9626,7 @@ window.FISHING_WIKI_DATA = {
       "attack_damage": 0,
       "description": "A compact mass of battle scrap humming with war magic.",
       "lore": [],
-      "recipes": [
-        {
-          "id": "super_enchanted_battle_scrap_recipe",
-          "result": "super_enchanted_battle_scrap",
-          "count": 1,
-          "level": 39,
-          "advancement": "",
-          "recipe_type": "enchanted_material",
-          "pattern": [],
-          "ingredients": {}
-        }
-      ],
+      "recipes": [],
       "dropped_by": []
     },
     {
@@ -9659,6 +9643,7 @@ window.FISHING_WIKI_DATA = {
       "fishing_speed": 0.0,
       "scc": 0.0,
       "sea_creature_attack": 0.0,
+      "sea_creature_defense": 0.0,
       "double_catch": 0.0,
       "treasure_bonus": 0.0,
       "armor": 0,
@@ -9666,18 +9651,7 @@ window.FISHING_WIKI_DATA = {
       "attack_damage": 0,
       "description": "A frigid wing pulsing with power.",
       "lore": [],
-      "recipes": [
-        {
-          "id": "enchanted_ice_wing_recipe",
-          "result": "enchanted_ice_wing",
-          "count": 1,
-          "level": 10,
-          "advancement": "",
-          "recipe_type": "enchanted_material",
-          "pattern": [],
-          "ingredients": {}
-        }
-      ],
+      "recipes": [],
       "dropped_by": []
     },
     {
@@ -9694,6 +9668,7 @@ window.FISHING_WIKI_DATA = {
       "fishing_speed": 0.0,
       "scc": 0.0,
       "sea_creature_attack": 0.0,
+      "sea_creature_defense": 0.0,
       "double_catch": 0.0,
       "treasure_bonus": 0.0,
       "armor": 0,
@@ -9701,18 +9676,7 @@ window.FISHING_WIKI_DATA = {
       "attack_damage": 0,
       "description": "A mossy slab humming with stored magic.",
       "lore": [],
-      "recipes": [
-        {
-          "id": "enchanted_table_slab_recipe",
-          "result": "enchanted_table_slab",
-          "count": 1,
-          "level": 10,
-          "advancement": "",
-          "recipe_type": "enchanted_material",
-          "pattern": [],
-          "ingredients": {}
-        }
-      ],
+      "recipes": [],
       "dropped_by": []
     },
     {
@@ -9729,6 +9693,7 @@ window.FISHING_WIKI_DATA = {
       "fishing_speed": 0.0,
       "scc": 0.0,
       "sea_creature_attack": 0.0,
+      "sea_creature_defense": 0.0,
       "double_catch": 0.0,
       "treasure_bonus": 0.0,
       "armor": 0,
@@ -9772,6 +9737,7 @@ window.FISHING_WIKI_DATA = {
       "fishing_speed": 0.0,
       "scc": 0.0,
       "sea_creature_attack": 0.0,
+      "sea_creature_defense": 0.0,
       "double_catch": 0.0,
       "treasure_bonus": 0.0,
       "armor": 0,
@@ -9803,6 +9769,7 @@ window.FISHING_WIKI_DATA = {
       "fishing_speed": 0.0,
       "scc": 0.0,
       "sea_creature_attack": 0.0,
+      "sea_creature_defense": 0.0,
       "double_catch": 0.0,
       "treasure_bonus": 0.0,
       "armor": 0,
@@ -9834,6 +9801,7 @@ window.FISHING_WIKI_DATA = {
       "fishing_speed": 0.0,
       "scc": 0.0,
       "sea_creature_attack": 0.0,
+      "sea_creature_defense": 0.0,
       "double_catch": 0.0,
       "treasure_bonus": 0.0,
       "armor": 0,
@@ -9877,6 +9845,7 @@ window.FISHING_WIKI_DATA = {
       "fishing_speed": 0.0,
       "scc": 0.0,
       "sea_creature_attack": 0.0,
+      "sea_creature_defense": 0.0,
       "double_catch": 0.0,
       "treasure_bonus": 0.0,
       "armor": 0,
@@ -9914,6 +9883,7 @@ window.FISHING_WIKI_DATA = {
       "fishing_speed": 0.0,
       "scc": 0.0,
       "sea_creature_attack": 0.0,
+      "sea_creature_defense": 0.0,
       "double_catch": 0.0,
       "treasure_bonus": 0.0,
       "armor": 0,
@@ -9971,6 +9941,7 @@ window.FISHING_WIKI_DATA = {
       "fishing_speed": 0.0,
       "scc": 0.0,
       "sea_creature_attack": 0.0,
+      "sea_creature_defense": 0.0,
       "double_catch": 0.0,
       "treasure_bonus": 0.0,
       "armor": 0,
@@ -10014,6 +9985,7 @@ window.FISHING_WIKI_DATA = {
       "fishing_speed": 0.0,
       "scc": 0.0,
       "sea_creature_attack": 0.0,
+      "sea_creature_defense": 0.0,
       "double_catch": 0.0,
       "treasure_bonus": 0.0,
       "armor": 0,
@@ -10051,6 +10023,7 @@ window.FISHING_WIKI_DATA = {
       "fishing_speed": 0.0,
       "scc": 0.0,
       "sea_creature_attack": 0.0,
+      "sea_creature_defense": 0.0,
       "double_catch": 0.0,
       "treasure_bonus": 0.0,
       "armor": 0,
@@ -10094,6 +10067,7 @@ window.FISHING_WIKI_DATA = {
       "fishing_speed": 0.0,
       "scc": 0.0,
       "sea_creature_attack": 0.0,
+      "sea_creature_defense": 0.0,
       "double_catch": 0.0,
       "treasure_bonus": 0.0,
       "armor": 0,
@@ -10131,6 +10105,7 @@ window.FISHING_WIKI_DATA = {
       "fishing_speed": 0.0,
       "scc": 0.0,
       "sea_creature_attack": 0.0,
+      "sea_creature_defense": 0.0,
       "double_catch": 0.0,
       "treasure_bonus": 0.0,
       "armor": 0,
@@ -10174,6 +10149,7 @@ window.FISHING_WIKI_DATA = {
       "fishing_speed": 0.0,
       "scc": 0.0,
       "sea_creature_attack": 0.0,
+      "sea_creature_defense": 0.0,
       "double_catch": 0.0,
       "treasure_bonus": 0.0,
       "armor": 0,
@@ -10217,6 +10193,7 @@ window.FISHING_WIKI_DATA = {
       "fishing_speed": 0.0,
       "scc": 0.0,
       "sea_creature_attack": 0.0,
+      "sea_creature_defense": 0.0,
       "double_catch": 0.0,
       "treasure_bonus": 0.0,
       "armor": 0,
@@ -10248,6 +10225,7 @@ window.FISHING_WIKI_DATA = {
       "fishing_speed": 0.0,
       "scc": 0.0,
       "sea_creature_attack": 0.0,
+      "sea_creature_defense": 0.0,
       "double_catch": 0.0,
       "treasure_bonus": 0.0,
       "armor": 0,
@@ -10279,6 +10257,7 @@ window.FISHING_WIKI_DATA = {
       "fishing_speed": 0.0,
       "scc": 0.0,
       "sea_creature_attack": 0.0,
+      "sea_creature_defense": 0.0,
       "double_catch": 0.0,
       "treasure_bonus": 0.0,
       "armor": 0,
@@ -10310,6 +10289,7 @@ window.FISHING_WIKI_DATA = {
       "fishing_speed": 0.0,
       "scc": 0.0,
       "sea_creature_attack": 0.0,
+      "sea_creature_defense": 0.0,
       "double_catch": 0.0,
       "treasure_bonus": 0.0,
       "armor": 0,
@@ -10353,6 +10333,7 @@ window.FISHING_WIKI_DATA = {
       "fishing_speed": 0.0,
       "scc": 0.0,
       "sea_creature_attack": 0.0,
+      "sea_creature_defense": 0.0,
       "double_catch": 0.0,
       "treasure_bonus": 0.0,
       "armor": 0,
@@ -10384,6 +10365,7 @@ window.FISHING_WIKI_DATA = {
       "fishing_speed": 0.0,
       "scc": 0.0,
       "sea_creature_attack": 0.0,
+      "sea_creature_defense": 0.0,
       "double_catch": 0.0,
       "treasure_bonus": 0.0,
       "armor": 0,
@@ -10421,6 +10403,7 @@ window.FISHING_WIKI_DATA = {
       "fishing_speed": 0.0,
       "scc": 0.0,
       "sea_creature_attack": 0.0,
+      "sea_creature_defense": 0.0,
       "double_catch": 0.0,
       "treasure_bonus": 0.0,
       "armor": 0,
@@ -10478,6 +10461,7 @@ window.FISHING_WIKI_DATA = {
       "fishing_speed": 0.0,
       "scc": 0.0,
       "sea_creature_attack": 0.0,
+      "sea_creature_defense": 0.0,
       "double_catch": 0.0,
       "treasure_bonus": 0.0,
       "armor": 0,
@@ -10527,6 +10511,7 @@ window.FISHING_WIKI_DATA = {
       "fishing_speed": 0.0,
       "scc": 0.0,
       "sea_creature_attack": 0.0,
+      "sea_creature_defense": 0.0,
       "double_catch": 0.0,
       "treasure_bonus": 0.0,
       "armor": 0,
@@ -10600,6 +10585,7 @@ window.FISHING_WIKI_DATA = {
       "fishing_speed": 0.0,
       "scc": 0.0,
       "sea_creature_attack": 0.0,
+      "sea_creature_defense": 0.0,
       "double_catch": 0.0,
       "treasure_bonus": 0.0,
       "armor": 0,
@@ -10631,6 +10617,7 @@ window.FISHING_WIKI_DATA = {
       "fishing_speed": 0.0,
       "scc": 0.0,
       "sea_creature_attack": 0.0,
+      "sea_creature_defense": 0.0,
       "double_catch": 0.0,
       "treasure_bonus": 0.0,
       "armor": 0,
@@ -10662,6 +10649,7 @@ window.FISHING_WIKI_DATA = {
       "fishing_speed": 0.0,
       "scc": 0.0,
       "sea_creature_attack": 0.0,
+      "sea_creature_defense": 0.0,
       "double_catch": 0.0,
       "treasure_bonus": 0.0,
       "armor": 0,
@@ -10693,6 +10681,7 @@ window.FISHING_WIKI_DATA = {
       "fishing_speed": 0.0,
       "scc": 0.0,
       "sea_creature_attack": 0.0,
+      "sea_creature_defense": 0.0,
       "double_catch": 0.0,
       "treasure_bonus": 0.0,
       "armor": 0,
@@ -10724,6 +10713,7 @@ window.FISHING_WIKI_DATA = {
       "fishing_speed": 0.0,
       "scc": 0.0,
       "sea_creature_attack": 0.0,
+      "sea_creature_defense": 0.0,
       "double_catch": 0.0,
       "treasure_bonus": 0.0,
       "armor": 0,
@@ -10755,6 +10745,7 @@ window.FISHING_WIKI_DATA = {
       "fishing_speed": 0.0,
       "scc": 0.0,
       "sea_creature_attack": 0.0,
+      "sea_creature_defense": 0.0,
       "double_catch": 0.0,
       "treasure_bonus": 0.0,
       "armor": 0,
@@ -10792,6 +10783,7 @@ window.FISHING_WIKI_DATA = {
       "fishing_speed": 0.0,
       "scc": 0.0,
       "sea_creature_attack": 0.0,
+      "sea_creature_defense": 0.0,
       "double_catch": 0.0,
       "treasure_bonus": 0.0,
       "armor": 0,
@@ -10829,6 +10821,7 @@ window.FISHING_WIKI_DATA = {
       "fishing_speed": 0.0,
       "scc": 0.0,
       "sea_creature_attack": 0.0,
+      "sea_creature_defense": 0.0,
       "double_catch": 0.0,
       "treasure_bonus": 0.0,
       "armor": 0,
@@ -10866,6 +10859,7 @@ window.FISHING_WIKI_DATA = {
       "fishing_speed": 0.0,
       "scc": 0.0,
       "sea_creature_attack": 0.0,
+      "sea_creature_defense": 0.0,
       "double_catch": 0.0,
       "treasure_bonus": 0.0,
       "armor": 0,
@@ -10903,6 +10897,7 @@ window.FISHING_WIKI_DATA = {
       "fishing_speed": 0.0,
       "scc": 0.0,
       "sea_creature_attack": 0.0,
+      "sea_creature_defense": 0.0,
       "double_catch": 0.0,
       "treasure_bonus": 0.0,
       "armor": 0,
@@ -10934,6 +10929,7 @@ window.FISHING_WIKI_DATA = {
       "fishing_speed": 0.0,
       "scc": 0.0,
       "sea_creature_attack": 0.0,
+      "sea_creature_defense": 0.0,
       "double_catch": 0.0,
       "treasure_bonus": 0.0,
       "armor": 0,
@@ -10965,6 +10961,7 @@ window.FISHING_WIKI_DATA = {
       "fishing_speed": 0.0,
       "scc": 0.0,
       "sea_creature_attack": 0.0,
+      "sea_creature_defense": 0.0,
       "double_catch": 0.0,
       "treasure_bonus": 0.0,
       "armor": 0,
@@ -11002,6 +10999,7 @@ window.FISHING_WIKI_DATA = {
       "fishing_speed": 0.0,
       "scc": 0.0,
       "sea_creature_attack": 0.0,
+      "sea_creature_defense": 0.0,
       "double_catch": 0.0,
       "treasure_bonus": 0.0,
       "armor": 0,
@@ -11039,6 +11037,7 @@ window.FISHING_WIKI_DATA = {
       "fishing_speed": 0.0,
       "scc": 0.0,
       "sea_creature_attack": 0.0,
+      "sea_creature_defense": 0.0,
       "double_catch": 0.0,
       "treasure_bonus": 0.0,
       "armor": 0,
@@ -11070,6 +11069,7 @@ window.FISHING_WIKI_DATA = {
       "fishing_speed": 0.0,
       "scc": 0.0,
       "sea_creature_attack": 0.0,
+      "sea_creature_defense": 0.0,
       "double_catch": 0.0,
       "treasure_bonus": 0.0,
       "armor": 0,
@@ -11133,6 +11133,7 @@ window.FISHING_WIKI_DATA = {
       "fishing_speed": 0.0,
       "scc": 0.0,
       "sea_creature_attack": 0.0,
+      "sea_creature_defense": 0.0,
       "double_catch": 0.0,
       "treasure_bonus": 0.0,
       "armor": 0,
@@ -11140,29 +11141,13 @@ window.FISHING_WIKI_DATA = {
       "attack_damage": 0,
       "description": "Used to repair items in the anvil.",
       "lore": [],
-      "recipes": [
-        {
-          "id": "weird_material_recipe",
-          "result": "weird_material",
-          "count": 1,
-          "level": 15,
-          "advancement": "",
-          "recipe_type": "shapeless",
-          "pattern": [],
-          "ingredients": [
-            "residue",
-            "slimy_chunk",
-            "corrupted_flesh",
-            "CLAY_BALL"
-          ]
-        }
-      ],
+      "recipes": [],
       "dropped_by": []
     },
     {
       "id": "cinder_sigil",
       "name": "Cinder Sigil",
-      "material": "NETHER_STAR",
+      "material": "NAUTILUS_SHELL",
       "rarity": "LEGENDARY",
       "rarity_rank": 5,
       "category": "MATERIAL",
@@ -11173,6 +11158,7 @@ window.FISHING_WIKI_DATA = {
       "fishing_speed": 0.0,
       "scc": 0.0,
       "sea_creature_attack": 0.0,
+      "sea_creature_defense": 0.0,
       "double_catch": 0.0,
       "treasure_bonus": 0.0,
       "armor": 0,
@@ -11204,6 +11190,7 @@ window.FISHING_WIKI_DATA = {
       "fishing_speed": 0.0,
       "scc": 0.0,
       "sea_creature_attack": 0.0,
+      "sea_creature_defense": 0.0,
       "double_catch": 0.0,
       "treasure_bonus": 0.0,
       "armor": 0,
@@ -11235,6 +11222,7 @@ window.FISHING_WIKI_DATA = {
       "fishing_speed": 0.0,
       "scc": 0.0,
       "sea_creature_attack": 0.0,
+      "sea_creature_defense": 0.0,
       "double_catch": 0.0,
       "treasure_bonus": 0.0,
       "armor": 0,
@@ -11266,6 +11254,7 @@ window.FISHING_WIKI_DATA = {
       "fishing_speed": 0.0,
       "scc": 0.0,
       "sea_creature_attack": 0.0,
+      "sea_creature_defense": 0.0,
       "double_catch": 0.0,
       "treasure_bonus": 0.0,
       "armor": 0,
@@ -11278,7 +11267,7 @@ window.FISHING_WIKI_DATA = {
         {
           "mob_id": "poseidon",
           "mob_name": "Poseidon",
-          "rarity": "EPIC",
+          "rarity": "LEGENDARY",
           "chance": 25.0
         }
       ]
@@ -11297,6 +11286,7 @@ window.FISHING_WIKI_DATA = {
       "fishing_speed": 0.0,
       "scc": 0.0,
       "sea_creature_attack": 0.0,
+      "sea_creature_defense": 0.0,
       "double_catch": 0.0,
       "treasure_bonus": 0.0,
       "armor": 0,
@@ -11309,7 +11299,7 @@ window.FISHING_WIKI_DATA = {
         {
           "mob_id": "poseidon",
           "mob_name": "Poseidon",
-          "rarity": "EPIC",
+          "rarity": "LEGENDARY",
           "chance": 50.0
         }
       ]
@@ -11317,7 +11307,7 @@ window.FISHING_WIKI_DATA = {
     {
       "id": "starlight_relic",
       "name": "Starlight Relic",
-      "material": "NETHER_STAR",
+      "material": "NAUTILUS_SHELL",
       "rarity": "LEGENDARY",
       "rarity_rank": 5,
       "category": "MATERIAL",
@@ -11328,6 +11318,7 @@ window.FISHING_WIKI_DATA = {
       "fishing_speed": 0.0,
       "scc": 0.0,
       "sea_creature_attack": 0.0,
+      "sea_creature_defense": 0.0,
       "double_catch": 0.0,
       "treasure_bonus": 0.0,
       "armor": 0,
@@ -11379,6 +11370,7 @@ window.FISHING_WIKI_DATA = {
       "fishing_speed": 0.0,
       "scc": 0.0,
       "sea_creature_attack": 0.0,
+      "sea_creature_defense": 0.0,
       "double_catch": 0.0,
       "treasure_bonus": 0.0,
       "armor": 0,
@@ -11410,6 +11402,7 @@ window.FISHING_WIKI_DATA = {
       "fishing_speed": 0.0,
       "scc": 0.0,
       "sea_creature_attack": 0.0,
+      "sea_creature_defense": 0.0,
       "double_catch": 0.0,
       "treasure_bonus": 0.0,
       "armor": 0,
@@ -11434,95 +11427,146 @@ window.FISHING_WIKI_DATA = {
       ]
     },
     {
-      "id": "harmony_rod",
-      "name": "Harmony Rod",
+      "id": "bamboo_zen_rod",
+      "name": "Bamboo Zen Rod",
       "material": "FISHING_ROD",
-      "rarity": "UNCOMMON",
-      "rarity_rank": 2,
+      "rarity": "COMMON",
+      "rarity_rank": 1,
       "category": "ROD",
-      "required_level": 0,
+      "required_level": 1,
       "upgrade_tier": 0,
       "lava_capable": false,
       "void_capable": false,
-      "fishing_speed": 0.0,
+      "fishing_speed": 20,
       "scc": 0.0,
-      "sea_creature_attack": 10.0,
+      "sea_creature_attack": 0.0,
+      "sea_creature_defense": 0.0,
       "double_catch": 0.0,
       "treasure_bonus": 0.0,
       "armor": 0,
       "toughness": 0,
       "attack_damage": 0,
-      "description": "Scares away hostile creatures. Attracts more passive creatures.",
-      "lore": [
-        "Scares away hostile creatures.",
-        "Attracts more passive creatures."
-      ],
+      "description": "",
+      "lore": [],
       "recipes": [
         {
-          "id": "harmony_rod_recipe",
-          "result": "harmony_rod",
+          "id": "bamboo_zen_rod",
+          "result": "bamboo_zen_rod",
           "count": 1,
-          "level": 0,
-          "advancement": "fishing/bucket_catcher",
-          "recipe_type": "shaped",
+          "level": 1,
+          "gui_tab": "PURPOSE_RODS",
+          "advancement": "",
+          "recipe_type": "shaped_upgrade",
           "pattern": [
-            " F ",
-            "FRF",
-            " F "
+            " B ",
+            "BRB",
+            " L "
           ],
           "ingredients": {
-            "R": "FISHING_ROD",
-            "F": [
-              "COD",
-              "SALMON",
-              "PUFFERFISH",
-              "TROPICAL_FISH"
-            ]
+            "B": "minecraft:bamboo",
+            "R": "minecraft:fishing_rod",
+            "L": "minecraft:lily_pad"
+          },
+          "essence_costs": {
+            "WATER": 40
           }
         }
       ],
       "dropped_by": []
     },
     {
-      "id": "ember_rod",
-      "name": "Ember Rod",
+      "id": "common_seeker_rod",
+      "name": "Common Seeker Rod",
       "material": "FISHING_ROD",
-      "rarity": "RARE",
-      "rarity_rank": 3,
+      "rarity": "UNCOMMON",
+      "rarity_rank": 2,
       "category": "ROD",
-      "required_level": 0,
+      "required_level": 4,
       "upgrade_tier": 0,
       "lava_capable": false,
       "void_capable": false,
-      "fishing_speed": 5.0,
-      "scc": 5.0,
-      "sea_creature_attack": 30.0,
-      "double_catch": 0.0,
+      "fishing_speed": 22,
+      "scc": 0.0,
+      "sea_creature_attack": 0.0,
+      "sea_creature_defense": 0.0,
+      "double_catch": 4,
       "treasure_bonus": 0.0,
       "armor": 0,
       "toughness": 0,
       "attack_damage": 0,
-      "description": "A lava fishing rod forged from nether embers.",
-      "lore": [
-        "A lava fishing rod forged from nether embers."
-      ],
+      "description": "",
+      "lore": [],
       "recipes": [
         {
-          "id": "ember_rod_recipe",
-          "result": "ember_rod",
+          "id": "common_seeker_rod",
+          "result": "common_seeker_rod",
           "count": 1,
-          "level": 27,
+          "level": 4,
+          "gui_tab": "SPECIALIST_RODS",
           "advancement": "",
-          "recipe_type": "upgrade",
+          "recipe_type": "shaped_upgrade",
           "pattern": [
-            "MMB",
-            "BRB",
-            "BMM"
+            " C ",
+            "SRS",
+            " F "
           ],
           "ingredients": {
-            "B": "BLAZE_ROD",
-            "R": "FISHING_ROD",
-            "M": "MAGMA_CREAM"
+            "C": "minecraft:cod",
+            "S": "minecraft:string",
+            "R": "minecraft:fishing_rod",
+            "F": "minecraft:salmon"
+          },
+          "essence_costs": {
+            "WATER": 150
+          }
+        }
+      ],
+      "dropped_by": []
+    },
+    {
+      "id": "salvager_rod",
+      "name": "Salvager's Hook",
+      "material": "FISHING_ROD",
+      "rarity": "UNCOMMON",
+      "rarity_rank": 2,
+      "category": "ROD",
+      "required_level": 4,
+      "upgrade_tier": 0,
+      "lava_capable": false,
+      "void_capable": false,
+      "fishing_speed": 12,
+      "scc": -6,
+      "sea_creature_attack": 0.0,
+      "sea_creature_defense": 0.0,
+      "double_catch": 0.0,
+      "treasure_bonus": 10,
+      "armor": 0,
+      "toughness": 0,
+      "attack_damage": 0,
+      "description": "",
+      "lore": [],
+      "recipes": [
+        {
+          "id": "salvager_rod",
+          "result": "salvager_rod",
+          "count": 1,
+          "level": 4,
+          "gui_tab": "PURPOSE_RODS",
+          "advancement": "",
+          "recipe_type": "shaped_upgrade",
+          "pattern": [
+            " C ",
+            "GRG",
+            " E "
+          ],
+          "ingredients": {
+            "C": "minecraft:chest",
+            "G": "minecraft:gold_ingot",
+            "R": "minecraft:fishing_rod",
+            "E": "minecraft:emerald"
+          },
+          "essence_costs": {
+            "WATER": 180
           }
         }
       ],
@@ -11535,85 +11579,189 @@ window.FISHING_WIKI_DATA = {
       "rarity": "RARE",
       "rarity_rank": 3,
       "category": "ROD",
-      "required_level": 0,
+      "required_level": 5,
       "upgrade_tier": 0,
       "lava_capable": false,
       "void_capable": false,
-      "fishing_speed": 5.0,
-      "scc": 5.0,
-      "sea_creature_attack": 30.0,
+      "fishing_speed": 10,
+      "scc": 5,
+      "sea_creature_attack": 15,
+      "sea_creature_defense": 0.0,
       "double_catch": 0.0,
       "treasure_bonus": 0.0,
       "armor": 0,
       "toughness": 0,
       "attack_damage": 0,
-      "description": "Attracts rare sea creatures.",
-      "lore": [
-        "Attracts rare sea creatures."
-      ],
+      "description": "",
+      "lore": [],
       "recipes": [
         {
-          "id": "neptunes_rod_recipe",
+          "id": "neptunes_rod",
           "result": "neptunes_rod",
           "count": 1,
           "level": 5,
+          "gui_tab": "MAIN_RODS",
           "advancement": "",
-          "recipe_type": "shapeless",
+          "recipe_type": "shaped_upgrade",
           "pattern": [
-            "  S",
-            " R ",
-            "N  "
+            " P ",
+            "GRG",
+            " P "
           ],
           "ingredients": {
-            "S": "guardian_scale",
-            "R": "FISHING_ROD",
-            "N": "NAUTILUS_SHELL"
+            "P": "minecraft:prismarine_crystals",
+            "G": "minecraft:gold_ingot",
+            "R": "minecraft:fishing_rod"
+          },
+          "essence_costs": {
+            "WATER": 250
           }
         }
       ],
       "dropped_by": []
     },
     {
-      "id": "inferno_rod",
-      "name": "Inferno Rod",
+      "id": "gilded_hook_rod",
+      "name": "Gilded Hook Rod",
       "material": "FISHING_ROD",
-      "rarity": "EPIC",
-      "rarity_rank": 4,
+      "rarity": "RARE",
+      "rarity_rank": 3,
       "category": "ROD",
-      "required_level": 0,
+      "required_level": 8,
       "upgrade_tier": 0,
       "lava_capable": false,
       "void_capable": false,
-      "fishing_speed": 10.0,
-      "scc": 10.0,
-      "sea_creature_attack": 60.0,
+      "fishing_speed": 12,
+      "scc": 0.0,
+      "sea_creature_attack": 0.0,
+      "sea_creature_defense": 0.0,
+      "double_catch": 0.0,
+      "treasure_bonus": 8,
+      "armor": 0,
+      "toughness": 0,
+      "attack_damage": 0,
+      "description": "",
+      "lore": [],
+      "recipes": [
+        {
+          "id": "gilded_hook_rod",
+          "result": "gilded_hook_rod",
+          "count": 1,
+          "level": 8,
+          "gui_tab": "PURPOSE_RODS",
+          "advancement": "",
+          "recipe_type": "shaped_upgrade",
+          "pattern": [
+            "GGG",
+            "ERE",
+            "GGG"
+          ],
+          "ingredients": {
+            "G": "minecraft:gold_ingot",
+            "E": "minecraft:emerald",
+            "R": "minecraft:fishing_rod"
+          },
+          "essence_costs": {
+            "WATER": 350
+          }
+        }
+      ],
+      "dropped_by": []
+    },
+    {
+      "id": "harmony_rod",
+      "name": "Harmony Rod",
+      "material": "FISHING_ROD",
+      "rarity": "RARE",
+      "rarity_rank": 3,
+      "category": "ROD",
+      "required_level": 10,
+      "upgrade_tier": 0,
+      "lava_capable": false,
+      "void_capable": false,
+      "fishing_speed": 35,
+      "scc": 0.0,
+      "sea_creature_attack": 0.0,
+      "sea_creature_defense": 0.0,
+      "double_catch": 5,
+      "treasure_bonus": 0.0,
+      "armor": 0,
+      "toughness": 0,
+      "attack_damage": 0,
+      "description": "",
+      "lore": [],
+      "recipes": [
+        {
+          "id": "harmony_rod",
+          "result": "harmony_rod",
+          "count": 1,
+          "level": 10,
+          "gui_tab": "PURPOSE_RODS",
+          "advancement": "",
+          "recipe_type": "shaped_upgrade",
+          "pattern": [
+            "LNL",
+            "SRS",
+            "LFL"
+          ],
+          "ingredients": {
+            "L": "minecraft:lily_pad",
+            "N": "minecraft:nautilus_shell",
+            "S": "minecraft:prismarine_shard",
+            "R": "bamboo_zen_rod",
+            "F": "minecraft:cod"
+          },
+          "essence_costs": {
+            "WATER": 300
+          }
+        }
+      ],
+      "dropped_by": []
+    },
+    {
+      "id": "uncommon_hunter_rod",
+      "name": "Uncommon Hunter Rod",
+      "material": "FISHING_ROD",
+      "rarity": "RARE",
+      "rarity_rank": 3,
+      "category": "ROD",
+      "required_level": 10,
+      "upgrade_tier": 0,
+      "lava_capable": false,
+      "void_capable": false,
+      "fishing_speed": 24,
+      "scc": 10,
+      "sea_creature_attack": 20,
+      "sea_creature_defense": 0.0,
       "double_catch": 0.0,
       "treasure_bonus": 0.0,
       "armor": 0,
       "toughness": 0,
       "attack_damage": 0,
-      "description": "An infernal rod for lava fishing.",
-      "lore": [
-        "An infernal rod for lava fishing."
-      ],
+      "description": "",
+      "lore": [],
       "recipes": [
         {
-          "id": "inferno_rod_recipe",
-          "result": "inferno_rod",
+          "id": "uncommon_hunter_rod",
+          "result": "uncommon_hunter_rod",
           "count": 1,
-          "level": 33,
+          "level": 10,
+          "gui_tab": "SPECIALIST_RODS",
           "advancement": "",
-          "recipe_type": "upgrade",
+          "recipe_type": "shaped_upgrade",
           "pattern": [
-            " EG",
-            "ERE",
-            "HE "
+            " P ",
+            "IRI",
+            " T "
           ],
           "ingredients": {
-            "R": "ember_rod",
-            "G": "enchanted_corrupted_gold",
-            "H": "hoglin_tusk",
-            "E": "ghast_membrane"
+            "P": "minecraft:pufferfish",
+            "I": "minecraft:iron_ingot",
+            "R": "common_seeker_rod",
+            "T": "minecraft:tropical_fish"
+          },
+          "essence_costs": {
+            "WATER": 400
           }
         }
       ],
@@ -11626,88 +11774,689 @@ window.FISHING_WIKI_DATA = {
       "rarity": "EPIC",
       "rarity_rank": 4,
       "category": "ROD",
-      "required_level": 0,
+      "required_level": 15,
       "upgrade_tier": 0,
       "lava_capable": false,
       "void_capable": false,
-      "fishing_speed": 10.0,
-      "scc": 10.0,
-      "sea_creature_attack": 60.0,
-      "double_catch": 0.0,
-      "treasure_bonus": 0.0,
+      "fishing_speed": 20,
+      "scc": 10,
+      "sea_creature_attack": 30,
+      "sea_creature_defense": 0.0,
+      "double_catch": 3,
+      "treasure_bonus": 2,
       "armor": 0,
       "toughness": 0,
       "attack_damage": 0,
-      "description": "An epic rod forged from the depths.",
-      "lore": [
-        "An epic rod forged from the depths."
-      ],
+      "description": "",
+      "lore": [],
       "recipes": [
         {
-          "id": "shredder_recipe",
+          "id": "shredder",
           "result": "shredder",
           "count": 1,
-          "level": 19,
+          "level": 15,
+          "gui_tab": "MAIN_RODS",
           "advancement": "",
-          "recipe_type": "shapeless",
+          "recipe_type": "shaped_upgrade",
           "pattern": [
-            " GS",
-            "PRG",
-            "HP "
+            "DHD",
+            "DRD",
+            " P "
           ],
           "ingredients": {
+            "D": "minecraft:diamond",
+            "H": "tidal_heart",
             "R": "neptunes_rod",
-            "H": "HEART_OF_THE_SEA",
-            "G": "enchanted_guardian_scale",
-            "P": "enchanted_polar_fur",
-            "S": "ravager_scales"
+            "P": "minecraft:prismarine_shard"
+          },
+          "essence_costs": {
+            "WATER": 750
           }
         }
       ],
       "dropped_by": []
     },
     {
-      "id": "hellfire_rod",
-      "name": "Hellfire Rod",
+      "id": "relic_seeker_rod",
+      "name": "Relic Seeker Rod",
       "material": "FISHING_ROD",
-      "rarity": "LEGENDARY",
-      "rarity_rank": 5,
+      "rarity": "EPIC",
+      "rarity_rank": 4,
       "category": "ROD",
-      "required_level": 0,
+      "required_level": 18,
       "upgrade_tier": 0,
-      "lava_capable": false,
+      "lava_capable": true,
       "void_capable": false,
-      "fishing_speed": 15.0,
-      "scc": 15.0,
-      "sea_creature_attack": 80.0,
+      "fishing_speed": 25,
+      "scc": -8,
+      "sea_creature_attack": 0.0,
+      "sea_creature_defense": 0.0,
+      "double_catch": 4,
+      "treasure_bonus": 18,
+      "armor": 0,
+      "toughness": 0,
+      "attack_damage": 0,
+      "description": "",
+      "lore": [],
+      "recipes": [
+        {
+          "id": "relic_seeker_rod",
+          "result": "relic_seeker_rod",
+          "count": 1,
+          "level": 18,
+          "gui_tab": "PURPOSE_RODS",
+          "advancement": "",
+          "recipe_type": "shaped_upgrade",
+          "pattern": [
+            "EHE",
+            "GRG",
+            " C "
+          ],
+          "ingredients": {
+            "E": "minecraft:emerald_block",
+            "H": "tidal_heart",
+            "G": "minecraft:gold_block",
+            "R": "salvager_rod",
+            "C": "minecraft:compass"
+          },
+          "essence_costs": {
+            "WATER": 850
+          }
+        }
+      ],
+      "dropped_by": []
+    },
+    {
+      "id": "midas_reel_rod",
+      "name": "Midas Reel Rod",
+      "material": "FISHING_ROD",
+      "rarity": "EPIC",
+      "rarity_rank": 4,
+      "category": "ROD",
+      "required_level": 20,
+      "upgrade_tier": 0,
+      "lava_capable": true,
+      "void_capable": false,
+      "fishing_speed": 25,
+      "scc": 0.0,
+      "sea_creature_attack": 0.0,
+      "sea_creature_defense": 0.0,
+      "double_catch": 6,
+      "treasure_bonus": 14,
+      "armor": 0,
+      "toughness": 0,
+      "attack_damage": 0,
+      "description": "",
+      "lore": [],
+      "recipes": [
+        {
+          "id": "midas_reel_rod",
+          "result": "midas_reel_rod",
+          "count": 1,
+          "level": 20,
+          "gui_tab": "PURPOSE_RODS",
+          "advancement": "",
+          "recipe_type": "shaped_upgrade",
+          "pattern": [
+            "GHG",
+            "BRB",
+            "EEE"
+          ],
+          "ingredients": {
+            "G": "minecraft:gold_block",
+            "H": "tidal_heart",
+            "B": "minecraft:blaze_rod",
+            "R": "gilded_hook_rod",
+            "E": "minecraft:emerald_block"
+          },
+          "essence_costs": {
+            "WATER": 1050
+          }
+        }
+      ],
+      "dropped_by": []
+    },
+    {
+      "id": "rare_tracker_rod",
+      "name": "Rare Tracker Rod",
+      "material": "FISHING_ROD",
+      "rarity": "EPIC",
+      "rarity_rank": 4,
+      "category": "ROD",
+      "required_level": 20,
+      "upgrade_tier": 0,
+      "lava_capable": true,
+      "void_capable": false,
+      "fishing_speed": 30,
+      "scc": 16,
+      "sea_creature_attack": 35,
+      "sea_creature_defense": 0.0,
       "double_catch": 0.0,
       "treasure_bonus": 0.0,
       "armor": 0,
       "toughness": 0,
       "attack_damage": 0,
-      "description": "A blazing rod balanced between power and control.",
-      "lore": [
-        "A blazing rod balanced between power and control."
-      ],
+      "description": "",
+      "lore": [],
       "recipes": [
         {
-          "id": "hellfire_rod_recipe",
-          "result": "hellfire_rod",
+          "id": "rare_tracker_rod",
+          "result": "rare_tracker_rod",
           "count": 1,
-          "level": 41,
+          "level": 20,
+          "gui_tab": "SPECIALIST_RODS",
           "advancement": "",
-          "recipe_type": "upgrade",
+          "recipe_type": "shaped_upgrade",
           "pattern": [
-            " EC",
-            "SRS",
-            "ME "
+            "DHD",
+            "LRL",
+            "DDD"
           ],
           "ingredients": {
-            "R": "inferno_rod",
-            "S": "enchanted_soul_essence",
-            "E": "ender_fragment",
-            "M": "enchanted_magma_residue",
-            "C": "crimson_heart"
+            "D": "minecraft:diamond",
+            "H": "tidal_heart",
+            "L": "minecraft:lapis_block",
+            "R": "uncommon_hunter_rod"
+          },
+          "essence_costs": {
+            "WATER": 950
+          }
+        }
+      ],
+      "dropped_by": []
+    },
+    {
+      "id": "abyssal_trench_rod",
+      "name": "Abyssal Trench Rod",
+      "material": "FISHING_ROD",
+      "rarity": "EPIC",
+      "rarity_rank": 4,
+      "category": "ROD",
+      "required_level": 22,
+      "upgrade_tier": 0,
+      "lava_capable": false,
+      "void_capable": false,
+      "fishing_speed": 28,
+      "scc": 14,
+      "sea_creature_attack": 40,
+      "sea_creature_defense": 0.0,
+      "double_catch": 0.0,
+      "treasure_bonus": 0.0,
+      "armor": 0,
+      "toughness": 0,
+      "attack_damage": 0,
+      "description": "",
+      "lore": [],
+      "recipes": [
+        {
+          "id": "abyssal_trench_rod",
+          "result": "abyssal_trench_rod",
+          "count": 1,
+          "level": 22,
+          "gui_tab": "SPECIALIST_RODS",
+          "advancement": "",
+          "recipe_type": "shaped_upgrade",
+          "pattern": [
+            "PHP",
+            "SRS",
+            "DDD"
+          ],
+          "ingredients": {
+            "P": "minecraft:prismarine_crystals",
+            "H": "tidal_heart",
+            "S": "minecraft:echo_shard",
+            "R": "neptunes_rod",
+            "D": "minecraft:dark_prismarine"
+          },
+          "essence_costs": {
+            "WATER": 1100
+          }
+        }
+      ],
+      "dropped_by": []
+    },
+    {
+      "id": "glacial_spire_rod",
+      "name": "Glacial Spire Rod",
+      "material": "FISHING_ROD",
+      "rarity": "EPIC",
+      "rarity_rank": 4,
+      "category": "ROD",
+      "required_level": 22,
+      "upgrade_tier": 0,
+      "lava_capable": false,
+      "void_capable": true,
+      "fishing_speed": 28,
+      "scc": 14,
+      "sea_creature_attack": 40,
+      "sea_creature_defense": 0.0,
+      "double_catch": 0.0,
+      "treasure_bonus": 0.0,
+      "armor": 0,
+      "toughness": 0,
+      "attack_damage": 0,
+      "description": "",
+      "lore": [],
+      "recipes": [
+        {
+          "id": "glacial_spire_rod",
+          "result": "glacial_spire_rod",
+          "count": 1,
+          "level": 22,
+          "gui_tab": "SPECIALIST_RODS",
+          "advancement": "",
+          "recipe_type": "shaped_upgrade",
+          "pattern": [
+            "IAI",
+            "SRS",
+            "III"
+          ],
+          "ingredients": {
+            "I": "minecraft:blue_ice",
+            "A": "spectral_anchor",
+            "S": "minecraft:snow_block",
+            "R": "neptunes_rod"
+          },
+          "essence_costs": {
+            "WATER": 1100
+          }
+        }
+      ],
+      "dropped_by": []
+    },
+    {
+      "id": "sunscorched_dune_rod",
+      "name": "Sunscorched Dune Rod",
+      "material": "FISHING_ROD",
+      "rarity": "EPIC",
+      "rarity_rank": 4,
+      "category": "ROD",
+      "required_level": 22,
+      "upgrade_tier": 0,
+      "lava_capable": true,
+      "void_capable": true,
+      "fishing_speed": 28,
+      "scc": 14,
+      "sea_creature_attack": 40,
+      "sea_creature_defense": 0.0,
+      "double_catch": 0.0,
+      "treasure_bonus": 0.0,
+      "armor": 0,
+      "toughness": 0,
+      "attack_damage": 0,
+      "description": "",
+      "lore": [],
+      "recipes": [
+        {
+          "id": "sunscorched_dune_rod",
+          "result": "sunscorched_dune_rod",
+          "count": 1,
+          "level": 22,
+          "gui_tab": "SPECIALIST_RODS",
+          "advancement": "",
+          "recipe_type": "shaped_upgrade",
+          "pattern": [
+            "GAG",
+            "SRS",
+            "CCC"
+          ],
+          "ingredients": {
+            "G": "minecraft:gold_block",
+            "A": "spectral_anchor",
+            "S": "minecraft:red_sandstone",
+            "R": "neptunes_rod",
+            "C": "minecraft:cactus"
+          },
+          "essence_costs": {
+            "WATER": 1100
+          }
+        }
+      ],
+      "dropped_by": []
+    },
+    {
+      "id": "verdant_wilds_rod",
+      "name": "Verdant Wilds Rod",
+      "material": "FISHING_ROD",
+      "rarity": "EPIC",
+      "rarity_rank": 4,
+      "category": "ROD",
+      "required_level": 22,
+      "upgrade_tier": 0,
+      "lava_capable": false,
+      "void_capable": false,
+      "fishing_speed": 28,
+      "scc": 14,
+      "sea_creature_attack": 40,
+      "sea_creature_defense": 0.0,
+      "double_catch": 0.0,
+      "treasure_bonus": 0.0,
+      "armor": 0,
+      "toughness": 0,
+      "attack_damage": 0,
+      "description": "",
+      "lore": [],
+      "recipes": [
+        {
+          "id": "verdant_wilds_rod",
+          "result": "verdant_wilds_rod",
+          "count": 1,
+          "level": 22,
+          "gui_tab": "SPECIALIST_RODS",
+          "advancement": "",
+          "recipe_type": "shaped_upgrade",
+          "pattern": [
+            "MHM",
+            "VRS",
+            "MMM"
+          ],
+          "ingredients": {
+            "M": "minecraft:moss_block",
+            "H": "tidal_heart",
+            "V": "minecraft:vine",
+            "R": "neptunes_rod",
+            "S": "minecraft:slime_block"
+          },
+          "essence_costs": {
+            "WATER": 1100
+          }
+        }
+      ],
+      "dropped_by": []
+    },
+    {
+      "id": "ember_rod",
+      "name": "Ember Rod",
+      "material": "FISHING_ROD",
+      "rarity": "RARE",
+      "rarity_rank": 3,
+      "category": "ROD",
+      "required_level": 24,
+      "upgrade_tier": 0,
+      "lava_capable": true,
+      "void_capable": false,
+      "fishing_speed": 25,
+      "scc": 12,
+      "sea_creature_attack": 40,
+      "sea_creature_defense": 0.0,
+      "double_catch": 3,
+      "treasure_bonus": 2,
+      "armor": 0,
+      "toughness": 0,
+      "attack_damage": 0,
+      "description": "",
+      "lore": [],
+      "recipes": [
+        {
+          "id": "ember_rod",
+          "result": "ember_rod",
+          "count": 1,
+          "level": 24,
+          "gui_tab": "MAIN_RODS",
+          "advancement": "",
+          "recipe_type": "shaped_upgrade",
+          "pattern": [
+            "MBM",
+            "BRB",
+            "MBM"
+          ],
+          "ingredients": {
+            "M": "minecraft:magma_cream",
+            "B": "minecraft:blaze_rod",
+            "R": "shredder"
+          },
+          "essence_costs": {
+            "WATER": 1250
+          }
+        }
+      ],
+      "dropped_by": []
+    },
+    {
+      "id": "serenity_lotus_rod",
+      "name": "Serenity Lotus Rod",
+      "material": "FISHING_ROD",
+      "rarity": "EPIC",
+      "rarity_rank": 4,
+      "category": "ROD",
+      "required_level": 24,
+      "upgrade_tier": 0,
+      "lava_capable": true,
+      "void_capable": false,
+      "fishing_speed": 55,
+      "scc": 0.0,
+      "sea_creature_attack": 0.0,
+      "sea_creature_defense": 0.0,
+      "double_catch": 12,
+      "treasure_bonus": 0.0,
+      "armor": 0,
+      "toughness": 0,
+      "attack_damage": 0,
+      "description": "",
+      "lore": [],
+      "recipes": [
+        {
+          "id": "serenity_lotus_rod",
+          "result": "serenity_lotus_rod",
+          "count": 1,
+          "level": 24,
+          "gui_tab": "PURPOSE_RODS",
+          "advancement": "",
+          "recipe_type": "shaped_upgrade",
+          "pattern": [
+            "PAP",
+            "DRD",
+            "LLL"
+          ],
+          "ingredients": {
+            "P": "minecraft:pink_petals",
+            "A": "spectral_anchor",
+            "D": "minecraft:diamond",
+            "R": "harmony_rod",
+            "L": "minecraft:lily_pad"
+          },
+          "essence_costs": {
+            "WATER": 1100
+          }
+        }
+      ],
+      "dropped_by": []
+    },
+    {
+      "id": "overworld_sovereign_rod",
+      "name": "Overworld Sovereign Rod",
+      "material": "FISHING_ROD",
+      "rarity": "EPIC",
+      "rarity_rank": 4,
+      "category": "ROD",
+      "required_level": 26,
+      "upgrade_tier": 0,
+      "lava_capable": false,
+      "void_capable": false,
+      "fishing_speed": 30,
+      "scc": 16,
+      "sea_creature_attack": 45,
+      "sea_creature_defense": 0.0,
+      "double_catch": 6,
+      "treasure_bonus": 0.0,
+      "armor": 0,
+      "toughness": 0,
+      "attack_damage": 0,
+      "description": "",
+      "lore": [],
+      "recipes": [
+        {
+          "id": "overworld_sovereign_rod",
+          "result": "overworld_sovereign_rod",
+          "count": 1,
+          "level": 26,
+          "gui_tab": "SPECIALIST_RODS",
+          "advancement": "",
+          "recipe_type": "shaped_upgrade",
+          "pattern": [
+            "HAH",
+            "DRD",
+            "CEC"
+          ],
+          "ingredients": {
+            "H": "tidal_heart",
+            "A": "spectral_anchor",
+            "D": "minecraft:diamond_block",
+            "R": "shredder",
+            "C": "minecraft:heart_of_the_sea",
+            "E": "minecraft:echo_shard"
+          },
+          "essence_costs": {
+            "WATER": 1800
+          }
+        }
+      ],
+      "dropped_by": []
+    },
+    {
+      "id": "colossus_scale_rod",
+      "name": "Colossus Scale Rod",
+      "material": "FISHING_ROD",
+      "rarity": "EPIC",
+      "rarity_rank": 4,
+      "category": "ROD",
+      "required_level": 28,
+      "upgrade_tier": 0,
+      "lava_capable": true,
+      "void_capable": false,
+      "fishing_speed": 25,
+      "scc": 12,
+      "sea_creature_attack": 45,
+      "sea_creature_defense": 0.0,
+      "double_catch": 0.0,
+      "treasure_bonus": 0.0,
+      "armor": 0,
+      "toughness": 0,
+      "attack_damage": 0,
+      "description": "",
+      "lore": [],
+      "recipes": [
+        {
+          "id": "colossus_scale_rod",
+          "result": "colossus_scale_rod",
+          "count": 1,
+          "level": 28,
+          "gui_tab": "PURPOSE_RODS",
+          "advancement": "",
+          "recipe_type": "shaped_upgrade",
+          "pattern": [
+            "IHI",
+            "ARA",
+            "III"
+          ],
+          "ingredients": {
+            "I": "minecraft:iron_block",
+            "H": "tidal_heart",
+            "A": "minecraft:anvil",
+            "R": "shredder"
+          },
+          "essence_costs": {
+            "WATER": 1800
+          }
+        }
+      ],
+      "dropped_by": []
+    },
+    {
+      "id": "inferno_rod",
+      "name": "Inferno Rod",
+      "material": "FISHING_ROD",
+      "rarity": "EPIC",
+      "rarity_rank": 4,
+      "category": "ROD",
+      "required_level": 28,
+      "upgrade_tier": 0,
+      "lava_capable": true,
+      "void_capable": false,
+      "fishing_speed": 35,
+      "scc": 16,
+      "sea_creature_attack": 55,
+      "sea_creature_defense": 0.0,
+      "double_catch": 5,
+      "treasure_bonus": 3,
+      "armor": 0,
+      "toughness": 0,
+      "attack_damage": 0,
+      "description": "",
+      "lore": [],
+      "recipes": [
+        {
+          "id": "inferno_rod",
+          "result": "inferno_rod",
+          "count": 1,
+          "level": 28,
+          "gui_tab": "MAIN_RODS",
+          "advancement": "",
+          "recipe_type": "shaped_upgrade",
+          "pattern": [
+            "NCN",
+            "GRG",
+            "BBB"
+          ],
+          "ingredients": {
+            "N": "minecraft:netherite_scrap",
+            "C": "infernal_ember_core",
+            "G": "minecraft:ghast_tear",
+            "R": "ember_rod",
+            "B": "minecraft:blaze_powder"
+          },
+          "essence_costs": {
+            "MAGMA": 1200
+          }
+        }
+      ],
+      "dropped_by": []
+    },
+    {
+      "id": "tempest_eclipse_rod",
+      "name": "Tempest Eclipse Rod",
+      "material": "FISHING_ROD",
+      "rarity": "EPIC",
+      "rarity_rank": 4,
+      "category": "ROD",
+      "required_level": 30,
+      "upgrade_tier": 0,
+      "lava_capable": true,
+      "void_capable": false,
+      "fishing_speed": 30,
+      "scc": 14,
+      "sea_creature_attack": 50,
+      "sea_creature_defense": 0.0,
+      "double_catch": 0.0,
+      "treasure_bonus": 0.0,
+      "armor": 0,
+      "toughness": 0,
+      "attack_damage": 0,
+      "description": "",
+      "lore": [],
+      "recipes": [
+        {
+          "id": "tempest_eclipse_rod",
+          "result": "tempest_eclipse_rod",
+          "count": 1,
+          "level": 30,
+          "gui_tab": "PURPOSE_RODS",
+          "advancement": "",
+          "recipe_type": "shaped_upgrade",
+          "pattern": [
+            "CAC",
+            "LRL",
+            "CBC"
+          ],
+          "ingredients": {
+            "C": "minecraft:clock",
+            "A": "spectral_anchor",
+            "L": "minecraft:lightning_rod",
+            "R": "shredder",
+            "B": "minecraft:breeze_rod"
+          },
+          "essence_costs": {
+            "WATER": 2000
           }
         }
       ],
@@ -11720,87 +12469,295 @@ window.FISHING_WIKI_DATA = {
       "rarity": "LEGENDARY",
       "rarity_rank": 5,
       "category": "ROD",
-      "required_level": 0,
+      "required_level": 30,
       "upgrade_tier": 0,
-      "lava_capable": false,
+      "lava_capable": true,
       "void_capable": false,
-      "fishing_speed": 20.0,
-      "scc": 20.0,
-      "sea_creature_attack": 100.0,
-      "double_catch": 0.0,
-      "treasure_bonus": 0.0,
+      "fishing_speed": 42,
+      "scc": 22,
+      "sea_creature_attack": 85,
+      "sea_creature_defense": 0.0,
+      "double_catch": 10,
+      "treasure_bonus": 6,
       "armor": 0,
       "toughness": 0,
       "attack_damage": 0,
-      "description": "The ultimate rod, forged from beasts of legend.",
-      "lore": [
-        "The ultimate rod, forged from beasts of legend."
-      ],
+      "description": "",
+      "lore": [],
       "recipes": [
         {
-          "id": "leviathan_recipe",
+          "id": "leviathan",
           "result": "leviathan",
           "count": 1,
-          "level": 35,
+          "level": 30,
+          "gui_tab": "MAIN_RODS",
           "advancement": "",
-          "recipe_type": "upgrade",
+          "recipe_type": "legendary_forge",
           "pattern": [
-            "PIT",
-            " HI",
-            "P P"
+            "P P",
+            "CTC",
+            " S "
           ],
           "ingredients": {
-            "H": "shredder",
-            "P": "beast_scale",
-            "T": "kings_crown",
-            "I": "enchanted_ironclad_plate"
+            "P": "poseidons_pearl",
+            "C": "minecraft:conduit",
+            "T": "minecraft:trident",
+            "S": "minecraft:sponge"
+          },
+          "essence_costs": {
+            "WATER": 2800
           }
         }
       ],
       "dropped_by": []
     },
     {
-      "id": "volcanic_rod",
-      "name": "Volcanic Rod",
+      "id": "abyssal_predator_rod",
+      "name": "Abyssal Predator Rod",
       "material": "FISHING_ROD",
-      "rarity": "LEGENDARY",
-      "rarity_rank": 5,
+      "rarity": "EPIC",
+      "rarity_rank": 4,
       "category": "ROD",
-      "required_level": 0,
+      "required_level": 32,
       "upgrade_tier": 0,
-      "lava_capable": false,
-      "void_capable": false,
-      "fishing_speed": 25.0,
-      "scc": 30.0,
-      "sea_creature_attack": 150.0,
+      "lava_capable": true,
+      "void_capable": true,
+      "fishing_speed": 35,
+      "scc": 15,
+      "sea_creature_attack": 70,
+      "sea_creature_defense": 0.0,
       "double_catch": 0.0,
       "treasure_bonus": 0.0,
       "armor": 0,
       "toughness": 0,
       "attack_damage": 0,
-      "description": "Forged from the volcanic core itself.",
-      "lore": [
-        "Forged from the volcanic core itself."
-      ],
+      "description": "",
+      "lore": [],
       "recipes": [
         {
-          "id": "volcanic_rod_recipe",
-          "result": "volcanic_rod",
+          "id": "abyssal_predator_rod",
+          "result": "abyssal_predator_rod",
           "count": 1,
-          "level": 45,
+          "level": 32,
+          "gui_tab": "PURPOSE_RODS",
           "advancement": "",
-          "recipe_type": "upgrade",
+          "recipe_type": "shaped_upgrade",
           "pattern": [
-            "VCB",
-            "CRC",
-            "SCV"
+            "HNH",
+            "TRT",
+            "HNH"
           ],
           "ingredients": {
-            "R": "hellfire_rod",
-            "V": "volcanic_core",
-            "B": "enchanted_basalt_shell",
-            "C": "enchanted_crimson_scale",
-            "S": "cinder_sigil"
+            "H": "crimson_abyss_heart",
+            "N": "minecraft:netherite_ingot",
+            "T": "minecraft:trident",
+            "R": "shredder"
+          },
+          "essence_costs": {
+            "WATER": 1800,
+            "MAGMA": 1800
+          }
+        }
+      ],
+      "dropped_by": []
+    },
+    {
+      "id": "epic_stalker_rod",
+      "name": "Epic Stalker Rod",
+      "material": "FISHING_ROD",
+      "rarity": "EPIC",
+      "rarity_rank": 4,
+      "category": "ROD",
+      "required_level": 32,
+      "upgrade_tier": 0,
+      "lava_capable": true,
+      "void_capable": true,
+      "fishing_speed": 40,
+      "scc": 22,
+      "sea_creature_attack": 60,
+      "sea_creature_defense": 0.0,
+      "double_catch": 0.0,
+      "treasure_bonus": 0.0,
+      "armor": 0,
+      "toughness": 0,
+      "attack_damage": 0,
+      "description": "",
+      "lore": [],
+      "recipes": [
+        {
+          "id": "epic_stalker_rod",
+          "result": "epic_stalker_rod",
+          "count": 1,
+          "level": 32,
+          "gui_tab": "SPECIALIST_RODS",
+          "advancement": "",
+          "recipe_type": "shaped_upgrade",
+          "pattern": [
+            "ACI",
+            "PRP",
+            "NEN"
+          ],
+          "ingredients": {
+            "A": "spectral_anchor",
+            "C": "infernal_ember_core",
+            "I": "minecraft:amethyst_block",
+            "P": "minecraft:ender_pearl",
+            "R": "rare_tracker_rod",
+            "N": "minecraft:netherite_scrap",
+            "E": "minecraft:echo_shard"
+          },
+          "essence_costs": {
+            "WATER": 1200,
+            "MAGMA": 1600
+          }
+        }
+      ],
+      "dropped_by": []
+    },
+    {
+      "id": "soul_harvester_rod",
+      "name": "Soul Harvester Rod",
+      "material": "FISHING_ROD",
+      "rarity": "EPIC",
+      "rarity_rank": 4,
+      "category": "ROD",
+      "required_level": 32,
+      "upgrade_tier": 0,
+      "lava_capable": true,
+      "void_capable": true,
+      "fishing_speed": 30,
+      "scc": 18,
+      "sea_creature_attack": 55,
+      "sea_creature_defense": 0.0,
+      "double_catch": 0.0,
+      "treasure_bonus": 0.0,
+      "armor": 0,
+      "toughness": 0,
+      "attack_damage": 0,
+      "description": "",
+      "lore": [],
+      "recipes": [
+        {
+          "id": "soul_harvester_rod",
+          "result": "soul_harvester_rod",
+          "count": 1,
+          "level": 32,
+          "gui_tab": "PURPOSE_RODS",
+          "advancement": "",
+          "recipe_type": "shaped_upgrade",
+          "pattern": [
+            "SCS",
+            "ERE",
+            "SSS"
+          ],
+          "ingredients": {
+            "S": "minecraft:soul_lantern",
+            "C": "infernal_ember_core",
+            "E": "minecraft:echo_shard",
+            "R": "inferno_rod"
+          },
+          "essence_costs": {
+            "MAGMA": 2200
+          }
+        }
+      ],
+      "dropped_by": []
+    },
+    {
+      "id": "eldorado_rod",
+      "name": "El Dorado Rod",
+      "material": "FISHING_ROD",
+      "rarity": "LEGENDARY",
+      "rarity_rank": 5,
+      "category": "ROD",
+      "required_level": 32,
+      "upgrade_tier": 0,
+      "lava_capable": true,
+      "void_capable": true,
+      "fishing_speed": 45,
+      "scc": -10,
+      "sea_creature_attack": 0.0,
+      "sea_creature_defense": 0.0,
+      "double_catch": 10,
+      "treasure_bonus": 24,
+      "armor": 0,
+      "toughness": 0,
+      "attack_damage": 0,
+      "description": "",
+      "lore": [],
+      "recipes": [
+        {
+          "id": "eldorado_rod",
+          "result": "eldorado_rod",
+          "count": 1,
+          "level": 32,
+          "gui_tab": "PURPOSE_RODS",
+          "advancement": "",
+          "recipe_type": "legendary_forge",
+          "pattern": [
+            "GPG",
+            "E*E",
+            "GBG"
+          ],
+          "ingredients": {
+            "G": "minecraft:gold_block",
+            "P": "poseidons_pearl",
+            "E": "minecraft:emerald_block",
+            "*": "minecraft:totem_of_undying",
+            "B": "minecraft:bell"
+          },
+          "essence_costs": {
+            "WATER": 3600
+          }
+        }
+      ],
+      "dropped_by": []
+    },
+    {
+      "id": "hellfire_rod",
+      "name": "Hellfire Rod",
+      "material": "FISHING_ROD",
+      "rarity": "EPIC",
+      "rarity_rank": 4,
+      "category": "ROD",
+      "required_level": 33,
+      "upgrade_tier": 0,
+      "lava_capable": true,
+      "void_capable": false,
+      "fishing_speed": 45,
+      "scc": 20,
+      "sea_creature_attack": 70,
+      "sea_creature_defense": 0.0,
+      "double_catch": 8,
+      "treasure_bonus": 4,
+      "armor": 0,
+      "toughness": 0,
+      "attack_damage": 0,
+      "description": "",
+      "lore": [],
+      "recipes": [
+        {
+          "id": "hellfire_rod",
+          "result": "hellfire_rod",
+          "count": 1,
+          "level": 33,
+          "gui_tab": "MAIN_RODS",
+          "advancement": "",
+          "recipe_type": "shaped_upgrade",
+          "pattern": [
+            "NHN",
+            "SRS",
+            "MMM"
+          ],
+          "ingredients": {
+            "N": "minecraft:netherite_ingot",
+            "H": "crimson_abyss_heart",
+            "S": "minecraft:wither_skeleton_skull",
+            "R": "inferno_rod",
+            "M": "minecraft:magma_block"
+          },
+          "essence_costs": {
+            "MAGMA": 3000
           }
         }
       ],
@@ -11813,36 +12770,251 @@ window.FISHING_WIKI_DATA = {
       "rarity": "EPIC",
       "rarity_rank": 4,
       "category": "ROD",
-      "required_level": 35,
+      "required_level": 34,
       "upgrade_tier": 0,
       "lava_capable": true,
       "void_capable": true,
-      "fishing_speed": 45.0,
-      "scc": 10.0,
+      "fishing_speed": 50,
+      "scc": 22,
+      "sea_creature_attack": 75,
+      "sea_creature_defense": 0.0,
+      "double_catch": 8,
+      "treasure_bonus": 5,
+      "armor": 0,
+      "toughness": 0,
+      "attack_damage": 0,
+      "description": "",
+      "lore": [],
+      "recipes": [
+        {
+          "id": "void_walker_rod",
+          "result": "void_walker_rod",
+          "count": 1,
+          "level": 34,
+          "gui_tab": "MAIN_RODS",
+          "advancement": "",
+          "recipe_type": "shaped_upgrade",
+          "pattern": [
+            "EHE",
+            "SRS",
+            "CXC"
+          ],
+          "ingredients": {
+            "E": "minecraft:ender_eye",
+            "H": "crimson_abyss_heart",
+            "S": "minecraft:shulker_shell",
+            "R": "inferno_rod",
+            "C": "minecraft:popped_chorus_fruit",
+            "X": "minecraft:echo_shard"
+          },
+          "essence_costs": {
+            "MAGMA": 1400,
+            "VOID": 900
+          }
+        }
+      ],
+      "dropped_by": []
+    },
+    {
+      "id": "sovereign_treasury_rod",
+      "name": "Sovereign Treasury Rod",
+      "material": "FISHING_ROD",
+      "rarity": "LEGENDARY",
+      "rarity_rank": 5,
+      "category": "ROD",
+      "required_level": 34,
+      "upgrade_tier": 0,
+      "lava_capable": true,
+      "void_capable": true,
+      "fishing_speed": 45,
+      "scc": 0.0,
       "sea_creature_attack": 0.0,
-      "double_catch": 5.0,
+      "sea_creature_defense": 0.0,
+      "double_catch": 12,
+      "treasure_bonus": 18,
+      "armor": 0,
+      "toughness": 0,
+      "attack_damage": 0,
+      "description": "",
+      "lore": [],
+      "recipes": [
+        {
+          "id": "sovereign_treasury_rod",
+          "result": "sovereign_treasury_rod",
+          "count": 1,
+          "level": 34,
+          "gui_tab": "PURPOSE_RODS",
+          "advancement": "",
+          "recipe_type": "legendary_forge",
+          "pattern": [
+            "PVG",
+            "E*E",
+            "GNG"
+          ],
+          "ingredients": {
+            "P": "poseidons_pearl",
+            "V": "volcanic_sovereign_core",
+            "G": "minecraft:gold_block",
+            "E": "minecraft:emerald_block",
+            "*": "minecraft:nether_star",
+            "N": "minecraft:netherite_ingot"
+          },
+          "essence_costs": {
+            "WATER": 3000,
+            "MAGMA": 3000
+          }
+        }
+      ],
+      "dropped_by": []
+    },
+    {
+      "id": "nether_cataclysm_rod",
+      "name": "Nether Cataclysm Rod",
+      "material": "FISHING_ROD",
+      "rarity": "LEGENDARY",
+      "rarity_rank": 5,
+      "category": "ROD",
+      "required_level": 35,
+      "upgrade_tier": 0,
+      "lava_capable": true,
+      "void_capable": false,
+      "fishing_speed": 45,
+      "scc": 22,
+      "sea_creature_attack": 85,
+      "sea_creature_defense": 0.0,
+      "double_catch": 10,
       "treasure_bonus": 0.0,
       "armor": 0,
       "toughness": 0,
       "attack_damage": 0,
-      "description": "Capable of fishing in Water, Lava, and the End Void. Requires Fishing Level 35.",
-      "lore": [
-        "Capable of fishing in Water, Lava, and the End Void.",
-        "Requires Fishing Level 35."
-      ],
+      "description": "",
+      "lore": [],
       "recipes": [
         {
-          "id": "void_walker_rod_recipe",
-          "result": "void_walker_rod",
+          "id": "nether_cataclysm_rod",
+          "result": "nether_cataclysm_rod",
           "count": 1,
           "level": 35,
+          "gui_tab": "SPECIALIST_RODS",
           "advancement": "",
-          "recipe_type": "shaped",
-          "pattern": [],
+          "recipe_type": "legendary_forge",
+          "pattern": [
+            "VHV",
+            "B*B",
+            "MNM"
+          ],
           "ingredients": {
-            "void_scale": 8,
-            "ender_fragment": 4,
-            "abyssal_pearl": 2
+            "V": "volcanic_sovereign_core",
+            "H": "crimson_abyss_heart",
+            "B": "minecraft:blaze_rod",
+            "*": "minecraft:nether_star",
+            "M": "minecraft:magma_block",
+            "N": "minecraft:netherite_ingot"
+          },
+          "essence_costs": {
+            "MAGMA": 5200
+          }
+        }
+      ],
+      "dropped_by": []
+    },
+    {
+      "id": "volcanic_rod",
+      "name": "Volcanic Rod",
+      "material": "FISHING_ROD",
+      "rarity": "LEGENDARY",
+      "rarity_rank": 5,
+      "category": "ROD",
+      "required_level": 38,
+      "upgrade_tier": 0,
+      "lava_capable": true,
+      "void_capable": false,
+      "fishing_speed": 60,
+      "scc": 26,
+      "sea_creature_attack": 105,
+      "sea_creature_defense": 0.0,
+      "double_catch": 12,
+      "treasure_bonus": 6,
+      "armor": 0,
+      "toughness": 0,
+      "attack_damage": 0,
+      "description": "",
+      "lore": [],
+      "recipes": [
+        {
+          "id": "volcanic_rod",
+          "result": "volcanic_rod",
+          "count": 1,
+          "level": 38,
+          "gui_tab": "MAIN_RODS",
+          "advancement": "",
+          "recipe_type": "legendary_forge",
+          "pattern": [
+            "VNV",
+            "B*B",
+            "NVN"
+          ],
+          "ingredients": {
+            "V": "volcanic_sovereign_core",
+            "N": "minecraft:netherite_ingot",
+            "B": "minecraft:blaze_rod",
+            "*": "minecraft:nether_star"
+          },
+          "essence_costs": {
+            "MAGMA": 6500
+          }
+        }
+      ],
+      "dropped_by": []
+    },
+    {
+      "id": "legendary_beckoner_rod",
+      "name": "Legendary Beckoner",
+      "material": "FISHING_ROD",
+      "rarity": "LEGENDARY",
+      "rarity_rank": 5,
+      "category": "ROD",
+      "required_level": 42,
+      "upgrade_tier": 0,
+      "lava_capable": true,
+      "void_capable": true,
+      "fishing_speed": 55,
+      "scc": 26,
+      "sea_creature_attack": 90,
+      "sea_creature_defense": 0.0,
+      "double_catch": 0.0,
+      "treasure_bonus": 0.0,
+      "armor": 0,
+      "toughness": 0,
+      "attack_damage": 0,
+      "description": "",
+      "lore": [],
+      "recipes": [
+        {
+          "id": "legendary_beckoner_rod",
+          "result": "legendary_beckoner_rod",
+          "count": 1,
+          "level": 42,
+          "gui_tab": "SPECIALIST_RODS",
+          "advancement": "",
+          "recipe_type": "legendary_forge",
+          "pattern": [
+            "PVC",
+            "S*S",
+            "NNN"
+          ],
+          "ingredients": {
+            "P": "poseidons_pearl",
+            "V": "volcanic_sovereign_core",
+            "C": "cosmic_singularity",
+            "S": "abyssal_void_shard",
+            "*": "minecraft:nether_star",
+            "N": "minecraft:netherite_ingot"
+          },
+          "essence_costs": {
+            "WATER": 3000,
+            "MAGMA": 3500,
+            "VOID": 5000
           }
         }
       ],
@@ -11855,37 +13027,599 @@ window.FISHING_WIKI_DATA = {
       "rarity": "LEGENDARY",
       "rarity_rank": 5,
       "category": "ROD",
+      "required_level": 42,
+      "upgrade_tier": 0,
+      "lava_capable": true,
+      "void_capable": true,
+      "fishing_speed": 75,
+      "scc": 30,
+      "sea_creature_attack": 125,
+      "sea_creature_defense": 0.0,
+      "double_catch": 15,
+      "treasure_bonus": 10,
+      "armor": 0,
+      "toughness": 0,
+      "attack_damage": 0,
+      "description": "",
+      "lore": [],
+      "recipes": [
+        {
+          "id": "starlight_sovereign_rod",
+          "result": "starlight_sovereign_rod",
+          "count": 1,
+          "level": 42,
+          "gui_tab": "MAIN_RODS",
+          "advancement": "",
+          "recipe_type": "legendary_forge",
+          "pattern": [
+            "C*C",
+            "EDE",
+            "C*C"
+          ],
+          "ingredients": {
+            "C": "cosmic_singularity",
+            "*": "minecraft:nether_star",
+            "E": "minecraft:end_crystal",
+            "D": "minecraft:dragon_breath"
+          },
+          "essence_costs": {
+            "VOID": 9500
+          }
+        }
+      ],
+      "dropped_by": []
+    },
+    {
+      "id": "end_singularity_rod",
+      "name": "End Singularity Rod",
+      "material": "FISHING_ROD",
+      "rarity": "LEGENDARY",
+      "rarity_rank": 5,
+      "category": "ROD",
       "required_level": 45,
       "upgrade_tier": 0,
       "lava_capable": true,
       "void_capable": true,
-      "fishing_speed": 70.0,
-      "scc": 18.0,
-      "sea_creature_attack": 0.0,
-      "double_catch": 12.0,
-      "treasure_bonus": 8.0,
+      "fishing_speed": 55,
+      "scc": 26,
+      "sea_creature_attack": 105,
+      "sea_creature_defense": 0.0,
+      "double_catch": 12,
+      "treasure_bonus": 0.0,
       "armor": 0,
       "toughness": 0,
       "attack_damage": 0,
-      "description": "The pinnacle of cosmic angling across all dimensions. Requires Fishing Level 45.",
+      "description": "",
+      "lore": [],
+      "recipes": [
+        {
+          "id": "end_singularity_rod",
+          "result": "end_singularity_rod",
+          "count": 1,
+          "level": 45,
+          "gui_tab": "SPECIALIST_RODS",
+          "advancement": "",
+          "recipe_type": "legendary_forge",
+          "pattern": [
+            "CSC",
+            "E*E",
+            "DXD"
+          ],
+          "ingredients": {
+            "C": "cosmic_singularity",
+            "S": "abyssal_void_shard",
+            "E": "minecraft:end_crystal",
+            "*": "minecraft:nether_star",
+            "D": "minecraft:dragon_breath",
+            "X": "minecraft:echo_shard"
+          },
+          "essence_costs": {
+            "VOID": 8500
+          }
+        }
+      ],
+      "dropped_by": []
+    },
+    {
+      "id": "fish_bucket",
+      "name": "Fish Bucket",
+      "material": "WATER_BUCKET",
+      "rarity": "COMMON",
+      "rarity_rank": 1,
+      "category": "UTILITY",
+      "required_level": 0,
+      "upgrade_tier": 0,
+      "lava_capable": false,
+      "void_capable": false,
+      "fishing_speed": 0.0,
+      "scc": 0.0,
+      "sea_creature_attack": 0.0,
+      "sea_creature_defense": 0.0,
+      "double_catch": 0.0,
+      "treasure_bonus": 0.0,
+      "armor": 0,
+      "toughness": 0,
+      "attack_damage": 0,
+      "description": "A bucket used for catching fish. Right-click on water to catch nearby fish!",
       "lore": [
-        "The pinnacle of cosmic angling across all dimensions.",
-        "Requires Fishing Level 45."
+        "A bucket used for catching fish.",
+        "Right-click on water to catch nearby fish!"
+      ],
+      "recipes": [],
+      "dropped_by": []
+    },
+    {
+      "id": "fishing_journal",
+      "name": "Fishing Journal",
+      "material": "BOOK",
+      "rarity": "COMMON",
+      "rarity_rank": 1,
+      "category": "UTILITY",
+      "required_level": 0,
+      "upgrade_tier": 0,
+      "lava_capable": false,
+      "void_capable": false,
+      "fishing_speed": 0.0,
+      "scc": 0.0,
+      "sea_creature_attack": 0.0,
+      "sea_creature_defense": 0.0,
+      "double_catch": 0.0,
+      "treasure_bonus": 0.0,
+      "armor": 0,
+      "toughness": 0,
+      "attack_damage": 0,
+      "description": "A record of your fishing discoveries. Right-click to open Encyclopedia.",
+      "lore": [
+        "A record of your fishing discoveries.",
+        "Right-click to open Encyclopedia."
       ],
       "recipes": [
         {
-          "id": "starlight_sovereign_rod_recipe",
-          "result": "starlight_sovereign_rod",
+          "id": "fishing_journal",
+          "result": "fishing_journal",
           "count": 1,
-          "level": 45,
+          "level": 1,
+          "gui_tab": "UTILITY",
           "advancement": "",
-          "recipe_type": "upgrade",
-          "pattern": [],
+          "recipe_type": "shaped_upgrade",
+          "pattern": [
+            "   ",
+            " CB",
+            "   "
+          ],
           "ingredients": {
-            "void_walker_rod": 1,
-            "void_core": 2,
-            "starlight_relic": 1,
-            "abyssal_pearl": 4
+            "C": "minecraft:cod",
+            "B": "minecraft:book"
+          },
+          "essence_costs": {
+            "WATER": 25
+          }
+        }
+      ],
+      "dropped_by": []
+    },
+    {
+      "id": "frost_salve",
+      "name": "Frost Salve",
+      "material": "SNOWBALL",
+      "rarity": "UNCOMMON",
+      "rarity_rank": 2,
+      "category": "UTILITY",
+      "required_level": 0,
+      "upgrade_tier": 0,
+      "lava_capable": false,
+      "void_capable": false,
+      "fishing_speed": 0.0,
+      "scc": 0.0,
+      "sea_creature_attack": 0.0,
+      "sea_creature_defense": 0.0,
+      "double_catch": 0.0,
+      "treasure_bonus": 0.0,
+      "armor": 0,
+      "toughness": 0,
+      "attack_damage": 0,
+      "description": "Right-click to reduce heat by 25. Consumed on use.",
+      "lore": [
+        "Right-click to reduce heat by 25.",
+        "Consumed on use."
+      ],
+      "recipes": [
+        {
+          "id": "frost_salve",
+          "result": "frost_salve",
+          "count": 4,
+          "level": 27,
+          "gui_tab": "UTILITY",
+          "advancement": "",
+          "recipe_type": "shaped_upgrade",
+          "pattern": [
+            " S ",
+            "SBS",
+            " S "
+          ],
+          "ingredients": {
+            "S": "minecraft:snowball",
+            "B": "minecraft:blue_ice"
+          },
+          "essence_costs": {
+            "WATER": 80
+          }
+        }
+      ],
+      "dropped_by": []
+    },
+    {
+      "id": "arcane_formula",
+      "name": "Arcane Swamp Formula",
+      "material": "PAPER",
+      "rarity": "RARE",
+      "rarity_rank": 3,
+      "category": "UTILITY",
+      "required_level": 0,
+      "upgrade_tier": 0,
+      "lava_capable": false,
+      "void_capable": false,
+      "fishing_speed": 0.0,
+      "scc": 0.0,
+      "sea_creature_attack": 0.0,
+      "sea_creature_defense": 0.0,
+      "double_catch": 0.0,
+      "treasure_bonus": 0.0,
+      "armor": 0,
+      "toughness": 0,
+      "attack_damage": 0,
+      "description": "Right-click to study and gain +150 Fishing XP.",
+      "lore": [
+        "Dropped by Swamp Hag.",
+        "Consumed on use."
+      ],
+      "recipes": [],
+      "dropped_by": [
+        {
+          "mob_id": "witch",
+          "mob_name": "Swamp Hag",
+          "rarity": "RARE",
+          "chance": 100.0
+        }
+      ]
+    },
+    {
+      "id": "battle_totem_1",
+      "name": "Battle Totem I",
+      "material": "PLAYER_HEAD",
+      "rarity": "RARE",
+      "rarity_rank": 3,
+      "category": "UTILITY",
+      "required_level": 0,
+      "upgrade_tier": 0,
+      "lava_capable": false,
+      "void_capable": false,
+      "fishing_speed": 0.0,
+      "scc": 0.0,
+      "sea_creature_attack": 0.0,
+      "sea_creature_defense": 0.0,
+      "double_catch": 0.0,
+      "treasure_bonus": 0.0,
+      "armor": 0,
+      "toughness": 0,
+      "attack_damage": 0,
+      "description": "Place to grant nearby players +1 Sea Creature Attack Modifier within 10 blocks.",
+      "lore": [
+        "Place to grant nearby players",
+        "+1 Sea Creature Attack Modifier within 10 blocks."
+      ],
+      "recipes": [
+        {
+          "id": "battle_totem_1",
+          "result": "battle_totem_1",
+          "count": 1,
+          "level": 12,
+          "gui_tab": "UTILITY",
+          "advancement": "",
+          "recipe_type": "shaped_upgrade",
+          "pattern": [
+            " I ",
+            "ICI",
+            " I "
+          ],
+          "ingredients": {
+            "I": "minecraft:iron_block",
+            "C": "minecraft:conduit"
+          },
+          "essence_costs": {
+            "WATER": 450
+          }
+        }
+      ],
+      "dropped_by": []
+    },
+    {
+      "id": "display_case",
+      "name": "Display Case",
+      "material": "GLASS",
+      "rarity": "RARE",
+      "rarity_rank": 3,
+      "category": "UTILITY",
+      "required_level": 0,
+      "upgrade_tier": 0,
+      "lava_capable": false,
+      "void_capable": false,
+      "fishing_speed": 0.0,
+      "scc": 0.0,
+      "sea_creature_attack": 0.0,
+      "sea_creature_defense": 0.0,
+      "double_catch": 0.0,
+      "treasure_bonus": 0.0,
+      "armor": 0,
+      "toughness": 0,
+      "attack_damage": 0,
+      "description": "Place to display an item inside. Right-click with an item to place it. Right-click again to swap.",
+      "lore": [
+        "Place to display an item inside.",
+        "Right-click with an item to place it.",
+        "Right-click again to swap."
+      ],
+      "recipes": [],
+      "dropped_by": []
+    },
+    {
+      "id": "magma_filter",
+      "name": "Magma Filter",
+      "material": "BREWING_STAND",
+      "rarity": "RARE",
+      "rarity_rank": 3,
+      "category": "UTILITY",
+      "required_level": 0,
+      "upgrade_tier": 0,
+      "lava_capable": false,
+      "void_capable": false,
+      "fishing_speed": 0.0,
+      "scc": 0.0,
+      "sea_creature_attack": 0.0,
+      "sea_creature_defense": 0.0,
+      "double_catch": 0.0,
+      "treasure_bonus": 0.0,
+      "armor": 0,
+      "toughness": 0,
+      "attack_damage": 0,
+      "description": "Right-click to reduce heat by 50. Grants heat resistance for 300s. Consumed on use.",
+      "lore": [
+        "Right-click to reduce heat by 50.",
+        "Grants heat resistance for 300s.",
+        "Consumed on use."
+      ],
+      "recipes": [
+        {
+          "id": "magma_filter",
+          "result": "magma_filter",
+          "count": 2,
+          "level": 29,
+          "gui_tab": "UTILITY",
+          "advancement": "",
+          "recipe_type": "shaped_upgrade",
+          "pattern": [
+            " B ",
+            "PGP",
+            " B "
+          ],
+          "ingredients": {
+            "B": "minecraft:blue_ice",
+            "P": "minecraft:blaze_powder",
+            "G": "minecraft:glass_bottle"
+          },
+          "essence_costs": {
+            "MAGMA": 140
+          }
+        }
+      ],
+      "dropped_by": []
+    },
+    {
+      "id": "battle_totem_2",
+      "name": "Battle Totem II",
+      "material": "PLAYER_HEAD",
+      "rarity": "EPIC",
+      "rarity_rank": 4,
+      "category": "UTILITY",
+      "required_level": 0,
+      "upgrade_tier": 0,
+      "lava_capable": false,
+      "void_capable": false,
+      "fishing_speed": 0.0,
+      "scc": 0.0,
+      "sea_creature_attack": 0.0,
+      "sea_creature_defense": 0.0,
+      "double_catch": 0.0,
+      "treasure_bonus": 0.0,
+      "armor": 0,
+      "toughness": 0,
+      "attack_damage": 0,
+      "description": "Place to grant nearby players +2 Sea Creature Attack Modifier within 10 blocks.",
+      "lore": [
+        "Place to grant nearby players",
+        "+2 Sea Creature Attack Modifier within 10 blocks."
+      ],
+      "recipes": [
+        {
+          "id": "battle_totem_2",
+          "result": "battle_totem_2",
+          "count": 1,
+          "level": 26,
+          "gui_tab": "UTILITY",
+          "advancement": "",
+          "recipe_type": "shaped_upgrade",
+          "pattern": [
+            "BDB",
+            "BTB",
+            " B "
+          ],
+          "ingredients": {
+            "B": "minecraft:blaze_rod",
+            "D": "minecraft:diamond_block",
+            "T": "battle_totem_1"
+          },
+          "essence_costs": {
+            "MAGMA": 550
+          }
+        }
+      ],
+      "dropped_by": []
+    },
+    {
+      "id": "upgrade_bench",
+      "name": "Upgrade Bench",
+      "material": "CRAFTER",
+      "rarity": "EPIC",
+      "rarity_rank": 4,
+      "category": "UTILITY",
+      "required_level": 0,
+      "upgrade_tier": 0,
+      "lava_capable": false,
+      "void_capable": false,
+      "fishing_speed": 0.0,
+      "scc": 0.0,
+      "sea_creature_attack": 0.0,
+      "sea_creature_defense": 0.0,
+      "double_catch": 0.0,
+      "treasure_bonus": 0.0,
+      "armor": 0,
+      "toughness": 0,
+      "attack_damage": 0,
+      "description": "Place to open the Upgrade Gear menu. Requires Fishing Level 20 to use.",
+      "lore": [
+        "Place to open the Upgrade Gear menu.",
+        "Requires Fishing Level 20 to use."
+      ],
+      "recipes": [],
+      "dropped_by": []
+    },
+    {
+      "id": "battle_totem_3",
+      "name": "Battle Totem III",
+      "material": "PLAYER_HEAD",
+      "rarity": "LEGENDARY",
+      "rarity_rank": 5,
+      "category": "UTILITY",
+      "required_level": 0,
+      "upgrade_tier": 0,
+      "lava_capable": false,
+      "void_capable": false,
+      "fishing_speed": 0.0,
+      "scc": 0.0,
+      "sea_creature_attack": 0.0,
+      "sea_creature_defense": 0.0,
+      "double_catch": 0.0,
+      "treasure_bonus": 0.0,
+      "armor": 0,
+      "toughness": 0,
+      "attack_damage": 0,
+      "description": "Place to grant nearby players +3 Sea Creature Attack Modifier within 10 blocks.",
+      "lore": [
+        "Place to grant nearby players",
+        "+3 Sea Creature Attack Modifier within 10 blocks."
+      ],
+      "recipes": [
+        {
+          "id": "battle_totem_3",
+          "result": "battle_totem_3",
+          "count": 1,
+          "level": 38,
+          "gui_tab": "UTILITY",
+          "advancement": "",
+          "recipe_type": "shaped_upgrade",
+          "pattern": [
+            "N*N",
+            "STS",
+            " N "
+          ],
+          "ingredients": {
+            "N": "minecraft:netherite_ingot",
+            "*": "minecraft:nether_star",
+            "S": "abyssal_void_shard",
+            "T": "battle_totem_2"
+          },
+          "essence_costs": {
+            "VOID": 1800
+          }
+        }
+      ],
+      "dropped_by": []
+    },
+    {
+      "id": "netherite_relic",
+      "name": "Netherite Gladiator Statue",
+      "material": "NETHERITE_BLOCK",
+      "rarity": "LEGENDARY",
+      "rarity_rank": 5,
+      "category": "UTILITY",
+      "required_level": 0,
+      "upgrade_tier": 0,
+      "lava_capable": false,
+      "void_capable": false,
+      "fishing_speed": 0.0,
+      "scc": 0.0,
+      "sea_creature_attack": 0.0,
+      "sea_creature_defense": 0.0,
+      "double_catch": 0.0,
+      "treasure_bonus": 0.0,
+      "armor": 0,
+      "toughness": 0,
+      "attack_damage": 0,
+      "description": "A majestic statue depicting a legendary gladiator. Place to display this imposing monument.",
+      "lore": [
+        "A majestic statue depicting a legendary gladiator.",
+        "Place to display this imposing monument."
+      ],
+      "recipes": [],
+      "dropped_by": []
+    },
+    {
+      "id": "treasure_totem",
+      "name": "Treasure Totem",
+      "material": "PLAYER_HEAD",
+      "rarity": "LEGENDARY",
+      "rarity_rank": 5,
+      "category": "UTILITY",
+      "required_level": 0,
+      "upgrade_tier": 0,
+      "lava_capable": false,
+      "void_capable": false,
+      "fishing_speed": 0.0,
+      "scc": 0.0,
+      "sea_creature_attack": 0.0,
+      "sea_creature_defense": 0.0,
+      "double_catch": 0.0,
+      "treasure_bonus": 0.0,
+      "armor": 0,
+      "toughness": 0,
+      "attack_damage": 0,
+      "description": "Place to grant nearby players +5 Treasure Chance within 10 blocks.",
+      "lore": [
+        "Place to grant nearby players",
+        "+5 Treasure Chance within 10 blocks."
+      ],
+      "recipes": [
+        {
+          "id": "treasure_totem",
+          "result": "treasure_totem",
+          "count": 1,
+          "level": 30,
+          "gui_tab": "UTILITY",
+          "advancement": "",
+          "recipe_type": "shaped_upgrade",
+          "pattern": [
+            "GEG",
+            "ECE",
+            "GEG"
+          ],
+          "ingredients": {
+            "G": "minecraft:gold_block",
+            "E": "minecraft:emerald_block",
+            "C": "minecraft:conduit"
+          },
+          "essence_costs": {
+            "WATER": 1200,
+            "MAGMA": 600
           }
         }
       ],
@@ -11898,23 +13632,44 @@ window.FISHING_WIKI_DATA = {
       "rarity": "UNCOMMON",
       "rarity_rank": 2,
       "category": "WEAPON",
-      "required_level": 0,
+      "required_level": 3,
       "upgrade_tier": 0,
       "lava_capable": false,
       "void_capable": false,
       "fishing_speed": 0.0,
       "scc": 0.0,
       "sea_creature_attack": 35.0,
+      "sea_creature_defense": 0.0,
       "double_catch": 0.0,
       "treasure_bonus": 0.0,
       "armor": 0,
       "toughness": 0,
       "attack_damage": 7,
-      "description": "A starter trident for early sea hunting.",
-      "lore": [
-        "A starter trident for early sea hunting."
+      "description": "",
+      "lore": [],
+      "recipes": [
+        {
+          "id": "beginner_trident_1",
+          "result": "beginner_trident_1",
+          "count": 1,
+          "level": 3,
+          "gui_tab": "WEAPON_ARMOR",
+          "advancement": "",
+          "recipe_type": "shaped_upgrade",
+          "pattern": [
+            " P ",
+            "PTP",
+            " P "
+          ],
+          "ingredients": {
+            "P": "minecraft:prismarine_shard",
+            "T": "minecraft:trident"
+          },
+          "essence_costs": {
+            "WATER": 180
+          }
+        }
       ],
-      "recipes": [],
       "dropped_by": []
     },
     {
@@ -11924,23 +13679,45 @@ window.FISHING_WIKI_DATA = {
       "rarity": "RARE",
       "rarity_rank": 3,
       "category": "WEAPON",
-      "required_level": 0,
+      "required_level": 8,
       "upgrade_tier": 0,
       "lava_capable": false,
       "void_capable": false,
       "fishing_speed": 0.0,
       "scc": 0.0,
       "sea_creature_attack": 40.0,
+      "sea_creature_defense": 0.0,
       "double_catch": 0.0,
       "treasure_bonus": 0.0,
       "armor": 0,
       "toughness": 0,
       "attack_damage": 7,
-      "description": "A sharper trident favored by experienced anglers.",
-      "lore": [
-        "A sharper trident favored by experienced anglers."
+      "description": "",
+      "lore": [],
+      "recipes": [
+        {
+          "id": "beginner_trident_2",
+          "result": "beginner_trident_2",
+          "count": 1,
+          "level": 8,
+          "gui_tab": "WEAPON_ARMOR",
+          "advancement": "",
+          "recipe_type": "shaped_upgrade",
+          "pattern": [
+            "IPI",
+            "PTP",
+            " I "
+          ],
+          "ingredients": {
+            "I": "minecraft:iron_ingot",
+            "P": "minecraft:prismarine_crystals",
+            "T": "beginner_trident_1"
+          },
+          "essence_costs": {
+            "WATER": 420
+          }
+        }
       ],
-      "recipes": [],
       "dropped_by": []
     },
     {
@@ -11950,69 +13727,22 @@ window.FISHING_WIKI_DATA = {
       "rarity": "RARE",
       "rarity_rank": 3,
       "category": "WEAPON",
-      "required_level": 0,
+      "required_level": 10,
       "upgrade_tier": 1,
       "lava_capable": false,
       "void_capable": false,
       "fishing_speed": 0.0,
       "scc": 0.0,
       "sea_creature_attack": 10.0,
+      "sea_creature_defense": 0.0,
       "double_catch": 0.0,
       "treasure_bonus": 0.0,
       "armor": 0,
       "toughness": 0,
       "attack_damage": 0,
-      "description": "Wide-angle spread for early swarm control.",
-      "lore": [
-        "Wide-angle spread for early swarm control."
-      ],
+      "description": "",
+      "lore": [],
       "recipes": [],
-      "dropped_by": []
-    },
-    {
-      "id": "multishot_volley_2",
-      "name": "Volley Crossbow II",
-      "material": "CROSSBOW",
-      "rarity": "RARE",
-      "rarity_rank": 3,
-      "category": "WEAPON",
-      "required_level": 0,
-      "upgrade_tier": 2,
-      "lava_capable": false,
-      "void_capable": false,
-      "fishing_speed": 0.0,
-      "scc": 0.0,
-      "sea_creature_attack": 20.0,
-      "double_catch": 0.0,
-      "treasure_bonus": 0.0,
-      "armor": 0,
-      "toughness": 0,
-      "attack_damage": 0,
-      "description": "Denser spread and steadier bolt grouping.",
-      "lore": [
-        "Denser spread and steadier bolt grouping."
-      ],
-      "recipes": [
-        {
-          "id": "multishot_volley_2_recipe",
-          "result": "multishot_volley_2",
-          "count": 1,
-          "level": 16,
-          "advancement": "",
-          "recipe_type": "upgrade",
-          "pattern": [
-            "VDV",
-            "WCW",
-            "VDV"
-          ],
-          "ingredients": {
-            "C": "CROSSBOW",
-            "W": "enchanted_wet_bone",
-            "V": "enchanted_mossy_vine",
-            "D": "dread_soul"
-          }
-        }
-      ],
       "dropped_by": []
     },
     {
@@ -12022,22 +13752,94 @@ window.FISHING_WIKI_DATA = {
       "rarity": "RARE",
       "rarity_rank": 3,
       "category": "WEAPON",
-      "required_level": 0,
+      "required_level": 10,
       "upgrade_tier": 1,
       "lava_capable": false,
       "void_capable": false,
       "fishing_speed": 0.0,
       "scc": 0.0,
       "sea_creature_attack": 10.0,
+      "sea_creature_defense": 0.0,
       "double_catch": 0.0,
       "treasure_bonus": 0.0,
       "armor": 0,
       "toughness": 0,
       "attack_damage": 0,
-      "description": "Fast-draw entry crossbow for sea creature hunts.",
-      "lore": [
-        "Fast-draw entry crossbow for sea creature hunts."
+      "description": "",
+      "lore": [],
+      "recipes": [],
+      "dropped_by": []
+    },
+    {
+      "id": "trident_1",
+      "name": "Prismarine Harpoon",
+      "material": "TRIDENT",
+      "rarity": "RARE",
+      "rarity_rank": 3,
+      "category": "WEAPON",
+      "required_level": 12,
+      "upgrade_tier": 1,
+      "lava_capable": false,
+      "void_capable": false,
+      "fishing_speed": 0.0,
+      "scc": 0.0,
+      "sea_creature_attack": 50.0,
+      "sea_creature_defense": 0.0,
+      "double_catch": 0.0,
+      "treasure_bonus": 0.0,
+      "armor": 0,
+      "toughness": 0,
+      "attack_damage": 7,
+      "description": "",
+      "lore": [],
+      "recipes": [
+        {
+          "id": "trident_1",
+          "result": "trident_1",
+          "count": 1,
+          "level": 12,
+          "gui_tab": "WEAPON_ARMOR",
+          "advancement": "",
+          "recipe_type": "shaped_upgrade",
+          "pattern": [
+            "DND",
+            " T ",
+            "DND"
+          ],
+          "ingredients": {
+            "D": "minecraft:diamond",
+            "N": "minecraft:nautilus_shell",
+            "T": "beginner_trident_2"
+          },
+          "essence_costs": {
+            "WATER": 550
+          }
+        }
       ],
+      "dropped_by": []
+    },
+    {
+      "id": "multishot_volley_2",
+      "name": "Volley Crossbow II",
+      "material": "CROSSBOW",
+      "rarity": "RARE",
+      "rarity_rank": 3,
+      "category": "WEAPON",
+      "required_level": 18,
+      "upgrade_tier": 2,
+      "lava_capable": false,
+      "void_capable": false,
+      "fishing_speed": 0.0,
+      "scc": 0.0,
+      "sea_creature_attack": 20.0,
+      "sea_creature_defense": 0.0,
+      "double_catch": 0.0,
+      "treasure_bonus": 0.0,
+      "armor": 0,
+      "toughness": 0,
+      "attack_damage": 0,
+      "description": "",
+      "lore": [],
       "recipes": [],
       "dropped_by": []
     },
@@ -12048,85 +13850,68 @@ window.FISHING_WIKI_DATA = {
       "rarity": "RARE",
       "rarity_rank": 3,
       "category": "WEAPON",
-      "required_level": 0,
+      "required_level": 18,
       "upgrade_tier": 2,
       "lava_capable": false,
       "void_capable": false,
       "fishing_speed": 0.0,
       "scc": 0.0,
       "sea_creature_attack": 20.0,
+      "sea_creature_defense": 0.0,
       "double_catch": 0.0,
       "treasure_bonus": 0.0,
       "armor": 0,
       "toughness": 0,
       "attack_damage": 0,
-      "description": "Upgraded mechanism with cleaner reload timing.",
-      "lore": [
-        "Upgraded mechanism with cleaner reload timing."
-      ],
-      "recipes": [
-        {
-          "id": "quickcharge_repeater_2_recipe",
-          "result": "quickcharge_repeater_2",
-          "count": 1,
-          "level": 14,
-          "advancement": "",
-          "recipe_type": "upgrade",
-          "pattern": [
-            "HPH",
-            "SCS",
-            "HPH"
-          ],
-          "ingredients": {
-            "C": "CROSSBOW",
-            "H": "hyena_fur",
-            "S": "spider_silk",
-            "P": "polar_fur"
-          }
-        }
-      ],
+      "description": "",
+      "lore": [],
+      "recipes": [],
       "dropped_by": []
     },
     {
-      "id": "trident_1",
-      "name": "Prismarine Harpoon",
+      "id": "trident_2",
+      "name": "Tidesplitter",
       "material": "TRIDENT",
-      "rarity": "RARE",
-      "rarity_rank": 3,
+      "rarity": "EPIC",
+      "rarity_rank": 4,
       "category": "WEAPON",
-      "required_level": 0,
-      "upgrade_tier": 1,
+      "required_level": 20,
+      "upgrade_tier": 2,
       "lava_capable": false,
       "void_capable": false,
       "fishing_speed": 0.0,
       "scc": 0.0,
-      "sea_creature_attack": 50.0,
+      "sea_creature_attack": 70.0,
+      "sea_creature_defense": 0.0,
       "double_catch": 0.0,
       "treasure_bonus": 0.0,
       "armor": 0,
       "toughness": 0,
       "attack_damage": 7,
-      "description": "A reinforced harpoon for hunting sea beasts.",
-      "lore": [
-        "A reinforced harpoon for hunting sea beasts."
-      ],
+      "description": "",
+      "lore": [],
       "recipes": [
         {
-          "id": "trident_1_recipe",
-          "result": "trident_1",
+          "id": "trident_2",
+          "result": "trident_2",
           "count": 1,
-          "level": 8,
+          "level": 20,
+          "gui_tab": "WEAPON_ARMOR",
           "advancement": "",
-          "recipe_type": "shaped",
+          "recipe_type": "shaped_upgrade",
           "pattern": [
-            "  S",
-            " T ",
-            "B  "
+            "DHD",
+            "DTD",
+            " P "
           ],
           "ingredients": {
-            "S": "enchanted_guardian_scale",
-            "T": "TRIDENT",
-            "B": "enchanted_wet_bone"
+            "D": "minecraft:diamond",
+            "H": "tidal_heart",
+            "T": "trident_1",
+            "P": "minecraft:heart_of_the_sea"
+          },
+          "essence_costs": {
+            "WATER": 1100
           }
         }
       ],
@@ -12139,43 +13924,22 @@ window.FISHING_WIKI_DATA = {
       "rarity": "EPIC",
       "rarity_rank": 4,
       "category": "WEAPON",
-      "required_level": 0,
+      "required_level": 26,
       "upgrade_tier": 3,
       "lava_capable": false,
       "void_capable": false,
       "fishing_speed": 0.0,
       "scc": 0.0,
       "sea_creature_attack": 30.0,
+      "sea_creature_defense": 0.0,
       "double_catch": 0.0,
       "treasure_bonus": 0.0,
       "armor": 0,
       "toughness": 0,
       "attack_damage": 0,
-      "description": "Heavy scatter output for mid-tier sea packs.",
-      "lore": [
-        "Heavy scatter output for mid-tier sea packs."
-      ],
-      "recipes": [
-        {
-          "id": "multishot_volley_3_recipe",
-          "result": "multishot_volley_3",
-          "count": 1,
-          "level": 25,
-          "advancement": "",
-          "recipe_type": "upgrade",
-          "pattern": [
-            "IEI",
-            " CE",
-            "S I"
-          ],
-          "ingredients": {
-            "C": "multishot_volley_2",
-            "I": "enchanted_ice_wing",
-            "S": "enchanted_slime_chunk",
-            "E": "enchanted_spider_silk"
-          }
-        }
-      ],
+      "description": "",
+      "lore": [],
+      "recipes": [],
       "dropped_by": []
     },
     {
@@ -12185,313 +13949,22 @@ window.FISHING_WIKI_DATA = {
       "rarity": "EPIC",
       "rarity_rank": 4,
       "category": "WEAPON",
-      "required_level": 0,
+      "required_level": 26,
       "upgrade_tier": 3,
       "lava_capable": false,
       "void_capable": false,
       "fishing_speed": 0.0,
       "scc": 0.0,
       "sea_creature_attack": 30.0,
+      "sea_creature_defense": 0.0,
       "double_catch": 0.0,
       "treasure_bonus": 0.0,
       "armor": 0,
       "toughness": 0,
       "attack_damage": 0,
-      "description": "Compressed draw cycle with stronger bolt pressure.",
-      "lore": [
-        "Compressed draw cycle with stronger bolt pressure."
-      ],
-      "recipes": [
-        {
-          "id": "quickcharge_repeater_3_recipe",
-          "result": "quickcharge_repeater_3",
-          "count": 1,
-          "level": 23,
-          "advancement": "",
-          "recipe_type": "upgrade",
-          "pattern": [
-            "R T",
-            "HC ",
-            "RHR"
-          ],
-          "ingredients": {
-            "C": "quickcharge_repeater_2",
-            "R": "ravager_scales",
-            "H": "enchanted_hyena_fur",
-            "T": "temple_slab"
-          }
-        }
-      ],
-      "dropped_by": []
-    },
-    {
-      "id": "trident_2",
-      "name": "Tidesplitter",
-      "material": "TRIDENT",
-      "rarity": "EPIC",
-      "rarity_rank": 4,
-      "category": "WEAPON",
-      "required_level": 0,
-      "upgrade_tier": 2,
-      "lava_capable": false,
-      "void_capable": false,
-      "fishing_speed": 0.0,
-      "scc": 0.0,
-      "sea_creature_attack": 70.0,
-      "double_catch": 0.0,
-      "treasure_bonus": 0.0,
-      "armor": 0,
-      "toughness": 0,
-      "attack_damage": 7,
-      "description": "Splits the waves and pierces the toughest scales.",
-      "lore": [
-        "Splits the waves and pierces the toughest scales."
-      ],
-      "recipes": [
-        {
-          "id": "trident_2_recipe",
-          "result": "trident_2",
-          "count": 1,
-          "level": 19,
-          "advancement": "",
-          "recipe_type": "shaped",
-          "pattern": [
-            "HSP",
-            "VTS",
-            "IVH"
-          ],
-          "ingredients": {
-            "V": "enchanted_mossy_vine",
-            "P": "ice_wing",
-            "T": "trident_1",
-            "I": "ironclad_plate",
-            "S": "enchanted_slime_chunk",
-            "H": "enchanted_hyena_fur"
-          }
-        }
-      ],
-      "dropped_by": []
-    },
-    {
-      "id": "multishot_volley_4",
-      "name": "Volley Crossbow IV",
-      "material": "CROSSBOW",
-      "rarity": "LEGENDARY",
-      "rarity_rank": 5,
-      "category": "WEAPON",
-      "required_level": 0,
-      "upgrade_tier": 4,
-      "lava_capable": false,
-      "void_capable": false,
-      "fishing_speed": 0.0,
-      "scc": 0.0,
-      "sea_creature_attack": 40.0,
-      "double_catch": 0.0,
-      "treasure_bonus": 0.0,
-      "armor": 0,
-      "toughness": 0,
-      "attack_damage": 0,
-      "description": "Long-life frame with brutal spread pressure.",
-      "lore": [
-        "Long-life frame with brutal spread pressure."
-      ],
-      "recipes": [
-        {
-          "id": "multishot_volley_4_recipe",
-          "result": "multishot_volley_4",
-          "count": 1,
-          "level": 40,
-          "advancement": "",
-          "recipe_type": "upgrade",
-          "pattern": [
-            "ECE",
-            "BWB",
-            "GHG"
-          ],
-          "ingredients": {
-            "C": "multishot_volley_3",
-            "E": "enchanted_ice_wing",
-            "W": "wardens_echo",
-            "B": "enchanted_basalt_shell",
-            "G": "ghast_membrane",
-            "H": "crimson_heart"
-          }
-        }
-      ],
-      "dropped_by": []
-    },
-    {
-      "id": "multishot_volley_5",
-      "name": "Volley Crossbow V",
-      "material": "CROSSBOW",
-      "rarity": "LEGENDARY",
-      "rarity_rank": 5,
-      "category": "WEAPON",
-      "required_level": 0,
-      "upgrade_tier": 5,
-      "lava_capable": false,
-      "void_capable": false,
-      "fishing_speed": 0.0,
-      "scc": 0.0,
-      "sea_creature_attack": 50.0,
-      "double_catch": 0.0,
-      "treasure_bonus": 0.0,
-      "armor": 0,
-      "toughness": 0,
-      "attack_damage": 0,
-      "description": "Nether-infused barrage platform for endgame raids.",
-      "lore": [
-        "Nether-infused barrage platform for endgame raids."
-      ],
-      "recipes": [
-        {
-          "id": "multishot_volley_5_recipe",
-          "result": "multishot_volley_5",
-          "count": 1,
-          "level": 46,
-          "advancement": "",
-          "recipe_type": "upgrade",
-          "pattern": [
-            "VBV",
-            "SCS",
-            "VGV"
-          ],
-          "ingredients": {
-            "C": "multishot_volley_4",
-            "V": "volcanic_core",
-            "S": "enchanted_soul_essence",
-            "B": "enchanted_basalt_shell",
-            "G": "enchanted_ghast_membrane"
-          }
-        }
-      ],
-      "dropped_by": []
-    },
-    {
-      "id": "poseidons_trident",
-      "name": "Poseidon's Trident",
-      "material": "TRIDENT",
-      "rarity": "LEGENDARY",
-      "rarity_rank": 5,
-      "category": "WEAPON",
-      "required_level": 0,
-      "upgrade_tier": 4,
-      "lava_capable": false,
-      "void_capable": false,
-      "fishing_speed": 0.0,
-      "scc": 0.0,
-      "sea_creature_attack": 100.0,
-      "double_catch": 0.0,
-      "treasure_bonus": 0.0,
-      "armor": 0,
-      "toughness": 0,
-      "attack_damage": 7,
-      "description": "The legendary weapon of the sea god.",
-      "lore": [
-        "The legendary weapon of the sea god."
-      ],
+      "description": "",
+      "lore": [],
       "recipes": [],
-      "dropped_by": [
-        {
-          "mob_id": "poseidon",
-          "mob_name": "Poseidon",
-          "rarity": "EPIC",
-          "chance": 25.0
-        }
-      ]
-    },
-    {
-      "id": "quickcharge_repeater_4",
-      "name": "Swiftload Crossbow IV",
-      "material": "CROSSBOW",
-      "rarity": "LEGENDARY",
-      "rarity_rank": 5,
-      "category": "WEAPON",
-      "required_level": 0,
-      "upgrade_tier": 4,
-      "lava_capable": false,
-      "void_capable": false,
-      "fishing_speed": 0.0,
-      "scc": 0.0,
-      "sea_creature_attack": 40.0,
-      "double_catch": 0.0,
-      "treasure_bonus": 0.0,
-      "armor": 0,
-      "toughness": 0,
-      "attack_damage": 0,
-      "description": "Siege-grade internals tuned for high-tempo volleys.",
-      "lore": [
-        "Siege-grade internals tuned for high-tempo volleys."
-      ],
-      "recipes": [
-        {
-          "id": "quickcharge_repeater_4_recipe",
-          "result": "quickcharge_repeater_4",
-          "count": 1,
-          "level": 35,
-          "advancement": "",
-          "recipe_type": "upgrade",
-          "pattern": [
-            "SPS",
-            "TCT",
-            "MMM"
-          ],
-          "ingredients": {
-            "C": "quickcharge_repeater_3",
-            "P": "phantoms_eye",
-            "T": "poseidons_tear",
-            "M": "enchanted_magma_residue",
-            "S": "enchanted_crimson_scale"
-          }
-        }
-      ],
-      "dropped_by": []
-    },
-    {
-      "id": "quickcharge_repeater_5",
-      "name": "Swiftload Crossbow V",
-      "material": "CROSSBOW",
-      "rarity": "LEGENDARY",
-      "rarity_rank": 5,
-      "category": "WEAPON",
-      "required_level": 0,
-      "upgrade_tier": 5,
-      "lava_capable": false,
-      "void_capable": false,
-      "fishing_speed": 0.0,
-      "scc": 0.0,
-      "sea_creature_attack": 50.0,
-      "double_catch": 0.0,
-      "treasure_bonus": 0.0,
-      "armor": 0,
-      "toughness": 0,
-      "attack_damage": 0,
-      "description": "Nether-forged rapid-fire engine built for apex fights.",
-      "lore": [
-        "Nether-forged rapid-fire engine built for apex fights."
-      ],
-      "recipes": [
-        {
-          "id": "quickcharge_repeater_5_recipe",
-          "result": "quickcharge_repeater_5",
-          "count": 1,
-          "level": 42,
-          "advancement": "",
-          "recipe_type": "upgrade",
-          "pattern": [
-            "VSV",
-            "ECE",
-            "WWW"
-          ],
-          "ingredients": {
-            "C": "quickcharge_repeater_4",
-            "V": "volcanic_core",
-            "S": "enchanted_soul_essence",
-            "E": "ender_fragment",
-            "W": "enchanted_wither_bone"
-          }
-        }
-      ],
       "dropped_by": []
     },
     {
@@ -12501,87 +13974,43 @@ window.FISHING_WIKI_DATA = {
       "rarity": "LEGENDARY",
       "rarity_rank": 5,
       "category": "WEAPON",
-      "required_level": 0,
+      "required_level": 28,
       "upgrade_tier": 3,
       "lava_capable": false,
       "void_capable": false,
       "fishing_speed": 0.0,
       "scc": 0.0,
       "sea_creature_attack": 85.0,
+      "sea_creature_defense": 0.0,
       "double_catch": 0.0,
       "treasure_bonus": 0.0,
       "armor": 0,
       "toughness": 0,
       "attack_damage": 7,
-      "description": "Forged with the souls of the deep.",
-      "lore": [
-        "Forged with the souls of the deep."
-      ],
+      "description": "",
+      "lore": [],
       "recipes": [
         {
-          "id": "trident_3_recipe",
+          "id": "trident_3",
           "result": "trident_3",
           "count": 1,
           "level": 28,
+          "gui_tab": "WEAPON_ARMOR",
           "advancement": "",
-          "recipe_type": "shaped",
+          "recipe_type": "shaped_upgrade",
           "pattern": [
-            "RSE",
-            "STS",
-            "GSR"
+            "EAE",
+            "NTN",
+            " E "
           ],
           "ingredients": {
-            "S": "enchanted_dread_soul",
-            "E": "phantoms_eye",
-            "T": "trident_2",
-            "G": "shark_tooth",
-            "R": "enchanted_ravager_scales"
-          }
-        }
-      ],
-      "dropped_by": []
-    },
-    {
-      "id": "hephaestean_trident",
-      "name": "Hephaestean Poseidon's Trident",
-      "material": "TRIDENT",
-      "rarity": "MYTHIC",
-      "rarity_rank": 6,
-      "category": "WEAPON",
-      "required_level": 0,
-      "upgrade_tier": 5,
-      "lava_capable": false,
-      "void_capable": false,
-      "fishing_speed": 0.0,
-      "scc": 0.0,
-      "sea_creature_attack": 100.0,
-      "double_catch": 0.0,
-      "treasure_bonus": 0.0,
-      "armor": 0,
-      "toughness": 0,
-      "attack_damage": 7,
-      "description": "Forged by Hephaestus himself",
-      "lore": [
-        "Forged by Hephaestus himself"
-      ],
-      "recipes": [
-        {
-          "id": "hephaestean_recipe",
-          "result": "hephaestean_trident",
-          "count": 1,
-          "level": 45,
-          "advancement": "",
-          "recipe_type": "upgrade",
-          "pattern": [
-            "MCM",
-            "VPV",
-            "MCM"
-          ],
-          "ingredients": {
-            "V": "volcanic_core",
-            "P": "poseidons_trident",
-            "C": "cinder_sigil",
-            "M": "enchanted_magma_residue"
+            "E": "minecraft:echo_shard",
+            "A": "spectral_anchor",
+            "N": "minecraft:netherite_ingot",
+            "T": "trident_2"
+          },
+          "essence_costs": {
+            "WATER": 1700
           }
         }
       ],
@@ -12594,23 +14023,21 @@ window.FISHING_WIKI_DATA = {
       "rarity": "SPECIAL",
       "rarity_rank": 7,
       "category": "WEAPON",
-      "required_level": 0,
+      "required_level": 28,
       "upgrade_tier": 0,
       "lava_capable": false,
       "void_capable": false,
       "fishing_speed": 0.0,
       "scc": 0.0,
       "sea_creature_attack": 10.0,
+      "sea_creature_defense": 0.0,
       "double_catch": 0.0,
       "treasure_bonus": 0.0,
       "armor": 0,
       "toughness": 0,
       "attack_damage": 8.0,
-      "description": "A jagged relic carved from an apex hunter fang. Cuts deep into sea creatures.",
-      "lore": [
-        "A jagged relic carved from an apex hunter fang.",
-        "Cuts deep into sea creatures."
-      ],
+      "description": "",
+      "lore": [],
       "recipes": [],
       "dropped_by": [
         {
@@ -12620,6 +14047,212 @@ window.FISHING_WIKI_DATA = {
           "chance": 0.5
         }
       ]
+    },
+    {
+      "id": "multishot_volley_4",
+      "name": "Volley Crossbow IV",
+      "material": "CROSSBOW",
+      "rarity": "LEGENDARY",
+      "rarity_rank": 5,
+      "category": "WEAPON",
+      "required_level": 34,
+      "upgrade_tier": 4,
+      "lava_capable": false,
+      "void_capable": false,
+      "fishing_speed": 0.0,
+      "scc": 0.0,
+      "sea_creature_attack": 40.0,
+      "sea_creature_defense": 0.0,
+      "double_catch": 0.0,
+      "treasure_bonus": 0.0,
+      "armor": 0,
+      "toughness": 0,
+      "attack_damage": 0,
+      "description": "",
+      "lore": [],
+      "recipes": [],
+      "dropped_by": []
+    },
+    {
+      "id": "poseidons_trident",
+      "name": "Poseidon's Trident",
+      "material": "TRIDENT",
+      "rarity": "LEGENDARY",
+      "rarity_rank": 5,
+      "category": "WEAPON",
+      "required_level": 34,
+      "upgrade_tier": 4,
+      "lava_capable": false,
+      "void_capable": false,
+      "fishing_speed": 0.0,
+      "scc": 0.0,
+      "sea_creature_attack": 100.0,
+      "sea_creature_defense": 0.0,
+      "double_catch": 0.0,
+      "treasure_bonus": 0.0,
+      "armor": 0,
+      "toughness": 0,
+      "attack_damage": 7,
+      "description": "",
+      "lore": [],
+      "recipes": [
+        {
+          "id": "poseidons_trident",
+          "result": "poseidons_trident",
+          "count": 1,
+          "level": 34,
+          "gui_tab": "WEAPON_ARMOR",
+          "advancement": "",
+          "recipe_type": "shaped_upgrade",
+          "pattern": [
+            "PCP",
+            "NTN",
+            " P "
+          ],
+          "ingredients": {
+            "P": "poseidons_pearl",
+            "C": "minecraft:conduit",
+            "N": "minecraft:netherite_ingot",
+            "T": "trident_3"
+          },
+          "essence_costs": {
+            "WATER": 3800
+          }
+        }
+      ],
+      "dropped_by": [
+        {
+          "mob_id": "poseidon",
+          "mob_name": "Poseidon",
+          "rarity": "LEGENDARY",
+          "chance": 25.0
+        }
+      ]
+    },
+    {
+      "id": "quickcharge_repeater_4",
+      "name": "Swiftload Crossbow IV",
+      "material": "CROSSBOW",
+      "rarity": "LEGENDARY",
+      "rarity_rank": 5,
+      "category": "WEAPON",
+      "required_level": 34,
+      "upgrade_tier": 4,
+      "lava_capable": false,
+      "void_capable": false,
+      "fishing_speed": 0.0,
+      "scc": 0.0,
+      "sea_creature_attack": 40.0,
+      "sea_creature_defense": 0.0,
+      "double_catch": 0.0,
+      "treasure_bonus": 0.0,
+      "armor": 0,
+      "toughness": 0,
+      "attack_damage": 0,
+      "description": "",
+      "lore": [],
+      "recipes": [],
+      "dropped_by": []
+    },
+    {
+      "id": "multishot_volley_5",
+      "name": "Volley Crossbow V",
+      "material": "CROSSBOW",
+      "rarity": "LEGENDARY",
+      "rarity_rank": 5,
+      "category": "WEAPON",
+      "required_level": 42,
+      "upgrade_tier": 5,
+      "lava_capable": false,
+      "void_capable": false,
+      "fishing_speed": 0.0,
+      "scc": 0.0,
+      "sea_creature_attack": 50.0,
+      "sea_creature_defense": 0.0,
+      "double_catch": 0.0,
+      "treasure_bonus": 0.0,
+      "armor": 0,
+      "toughness": 0,
+      "attack_damage": 0,
+      "description": "",
+      "lore": [],
+      "recipes": [],
+      "dropped_by": []
+    },
+    {
+      "id": "quickcharge_repeater_5",
+      "name": "Swiftload Crossbow V",
+      "material": "CROSSBOW",
+      "rarity": "LEGENDARY",
+      "rarity_rank": 5,
+      "category": "WEAPON",
+      "required_level": 42,
+      "upgrade_tier": 5,
+      "lava_capable": false,
+      "void_capable": false,
+      "fishing_speed": 0.0,
+      "scc": 0.0,
+      "sea_creature_attack": 50.0,
+      "sea_creature_defense": 0.0,
+      "double_catch": 0.0,
+      "treasure_bonus": 0.0,
+      "armor": 0,
+      "toughness": 0,
+      "attack_damage": 0,
+      "description": "",
+      "lore": [],
+      "recipes": [],
+      "dropped_by": []
+    },
+    {
+      "id": "hephaestean_trident",
+      "name": "Hephaestean Poseidon's Trident",
+      "material": "TRIDENT",
+      "rarity": "MYTHIC",
+      "rarity_rank": 6,
+      "category": "WEAPON",
+      "required_level": 42,
+      "upgrade_tier": 5,
+      "lava_capable": false,
+      "void_capable": false,
+      "fishing_speed": 0.0,
+      "scc": 0.0,
+      "sea_creature_attack": 100.0,
+      "sea_creature_defense": 0.0,
+      "double_catch": 0.0,
+      "treasure_bonus": 0.0,
+      "armor": 0,
+      "toughness": 0,
+      "attack_damage": 7,
+      "description": "",
+      "lore": [],
+      "recipes": [
+        {
+          "id": "hephaestean_trident",
+          "result": "hephaestean_trident",
+          "count": 1,
+          "level": 42,
+          "gui_tab": "WEAPON_ARMOR",
+          "advancement": "",
+          "recipe_type": "shaped_upgrade",
+          "pattern": [
+            "V*V",
+            "NTN",
+            "BBB"
+          ],
+          "ingredients": {
+            "V": "volcanic_sovereign_core",
+            "*": "minecraft:nether_star",
+            "N": "minecraft:netherite_ingot",
+            "T": "poseidons_trident",
+            "B": "minecraft:blaze_rod"
+          },
+          "essence_costs": {
+            "MAGMA": 5500
+          }
+        }
+      ],
+      "dropped_by": []
     }
   ],
   "artifacts": [
@@ -12633,7 +14266,7 @@ window.FISHING_WIKI_DATA = {
         {
           "type": "stat_bonus",
           "stat": "fishing_speed",
-          "value": 2.0
+          "value": 2.5
         }
       ]
     },
@@ -12647,7 +14280,21 @@ window.FISHING_WIKI_DATA = {
         {
           "type": "stat_bonus",
           "stat": "fishing_xp_bonus",
-          "value": 2.5
+          "value": 3.0
+        }
+      ]
+    },
+    {
+      "id": "charred_scale",
+      "name": "Charred Magma Scale",
+      "description": "Warm even in freezing rain.",
+      "rarity": "COMMON",
+      "rarity_rank": 1,
+      "effects": [
+        {
+          "type": "stat_bonus",
+          "stat": "heat_resistance",
+          "value": 4.0
         }
       ]
     },
@@ -12661,7 +14308,21 @@ window.FISHING_WIKI_DATA = {
         {
           "type": "stat_bonus",
           "stat": "rare_creature_chance",
-          "value": 1.0
+          "value": 1.5
+        }
+      ]
+    },
+    {
+      "id": "driftwood_charm",
+      "name": "Carved Driftwood Charm",
+      "description": "Whittled by a patient riverbank hermit.",
+      "rarity": "COMMON",
+      "rarity_rank": 1,
+      "effects": [
+        {
+          "type": "stat_bonus",
+          "stat": "bait_save_chance",
+          "value": 4.0
         }
       ]
     },
@@ -12675,7 +14336,21 @@ window.FISHING_WIKI_DATA = {
         {
           "type": "stat_bonus",
           "stat": "fishing_xp_bonus",
-          "value": 1.5
+          "value": 2.0
+        }
+      ]
+    },
+    {
+      "id": "heavy_pebble",
+      "name": "Dense River Stone",
+      "description": "Sinks straight to the bottom where big fish hide.",
+      "rarity": "COMMON",
+      "rarity_rank": 1,
+      "effects": [
+        {
+          "type": "stat_bonus",
+          "stat": "weight_bonus",
+          "value": 5.0
         }
       ]
     },
@@ -12689,7 +14364,127 @@ window.FISHING_WIKI_DATA = {
         {
           "type": "stat_bonus",
           "stat": "double_catch_chance",
-          "value": 0.8
+          "value": 1.0
+        }
+      ]
+    },
+    {
+      "id": "rusty_coin",
+      "name": "Barnacled Doubloon",
+      "description": "Still accepted by greedy merchants.",
+      "rarity": "COMMON",
+      "rarity_rank": 1,
+      "effects": [
+        {
+          "type": "stat_bonus",
+          "stat": "coin_bonus",
+          "value": 4.0
+        }
+      ]
+    },
+    {
+      "id": "sea_glass",
+      "name": "Frosted Sea Glass",
+      "description": "Smoothed by a thousand tides.",
+      "rarity": "COMMON",
+      "rarity_rank": 1,
+      "effects": [
+        {
+          "type": "stat_bonus",
+          "stat": "fishing_speed",
+          "value": 2.0
+        }
+      ]
+    },
+    {
+      "id": "angler_lantern",
+      "name": "Abyssal Angler Bulb",
+      "description": "Cuts through the darkest midnight waters.",
+      "rarity": "UNCOMMON",
+      "rarity_rank": 2,
+      "effects": [
+        {
+          "type": "stat_bonus",
+          "stat": "rare_creature_chance",
+          "value": 2.0
+        },
+        {
+          "type": "potion",
+          "potion": "NIGHT_VISION",
+          "amplifier": 0,
+          "duration_ticks": 300
+        }
+      ]
+    },
+    {
+      "id": "ash_vial",
+      "name": "Bottled Basalt Ash",
+      "description": "Absorbs stray sparks from molten pools.",
+      "rarity": "UNCOMMON",
+      "rarity_rank": 2,
+      "effects": [
+        {
+          "type": "stat_bonus",
+          "stat": "heat_resistance",
+          "value": 6.0
+        },
+        {
+          "type": "stat_bonus",
+          "stat": "essence_bonus",
+          "value": 3.0
+        }
+      ]
+    },
+    {
+      "id": "chorus_chime",
+      "name": "Resonant Chorus Chime",
+      "description": "Rings softly when a void fish approaches.",
+      "rarity": "UNCOMMON",
+      "rarity_rank": 2,
+      "effects": [
+        {
+          "type": "stat_bonus",
+          "stat": "fishing_speed",
+          "value": 3.5
+        },
+        {
+          "type": "stat_bonus",
+          "stat": "bait_save_chance",
+          "value": 5.0
+        }
+      ]
+    },
+    {
+      "id": "coral_brooch",
+      "name": "Living Coral Brooch",
+      "description": "Hums faintly near warm reefs.",
+      "rarity": "UNCOMMON",
+      "rarity_rank": 2,
+      "effects": [
+        {
+          "type": "stat_bonus",
+          "stat": "fishing_speed",
+          "value": 3.0
+        },
+        {
+          "type": "potion",
+          "potion": "WATER_BREATHING",
+          "amplifier": 0,
+          "duration_ticks": 120
+        }
+      ]
+    },
+    {
+      "id": "endstone_fossil",
+      "name": "Endstone Trilobite",
+      "description": "Impossibly ancient life from before the Void.",
+      "rarity": "UNCOMMON",
+      "rarity_rank": 2,
+      "effects": [
+        {
+          "type": "stat_bonus",
+          "stat": "fishing_xp_bonus",
+          "value": 4.0
         }
       ]
     },
@@ -12703,7 +14498,7 @@ window.FISHING_WIKI_DATA = {
         {
           "type": "stat_bonus",
           "stat": "rare_creature_chance",
-          "value": 2.0
+          "value": 2.5
         }
       ]
     },
@@ -12717,6 +14512,25 @@ window.FISHING_WIKI_DATA = {
         {
           "type": "stat_bonus",
           "stat": "sea_creature_defense",
+          "value": 3.0
+        }
+      ]
+    },
+    {
+      "id": "piglin_talisman",
+      "name": "Gilded Piglin Talisman",
+      "description": "Forged in bastion foundries for lucky barters.",
+      "rarity": "UNCOMMON",
+      "rarity_rank": 2,
+      "effects": [
+        {
+          "type": "stat_bonus",
+          "stat": "coin_bonus",
+          "value": 8.0
+        },
+        {
+          "type": "stat_bonus",
+          "stat": "treasure_chance",
           "value": 2.0
         }
       ]
@@ -12731,7 +14545,21 @@ window.FISHING_WIKI_DATA = {
         {
           "type": "stat_bonus",
           "stat": "treasure_chance",
-          "value": 2.0
+          "value": 2.5
+        }
+      ]
+    },
+    {
+      "id": "silver_locket",
+      "name": "Merchant's Silver Locket",
+      "description": "Clinks with phantom coins.",
+      "rarity": "UNCOMMON",
+      "rarity_rank": 2,
+      "effects": [
+        {
+          "type": "stat_bonus",
+          "stat": "coin_bonus",
+          "value": 7.0
         }
       ]
     },
@@ -12745,7 +14573,7 @@ window.FISHING_WIKI_DATA = {
         {
           "type": "stat_bonus",
           "stat": "sea_creature_attack",
-          "value": 2.0
+          "value": 3.5
         }
       ]
     },
@@ -12759,7 +14587,7 @@ window.FISHING_WIKI_DATA = {
         {
           "type": "stat_bonus",
           "stat": "double_catch_chance",
-          "value": 1.5
+          "value": 2.0
         }
       ]
     },
@@ -12773,7 +14601,26 @@ window.FISHING_WIKI_DATA = {
         {
           "type": "stat_bonus",
           "stat": "treasure_chance",
-          "value": 3.0
+          "value": 3.5
+        }
+      ]
+    },
+    {
+      "id": "blaze_capacitor",
+      "name": "Blaze Coil Capacitor",
+      "description": "Turns excess magma heat into rapid casts.",
+      "rarity": "RARE",
+      "rarity_rank": 3,
+      "effects": [
+        {
+          "type": "stat_bonus",
+          "stat": "fishing_speed",
+          "value": 5.0
+        },
+        {
+          "type": "stat_bonus",
+          "stat": "heat_resistance",
+          "value": 8.0
         }
       ]
     },
@@ -12787,7 +14634,26 @@ window.FISHING_WIKI_DATA = {
         {
           "type": "stat_bonus",
           "stat": "fishing_speed",
-          "value": 3.5
+          "value": 4.5
+        }
+      ]
+    },
+    {
+      "id": "golden_scales",
+      "name": "Scales of Avarice",
+      "description": "Weighs every catch in pure gold.",
+      "rarity": "RARE",
+      "rarity_rank": 3,
+      "effects": [
+        {
+          "type": "stat_bonus",
+          "stat": "coin_bonus",
+          "value": 12.0
+        },
+        {
+          "type": "stat_bonus",
+          "stat": "weight_bonus",
+          "value": 8.0
         }
       ]
     },
@@ -12801,7 +14667,26 @@ window.FISHING_WIKI_DATA = {
         {
           "type": "stat_bonus",
           "stat": "double_catch_chance",
-          "value": 2.5
+          "value": 3.0
+        }
+      ]
+    },
+    {
+      "id": "kraken_fang",
+      "name": "Serrated Kraken Fang",
+      "description": "Still drips with salty ichor.",
+      "rarity": "RARE",
+      "rarity_rank": 3,
+      "effects": [
+        {
+          "type": "stat_bonus",
+          "stat": "sea_creature_attack",
+          "value": 5.5
+        },
+        {
+          "type": "stat_bonus",
+          "stat": "boss_weight_bonus",
+          "value": 4.0
         }
       ]
     },
@@ -12815,7 +14700,7 @@ window.FISHING_WIKI_DATA = {
         {
           "type": "stat_bonus",
           "stat": "rare_creature_chance",
-          "value": 3.0
+          "value": 3.5
         }
       ]
     },
@@ -12829,12 +14714,12 @@ window.FISHING_WIKI_DATA = {
         {
           "type": "stat_bonus",
           "stat": "heat_resistance",
-          "value": 5.0
+          "value": 8.0
         },
         {
           "type": "stat_bonus",
           "stat": "sea_creature_attack",
-          "value": 2.5
+          "value": 4.0
         }
       ]
     },
@@ -12848,7 +14733,46 @@ window.FISHING_WIKI_DATA = {
         {
           "type": "stat_bonus",
           "stat": "sea_creature_defense",
-          "value": 3.5
+          "value": 5.0
+        }
+      ]
+    },
+    {
+      "id": "shulker_gyro",
+      "name": "Shulker Gyroscope",
+      "description": "Steadies your stance above the endless End abyss.",
+      "rarity": "RARE",
+      "rarity_rank": 3,
+      "effects": [
+        {
+          "type": "stat_bonus",
+          "stat": "sea_creature_defense",
+          "value": 5.5
+        },
+        {
+          "type": "potion",
+          "potion": "SLOW_FALLING",
+          "amplifier": 0,
+          "duration_ticks": 100
+        }
+      ]
+    },
+    {
+      "id": "soul_hourglass",
+      "name": "Soul Sand Hourglass",
+      "description": "Blue sand flows upward against gravity.",
+      "rarity": "RARE",
+      "rarity_rank": 3,
+      "effects": [
+        {
+          "type": "stat_bonus",
+          "stat": "essence_bonus",
+          "value": 6.0
+        },
+        {
+          "type": "stat_bonus",
+          "stat": "fishing_xp_bonus",
+          "value": 4.5
         }
       ]
     },
@@ -12862,7 +14786,75 @@ window.FISHING_WIKI_DATA = {
         {
           "type": "stat_bonus",
           "stat": "rare_creature_chance",
-          "value": 2.5
+          "value": 3.5
+        },
+        {
+          "type": "stat_bonus",
+          "stat": "fishing_speed",
+          "value": 3.0
+        }
+      ]
+    },
+    {
+      "id": "abyssal_compass",
+      "name": "Compass of the Deep Trench",
+      "description": "Its needle spins wildly whenever an apex beast nears.",
+      "rarity": "EPIC",
+      "rarity_rank": 4,
+      "effects": [
+        {
+          "type": "stat_bonus",
+          "stat": "boss_weight_bonus",
+          "value": 8.0
+        },
+        {
+          "type": "stat_bonus",
+          "stat": "rare_creature_chance",
+          "value": 3.5
+        }
+      ]
+    },
+    {
+      "id": "amethyst_metronome",
+      "name": "Amethyst Metronome",
+      "description": "Keeps your casts in flawless, hypnotic rhythm.",
+      "rarity": "EPIC",
+      "rarity_rank": 4,
+      "effects": [
+        {
+          "type": "stat_bonus",
+          "stat": "fishing_speed",
+          "value": 6.5
+        },
+        {
+          "type": "stat_bonus",
+          "stat": "bait_save_chance",
+          "value": 10.0
+        },
+        {
+          "type": "potion",
+          "potion": "HASTE",
+          "amplifier": 0,
+          "duration_ticks": 120
+        }
+      ]
+    },
+    {
+      "id": "magma_crown_fragment",
+      "name": "Shattered Magma Diadem",
+      "description": "Radiates sovereign wealth from the Nether core.",
+      "rarity": "EPIC",
+      "rarity_rank": 4,
+      "effects": [
+        {
+          "type": "stat_bonus",
+          "stat": "coin_bonus",
+          "value": 18.0
+        },
+        {
+          "type": "stat_bonus",
+          "stat": "treasure_chance",
+          "value": 3.5
         }
       ]
     },
@@ -12876,12 +14868,31 @@ window.FISHING_WIKI_DATA = {
         {
           "type": "stat_bonus",
           "stat": "treasure_chance",
-          "value": 4.0
+          "value": 4.5
         },
         {
           "type": "stat_bonus",
           "stat": "fishing_xp_bonus",
-          "value": 3.0
+          "value": 5.0
+        }
+      ]
+    },
+    {
+      "id": "obsidian_crucible",
+      "name": "Obsidian Essence Crucible",
+      "description": "Condenses slain sea beasts into pure essence.",
+      "rarity": "EPIC",
+      "rarity_rank": 4,
+      "effects": [
+        {
+          "type": "stat_bonus",
+          "stat": "essence_bonus",
+          "value": 10.0
+        },
+        {
+          "type": "stat_bonus",
+          "stat": "heat_resistance",
+          "value": 10.0
         }
       ]
     },
@@ -12895,7 +14906,50 @@ window.FISHING_WIKI_DATA = {
         {
           "type": "stat_bonus",
           "stat": "treasure_chance",
+          "value": 4.5
+        },
+        {
+          "type": "stat_bonus",
+          "stat": "double_catch_chance",
+          "value": 3.0
+        }
+      ]
+    },
+    {
+      "id": "rift_lens",
+      "name": "Dimensional Rift Lens",
+      "description": "Reveals hidden voids where cosmic leviathans swim.",
+      "rarity": "EPIC",
+      "rarity_rank": 4,
+      "effects": [
+        {
+          "type": "stat_bonus",
+          "stat": "rare_creature_chance",
+          "value": 4.5
+        },
+        {
+          "type": "stat_bonus",
+          "stat": "essence_bonus",
+          "value": 8.0
+        }
+      ]
+    },
+    {
+      "id": "sirens_harp",
+      "name": "Siren's Miniature Harp",
+      "description": "Lures twin catches with a haunting melody.",
+      "rarity": "EPIC",
+      "rarity_rank": 4,
+      "effects": [
+        {
+          "type": "stat_bonus",
+          "stat": "double_catch_chance",
           "value": 4.0
+        },
+        {
+          "type": "stat_bonus",
+          "stat": "fishing_speed",
+          "value": 5.0
         }
       ]
     },
@@ -12909,13 +14963,32 @@ window.FISHING_WIKI_DATA = {
         {
           "type": "stat_bonus",
           "stat": "heat_resistance",
-          "value": 12.0
+          "value": 15.0
         },
         {
           "type": "potion",
           "potion": "FIRE_RESISTANCE",
           "amplifier": 0,
           "duration_ticks": 120
+        }
+      ]
+    },
+    {
+      "id": "withered_chalice",
+      "name": "Withered Blood Chalice",
+      "description": "Grants fierce strike power against Nether horrors.",
+      "rarity": "EPIC",
+      "rarity_rank": 4,
+      "effects": [
+        {
+          "type": "stat_bonus",
+          "stat": "sea_creature_attack",
+          "value": 8.0
+        },
+        {
+          "type": "stat_bonus",
+          "stat": "boss_weight_bonus",
+          "value": 7.0
         }
       ]
     },
@@ -12929,12 +15002,36 @@ window.FISHING_WIKI_DATA = {
         {
           "type": "stat_bonus",
           "stat": "double_catch_chance",
-          "value": 4.0
+          "value": 5.0
         },
         {
           "type": "stat_bonus",
           "stat": "sea_creature_defense",
-          "value": 5.0
+          "value": 8.0
+        }
+      ]
+    },
+    {
+      "id": "heart_of_leviathan",
+      "name": "Heart of the Leviathan",
+      "description": "The undying heart of an oceanic titan.",
+      "rarity": "LEGENDARY",
+      "rarity_rank": 5,
+      "effects": [
+        {
+          "type": "stat_bonus",
+          "stat": "sea_creature_attack",
+          "value": 10.0
+        },
+        {
+          "type": "stat_bonus",
+          "stat": "sea_creature_defense",
+          "value": 10.0
+        },
+        {
+          "type": "stat_bonus",
+          "stat": "weight_bonus",
+          "value": 15.0
         }
       ]
     },
@@ -12948,18 +15045,66 @@ window.FISHING_WIKI_DATA = {
         {
           "type": "stat_bonus",
           "stat": "sea_creature_attack",
-          "value": 6.0
+          "value": 8.0
         },
         {
           "type": "stat_bonus",
           "stat": "fishing_speed",
-          "value": 5.0
+          "value": 6.0
         },
         {
           "type": "potion",
           "potion": "DOLPHINS_GRACE",
           "amplifier": 0,
           "duration_ticks": 80
+        }
+      ]
+    },
+    {
+      "id": "nihility_monolith",
+      "name": "Fragment of Nihility",
+      "description": "Bends probability itself around your fishing line.",
+      "rarity": "LEGENDARY",
+      "rarity_rank": 5,
+      "effects": [
+        {
+          "type": "stat_bonus",
+          "stat": "double_catch_chance",
+          "value": 6.0
+        },
+        {
+          "type": "stat_bonus",
+          "stat": "coin_bonus",
+          "value": 25.0
+        },
+        {
+          "type": "stat_bonus",
+          "stat": "fishing_xp_bonus",
+          "value": 10.0
+        }
+      ]
+    },
+    {
+      "id": "phoenix_ember_orb",
+      "name": "Eternal Phoenix Orb",
+      "description": "Born from the hottest volcano in Incendium.",
+      "rarity": "LEGENDARY",
+      "rarity_rank": 5,
+      "effects": [
+        {
+          "type": "stat_bonus",
+          "stat": "heat_resistance",
+          "value": 20.0
+        },
+        {
+          "type": "stat_bonus",
+          "stat": "essence_bonus",
+          "value": 14.0
+        },
+        {
+          "type": "stat_bonus",
+          "stat": "boss_weight_bonus",
+          "value": 12.0
         }
       ]
     },
@@ -12973,1541 +15118,1767 @@ window.FISHING_WIKI_DATA = {
         {
           "type": "stat_bonus",
           "stat": "fishing_xp_bonus",
-          "value": 5.0
+          "value": 8.0
         },
         {
           "type": "stat_bonus",
           "stat": "rare_creature_chance",
-          "value": 3.0
+          "value": 4.5
+        },
+        {
+          "type": "stat_bonus",
+          "stat": "essence_bonus",
+          "value": 5.0
         }
       ]
     }
   ],
   "recipes": [
     {
-      "id": "harmony_rod_recipe",
-      "result": "harmony_rod",
-      "count": 1,
-      "level": 0,
-      "advancement": "fishing/bucket_catcher",
-      "recipe_type": "shaped",
-      "pattern": [
-        " F ",
-        "FRF",
-        " F "
-      ],
-      "ingredients": {
-        "R": "FISHING_ROD",
-        "F": [
-          "COD",
-          "SALMON",
-          "PUFFERFISH",
-          "TROPICAL_FISH"
-        ]
-      }
-    },
-    {
-      "id": "treasure_totem_recipe",
-      "result": "treasure_totem",
-      "count": 1,
-      "level": 40,
-      "advancement": "",
-      "recipe_type": "shaped",
-      "pattern": [
-        "TGT",
-        "GCG",
-        "TGT"
-      ],
-      "ingredients": {
-        "C": "CONDUIT",
-        "T": "enchanted_table_slab",
-        "G": "enchanted_corrupted_gold"
-      }
-    },
-    {
-      "id": "battle_totem_1_recipe",
-      "result": "battle_totem_1",
-      "count": 1,
-      "level": 13,
-      "advancement": "",
-      "recipe_type": "shaped",
-      "pattern": [
-        "BBB",
-        "BCB",
-        "BBB"
-      ],
-      "ingredients": {
-        "C": "CONDUIT",
-        "B": "battle_scrap"
-      }
-    },
-    {
-      "id": "battle_totem_2_recipe",
-      "result": "battle_totem_2",
-      "count": 1,
-      "level": 26,
-      "advancement": "",
-      "recipe_type": "shaped",
-      "pattern": [
-        "EEE",
-        "ETE",
-        "EEE"
-      ],
-      "ingredients": {
-        "T": "battle_totem_1",
-        "E": "enchanted_battle_scrap"
-      }
-    },
-    {
-      "id": "battle_totem_3_recipe",
-      "result": "battle_totem_3",
-      "count": 1,
-      "level": 39,
-      "advancement": "",
-      "recipe_type": "shaped",
-      "pattern": [
-        "SSS",
-        "STS",
-        "SSS"
-      ],
-      "ingredients": {
-        "T": "battle_totem_2",
-        "S": "super_enchanted_battle_scrap"
-      }
-    },
-    {
-      "id": "display_case_recipe",
-      "result": "display_case",
-      "count": 1,
-      "level": 15,
-      "advancement": "",
-      "recipe_type": "shaped",
-      "pattern": [
-        "GGG",
-        "GCG",
-        "SSS"
-      ],
-      "ingredients": {
-        "G": [
-          "GLASS",
-          "WHITE_STAINED_GLASS",
-          "ORANGE_STAINED_GLASS",
-          "MAGENTA_STAINED_GLASS",
-          "LIGHT_BLUE_STAINED_GLASS",
-          "YELLOW_STAINED_GLASS",
-          "LIME_STAINED_GLASS",
-          "PINK_STAINED_GLASS",
-          "GRAY_STAINED_GLASS",
-          "LIGHT_GRAY_STAINED_GLASS",
-          "CYAN_STAINED_GLASS",
-          "PURPLE_STAINED_GLASS",
-          "BLUE_STAINED_GLASS",
-          "BROWN_STAINED_GLASS",
-          "GREEN_STAINED_GLASS",
-          "RED_STAINED_GLASS",
-          "BLACK_STAINED_GLASS"
-        ],
-        "C": [
-          "WHITE_CARPET",
-          "ORANGE_CARPET",
-          "MAGENTA_CARPET",
-          "LIGHT_BLUE_CARPET",
-          "YELLOW_CARPET",
-          "LIME_CARPET",
-          "PINK_CARPET",
-          "GRAY_CARPET",
-          "LIGHT_GRAY_CARPET",
-          "CYAN_CARPET",
-          "PURPLE_CARPET",
-          "BLUE_CARPET",
-          "BROWN_CARPET",
-          "GREEN_CARPET",
-          "RED_CARPET",
-          "BLACK_CARPET"
-        ],
-        "S": [
-          "POLISHED_ANDESITE_SLAB",
-          "ANDESITE_SLAB",
-          "POLISHED_DIORITE_SLAB",
-          "DIORITE_SLAB",
-          "POLISHED_GRANITE_SLAB",
-          "GRANITE_SLAB"
-        ]
-      }
-    },
-    {
-      "id": "upgrade_bench_recipe",
-      "result": "upgrade_bench",
-      "count": 1,
-      "level": 20,
-      "advancement": "",
-      "recipe_type": "shaped",
-      "pattern": [
-        "III",
-        "EAE",
-        "WFW"
-      ],
-      "ingredients": {
-        "I": "ironclad_plate",
-        "E": "enchanted_battle_scrap",
-        "A": "ANVIL",
-        "W": "wet_bone",
-        "F": "CRAFTER"
-      }
-    },
-    {
-      "id": "netherite_relic_recipe",
-      "result": "netherite_relic",
-      "count": 1,
-      "level": 40,
-      "advancement": "",
-      "recipe_type": "shaped",
-      "pattern": [
-        "GNG",
-        " B ",
-        "SSS"
-      ],
-      "ingredients": {
-        "G": "GOLD_BLOCK",
-        "N": "NETHERITE_HELMET",
-        "B": "NETHERITE_BLOCK",
-        "S": "temple_slab"
-      }
-    },
-    {
-      "id": "lava_ring_recipe",
-      "result": "lava_ring",
-      "count": 1,
-      "level": 30,
-      "advancement": "",
-      "recipe_type": "shaped",
-      "pattern": [
-        "WGW",
-        "MRC",
-        "WSW"
-      ],
-      "ingredients": {
-        "G": "ghast_membrane",
-        "M": "magma_residue",
-        "R": "smoldering_rod",
-        "C": "corrupted_gold",
-        "S": "crimson_scale",
-        "W": "warped_tendril"
-      }
-    },
-    {
-      "id": "trident_1_recipe",
-      "result": "trident_1",
-      "count": 1,
-      "level": 8,
-      "advancement": "",
-      "recipe_type": "shaped",
-      "pattern": [
-        "  S",
-        " T ",
-        "B  "
-      ],
-      "ingredients": {
-        "S": "enchanted_guardian_scale",
-        "T": "TRIDENT",
-        "B": "enchanted_wet_bone"
-      }
-    },
-    {
-      "id": "trident_2_recipe",
-      "result": "trident_2",
-      "count": 1,
-      "level": 19,
-      "advancement": "",
-      "recipe_type": "shaped",
-      "pattern": [
-        "HSP",
-        "VTS",
-        "IVH"
-      ],
-      "ingredients": {
-        "V": "enchanted_mossy_vine",
-        "P": "ice_wing",
-        "T": "trident_1",
-        "I": "ironclad_plate",
-        "S": "enchanted_slime_chunk",
-        "H": "enchanted_hyena_fur"
-      }
-    },
-    {
-      "id": "trident_3_recipe",
-      "result": "trident_3",
-      "count": 1,
-      "level": 28,
-      "advancement": "",
-      "recipe_type": "shaped",
-      "pattern": [
-        "RSE",
-        "STS",
-        "GSR"
-      ],
-      "ingredients": {
-        "S": "enchanted_dread_soul",
-        "E": "phantoms_eye",
-        "T": "trident_2",
-        "G": "shark_tooth",
-        "R": "enchanted_ravager_scales"
-      }
-    },
-    {
-      "id": "gehenna_recipe",
-      "result": "gehenna",
-      "count": 1,
-      "level": 0,
-      "advancement": "fishing_lava_master",
-      "recipe_type": "shaped",
-      "pattern": [
-        "CMC",
-        "CBC",
-        " S "
-      ],
-      "ingredients": {
-        "C": "volcanic_core",
-        "M": "crimson_heart",
-        "B": "MACE",
-        "S": "poseidons_crown"
-      }
-    },
-    {
-      "id": "fish_bucket_recipe",
-      "result": "fish_bucket",
-      "count": 1,
-      "level": 0,
-      "advancement": "fishing/fishh",
-      "recipe_type": "shapeless",
-      "pattern": [],
-      "ingredients": [
-        "WATER_BUCKET",
-        "FISHING_ROD"
-      ]
-    },
-    {
-      "id": "neptunes_rod_recipe",
+      "id": "neptunes_rod",
       "result": "neptunes_rod",
       "count": 1,
       "level": 5,
+      "gui_tab": "MAIN_RODS",
       "advancement": "",
-      "recipe_type": "shapeless",
+      "recipe_type": "shaped_upgrade",
       "pattern": [
-        "  S",
-        " R ",
-        "N  "
+        " P ",
+        "GRG",
+        " P "
       ],
       "ingredients": {
-        "S": "guardian_scale",
-        "R": "FISHING_ROD",
-        "N": "NAUTILUS_SHELL"
+        "P": "minecraft:prismarine_crystals",
+        "G": "minecraft:gold_ingot",
+        "R": "minecraft:fishing_rod"
+      },
+      "essence_costs": {
+        "WATER": 250
       }
     },
     {
-      "id": "shredder_recipe",
+      "id": "shredder",
       "result": "shredder",
       "count": 1,
-      "level": 19,
+      "level": 15,
+      "gui_tab": "MAIN_RODS",
       "advancement": "",
-      "recipe_type": "shapeless",
+      "recipe_type": "shaped_upgrade",
       "pattern": [
-        " GS",
-        "PRG",
-        "HP "
+        "DHD",
+        "DRD",
+        " P "
       ],
       "ingredients": {
+        "D": "minecraft:diamond",
+        "H": "tidal_heart",
         "R": "neptunes_rod",
-        "H": "HEART_OF_THE_SEA",
-        "G": "enchanted_guardian_scale",
-        "P": "enchanted_polar_fur",
-        "S": "ravager_scales"
+        "P": "minecraft:prismarine_shard"
+      },
+      "essence_costs": {
+        "WATER": 750
       }
     },
     {
-      "id": "fishing_journal_recipe",
-      "result": "fishing_journal",
+      "id": "ember_rod",
+      "result": "ember_rod",
       "count": 1,
-      "level": 0,
-      "advancement": "fishing/root",
-      "recipe_type": "shapeless",
-      "pattern": [],
-      "ingredients": [
-        "BOOK",
-        {
-          "fish_choice": [
-            "COD",
-            "SALMON",
-            "PUFFERFISH",
-            "TROPICAL_FISH"
-          ]
-        }
-      ]
+      "level": 24,
+      "gui_tab": "MAIN_RODS",
+      "advancement": "",
+      "recipe_type": "shaped_upgrade",
+      "pattern": [
+        "MBM",
+        "BRB",
+        "MBM"
+      ],
+      "ingredients": {
+        "M": "minecraft:magma_cream",
+        "B": "minecraft:blaze_rod",
+        "R": "shredder"
+      },
+      "essence_costs": {
+        "WATER": 1250
+      }
     },
     {
-      "id": "scale_helmet_recipe",
+      "id": "inferno_rod",
+      "result": "inferno_rod",
+      "count": 1,
+      "level": 28,
+      "gui_tab": "MAIN_RODS",
+      "advancement": "",
+      "recipe_type": "shaped_upgrade",
+      "pattern": [
+        "NCN",
+        "GRG",
+        "BBB"
+      ],
+      "ingredients": {
+        "N": "minecraft:netherite_scrap",
+        "C": "infernal_ember_core",
+        "G": "minecraft:ghast_tear",
+        "R": "ember_rod",
+        "B": "minecraft:blaze_powder"
+      },
+      "essence_costs": {
+        "MAGMA": 1200
+      }
+    },
+    {
+      "id": "hellfire_rod",
+      "result": "hellfire_rod",
+      "count": 1,
+      "level": 33,
+      "gui_tab": "MAIN_RODS",
+      "advancement": "",
+      "recipe_type": "shaped_upgrade",
+      "pattern": [
+        "NHN",
+        "SRS",
+        "MMM"
+      ],
+      "ingredients": {
+        "N": "minecraft:netherite_ingot",
+        "H": "crimson_abyss_heart",
+        "S": "minecraft:wither_skeleton_skull",
+        "R": "inferno_rod",
+        "M": "minecraft:magma_block"
+      },
+      "essence_costs": {
+        "MAGMA": 3000
+      }
+    },
+    {
+      "id": "void_walker_rod",
+      "result": "void_walker_rod",
+      "count": 1,
+      "level": 34,
+      "gui_tab": "MAIN_RODS",
+      "advancement": "",
+      "recipe_type": "shaped_upgrade",
+      "pattern": [
+        "EHE",
+        "SRS",
+        "CXC"
+      ],
+      "ingredients": {
+        "E": "minecraft:ender_eye",
+        "H": "crimson_abyss_heart",
+        "S": "minecraft:shulker_shell",
+        "R": "inferno_rod",
+        "C": "minecraft:popped_chorus_fruit",
+        "X": "minecraft:echo_shard"
+      },
+      "essence_costs": {
+        "MAGMA": 1400,
+        "VOID": 900
+      }
+    },
+    {
+      "id": "leviathan",
+      "result": "leviathan",
+      "count": 1,
+      "level": 30,
+      "gui_tab": "MAIN_RODS",
+      "advancement": "",
+      "recipe_type": "legendary_forge",
+      "pattern": [
+        "P P",
+        "CTC",
+        " S "
+      ],
+      "ingredients": {
+        "P": "poseidons_pearl",
+        "C": "minecraft:conduit",
+        "T": "minecraft:trident",
+        "S": "minecraft:sponge"
+      },
+      "essence_costs": {
+        "WATER": 2800
+      }
+    },
+    {
+      "id": "volcanic_rod",
+      "result": "volcanic_rod",
+      "count": 1,
+      "level": 38,
+      "gui_tab": "MAIN_RODS",
+      "advancement": "",
+      "recipe_type": "legendary_forge",
+      "pattern": [
+        "VNV",
+        "B*B",
+        "NVN"
+      ],
+      "ingredients": {
+        "V": "volcanic_sovereign_core",
+        "N": "minecraft:netherite_ingot",
+        "B": "minecraft:blaze_rod",
+        "*": "minecraft:nether_star"
+      },
+      "essence_costs": {
+        "MAGMA": 6500
+      }
+    },
+    {
+      "id": "starlight_sovereign_rod",
+      "result": "starlight_sovereign_rod",
+      "count": 1,
+      "level": 42,
+      "gui_tab": "MAIN_RODS",
+      "advancement": "",
+      "recipe_type": "legendary_forge",
+      "pattern": [
+        "C*C",
+        "EDE",
+        "C*C"
+      ],
+      "ingredients": {
+        "C": "cosmic_singularity",
+        "*": "minecraft:nether_star",
+        "E": "minecraft:end_crystal",
+        "D": "minecraft:dragon_breath"
+      },
+      "essence_costs": {
+        "VOID": 9500
+      }
+    },
+    {
+      "id": "bamboo_zen_rod",
+      "result": "bamboo_zen_rod",
+      "count": 1,
+      "level": 1,
+      "gui_tab": "PURPOSE_RODS",
+      "advancement": "",
+      "recipe_type": "shaped_upgrade",
+      "pattern": [
+        " B ",
+        "BRB",
+        " L "
+      ],
+      "ingredients": {
+        "B": "minecraft:bamboo",
+        "R": "minecraft:fishing_rod",
+        "L": "minecraft:lily_pad"
+      },
+      "essence_costs": {
+        "WATER": 40
+      }
+    },
+    {
+      "id": "harmony_rod",
+      "result": "harmony_rod",
+      "count": 1,
+      "level": 10,
+      "gui_tab": "PURPOSE_RODS",
+      "advancement": "",
+      "recipe_type": "shaped_upgrade",
+      "pattern": [
+        "LNL",
+        "SRS",
+        "LFL"
+      ],
+      "ingredients": {
+        "L": "minecraft:lily_pad",
+        "N": "minecraft:nautilus_shell",
+        "S": "minecraft:prismarine_shard",
+        "R": "bamboo_zen_rod",
+        "F": "minecraft:cod"
+      },
+      "essence_costs": {
+        "WATER": 300
+      }
+    },
+    {
+      "id": "serenity_lotus_rod",
+      "result": "serenity_lotus_rod",
+      "count": 1,
+      "level": 24,
+      "gui_tab": "PURPOSE_RODS",
+      "advancement": "",
+      "recipe_type": "shaped_upgrade",
+      "pattern": [
+        "PAP",
+        "DRD",
+        "LLL"
+      ],
+      "ingredients": {
+        "P": "minecraft:pink_petals",
+        "A": "spectral_anchor",
+        "D": "minecraft:diamond",
+        "R": "harmony_rod",
+        "L": "minecraft:lily_pad"
+      },
+      "essence_costs": {
+        "WATER": 1100
+      }
+    },
+    {
+      "id": "salvager_rod",
+      "result": "salvager_rod",
+      "count": 1,
+      "level": 4,
+      "gui_tab": "PURPOSE_RODS",
+      "advancement": "",
+      "recipe_type": "shaped_upgrade",
+      "pattern": [
+        " C ",
+        "GRG",
+        " E "
+      ],
+      "ingredients": {
+        "C": "minecraft:chest",
+        "G": "minecraft:gold_ingot",
+        "R": "minecraft:fishing_rod",
+        "E": "minecraft:emerald"
+      },
+      "essence_costs": {
+        "WATER": 180
+      }
+    },
+    {
+      "id": "relic_seeker_rod",
+      "result": "relic_seeker_rod",
+      "count": 1,
+      "level": 18,
+      "gui_tab": "PURPOSE_RODS",
+      "advancement": "",
+      "recipe_type": "shaped_upgrade",
+      "pattern": [
+        "EHE",
+        "GRG",
+        " C "
+      ],
+      "ingredients": {
+        "E": "minecraft:emerald_block",
+        "H": "tidal_heart",
+        "G": "minecraft:gold_block",
+        "R": "salvager_rod",
+        "C": "minecraft:compass"
+      },
+      "essence_costs": {
+        "WATER": 850
+      }
+    },
+    {
+      "id": "eldorado_rod",
+      "result": "eldorado_rod",
+      "count": 1,
+      "level": 32,
+      "gui_tab": "PURPOSE_RODS",
+      "advancement": "",
+      "recipe_type": "legendary_forge",
+      "pattern": [
+        "GPG",
+        "E*E",
+        "GBG"
+      ],
+      "ingredients": {
+        "G": "minecraft:gold_block",
+        "P": "poseidons_pearl",
+        "E": "minecraft:emerald_block",
+        "*": "minecraft:totem_of_undying",
+        "B": "minecraft:bell"
+      },
+      "essence_costs": {
+        "WATER": 3600
+      }
+    },
+    {
+      "id": "gilded_hook_rod",
+      "result": "gilded_hook_rod",
+      "count": 1,
+      "level": 8,
+      "gui_tab": "PURPOSE_RODS",
+      "advancement": "",
+      "recipe_type": "shaped_upgrade",
+      "pattern": [
+        "GGG",
+        "ERE",
+        "GGG"
+      ],
+      "ingredients": {
+        "G": "minecraft:gold_ingot",
+        "E": "minecraft:emerald",
+        "R": "minecraft:fishing_rod"
+      },
+      "essence_costs": {
+        "WATER": 350
+      }
+    },
+    {
+      "id": "midas_reel_rod",
+      "result": "midas_reel_rod",
+      "count": 1,
+      "level": 20,
+      "gui_tab": "PURPOSE_RODS",
+      "advancement": "",
+      "recipe_type": "shaped_upgrade",
+      "pattern": [
+        "GHG",
+        "BRB",
+        "EEE"
+      ],
+      "ingredients": {
+        "G": "minecraft:gold_block",
+        "H": "tidal_heart",
+        "B": "minecraft:blaze_rod",
+        "R": "gilded_hook_rod",
+        "E": "minecraft:emerald_block"
+      },
+      "essence_costs": {
+        "WATER": 1050
+      }
+    },
+    {
+      "id": "sovereign_treasury_rod",
+      "result": "sovereign_treasury_rod",
+      "count": 1,
+      "level": 34,
+      "gui_tab": "PURPOSE_RODS",
+      "advancement": "",
+      "recipe_type": "legendary_forge",
+      "pattern": [
+        "PVG",
+        "E*E",
+        "GNG"
+      ],
+      "ingredients": {
+        "P": "poseidons_pearl",
+        "V": "volcanic_sovereign_core",
+        "G": "minecraft:gold_block",
+        "E": "minecraft:emerald_block",
+        "*": "minecraft:nether_star",
+        "N": "minecraft:netherite_ingot"
+      },
+      "essence_costs": {
+        "WATER": 3000,
+        "MAGMA": 3000
+      }
+    },
+    {
+      "id": "abyssal_predator_rod",
+      "result": "abyssal_predator_rod",
+      "count": 1,
+      "level": 32,
+      "gui_tab": "PURPOSE_RODS",
+      "advancement": "",
+      "recipe_type": "shaped_upgrade",
+      "pattern": [
+        "HNH",
+        "TRT",
+        "HNH"
+      ],
+      "ingredients": {
+        "H": "crimson_abyss_heart",
+        "N": "minecraft:netherite_ingot",
+        "T": "minecraft:trident",
+        "R": "shredder"
+      },
+      "essence_costs": {
+        "WATER": 1800,
+        "MAGMA": 1800
+      }
+    },
+    {
+      "id": "soul_harvester_rod",
+      "result": "soul_harvester_rod",
+      "count": 1,
+      "level": 32,
+      "gui_tab": "PURPOSE_RODS",
+      "advancement": "",
+      "recipe_type": "shaped_upgrade",
+      "pattern": [
+        "SCS",
+        "ERE",
+        "SSS"
+      ],
+      "ingredients": {
+        "S": "minecraft:soul_lantern",
+        "C": "infernal_ember_core",
+        "E": "minecraft:echo_shard",
+        "R": "inferno_rod"
+      },
+      "essence_costs": {
+        "MAGMA": 2200
+      }
+    },
+    {
+      "id": "colossus_scale_rod",
+      "result": "colossus_scale_rod",
+      "count": 1,
+      "level": 28,
+      "gui_tab": "PURPOSE_RODS",
+      "advancement": "",
+      "recipe_type": "shaped_upgrade",
+      "pattern": [
+        "IHI",
+        "ARA",
+        "III"
+      ],
+      "ingredients": {
+        "I": "minecraft:iron_block",
+        "H": "tidal_heart",
+        "A": "minecraft:anvil",
+        "R": "shredder"
+      },
+      "essence_costs": {
+        "WATER": 1800
+      }
+    },
+    {
+      "id": "tempest_eclipse_rod",
+      "result": "tempest_eclipse_rod",
+      "count": 1,
+      "level": 30,
+      "gui_tab": "PURPOSE_RODS",
+      "advancement": "",
+      "recipe_type": "shaped_upgrade",
+      "pattern": [
+        "CAC",
+        "LRL",
+        "CBC"
+      ],
+      "ingredients": {
+        "C": "minecraft:clock",
+        "A": "spectral_anchor",
+        "L": "minecraft:lightning_rod",
+        "R": "shredder",
+        "B": "minecraft:breeze_rod"
+      },
+      "essence_costs": {
+        "WATER": 2000
+      }
+    },
+    {
+      "id": "common_seeker_rod",
+      "result": "common_seeker_rod",
+      "count": 1,
+      "level": 4,
+      "gui_tab": "SPECIALIST_RODS",
+      "advancement": "",
+      "recipe_type": "shaped_upgrade",
+      "pattern": [
+        " C ",
+        "SRS",
+        " F "
+      ],
+      "ingredients": {
+        "C": "minecraft:cod",
+        "S": "minecraft:string",
+        "R": "minecraft:fishing_rod",
+        "F": "minecraft:salmon"
+      },
+      "essence_costs": {
+        "WATER": 150
+      }
+    },
+    {
+      "id": "uncommon_hunter_rod",
+      "result": "uncommon_hunter_rod",
+      "count": 1,
+      "level": 10,
+      "gui_tab": "SPECIALIST_RODS",
+      "advancement": "",
+      "recipe_type": "shaped_upgrade",
+      "pattern": [
+        " P ",
+        "IRI",
+        " T "
+      ],
+      "ingredients": {
+        "P": "minecraft:pufferfish",
+        "I": "minecraft:iron_ingot",
+        "R": "common_seeker_rod",
+        "T": "minecraft:tropical_fish"
+      },
+      "essence_costs": {
+        "WATER": 400
+      }
+    },
+    {
+      "id": "rare_tracker_rod",
+      "result": "rare_tracker_rod",
+      "count": 1,
+      "level": 20,
+      "gui_tab": "SPECIALIST_RODS",
+      "advancement": "",
+      "recipe_type": "shaped_upgrade",
+      "pattern": [
+        "DHD",
+        "LRL",
+        "DDD"
+      ],
+      "ingredients": {
+        "D": "minecraft:diamond",
+        "H": "tidal_heart",
+        "L": "minecraft:lapis_block",
+        "R": "uncommon_hunter_rod"
+      },
+      "essence_costs": {
+        "WATER": 950
+      }
+    },
+    {
+      "id": "epic_stalker_rod",
+      "result": "epic_stalker_rod",
+      "count": 1,
+      "level": 32,
+      "gui_tab": "SPECIALIST_RODS",
+      "advancement": "",
+      "recipe_type": "shaped_upgrade",
+      "pattern": [
+        "ACI",
+        "PRP",
+        "NEN"
+      ],
+      "ingredients": {
+        "A": "spectral_anchor",
+        "C": "infernal_ember_core",
+        "I": "minecraft:amethyst_block",
+        "P": "minecraft:ender_pearl",
+        "R": "rare_tracker_rod",
+        "N": "minecraft:netherite_scrap",
+        "E": "minecraft:echo_shard"
+      },
+      "essence_costs": {
+        "WATER": 1200,
+        "MAGMA": 1600
+      }
+    },
+    {
+      "id": "legendary_beckoner_rod",
+      "result": "legendary_beckoner_rod",
+      "count": 1,
+      "level": 42,
+      "gui_tab": "SPECIALIST_RODS",
+      "advancement": "",
+      "recipe_type": "legendary_forge",
+      "pattern": [
+        "PVC",
+        "S*S",
+        "NNN"
+      ],
+      "ingredients": {
+        "P": "poseidons_pearl",
+        "V": "volcanic_sovereign_core",
+        "C": "cosmic_singularity",
+        "S": "abyssal_void_shard",
+        "*": "minecraft:nether_star",
+        "N": "minecraft:netherite_ingot"
+      },
+      "essence_costs": {
+        "WATER": 3000,
+        "MAGMA": 3500,
+        "VOID": 5000
+      }
+    },
+    {
+      "id": "overworld_sovereign_rod",
+      "result": "overworld_sovereign_rod",
+      "count": 1,
+      "level": 26,
+      "gui_tab": "SPECIALIST_RODS",
+      "advancement": "",
+      "recipe_type": "shaped_upgrade",
+      "pattern": [
+        "HAH",
+        "DRD",
+        "CEC"
+      ],
+      "ingredients": {
+        "H": "tidal_heart",
+        "A": "spectral_anchor",
+        "D": "minecraft:diamond_block",
+        "R": "shredder",
+        "C": "minecraft:heart_of_the_sea",
+        "E": "minecraft:echo_shard"
+      },
+      "essence_costs": {
+        "WATER": 1800
+      }
+    },
+    {
+      "id": "nether_cataclysm_rod",
+      "result": "nether_cataclysm_rod",
+      "count": 1,
+      "level": 35,
+      "gui_tab": "SPECIALIST_RODS",
+      "advancement": "",
+      "recipe_type": "legendary_forge",
+      "pattern": [
+        "VHV",
+        "B*B",
+        "MNM"
+      ],
+      "ingredients": {
+        "V": "volcanic_sovereign_core",
+        "H": "crimson_abyss_heart",
+        "B": "minecraft:blaze_rod",
+        "*": "minecraft:nether_star",
+        "M": "minecraft:magma_block",
+        "N": "minecraft:netherite_ingot"
+      },
+      "essence_costs": {
+        "MAGMA": 5200
+      }
+    },
+    {
+      "id": "end_singularity_rod",
+      "result": "end_singularity_rod",
+      "count": 1,
+      "level": 45,
+      "gui_tab": "SPECIALIST_RODS",
+      "advancement": "",
+      "recipe_type": "legendary_forge",
+      "pattern": [
+        "CSC",
+        "E*E",
+        "DXD"
+      ],
+      "ingredients": {
+        "C": "cosmic_singularity",
+        "S": "abyssal_void_shard",
+        "E": "minecraft:end_crystal",
+        "*": "minecraft:nether_star",
+        "D": "minecraft:dragon_breath",
+        "X": "minecraft:echo_shard"
+      },
+      "essence_costs": {
+        "VOID": 8500
+      }
+    },
+    {
+      "id": "abyssal_trench_rod",
+      "result": "abyssal_trench_rod",
+      "count": 1,
+      "level": 22,
+      "gui_tab": "SPECIALIST_RODS",
+      "advancement": "",
+      "recipe_type": "shaped_upgrade",
+      "pattern": [
+        "PHP",
+        "SRS",
+        "DDD"
+      ],
+      "ingredients": {
+        "P": "minecraft:prismarine_crystals",
+        "H": "tidal_heart",
+        "S": "minecraft:echo_shard",
+        "R": "neptunes_rod",
+        "D": "minecraft:dark_prismarine"
+      },
+      "essence_costs": {
+        "WATER": 1100
+      }
+    },
+    {
+      "id": "glacial_spire_rod",
+      "result": "glacial_spire_rod",
+      "count": 1,
+      "level": 22,
+      "gui_tab": "SPECIALIST_RODS",
+      "advancement": "",
+      "recipe_type": "shaped_upgrade",
+      "pattern": [
+        "IAI",
+        "SRS",
+        "III"
+      ],
+      "ingredients": {
+        "I": "minecraft:blue_ice",
+        "A": "spectral_anchor",
+        "S": "minecraft:snow_block",
+        "R": "neptunes_rod"
+      },
+      "essence_costs": {
+        "WATER": 1100
+      }
+    },
+    {
+      "id": "verdant_wilds_rod",
+      "result": "verdant_wilds_rod",
+      "count": 1,
+      "level": 22,
+      "gui_tab": "SPECIALIST_RODS",
+      "advancement": "",
+      "recipe_type": "shaped_upgrade",
+      "pattern": [
+        "MHM",
+        "VRS",
+        "MMM"
+      ],
+      "ingredients": {
+        "M": "minecraft:moss_block",
+        "H": "tidal_heart",
+        "V": "minecraft:vine",
+        "R": "neptunes_rod",
+        "S": "minecraft:slime_block"
+      },
+      "essence_costs": {
+        "WATER": 1100
+      }
+    },
+    {
+      "id": "sunscorched_dune_rod",
+      "result": "sunscorched_dune_rod",
+      "count": 1,
+      "level": 22,
+      "gui_tab": "SPECIALIST_RODS",
+      "advancement": "",
+      "recipe_type": "shaped_upgrade",
+      "pattern": [
+        "GAG",
+        "SRS",
+        "CCC"
+      ],
+      "ingredients": {
+        "G": "minecraft:gold_block",
+        "A": "spectral_anchor",
+        "S": "minecraft:red_sandstone",
+        "R": "neptunes_rod",
+        "C": "minecraft:cactus"
+      },
+      "essence_costs": {
+        "WATER": 1100
+      }
+    },
+    {
+      "id": "beginner_trident_1",
+      "result": "beginner_trident_1",
+      "count": 1,
+      "level": 3,
+      "gui_tab": "WEAPON_ARMOR",
+      "advancement": "",
+      "recipe_type": "shaped_upgrade",
+      "pattern": [
+        " P ",
+        "PTP",
+        " P "
+      ],
+      "ingredients": {
+        "P": "minecraft:prismarine_shard",
+        "T": "minecraft:trident"
+      },
+      "essence_costs": {
+        "WATER": 180
+      }
+    },
+    {
+      "id": "beginner_trident_2",
+      "result": "beginner_trident_2",
+      "count": 1,
+      "level": 8,
+      "gui_tab": "WEAPON_ARMOR",
+      "advancement": "",
+      "recipe_type": "shaped_upgrade",
+      "pattern": [
+        "IPI",
+        "PTP",
+        " I "
+      ],
+      "ingredients": {
+        "I": "minecraft:iron_ingot",
+        "P": "minecraft:prismarine_crystals",
+        "T": "beginner_trident_1"
+      },
+      "essence_costs": {
+        "WATER": 420
+      }
+    },
+    {
+      "id": "trident_1",
+      "result": "trident_1",
+      "count": 1,
+      "level": 12,
+      "gui_tab": "WEAPON_ARMOR",
+      "advancement": "",
+      "recipe_type": "shaped_upgrade",
+      "pattern": [
+        "DND",
+        " T ",
+        "DND"
+      ],
+      "ingredients": {
+        "D": "minecraft:diamond",
+        "N": "minecraft:nautilus_shell",
+        "T": "beginner_trident_2"
+      },
+      "essence_costs": {
+        "WATER": 550
+      }
+    },
+    {
+      "id": "trident_2",
+      "result": "trident_2",
+      "count": 1,
+      "level": 20,
+      "gui_tab": "WEAPON_ARMOR",
+      "advancement": "",
+      "recipe_type": "shaped_upgrade",
+      "pattern": [
+        "DHD",
+        "DTD",
+        " P "
+      ],
+      "ingredients": {
+        "D": "minecraft:diamond",
+        "H": "tidal_heart",
+        "T": "trident_1",
+        "P": "minecraft:heart_of_the_sea"
+      },
+      "essence_costs": {
+        "WATER": 1100
+      }
+    },
+    {
+      "id": "trident_3",
+      "result": "trident_3",
+      "count": 1,
+      "level": 28,
+      "gui_tab": "WEAPON_ARMOR",
+      "advancement": "",
+      "recipe_type": "shaped_upgrade",
+      "pattern": [
+        "EAE",
+        "NTN",
+        " E "
+      ],
+      "ingredients": {
+        "E": "minecraft:echo_shard",
+        "A": "spectral_anchor",
+        "N": "minecraft:netherite_ingot",
+        "T": "trident_2"
+      },
+      "essence_costs": {
+        "WATER": 1700
+      }
+    },
+    {
+      "id": "poseidons_trident",
+      "result": "poseidons_trident",
+      "count": 1,
+      "level": 34,
+      "gui_tab": "WEAPON_ARMOR",
+      "advancement": "",
+      "recipe_type": "shaped_upgrade",
+      "pattern": [
+        "PCP",
+        "NTN",
+        " P "
+      ],
+      "ingredients": {
+        "P": "poseidons_pearl",
+        "C": "minecraft:conduit",
+        "N": "minecraft:netherite_ingot",
+        "T": "trident_3"
+      },
+      "essence_costs": {
+        "WATER": 3800
+      }
+    },
+    {
+      "id": "hephaestean_trident",
+      "result": "hephaestean_trident",
+      "count": 1,
+      "level": 42,
+      "gui_tab": "WEAPON_ARMOR",
+      "advancement": "",
+      "recipe_type": "shaped_upgrade",
+      "pattern": [
+        "V*V",
+        "NTN",
+        "BBB"
+      ],
+      "ingredients": {
+        "V": "volcanic_sovereign_core",
+        "*": "minecraft:nether_star",
+        "N": "minecraft:netherite_ingot",
+        "T": "poseidons_trident",
+        "B": "minecraft:blaze_rod"
+      },
+      "essence_costs": {
+        "MAGMA": 5500
+      }
+    },
+    {
+      "id": "fishing_journal",
+      "result": "fishing_journal",
+      "count": 1,
+      "level": 1,
+      "gui_tab": "UTILITY",
+      "advancement": "",
+      "recipe_type": "shaped_upgrade",
+      "pattern": [
+        "   ",
+        " CB",
+        "   "
+      ],
+      "ingredients": {
+        "C": "minecraft:cod",
+        "B": "minecraft:book"
+      },
+      "essence_costs": {
+        "WATER": 25
+      }
+    },
+    {
+      "id": "frost_salve",
+      "result": "frost_salve",
+      "count": 4,
+      "level": 27,
+      "gui_tab": "UTILITY",
+      "advancement": "",
+      "recipe_type": "shaped_upgrade",
+      "pattern": [
+        " S ",
+        "SBS",
+        " S "
+      ],
+      "ingredients": {
+        "S": "minecraft:snowball",
+        "B": "minecraft:blue_ice"
+      },
+      "essence_costs": {
+        "WATER": 80
+      }
+    },
+    {
+      "id": "magma_filter",
+      "result": "magma_filter",
+      "count": 2,
+      "level": 29,
+      "gui_tab": "UTILITY",
+      "advancement": "",
+      "recipe_type": "shaped_upgrade",
+      "pattern": [
+        " B ",
+        "PGP",
+        " B "
+      ],
+      "ingredients": {
+        "B": "minecraft:blue_ice",
+        "P": "minecraft:blaze_powder",
+        "G": "minecraft:glass_bottle"
+      },
+      "essence_costs": {
+        "MAGMA": 140
+      }
+    },
+    {
+      "id": "chorus_bait",
+      "result": "chorus_bait",
+      "count": 16,
+      "level": 35,
+      "gui_tab": "UTILITY",
+      "advancement": "",
+      "recipe_type": "shaped_upgrade",
+      "pattern": [
+        "CCC",
+        "C C",
+        "CCC"
+      ],
+      "ingredients": {
+        "C": "minecraft:chorus_fruit"
+      },
+      "essence_costs": {
+        "VOID": 90
+      }
+    },
+    {
+      "id": "void_lure",
+      "result": "void_lure",
+      "count": 16,
+      "level": 38,
+      "gui_tab": "UTILITY",
+      "advancement": "",
+      "recipe_type": "shaped_upgrade",
+      "pattern": [
+        "PEP",
+        "ECE",
+        "PEP"
+      ],
+      "ingredients": {
+        "P": "minecraft:popped_chorus_fruit",
+        "E": "minecraft:ender_eye",
+        "C": "minecraft:chorus_fruit"
+      },
+      "essence_costs": {
+        "VOID": 200
+      }
+    },
+    {
+      "id": "battle_totem_1",
+      "result": "battle_totem_1",
+      "count": 1,
+      "level": 12,
+      "gui_tab": "UTILITY",
+      "advancement": "",
+      "recipe_type": "shaped_upgrade",
+      "pattern": [
+        " I ",
+        "ICI",
+        " I "
+      ],
+      "ingredients": {
+        "I": "minecraft:iron_block",
+        "C": "minecraft:conduit"
+      },
+      "essence_costs": {
+        "WATER": 450
+      }
+    },
+    {
+      "id": "battle_totem_2",
+      "result": "battle_totem_2",
+      "count": 1,
+      "level": 26,
+      "gui_tab": "UTILITY",
+      "advancement": "",
+      "recipe_type": "shaped_upgrade",
+      "pattern": [
+        "BDB",
+        "BTB",
+        " B "
+      ],
+      "ingredients": {
+        "B": "minecraft:blaze_rod",
+        "D": "minecraft:diamond_block",
+        "T": "battle_totem_1"
+      },
+      "essence_costs": {
+        "MAGMA": 550
+      }
+    },
+    {
+      "id": "battle_totem_3",
+      "result": "battle_totem_3",
+      "count": 1,
+      "level": 38,
+      "gui_tab": "UTILITY",
+      "advancement": "",
+      "recipe_type": "shaped_upgrade",
+      "pattern": [
+        "N*N",
+        "STS",
+        " N "
+      ],
+      "ingredients": {
+        "N": "minecraft:netherite_ingot",
+        "*": "minecraft:nether_star",
+        "S": "abyssal_void_shard",
+        "T": "battle_totem_2"
+      },
+      "essence_costs": {
+        "VOID": 1800
+      }
+    },
+    {
+      "id": "treasure_totem",
+      "result": "treasure_totem",
+      "count": 1,
+      "level": 30,
+      "gui_tab": "UTILITY",
+      "advancement": "",
+      "recipe_type": "shaped_upgrade",
+      "pattern": [
+        "GEG",
+        "ECE",
+        "GEG"
+      ],
+      "ingredients": {
+        "G": "minecraft:gold_block",
+        "E": "minecraft:emerald_block",
+        "C": "minecraft:conduit"
+      },
+      "essence_costs": {
+        "WATER": 1200,
+        "MAGMA": 600
+      }
+    },
+    {
+      "id": "scale_helmet",
       "result": "scale_helmet",
       "count": 1,
       "level": 5,
+      "gui_tab": "WEAPON_ARMOR",
       "advancement": "",
-      "recipe_type": "shapeless",
+      "recipe_type": "shaped_upgrade",
       "pattern": [
-        "CSC",
-        "S S"
-      ],
-      "ingredients": {
-        "S": "guardian_scale",
-        "C": "corrupted_flesh"
-      }
-    },
-    {
-      "id": "scale_boots_recipe",
-      "result": "scale_boots",
-      "count": 1,
-      "level": 5,
-      "advancement": "",
-      "recipe_type": "shapeless",
-      "pattern": [
-        "C C",
-        "S S"
-      ],
-      "ingredients": {
-        "S": "guardian_scale",
-        "C": "corrupted_flesh"
-      }
-    },
-    {
-      "id": "scale_chestplate_recipe",
-      "result": "scale_chestplate",
-      "count": 1,
-      "level": 5,
-      "advancement": "",
-      "recipe_type": "shapeless",
-      "pattern": [
-        "I I",
-        "GCG",
-        "GCG"
-      ],
-      "ingredients": {
-        "G": "guardian_scale",
-        "I": "IRON_INGOT",
-        "C": "corrupted_flesh"
-      }
-    },
-    {
-      "id": "scale_leggings_recipe",
-      "result": "scale_leggings",
-      "count": 1,
-      "level": 5,
-      "advancement": "",
-      "recipe_type": "shapeless",
-      "pattern": [
-        "IGI",
-        "C C",
-        "G G"
-      ],
-      "ingredients": {
-        "G": "guardian_scale",
-        "I": "IRON_INGOT",
-        "C": "corrupted_flesh"
-      }
-    },
-    {
-      "id": "weird_material_recipe",
-      "result": "weird_material",
-      "count": 1,
-      "level": 15,
-      "advancement": "",
-      "recipe_type": "shapeless",
-      "pattern": [],
-      "ingredients": [
-        "residue",
-        "slimy_chunk",
-        "corrupted_flesh",
-        "CLAY_BALL"
-      ]
-    },
-    {
-      "id": "enchanted_corrupted_flesh_recipe",
-      "result": "enchanted_corrupted_flesh",
-      "count": 1,
-      "level": 10,
-      "advancement": "",
-      "recipe_type": "enchanted_material",
-      "pattern": [],
-      "ingredients": {}
-    },
-    {
-      "id": "enchanted_wet_bone_recipe",
-      "result": "enchanted_wet_bone",
-      "count": 1,
-      "level": 10,
-      "advancement": "",
-      "recipe_type": "enchanted_material",
-      "pattern": [],
-      "ingredients": {}
-    },
-    {
-      "id": "enchanted_polar_fur_recipe",
-      "result": "enchanted_polar_fur",
-      "count": 1,
-      "level": 10,
-      "advancement": "",
-      "recipe_type": "enchanted_material",
-      "pattern": [],
-      "ingredients": {}
-    },
-    {
-      "id": "enchanted_ice_wing_recipe",
-      "result": "enchanted_ice_wing",
-      "count": 1,
-      "level": 10,
-      "advancement": "",
-      "recipe_type": "enchanted_material",
-      "pattern": [],
-      "ingredients": {}
-    },
-    {
-      "id": "enchanted_hyena_fur_recipe",
-      "result": "enchanted_hyena_fur",
-      "count": 1,
-      "level": 10,
-      "advancement": "",
-      "recipe_type": "enchanted_material",
-      "pattern": [],
-      "ingredients": {}
-    },
-    {
-      "id": "enchanted_dread_soul_recipe",
-      "result": "enchanted_dread_soul",
-      "count": 1,
-      "level": 10,
-      "advancement": "",
-      "recipe_type": "enchanted_material",
-      "pattern": [],
-      "ingredients": {}
-    },
-    {
-      "id": "enchanted_guardian_scale_recipe",
-      "result": "enchanted_guardian_scale",
-      "count": 1,
-      "level": 10,
-      "advancement": "",
-      "recipe_type": "enchanted_material",
-      "pattern": [],
-      "ingredients": {}
-    },
-    {
-      "id": "enchanted_mossy_vine_recipe",
-      "result": "enchanted_mossy_vine",
-      "count": 1,
-      "level": 10,
-      "advancement": "",
-      "recipe_type": "enchanted_material",
-      "pattern": [],
-      "ingredients": {}
-    },
-    {
-      "id": "enchanted_spider_silk_recipe",
-      "result": "enchanted_spider_silk",
-      "count": 1,
-      "level": 10,
-      "advancement": "",
-      "recipe_type": "enchanted_material",
-      "pattern": [],
-      "ingredients": {}
-    },
-    {
-      "id": "enchanted_slime_chunk_recipe",
-      "result": "enchanted_slime_chunk",
-      "count": 1,
-      "level": 10,
-      "advancement": "",
-      "recipe_type": "enchanted_material",
-      "pattern": [],
-      "ingredients": {}
-    },
-    {
-      "id": "enchanted_battle_scrap_recipe",
-      "result": "enchanted_battle_scrap",
-      "count": 1,
-      "level": 10,
-      "advancement": "",
-      "recipe_type": "enchanted_material",
-      "pattern": [],
-      "ingredients": {}
-    },
-    {
-      "id": "super_enchanted_battle_scrap_recipe",
-      "result": "super_enchanted_battle_scrap",
-      "count": 1,
-      "level": 39,
-      "advancement": "",
-      "recipe_type": "enchanted_material",
-      "pattern": [],
-      "ingredients": {}
-    },
-    {
-      "id": "enchanted_ironclad_plate_recipe",
-      "result": "enchanted_ironclad_plate",
-      "count": 1,
-      "level": 10,
-      "advancement": "",
-      "recipe_type": "enchanted_material",
-      "pattern": [],
-      "ingredients": {}
-    },
-    {
-      "id": "enchanted_ravager_scales_recipe",
-      "result": "enchanted_ravager_scales",
-      "count": 1,
-      "level": 10,
-      "advancement": "",
-      "recipe_type": "enchanted_material",
-      "pattern": [],
-      "ingredients": {}
-    },
-    {
-      "id": "enchanted_table_slab_recipe",
-      "result": "enchanted_table_slab",
-      "count": 1,
-      "level": 10,
-      "advancement": "",
-      "recipe_type": "enchanted_material",
-      "pattern": [],
-      "ingredients": {}
-    },
-    {
-      "id": "enchanted_magma_residue_recipe",
-      "result": "enchanted_magma_residue",
-      "count": 1,
-      "level": 32,
-      "advancement": "",
-      "recipe_type": "enchanted_material",
-      "pattern": [],
-      "ingredients": {}
-    },
-    {
-      "id": "enchanted_smoldering_rod_recipe",
-      "result": "enchanted_smoldering_rod",
-      "count": 1,
-      "level": 32,
-      "advancement": "",
-      "recipe_type": "enchanted_material",
-      "pattern": [],
-      "ingredients": {}
-    },
-    {
-      "id": "enchanted_corrupted_gold_recipe",
-      "result": "enchanted_corrupted_gold",
-      "count": 1,
-      "level": 32,
-      "advancement": "",
-      "recipe_type": "enchanted_material",
-      "pattern": [],
-      "ingredients": {}
-    },
-    {
-      "id": "enchanted_ghast_membrane_recipe",
-      "result": "enchanted_ghast_membrane",
-      "count": 1,
-      "level": 32,
-      "advancement": "",
-      "recipe_type": "enchanted_material",
-      "pattern": [],
-      "ingredients": {}
-    },
-    {
-      "id": "enchanted_crimson_scale_recipe",
-      "result": "enchanted_crimson_scale",
-      "count": 1,
-      "level": 32,
-      "advancement": "",
-      "recipe_type": "enchanted_material",
-      "pattern": [],
-      "ingredients": {}
-    },
-    {
-      "id": "enchanted_strider_hide_recipe",
-      "result": "enchanted_strider_hide",
-      "count": 1,
-      "level": 32,
-      "advancement": "",
-      "recipe_type": "enchanted_material",
-      "pattern": [],
-      "ingredients": {}
-    },
-    {
-      "id": "enchanted_warped_tendril_recipe",
-      "result": "enchanted_warped_tendril",
-      "count": 1,
-      "level": 32,
-      "advancement": "",
-      "recipe_type": "enchanted_material",
-      "pattern": [],
-      "ingredients": {}
-    },
-    {
-      "id": "enchanted_hoglin_tusk_recipe",
-      "result": "enchanted_hoglin_tusk",
-      "count": 1,
-      "level": 32,
-      "advancement": "",
-      "recipe_type": "enchanted_material",
-      "pattern": [],
-      "ingredients": {}
-    },
-    {
-      "id": "enchanted_wither_bone_recipe",
-      "result": "enchanted_wither_bone",
-      "count": 1,
-      "level": 32,
-      "advancement": "",
-      "recipe_type": "enchanted_material",
-      "pattern": [],
-      "ingredients": {}
-    },
-    {
-      "id": "enchanted_goblin_tusk_recipe",
-      "result": "enchanted_goblin_tusk",
-      "count": 1,
-      "level": 32,
-      "advancement": "",
-      "recipe_type": "enchanted_material",
-      "pattern": [],
-      "ingredients": {}
-    },
-    {
-      "id": "enchanted_soul_essence_recipe",
-      "result": "enchanted_soul_essence",
-      "count": 1,
-      "level": 32,
-      "advancement": "",
-      "recipe_type": "enchanted_material",
-      "pattern": [],
-      "ingredients": {}
-    },
-    {
-      "id": "enchanted_basalt_shell_recipe",
-      "result": "enchanted_basalt_shell",
-      "count": 1,
-      "level": 32,
-      "advancement": "",
-      "recipe_type": "enchanted_material",
-      "pattern": [],
-      "ingredients": {}
-    },
-    {
-      "id": "ironclad_helmet_recipe",
-      "result": "ironclad_helmet",
-      "count": 1,
-      "level": 15,
-      "advancement": "",
-      "recipe_type": "upgrade",
-      "pattern": [
-        "FIF",
-        "FHF",
-        "   "
-      ],
-      "ingredients": {
-        "H": "scale_helmet",
-        "F": "enchanted_corrupted_flesh",
-        "I": "ironclad_plate"
-      }
-    },
-    {
-      "id": "ironclad_chestplate_recipe",
-      "result": "ironclad_chestplate",
-      "count": 1,
-      "level": 15,
-      "advancement": "",
-      "recipe_type": "upgrade",
-      "pattern": [
-        "F F",
-        "FHF",
-        "FIF"
-      ],
-      "ingredients": {
-        "H": "scale_chestplate",
-        "F": "enchanted_corrupted_flesh",
-        "I": "ironclad_plate"
-      }
-    },
-    {
-      "id": "ironclad_leggings_recipe",
-      "result": "ironclad_leggings",
-      "count": 1,
-      "level": 15,
-      "advancement": "",
-      "recipe_type": "upgrade",
-      "pattern": [
-        "FIF",
-        "FHF",
-        "F F"
-      ],
-      "ingredients": {
-        "H": "scale_leggings",
-        "F": "enchanted_corrupted_flesh",
-        "I": "ironclad_plate"
-      }
-    },
-    {
-      "id": "ironclad_boots_recipe",
-      "result": "ironclad_boots",
-      "count": 1,
-      "level": 15,
-      "advancement": "",
-      "recipe_type": "upgrade",
-      "pattern": [
-        "FHF",
-        "FIF",
-        "   "
-      ],
-      "ingredients": {
-        "H": "scale_boots",
-        "F": "enchanted_corrupted_flesh",
-        "I": "ironclad_plate"
-      }
-    },
-    {
-      "id": "dreadplate_helmet_recipe",
-      "result": "dreadplate_helmet",
-      "count": 1,
-      "level": 30,
-      "advancement": "",
-      "recipe_type": "upgrade",
-      "pattern": [
-        "DSD",
-        "PHP",
-        " W "
-      ],
-      "ingredients": {
-        "H": "ironclad_helmet",
-        "P": "enchanted_dread_soul",
-        "D": "NETHERITE_INGOT",
-        "S": "dune_spice",
-        "W": "enchanted_wet_bone"
-      }
-    },
-    {
-      "id": "dreadplate_chestplate_recipe",
-      "result": "dreadplate_chestplate",
-      "count": 1,
-      "level": 30,
-      "advancement": "",
-      "recipe_type": "upgrade",
-      "pattern": [
-        "D D",
-        "PHP",
-        "WSW"
-      ],
-      "ingredients": {
-        "H": "ironclad_chestplate",
-        "P": "enchanted_dread_soul",
-        "D": "NETHERITE_INGOT",
-        "S": "dune_spice",
-        "W": "enchanted_wet_bone"
-      }
-    },
-    {
-      "id": "dreadplate_leggings_recipe",
-      "result": "dreadplate_leggings",
-      "count": 1,
-      "level": 30,
-      "advancement": "",
-      "recipe_type": "upgrade",
-      "pattern": [
-        "PSP",
-        "WHW",
-        "D D"
-      ],
-      "ingredients": {
-        "H": "ironclad_leggings",
-        "P": "enchanted_dread_soul",
-        "D": "NETHERITE_INGOT",
-        "S": "dune_spice",
-        "W": "enchanted_wet_bone"
-      }
-    },
-    {
-      "id": "dreadplate_boots_recipe",
-      "result": "dreadplate_boots",
-      "count": 1,
-      "level": 30,
-      "advancement": "",
-      "recipe_type": "upgrade",
-      "pattern": [
-        "DHD",
-        "PSP",
-        " W "
-      ],
-      "ingredients": {
-        "H": "ironclad_boots",
-        "P": "enchanted_dread_soul",
-        "D": "NETHERITE_INGOT",
-        "S": "dune_spice",
-        "W": "enchanted_wet_bone"
-      }
-    },
-    {
-      "id": "leviathan_recipe",
-      "result": "leviathan",
-      "count": 1,
-      "level": 35,
-      "advancement": "",
-      "recipe_type": "upgrade",
-      "pattern": [
-        "PIT",
-        " HI",
-        "P P"
-      ],
-      "ingredients": {
-        "H": "shredder",
-        "P": "beast_scale",
-        "T": "kings_crown",
-        "I": "enchanted_ironclad_plate"
-      }
-    },
-    {
-      "id": "magma_scale_helmet_recipe",
-      "result": "magma_scale_helmet",
-      "count": 1,
-      "level": 27,
-      "advancement": "",
-      "recipe_type": "upgrade",
-      "pattern": [
-        "MSM",
-        "C C",
-        "   "
-      ],
-      "ingredients": {
-        "M": "magma_residue",
-        "S": "smoldering_rod",
-        "C": "crimson_scale"
-      }
-    },
-    {
-      "id": "magma_scale_chestplate_recipe",
-      "result": "magma_scale_chestplate",
-      "count": 1,
-      "level": 27,
-      "advancement": "",
-      "recipe_type": "upgrade",
-      "pattern": [
-        "C C",
-        "MSM",
-        "MCM"
-      ],
-      "ingredients": {
-        "M": "magma_residue",
-        "S": "smoldering_rod",
-        "C": "crimson_scale"
-      }
-    },
-    {
-      "id": "magma_scale_leggings_recipe",
-      "result": "magma_scale_leggings",
-      "count": 1,
-      "level": 27,
-      "advancement": "",
-      "recipe_type": "upgrade",
-      "pattern": [
-        "MSM",
-        "C C",
-        "M M"
-      ],
-      "ingredients": {
-        "M": "magma_residue",
-        "S": "smoldering_rod",
-        "C": "crimson_scale"
-      }
-    },
-    {
-      "id": "magma_scale_boots_recipe",
-      "result": "magma_scale_boots",
-      "count": 1,
-      "level": 27,
-      "advancement": "",
-      "recipe_type": "upgrade",
-      "pattern": [
-        "C C",
+        "MMM",
         "M M",
         "   "
       ],
       "ingredients": {
-        "M": "magma_residue",
-        "C": "crimson_scale"
+        "M": "minecraft:prismarine_shard"
+      },
+      "essence_costs": {
+        "WATER": 100
       }
     },
     {
-      "id": "infernal_plate_helmet_recipe",
-      "result": "infernal_plate_helmet",
+      "id": "scale_chestplate",
+      "result": "scale_chestplate",
       "count": 1,
-      "level": 34,
+      "level": 5,
+      "gui_tab": "WEAPON_ARMOR",
       "advancement": "",
-      "recipe_type": "upgrade",
+      "recipe_type": "shaped_upgrade",
       "pattern": [
-        "SGS",
-        "EHE",
-        "   "
-      ],
-      "ingredients": {
-        "H": "magma_scale_helmet",
-        "E": "enchanted_smoldering_rod",
-        "G": "enchanted_corrupted_gold",
-        "S": "enchanted_strider_hide"
-      }
-    },
-    {
-      "id": "infernal_plate_chestplate_recipe",
-      "result": "infernal_plate_chestplate",
-      "count": 1,
-      "level": 34,
-      "advancement": "",
-      "recipe_type": "upgrade",
-      "pattern": [
-        "E E",
-        "EHE",
-        "SGS"
-      ],
-      "ingredients": {
-        "H": "magma_scale_chestplate",
-        "E": "enchanted_smoldering_rod",
-        "G": "enchanted_corrupted_gold",
-        "S": "enchanted_strider_hide"
-      }
-    },
-    {
-      "id": "infernal_plate_leggings_recipe",
-      "result": "infernal_plate_leggings",
-      "count": 1,
-      "level": 34,
-      "advancement": "",
-      "recipe_type": "upgrade",
-      "pattern": [
-        "SGS",
-        "EHE",
-        "E E"
-      ],
-      "ingredients": {
-        "H": "magma_scale_leggings",
-        "E": "enchanted_smoldering_rod",
-        "G": "enchanted_corrupted_gold",
-        "S": "enchanted_strider_hide"
-      }
-    },
-    {
-      "id": "infernal_plate_boots_recipe",
-      "result": "infernal_plate_boots",
-      "count": 1,
-      "level": 34,
-      "advancement": "",
-      "recipe_type": "upgrade",
-      "pattern": [
-        "EHE",
-        "SGS",
-        "   "
-      ],
-      "ingredients": {
-        "H": "magma_scale_boots",
-        "E": "enchanted_smoldering_rod",
-        "G": "enchanted_corrupted_gold",
-        "S": "enchanted_strider_hide"
-      }
-    },
-    {
-      "id": "volcanic_dreadplate_helmet_recipe",
-      "result": "volcanic_dreadplate_helmet",
-      "count": 1,
-      "level": 42,
-      "advancement": "",
-      "recipe_type": "upgrade",
-      "pattern": [
-        "EVE",
-        "SHS",
-        "   "
-      ],
-      "ingredients": {
-        "H": "infernal_plate_helmet",
-        "S": "enchanted_soul_essence",
-        "V": "volcanic_core",
-        "E": "enchanted_ghast_membrane"
-      }
-    },
-    {
-      "id": "volcanic_dreadplate_chestplate_recipe",
-      "result": "volcanic_dreadplate_chestplate",
-      "count": 1,
-      "level": 42,
-      "advancement": "",
-      "recipe_type": "upgrade",
-      "pattern": [
-        "S S",
-        "LHL",
-        "SVS"
-      ],
-      "ingredients": {
-        "H": "infernal_plate_chestplate",
-        "S": "enchanted_soul_essence",
-        "V": "volcanic_core",
-        "L": "enchanted_ghast_membrane"
-      }
-    },
-    {
-      "id": "volcanic_dreadplate_leggings_recipe",
-      "result": "volcanic_dreadplate_leggings",
-      "count": 1,
-      "level": 42,
-      "advancement": "",
-      "recipe_type": "upgrade",
-      "pattern": [
-        "SVS",
-        "WHW",
-        "W W"
-      ],
-      "ingredients": {
-        "H": "infernal_plate_leggings",
-        "S": "enchanted_soul_essence",
-        "V": "volcanic_core",
-        "W": "enchanted_wither_bone"
-      }
-    },
-    {
-      "id": "volcanic_dreadplate_boots_recipe",
-      "result": "volcanic_dreadplate_boots",
-      "count": 1,
-      "level": 42,
-      "advancement": "",
-      "recipe_type": "upgrade",
-      "pattern": [
-        "SHS",
-        "WVW",
-        "   "
-      ],
-      "ingredients": {
-        "H": "infernal_plate_boots",
-        "S": "enchanted_soul_essence",
-        "V": "volcanic_core",
-        "W": "enchanted_wither_bone"
-      }
-    },
-    {
-      "id": "ember_rod_recipe",
-      "result": "ember_rod",
-      "count": 1,
-      "level": 27,
-      "advancement": "",
-      "recipe_type": "upgrade",
-      "pattern": [
-        "MMB",
-        "BRB",
-        "BMM"
-      ],
-      "ingredients": {
-        "B": "BLAZE_ROD",
-        "R": "FISHING_ROD",
-        "M": "MAGMA_CREAM"
-      }
-    },
-    {
-      "id": "inferno_rod_recipe",
-      "result": "inferno_rod",
-      "count": 1,
-      "level": 33,
-      "advancement": "",
-      "recipe_type": "upgrade",
-      "pattern": [
-        " EG",
-        "ERE",
-        "HE "
-      ],
-      "ingredients": {
-        "R": "ember_rod",
-        "G": "enchanted_corrupted_gold",
-        "H": "hoglin_tusk",
-        "E": "ghast_membrane"
-      }
-    },
-    {
-      "id": "hellfire_rod_recipe",
-      "result": "hellfire_rod",
-      "count": 1,
-      "level": 41,
-      "advancement": "",
-      "recipe_type": "upgrade",
-      "pattern": [
-        " EC",
-        "SRS",
-        "ME "
-      ],
-      "ingredients": {
-        "R": "inferno_rod",
-        "S": "enchanted_soul_essence",
-        "E": "ender_fragment",
-        "M": "enchanted_magma_residue",
-        "C": "crimson_heart"
-      }
-    },
-    {
-      "id": "volcanic_rod_recipe",
-      "result": "volcanic_rod",
-      "count": 1,
-      "level": 45,
-      "advancement": "",
-      "recipe_type": "upgrade",
-      "pattern": [
-        "VCB",
-        "CRC",
-        "SCV"
-      ],
-      "ingredients": {
-        "R": "hellfire_rod",
-        "V": "volcanic_core",
-        "B": "enchanted_basalt_shell",
-        "C": "enchanted_crimson_scale",
-        "S": "cinder_sigil"
-      }
-    },
-    {
-      "id": "hephaestean_recipe",
-      "result": "hephaestean_trident",
-      "count": 1,
-      "level": 45,
-      "advancement": "",
-      "recipe_type": "upgrade",
-      "pattern": [
-        "MCM",
-        "VPV",
-        "MCM"
-      ],
-      "ingredients": {
-        "V": "volcanic_core",
-        "P": "poseidons_trident",
-        "C": "cinder_sigil",
-        "M": "enchanted_magma_residue"
-      }
-    },
-    {
-      "id": "quickcharge_repeater_2_recipe",
-      "result": "quickcharge_repeater_2",
-      "count": 1,
-      "level": 14,
-      "advancement": "",
-      "recipe_type": "upgrade",
-      "pattern": [
-        "HPH",
-        "SCS",
-        "HPH"
-      ],
-      "ingredients": {
-        "C": "CROSSBOW",
-        "H": "hyena_fur",
-        "S": "spider_silk",
-        "P": "polar_fur"
-      }
-    },
-    {
-      "id": "quickcharge_repeater_3_recipe",
-      "result": "quickcharge_repeater_3",
-      "count": 1,
-      "level": 23,
-      "advancement": "",
-      "recipe_type": "upgrade",
-      "pattern": [
-        "R T",
-        "HC ",
-        "RHR"
-      ],
-      "ingredients": {
-        "C": "quickcharge_repeater_2",
-        "R": "ravager_scales",
-        "H": "enchanted_hyena_fur",
-        "T": "temple_slab"
-      }
-    },
-    {
-      "id": "quickcharge_repeater_4_recipe",
-      "result": "quickcharge_repeater_4",
-      "count": 1,
-      "level": 35,
-      "advancement": "",
-      "recipe_type": "upgrade",
-      "pattern": [
-        "SPS",
-        "TCT",
+        "M M",
+        "MMM",
         "MMM"
       ],
       "ingredients": {
-        "C": "quickcharge_repeater_3",
-        "P": "phantoms_eye",
-        "T": "poseidons_tear",
-        "M": "enchanted_magma_residue",
-        "S": "enchanted_crimson_scale"
+        "M": "minecraft:prismarine_shard"
+      },
+      "essence_costs": {
+        "WATER": 100
       }
     },
     {
-      "id": "quickcharge_repeater_5_recipe",
-      "result": "quickcharge_repeater_5",
+      "id": "scale_leggings",
+      "result": "scale_leggings",
       "count": 1,
-      "level": 42,
+      "level": 5,
+      "gui_tab": "WEAPON_ARMOR",
       "advancement": "",
-      "recipe_type": "upgrade",
+      "recipe_type": "shaped_upgrade",
       "pattern": [
-        "VSV",
-        "ECE",
-        "WWW"
+        "MMM",
+        "M M",
+        "M M"
       ],
       "ingredients": {
-        "C": "quickcharge_repeater_4",
-        "V": "volcanic_core",
-        "S": "enchanted_soul_essence",
-        "E": "ender_fragment",
-        "W": "enchanted_wither_bone"
+        "M": "minecraft:prismarine_shard"
+      },
+      "essence_costs": {
+        "WATER": 100
       }
     },
     {
-      "id": "multishot_volley_2_recipe",
-      "result": "multishot_volley_2",
+      "id": "scale_boots",
+      "result": "scale_boots",
       "count": 1,
-      "level": 16,
+      "level": 5,
+      "gui_tab": "WEAPON_ARMOR",
       "advancement": "",
-      "recipe_type": "upgrade",
+      "recipe_type": "shaped_upgrade",
       "pattern": [
-        "VDV",
-        "WCW",
-        "VDV"
+        "   ",
+        "M M",
+        "M M"
       ],
       "ingredients": {
-        "C": "CROSSBOW",
-        "W": "enchanted_wet_bone",
-        "V": "enchanted_mossy_vine",
-        "D": "dread_soul"
+        "M": "minecraft:prismarine_shard"
+      },
+      "essence_costs": {
+        "WATER": 100
       }
     },
     {
-      "id": "multishot_volley_3_recipe",
-      "result": "multishot_volley_3",
+      "id": "ironclad_helmet",
+      "result": "ironclad_helmet",
       "count": 1,
-      "level": 25,
+      "level": 15,
+      "gui_tab": "WEAPON_ARMOR",
       "advancement": "",
-      "recipe_type": "upgrade",
+      "recipe_type": "shaped_upgrade",
       "pattern": [
-        "IEI",
-        " CE",
-        "S I"
+        "MMM",
+        "M M",
+        " B "
       ],
       "ingredients": {
-        "C": "multishot_volley_2",
-        "I": "enchanted_ice_wing",
-        "S": "enchanted_slime_chunk",
-        "E": "enchanted_spider_silk"
+        "M": "minecraft:iron_ingot",
+        "B": "scale_helmet"
+      },
+      "essence_costs": {
+        "WATER": 250
       }
     },
     {
-      "id": "multishot_volley_4_recipe",
-      "result": "multishot_volley_4",
+      "id": "ironclad_chestplate",
+      "result": "ironclad_chestplate",
       "count": 1,
-      "level": 40,
+      "level": 15,
+      "gui_tab": "WEAPON_ARMOR",
       "advancement": "",
-      "recipe_type": "upgrade",
+      "recipe_type": "shaped_upgrade",
       "pattern": [
-        "ECE",
-        "BWB",
-        "GHG"
+        "M M",
+        "MBM",
+        "MMM"
       ],
       "ingredients": {
-        "C": "multishot_volley_3",
-        "E": "enchanted_ice_wing",
-        "W": "wardens_echo",
-        "B": "enchanted_basalt_shell",
-        "G": "ghast_membrane",
-        "H": "crimson_heart"
+        "M": "minecraft:iron_ingot",
+        "B": "scale_chestplate"
+      },
+      "essence_costs": {
+        "WATER": 250
       }
     },
     {
-      "id": "multishot_volley_5_recipe",
-      "result": "multishot_volley_5",
+      "id": "ironclad_leggings",
+      "result": "ironclad_leggings",
       "count": 1,
-      "level": 46,
+      "level": 15,
+      "gui_tab": "WEAPON_ARMOR",
       "advancement": "",
-      "recipe_type": "upgrade",
+      "recipe_type": "shaped_upgrade",
       "pattern": [
-        "VBV",
-        "SCS",
-        "VGV"
+        "MMM",
+        "MBM",
+        "M M"
       ],
       "ingredients": {
-        "C": "multishot_volley_4",
-        "V": "volcanic_core",
-        "S": "enchanted_soul_essence",
-        "B": "enchanted_basalt_shell",
-        "G": "enchanted_ghast_membrane"
+        "M": "minecraft:iron_ingot",
+        "B": "scale_leggings"
+      },
+      "essence_costs": {
+        "WATER": 250
       }
     },
     {
-      "id": "frost_salve_recipe",
-      "result": "frost_salve",
+      "id": "ironclad_boots",
+      "result": "ironclad_boots",
+      "count": 1,
+      "level": 15,
+      "gui_tab": "WEAPON_ARMOR",
+      "advancement": "",
+      "recipe_type": "shaped_upgrade",
+      "pattern": [
+        "   ",
+        "MBM",
+        "M M"
+      ],
+      "ingredients": {
+        "M": "minecraft:iron_ingot",
+        "B": "scale_boots"
+      },
+      "essence_costs": {
+        "WATER": 250
+      }
+    },
+    {
+      "id": "dreadplate_helmet",
+      "result": "dreadplate_helmet",
+      "count": 1,
+      "level": 28,
+      "gui_tab": "WEAPON_ARMOR",
+      "advancement": "",
+      "recipe_type": "shaped_upgrade",
+      "pattern": [
+        "MMM",
+        "M M",
+        " B "
+      ],
+      "ingredients": {
+        "M": "minecraft:diamond",
+        "B": "ironclad_helmet"
+      },
+      "essence_costs": {
+        "WATER": 700
+      }
+    },
+    {
+      "id": "dreadplate_chestplate",
+      "result": "dreadplate_chestplate",
+      "count": 1,
+      "level": 28,
+      "gui_tab": "WEAPON_ARMOR",
+      "advancement": "",
+      "recipe_type": "shaped_upgrade",
+      "pattern": [
+        "M M",
+        "MBM",
+        "MMM"
+      ],
+      "ingredients": {
+        "M": "minecraft:diamond",
+        "B": "ironclad_chestplate"
+      },
+      "essence_costs": {
+        "WATER": 700
+      }
+    },
+    {
+      "id": "dreadplate_leggings",
+      "result": "dreadplate_leggings",
+      "count": 1,
+      "level": 28,
+      "gui_tab": "WEAPON_ARMOR",
+      "advancement": "",
+      "recipe_type": "shaped_upgrade",
+      "pattern": [
+        "MMM",
+        "MBM",
+        "M M"
+      ],
+      "ingredients": {
+        "M": "minecraft:diamond",
+        "B": "ironclad_leggings"
+      },
+      "essence_costs": {
+        "WATER": 700
+      }
+    },
+    {
+      "id": "dreadplate_boots",
+      "result": "dreadplate_boots",
+      "count": 1,
+      "level": 28,
+      "gui_tab": "WEAPON_ARMOR",
+      "advancement": "",
+      "recipe_type": "shaped_upgrade",
+      "pattern": [
+        "   ",
+        "MBM",
+        "M M"
+      ],
+      "ingredients": {
+        "M": "minecraft:diamond",
+        "B": "ironclad_boots"
+      },
+      "essence_costs": {
+        "WATER": 700
+      }
+    },
+    {
+      "id": "magma_scale_helmet",
+      "result": "magma_scale_helmet",
       "count": 1,
       "level": 27,
+      "gui_tab": "WEAPON_ARMOR",
       "advancement": "",
-      "recipe_type": "upgrade",
+      "recipe_type": "shaped_upgrade",
       "pattern": [
-        "PPP",
-        "PMP",
-        "PPP"
+        "MMM",
+        "M M",
+        " B "
       ],
       "ingredients": {
-        "P": "PACKED_ICE",
-        "M": "magma_residue"
+        "M": "minecraft:magma_cream",
+        "B": "ironclad_helmet"
+      },
+      "essence_costs": {
+        "MAGMA": 300
       }
     },
     {
-      "id": "magma_filter_recipe",
-      "result": "magma_filter",
+      "id": "magma_scale_chestplate",
+      "result": "magma_scale_chestplate",
+      "count": 1,
+      "level": 27,
+      "gui_tab": "WEAPON_ARMOR",
+      "advancement": "",
+      "recipe_type": "shaped_upgrade",
+      "pattern": [
+        "M M",
+        "MBM",
+        "MMM"
+      ],
+      "ingredients": {
+        "M": "minecraft:magma_cream",
+        "B": "ironclad_chestplate"
+      },
+      "essence_costs": {
+        "MAGMA": 300
+      }
+    },
+    {
+      "id": "magma_scale_leggings",
+      "result": "magma_scale_leggings",
+      "count": 1,
+      "level": 27,
+      "gui_tab": "WEAPON_ARMOR",
+      "advancement": "",
+      "recipe_type": "shaped_upgrade",
+      "pattern": [
+        "MMM",
+        "MBM",
+        "M M"
+      ],
+      "ingredients": {
+        "M": "minecraft:magma_cream",
+        "B": "ironclad_leggings"
+      },
+      "essence_costs": {
+        "MAGMA": 300
+      }
+    },
+    {
+      "id": "magma_scale_boots",
+      "result": "magma_scale_boots",
+      "count": 1,
+      "level": 27,
+      "gui_tab": "WEAPON_ARMOR",
+      "advancement": "",
+      "recipe_type": "shaped_upgrade",
+      "pattern": [
+        "   ",
+        "MBM",
+        "M M"
+      ],
+      "ingredients": {
+        "M": "minecraft:magma_cream",
+        "B": "ironclad_boots"
+      },
+      "essence_costs": {
+        "MAGMA": 300
+      }
+    },
+    {
+      "id": "infernal_plate_helmet",
+      "result": "infernal_plate_helmet",
       "count": 1,
       "level": 32,
+      "gui_tab": "WEAPON_ARMOR",
       "advancement": "",
-      "recipe_type": "upgrade",
+      "recipe_type": "shaped_upgrade",
       "pattern": [
-        "FSF",
-        "WWW",
-        "FSF"
+        "MMM",
+        "M M",
+        " B "
       ],
       "ingredients": {
-        "W": "enchanted_warped_tendril",
-        "S": "frost_salve",
-        "F": "lava_fish"
+        "M": "minecraft:blaze_rod",
+        "B": "magma_scale_helmet"
+      },
+      "essence_costs": {
+        "MAGMA": 1100
       }
     },
     {
-      "id": "eruption_ring_recipe",
-      "result": "eruption_ring",
+      "id": "infernal_plate_chestplate",
+      "result": "infernal_plate_chestplate",
       "count": 1,
-      "level": 36,
+      "level": 32,
+      "gui_tab": "WEAPON_ARMOR",
       "advancement": "",
-      "recipe_type": "upgrade",
+      "recipe_type": "shaped_upgrade",
       "pattern": [
-        "GEG",
-        "ERE",
-        "GMG"
+        "M M",
+        "MBM",
+        "MMM"
       ],
       "ingredients": {
-        "E": "enchanted_ghast_membrane",
-        "R": "lava_ring",
-        "M": "molten_fin",
-        "G": "enchanted_goblin_tusk"
+        "M": "minecraft:blaze_rod",
+        "B": "magma_scale_chestplate"
+      },
+      "essence_costs": {
+        "MAGMA": 1100
       }
     },
     {
-      "id": "void_walker_rod_recipe",
-      "result": "void_walker_rod",
+      "id": "infernal_plate_leggings",
+      "result": "infernal_plate_leggings",
       "count": 1,
-      "level": 35,
+      "level": 32,
+      "gui_tab": "WEAPON_ARMOR",
       "advancement": "",
-      "recipe_type": "shaped",
-      "pattern": [],
+      "recipe_type": "shaped_upgrade",
+      "pattern": [
+        "MMM",
+        "MBM",
+        "M M"
+      ],
       "ingredients": {
-        "void_scale": 8,
-        "ender_fragment": 4,
-        "abyssal_pearl": 2
+        "M": "minecraft:blaze_rod",
+        "B": "magma_scale_leggings"
+      },
+      "essence_costs": {
+        "MAGMA": 1100
       }
     },
     {
-      "id": "starlight_sovereign_rod_recipe",
-      "result": "starlight_sovereign_rod",
+      "id": "infernal_plate_boots",
+      "result": "infernal_plate_boots",
       "count": 1,
-      "level": 45,
+      "level": 32,
+      "gui_tab": "WEAPON_ARMOR",
       "advancement": "",
-      "recipe_type": "upgrade",
-      "pattern": [],
+      "recipe_type": "shaped_upgrade",
+      "pattern": [
+        "   ",
+        "MBM",
+        "M M"
+      ],
       "ingredients": {
-        "void_walker_rod": 1,
-        "void_core": 2,
-        "starlight_relic": 1,
-        "abyssal_pearl": 4
+        "M": "minecraft:blaze_rod",
+        "B": "magma_scale_boots"
+      },
+      "essence_costs": {
+        "MAGMA": 1100
       }
     },
     {
-      "id": "voidweaver_helmet_recipe",
+      "id": "volcanic_dreadplate_helmet",
+      "result": "volcanic_dreadplate_helmet",
+      "count": 1,
+      "level": 40,
+      "gui_tab": "WEAPON_ARMOR",
+      "advancement": "",
+      "recipe_type": "shaped_upgrade",
+      "pattern": [
+        "MMM",
+        "M M",
+        " B "
+      ],
+      "ingredients": {
+        "M": "minecraft:netherite_ingot",
+        "B": "infernal_plate_helmet"
+      },
+      "essence_costs": {
+        "MAGMA": 2200
+      }
+    },
+    {
+      "id": "volcanic_dreadplate_chestplate",
+      "result": "volcanic_dreadplate_chestplate",
+      "count": 1,
+      "level": 40,
+      "gui_tab": "WEAPON_ARMOR",
+      "advancement": "",
+      "recipe_type": "shaped_upgrade",
+      "pattern": [
+        "M M",
+        "MBM",
+        "MMM"
+      ],
+      "ingredients": {
+        "M": "minecraft:netherite_ingot",
+        "B": "infernal_plate_chestplate"
+      },
+      "essence_costs": {
+        "MAGMA": 2200
+      }
+    },
+    {
+      "id": "volcanic_dreadplate_leggings",
+      "result": "volcanic_dreadplate_leggings",
+      "count": 1,
+      "level": 40,
+      "gui_tab": "WEAPON_ARMOR",
+      "advancement": "",
+      "recipe_type": "shaped_upgrade",
+      "pattern": [
+        "MMM",
+        "MBM",
+        "M M"
+      ],
+      "ingredients": {
+        "M": "minecraft:netherite_ingot",
+        "B": "infernal_plate_leggings"
+      },
+      "essence_costs": {
+        "MAGMA": 2200
+      }
+    },
+    {
+      "id": "volcanic_dreadplate_boots",
+      "result": "volcanic_dreadplate_boots",
+      "count": 1,
+      "level": 40,
+      "gui_tab": "WEAPON_ARMOR",
+      "advancement": "",
+      "recipe_type": "shaped_upgrade",
+      "pattern": [
+        "   ",
+        "MBM",
+        "M M"
+      ],
+      "ingredients": {
+        "M": "minecraft:netherite_ingot",
+        "B": "infernal_plate_boots"
+      },
+      "essence_costs": {
+        "MAGMA": 2200
+      }
+    },
+    {
+      "id": "voidweaver_helmet",
       "result": "voidweaver_helmet",
       "count": 1,
       "level": 38,
+      "gui_tab": "WEAPON_ARMOR",
       "advancement": "",
-      "recipe_type": "shaped",
-      "pattern": [],
+      "recipe_type": "shaped_upgrade",
+      "pattern": [
+        "MMM",
+        "M M",
+        " B "
+      ],
       "ingredients": {
-        "void_scale": 5,
-        "abyssal_pearl": 2,
-        "ender_fragment": 2
+        "M": "minecraft:shulker_shell",
+        "B": "infernal_plate_helmet"
+      },
+      "essence_costs": {
+        "VOID": 2400
       }
     },
     {
-      "id": "voidweaver_chestplate_recipe",
+      "id": "voidweaver_chestplate",
       "result": "voidweaver_chestplate",
       "count": 1,
       "level": 38,
+      "gui_tab": "WEAPON_ARMOR",
       "advancement": "",
-      "recipe_type": "shaped",
-      "pattern": [],
+      "recipe_type": "shaped_upgrade",
+      "pattern": [
+        "M M",
+        "MBM",
+        "MMM"
+      ],
       "ingredients": {
-        "void_scale": 8,
-        "abyssal_pearl": 3,
-        "void_core": 1
+        "M": "minecraft:shulker_shell",
+        "B": "infernal_plate_chestplate"
+      },
+      "essence_costs": {
+        "VOID": 2400
       }
     },
     {
-      "id": "voidweaver_leggings_recipe",
+      "id": "voidweaver_leggings",
       "result": "voidweaver_leggings",
       "count": 1,
       "level": 38,
+      "gui_tab": "WEAPON_ARMOR",
       "advancement": "",
-      "recipe_type": "shaped",
-      "pattern": [],
+      "recipe_type": "shaped_upgrade",
+      "pattern": [
+        "MMM",
+        "MBM",
+        "M M"
+      ],
       "ingredients": {
-        "void_scale": 7,
-        "abyssal_pearl": 2,
-        "ender_fragment": 3
+        "M": "minecraft:shulker_shell",
+        "B": "infernal_plate_leggings"
+      },
+      "essence_costs": {
+        "VOID": 2400
       }
     },
     {
-      "id": "voidweaver_boots_recipe",
+      "id": "voidweaver_boots",
       "result": "voidweaver_boots",
       "count": 1,
       "level": 38,
+      "gui_tab": "WEAPON_ARMOR",
       "advancement": "",
-      "recipe_type": "shaped",
-      "pattern": [],
+      "recipe_type": "shaped_upgrade",
+      "pattern": [
+        "   ",
+        "MBM",
+        "M M"
+      ],
       "ingredients": {
-        "void_scale": 4,
-        "abyssal_pearl": 2,
-        "ender_fragment": 2
-      }
-    },
-    {
-      "id": "chorus_bait_recipe",
-      "result": "chorus_bait",
-      "count": 1,
-      "level": 35,
-      "advancement": "",
-      "recipe_type": "shapeless",
-      "pattern": [],
-      "ingredients": {
-        "void_scale": 1,
-        "CHORUS_FRUIT": 2
-      }
-    },
-    {
-      "id": "void_lure_recipe",
-      "result": "void_lure",
-      "count": 1,
-      "level": 40,
-      "advancement": "",
-      "recipe_type": "shapeless",
-      "pattern": [],
-      "ingredients": {
-        "abyssal_pearl": 1,
-        "ender_fragment": 1,
-        "ENDER_EYE": 1
+        "M": "minecraft:shulker_shell",
+        "B": "infernal_plate_boots"
+      },
+      "essence_costs": {
+        "VOID": 2400
       }
     }
   ],
@@ -15304,23 +17675,24 @@ window.FISHING_WIKI_DATA = {
     },
     "mob_balance": {
       "global_hp_scale": 1.0,
-      "global_damage_scale": 1.0,
-      "ability_damage_scale": 1.0,
+      "global_damage_scale": 0.75,
+      "ability_damage_scale": 0.75,
       "max_boss_hp": 2000.0,
       "max_boss_damage": 50.0
     },
     "treasure_purse_coins": {
-      "common_min": 50,
-      "common_max": 150,
-      "uncommon_min": 150,
-      "uncommon_max": 350,
-      "rare_min": 400,
-      "rare_max": 900,
-      "epic_min": 1000,
-      "epic_max": 2500,
-      "legendary_min": 3000,
-      "legendary_max": 7500,
-      "level_scaling_per_level": 0.03
+      "scale_with_economy_daily": true,
+      "common_daily_mult_min": 0.08,
+      "common_daily_mult_max": 0.18,
+      "uncommon_daily_mult_min": 0.18,
+      "uncommon_daily_mult_max": 0.42,
+      "rare_daily_mult_min": 0.35,
+      "rare_daily_mult_max": 0.7,
+      "epic_daily_mult_min": 0.75,
+      "epic_daily_mult_max": 1.35,
+      "legendary_daily_mult_min": 1.5,
+      "legendary_daily_mult_max": 2.8,
+      "level_scaling_per_level": 0.005
     },
     "enchantments": {
       "lure_speed_per_level": 10.0,
@@ -15331,7 +17703,6 @@ window.FISHING_WIKI_DATA = {
       "yoink_double_catch_bonus": 6.0,
       "quick_cast_speed_per_level": 5.0,
       "heavy_sinker_weight_per_level": 0.03,
-      "bait_saver_chance_per_level": 0.15,
       "angler_instinct_scc_per_level": 3.0,
       "tide_scavenger_drop_per_level": 0.1,
       "steady_hand_rain_speed_per_level": 4.0,
@@ -15360,7 +17731,6 @@ window.FISHING_WIKI_DATA = {
       "magma_tether_rare_per_level": 4.0,
       "void_anchor_scc_per_level": 6.0,
       "abyssal_blessing_artifact_bonus": 5.0,
-      "boss_lure_weight_per_level": 0.15,
       "frenzy_reel_speed_per_stack": 3.0,
       "frenzy_reel_scc_per_stack": 1.5,
       "mirror_cast_duplicate_chance": 0.12,
@@ -15373,7 +17743,372 @@ window.FISHING_WIKI_DATA = {
       "poseidons_wrath_double_catch": 10.0,
       "eternal_angler_xp_bonus": 0.25,
       "eternal_angler_bait_save": 0.25,
-      "eternal_angler_treasure_bonus": 10.0
+      "eternal_angler_treasure_bonus": 10.0,
+      "essence_siphon_bonus_per_level": 0.1,
+      "abyssal_slayer_damage_per_level": 1.5,
+      "abyssal_protection_reduction_per_level": 0.08
+    },
+    "stat_caps": {
+      "max_sea_creature_chance": 85.0,
+      "max_double_catch_chance": 50.0,
+      "max_treasure_chance": 25.0,
+      "max_treasure_chance_with_enchants": 35.0,
+      "max_sea_creature_attack_percent": 200.0,
+      "max_sea_creature_defense_reduction": 0.6,
+      "min_lure_ticks": 45
+    },
+    "xp_curve": {
+      "base": 80.0,
+      "linear": 45.0,
+      "quadratic": 12.0,
+      "late_start_level": 25,
+      "late_linear": 4500.0,
+      "late_quadratic": 285.0,
+      "first_catch_multiplier": 2.5,
+      "global_xp_scale": 0.85,
+      "nether_mob_xp_mult": 1.25,
+      "end_mob_xp_mult": 1.5,
+      "treasure_xp": {
+        "common": 45.0,
+        "uncommon": 100.0,
+        "rare": 200.0,
+        "epic": 360.0,
+        "legendary": 600.0
+      }
+    },
+    "essence_formula": {
+      "common_base": 8.0,
+      "uncommon_base": 14.0,
+      "rare_base": 42.0,
+      "epic_base": 120.0,
+      "legendary_base": 300.0,
+      "level_step": 1.5,
+      "overworld_base_level": 0,
+      "nether_base_level": 25,
+      "end_base_level": 34,
+      "overworld_scale": 1.0,
+      "nether_scale": 1.2,
+      "end_scale": 1.45
+    },
+    "boss_combat": {
+      "default_telegraph_ticks": 25,
+      "phase2_hp_ratio": 0.6,
+      "phase2_cooldown_mult": 0.8,
+      "phase3_hp_ratio": 0.25,
+      "phase3_combo_chance": 0.45,
+      "phase3_exhaust_ticks": 60
+    },
+    "artifact_bag": {
+      "base_slots": 3,
+      "levels_per_extra_slot": 8,
+      "max_slots": 9
+    },
+    "chill_fishing": {
+      "treasure_chance_multiplier": 0.3,
+      "essence_multiplier": 0.25,
+      "passive_essence_chance": 0.25,
+      "passive_essence_amount": 1
+    },
+    "vanilla_xp": {
+      "passive_min": 2,
+      "passive_max": 6,
+      "treasure_common_min": 4,
+      "treasure_common_max": 10,
+      "treasure_rare_bonus": 6,
+      "treasure_epic_bonus": 14,
+      "treasure_legendary_bonus": 26,
+      "hostile_uncommon": 6,
+      "hostile_rare": 15,
+      "hostile_epic": 40,
+      "hostile_legendary": 100
+    }
+  },
+  "shop": {
+    "rarity_pools": {
+      "common": {
+        "color": "gray",
+        "items": [
+          "expedition_fishing:abyssal_protection",
+          "expedition_fishing:abyssal_slayer",
+          "expedition_fishing:angler_instinct",
+          "expedition_fishing:bait_saver",
+          "expedition_fishing:deep_water",
+          "expedition_fishing:essence_siphon",
+          "expedition_fishing:fishermans_feast",
+          "expedition_fishing:gentle_reel",
+          "expedition_fishing:heavy_sinker",
+          "expedition_fishing:luminous_bobber",
+          "expedition_fishing:night_fisher",
+          "expedition_fishing:quick_cast",
+          "expedition_fishing:steady_hand",
+          "expedition_fishing:storm_caller",
+          "expedition_fishing:sunlit_cast",
+          "expedition_fishing:surface_cast",
+          "expedition_fishing:tide_scavenger",
+          "expedition_fishing:xp_magnet",
+          "minecraft:luck_of_the_sea",
+          "minecraft:lure"
+        ]
+      },
+      "rare": {
+        "color": "aqua",
+        "items": [
+          "expedition_fishing:biome_attunement",
+          "expedition_fishing:blazing_line",
+          "expedition_fishing:chain_catch",
+          "expedition_fishing:culling_line",
+          "expedition_fishing:double_hook",
+          "expedition_fishing:frostbite_hook",
+          "expedition_fishing:heat_channeling",
+          "expedition_fishing:lucky_clover",
+          "expedition_fishing:magma_tether",
+          "expedition_fishing:sea_creature_chance",
+          "expedition_fishing:slayer_hook",
+          "expedition_fishing:stunning_yank",
+          "expedition_fishing:thermal_cooling",
+          "expedition_fishing:treasure_hunter",
+          "expedition_fishing:trophy_hunter"
+        ]
+      },
+      "epic": {
+        "color": "light_purple",
+        "items": [
+          "expedition_fishing:abyssal_blessing",
+          "expedition_fishing:blood_in_the_water",
+          "expedition_fishing:chronos_line",
+          "expedition_fishing:dimensional_drift",
+          "expedition_fishing:frenzy_reel",
+          "expedition_fishing:mirror_cast",
+          "expedition_fishing:void_anchor"
+        ]
+      }
+    },
+    "shops": {
+      "water": {
+        "essence": "WATER",
+        "enchant_count": 1,
+        "level_mode": "FIXED_1",
+        "common_cost": 100,
+        "rare_cost": 300,
+        "epic_cost": 650
+      },
+      "magma": {
+        "essence": "MAGMA",
+        "enchant_count": 2,
+        "level_mode": "RANDOM_ANY",
+        "common_cost": 180,
+        "rare_cost": 450,
+        "epic_cost": 950
+      },
+      "void": {
+        "essence": "VOID",
+        "enchant_count": 3,
+        "level_mode": "HIGH_MAX",
+        "common_cost": 300,
+        "rare_cost": 750,
+        "epic_cost": 1500
+      }
+    }
+  },
+  "quests": {
+    "q01_first_catch": {
+      "order": 1,
+      "chapter": 1,
+      "title": "Lần Đầu Thả Cần",
+      "icon": "FISHING_ROD",
+      "objective_type": "TOTAL_CATCHES",
+      "target": 1,
+      "description": "Câu thành công lần đầu tiên bằng cần câu.",
+      "hint": "Thả cần xuống nước, chờ phao chìm rồi chuột phải kéo lên!",
+      "rewards": {
+        "fishing_xp": 60,
+        "vanilla_xp": 10,
+        "essence_type": "WATER",
+        "essence_amount": 50,
+        "item_id": "fishing_journal",
+        "item_count": 1
+      }
+    },
+    "q02_open_guide": {
+      "order": 2,
+      "chapter": 1,
+      "title": "Sổ Tay Cần Thủ",
+      "icon": "KNOWLEDGE_BOOK",
+      "objective_type": "OPEN_GUIDE",
+      "target": 1,
+      "description": "Đọc Hướng Dẫn Tân Thủ (/fish guide) hoặc Sách Công Thức (/fish recipes).",
+      "hint": "Gõ /fish guide hoặc bấm nút Hướng Dẫn trong /fish để nắm rõ toàn bộ cơ chế!",
+      "rewards": {
+        "fishing_xp": 80,
+        "vanilla_xp": 10,
+        "essence_type": "WATER",
+        "essence_amount": 40
+      }
+    },
+    "q03_unique_species": {
+      "order": 3,
+      "chapter": 1,
+      "title": "Khám Phá Hệ Sinh Thái",
+      "icon": "TROPICAL_FISH",
+      "objective_type": "UNIQUE_SPECIES",
+      "target": 3,
+      "description": "Câu được 3 loài sinh vật biển khác nhau (tận dụng x3 XP lần đầu!).",
+      "hint": "Thử câu thêm ở Sông, Biển, Đầm Lầy hoặc Hang Động để gặp loài mới!",
+      "rewards": {
+        "fishing_xp": 150,
+        "vanilla_xp": 15,
+        "essence_type": "WATER",
+        "essence_amount": 120
+      }
+    },
+    "q04_first_hostile": {
+      "order": 4,
+      "chapter": 1,
+      "title": "Thử Lửa Thủy Quái",
+      "icon": "IRON_SWORD",
+      "objective_type": "HOSTILE_KILLS",
+      "target": 1,
+      "description": "Hạ gục 1 Thủy Quái hung dữ câu lên từ mặt nước.",
+      "hint": "Đạt Fishing Lv.2+ (tắt Chill Mode nếu đang bật) để câu Drowned/Guardian và tiêu diệt chúng lấy Essence!",
+      "rewards": {
+        "fishing_xp": 200,
+        "vanilla_xp": 20,
+        "essence_type": "WATER",
+        "essence_amount": 150
+      }
+    },
+    "q05_craft_first_rod": {
+      "order": 5,
+      "chapter": 1,
+      "title": "Rèn Cây Cần Đầu Tiên",
+      "icon": "CRAFTING_TABLE",
+      "objective_type": "CRAFT_ANY_ROD",
+      "target": 1,
+      "description": "Chế tạo bất kỳ cần câu mới nào trên Bàn 3x3 (/fish craft).",
+      "hint": "Xem công thức ở /fish recipes (vd: Bamboo Zen, Salvager's Hook, Neptune's Rod) rồi bấm Quick-Load! Enchant cũ sẽ được giữ 100%.",
+      "rewards": {
+        "fishing_xp": 300,
+        "vanilla_xp": 25,
+        "essence_type": "WATER",
+        "essence_amount": 250,
+        "coins": 150
+      }
+    },
+    "q06_treasure_or_artifact": {
+      "order": 6,
+      "chapter": 2,
+      "title": "Kho Báu & Cổ Vật",
+      "icon": "HEART_OF_THE_SEA",
+      "objective_type": "TREASURE_OR_ARTIFACT",
+      "target": 1,
+      "description": "Câu được 1 Rương Kho Báu hoặc mở khóa & trang bị 1 Cổ Vật.",
+      "hint": "Rương kho báu tặng Coins, XP và cơ hội rơi 50 Cổ Vật. Chuột phải cổ vật để gắn vào /fish bag!",
+      "rewards": {
+        "fishing_xp": 400,
+        "vanilla_xp": 30,
+        "essence_type": "WATER",
+        "essence_amount": 300
+      }
+    },
+    "q07_trade_enchant": {
+      "order": 7,
+      "chapter": 2,
+      "title": "Phù Phép Cần Câu",
+      "icon": "ENCHANTED_BOOK",
+      "objective_type": "TRADE_ENCHANT",
+      "target": 1,
+      "description": "Đổi 1 cuốn sách phù phép trong Cửa Hàng Essence (/fish trade).",
+      "hint": "Gõ /fish trade để dùng Water/Magma/Void Essence đổi sách phù phép độc quyền. Cầm 2 cần ở 2 tay còn gộp được Enchant!",
+      "rewards": {
+        "fishing_xp": 500,
+        "vanilla_xp": 35,
+        "essence_type": "WATER",
+        "essence_amount": 350
+      }
+    },
+    "q08_overworld_boss": {
+      "order": 8,
+      "chapter": 2,
+      "title": "Chạm Trán Boss Đại Dương",
+      "icon": "TRIDENT",
+      "objective_type": "OVERWORLD_BOSS_KILL",
+      "target": 1,
+      "description": "Hạ gục 1 Boss bậc EPIC hoặc LEGENDARY ở Overworld.",
+      "hint": "Quan sát vòng cảnh báo Telegraph để né chiêu! Boss như King Slime, Megalodon, Dead Rider, Poseidon rơi Custom Boss Drop.",
+      "rewards": {
+        "fishing_xp": 900,
+        "vanilla_xp": 60,
+        "essence_type": "WATER",
+        "essence_amount": 600
+      }
+    },
+    "q09_craft_epic_rod": {
+      "order": 9,
+      "chapter": 2,
+      "title": "Thợ Rèn Bậc EPIC",
+      "icon": "NETHER_STAR",
+      "objective_type": "CRAFT_EPIC_ROD",
+      "target": 1,
+      "description": "Chế tạo 1 cây cần bậc EPIC hoặc LEGENDARY bằng Custom Boss Drop.",
+      "hint": "Dùng Tidal Heart / Spectral Anchor (rơi từ Boss) chế tạo Shredder hoặc cần chuyên dụng trên /fish craft!",
+      "rewards": {
+        "fishing_xp": 1200,
+        "vanilla_xp": 80,
+        "essence_type": "WATER",
+        "essence_amount": 800,
+        "coins": 400
+      }
+    },
+    "q10_lava_fishing": {
+      "order": 10,
+      "chapter": 3,
+      "title": "Chinh Phục Dung Nham",
+      "icon": "BLAZE_ROD",
+      "objective_type": "LAVA_CATCHES",
+      "target": 3,
+      "description": "Đạt Fishing Lv.27+, chế tạo cần Lava (Ember Rod) và câu 3 lần trong Lava.",
+      "hint": "Nâng cấp Shredder -> Ember Rod ở /fish craft, mang xuống Nether câu Lava & dùng Frost Salve nếu Heat gần 100!",
+      "rewards": {
+        "fishing_xp": 2000,
+        "vanilla_xp": 100,
+        "essence_type": "MAGMA",
+        "essence_amount": 400,
+        "item_id": "frost_salve",
+        "item_count": 4
+      }
+    },
+    "q11_nether_boss": {
+      "order": 11,
+      "chapter": 3,
+      "title": "Chúa Tể Địa Ngục",
+      "icon": "MAGMA_CREAM",
+      "objective_type": "NETHER_BOSS_KILL",
+      "target": 1,
+      "description": "Hạ gục 1 Boss bậc EPIC hoặc LEGENDARY ở Nether.",
+      "hint": "Ghast Broodmother, Crimson Abomination, Riftbound Colossus, Nether Lord hoặc Cinder Eclipse sẽ cho rất nhiều Magma Essence & Boss Drop!",
+      "rewards": {
+        "fishing_xp": 3500,
+        "vanilla_xp": 150,
+        "essence_type": "MAGMA",
+        "essence_amount": 900
+      }
+    },
+    "q12_void_legend": {
+      "order": 12,
+      "chapter": 3,
+      "title": "Huyền Thoại Hư Không",
+      "icon": "ENDER_EYE",
+      "objective_type": "END_BOSS_KILL",
+      "target": 1,
+      "description": "Đạt Fishing Lv.35+, câu ở End Void và hạ gục 1 Boss The End.",
+      "hint": "Nâng lên Void Walker Rod rồi săn Boss The End (Shadow Stalker, Void Kraken, Ender Hydra, Starlight Wyrm, Void Emperor)!",
+      "rewards": {
+        "fishing_xp": 6000,
+        "vanilla_xp": 250,
+        "essence_type": "VOID",
+        "essence_amount": 1200,
+        "coins": 1500
+      }
     }
   }
 };
