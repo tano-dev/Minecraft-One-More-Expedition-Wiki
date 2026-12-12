@@ -913,6 +913,234 @@
       .hero-title { font-size: 1.45rem; }
       .mode-tab-btn { min-width: 135px; font-size: 0.78rem; padding: 9px 10px; }
     }
+    /* === v3.7 UI Polish: Button Frames, Book Shop & Crafting Forge === */
+    .main-tabs-bar {
+      background: rgba(15, 23, 42, 0.82);
+      backdrop-filter: blur(14px);
+      padding: 10px;
+      border-radius: 14px;
+      border: 1px solid rgba(148, 163, 184, 0.2);
+      box-shadow: 0 8px 30px rgba(0, 0, 0, 0.35), inset 0 1px 0 rgba(255, 255, 255, 0.06);
+      gap: 8px;
+    }
+    .mode-tab-btn {
+      flex: 1 1 160px;
+      min-width: 155px;
+      background: rgba(255, 255, 255, 0.03);
+      border: 1px solid rgba(148, 163, 184, 0.16);
+      border-radius: 10px;
+      padding: 10px 14px;
+      box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.04);
+      transition: transform 0.16s ease, border-color 0.16s ease, background 0.16s ease, box-shadow 0.16s ease;
+    }
+    .mode-tab-btn:hover {
+      transform: translateY(-1px);
+      background: rgba(56, 189, 248, 0.1);
+      border-color: rgba(56, 189, 248, 0.45);
+      box-shadow: 0 4px 14px rgba(0, 0, 0, 0.28);
+    }
+    .mode-tab-btn.active {
+      background: linear-gradient(135deg, rgba(14, 165, 233, 0.28), rgba(99, 102, 241, 0.24));
+      border-color: rgba(56, 189, 248, 0.78);
+      color: #fff;
+      box-shadow: 0 4px 18px rgba(56, 189, 248, 0.24), inset 0 1px 0 rgba(255, 255, 255, 0.18);
+    }
+    .chip-btn {
+      border-radius: 999px;
+      padding: 6px 14px;
+      background: rgba(15, 23, 42, 0.72);
+      border: 1px solid rgba(148, 163, 184, 0.2);
+      box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.04);
+      transition: transform 0.14s ease, border-color 0.14s ease, background 0.14s ease, box-shadow 0.14s ease;
+    }
+    .chip-btn:hover {
+      transform: translateY(-1px);
+      border-color: rgba(56, 189, 248, 0.45);
+      background: rgba(30, 41, 59, 0.9);
+    }
+    .chip-btn.active {
+      background: linear-gradient(135deg, rgba(56, 189, 248, 0.24), rgba(59, 130, 246, 0.22));
+      border-color: #38bdf8;
+      box-shadow: 0 0 12px rgba(56, 189, 248, 0.25);
+    }
+    .stat-pill {
+      border: 1px solid rgba(148, 163, 184, 0.2);
+      box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.06), 0 4px 14px rgba(0, 0, 0, 0.25);
+      transition: transform 0.16s ease, border-color 0.16s ease, box-shadow 0.16s ease;
+    }
+    .stat-pill:hover {
+      transform: translateY(-2px);
+      border-color: rgba(56, 189, 248, 0.55);
+      box-shadow: 0 8px 20px rgba(56, 189, 248, 0.18);
+    }
+    .view-toggle-btn, .sort-select, .copy-btn {
+      border: 1px solid rgba(148, 163, 184, 0.24);
+      box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.05);
+      transition: all 0.15s ease;
+    }
+    .view-toggle-btn:hover, .copy-btn:hover {
+      border-color: rgba(56, 189, 248, 0.55);
+      box-shadow: 0 0 12px rgba(56, 189, 248, 0.2);
+    }
+
+    /* === Crafting Forge UI === */
+    .recipe-stage {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      flex-wrap: wrap;
+      margin-top: 10px;
+      padding: 12px;
+      background: rgba(9, 13, 22, 0.65);
+      border: 1px solid rgba(148, 163, 184, 0.14);
+      border-radius: 12px;
+    }
+    .crafting-box {
+      display: inline-grid;
+      grid-template-columns: repeat(3, 44px);
+      grid-template-rows: repeat(3, 44px);
+      gap: 4px;
+      background: linear-gradient(145deg, #1b2436, #111725);
+      padding: 8px;
+      border: 2px solid #394863;
+      border-radius: 10px;
+      box-shadow: inset 0 2px 8px rgba(0, 0, 0, 0.65), 0 4px 12px rgba(0, 0, 0, 0.35);
+    }
+    .craft-slot {
+      position: relative;
+      background: #0b101b;
+      border: 1px solid #263248;
+      border-radius: 6px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: inset 0 2px 4px rgba(0, 0, 0, 0.7);
+      transition: transform 0.14s ease, border-color 0.14s ease, box-shadow 0.14s ease;
+    }
+    .craft-slot.filled {
+      background: linear-gradient(145deg, rgba(56, 189, 248, 0.14), rgba(15, 23, 42, 0.9));
+      border-color: rgba(56, 189, 248, 0.45);
+    }
+    .craft-slot.filled:hover {
+      transform: scale(1.07);
+      border-color: #38bdf8;
+      box-shadow: 0 0 10px rgba(56, 189, 248, 0.35);
+      z-index: 2;
+    }
+    .craft-arrow {
+      font-size: 1.35rem;
+      color: #64748b;
+      font-weight: 800;
+    }
+    .craft-result-slot {
+      position: relative;
+      width: 52px;
+      height: 52px;
+      flex-shrink: 0;
+      background: linear-gradient(145deg, rgba(245, 196, 81, 0.18), rgba(15, 23, 42, 0.95));
+      border: 2px solid rgba(245, 196, 81, 0.6);
+      border-radius: 10px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 0 14px rgba(245, 196, 81, 0.2), inset 0 2px 6px rgba(0, 0, 0, 0.6);
+    }
+    .craft-qty-badge {
+      position: absolute;
+      bottom: -4px;
+      right: -4px;
+      background: #16a34a;
+      color: #fff;
+      font-size: 0.68rem;
+      font-weight: 800;
+      padding: 1px 5px;
+      border-radius: 6px;
+      border: 1px solid #86efac;
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.6);
+    }
+    .recipe-ingredients-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 5px;
+      margin-top: 10px;
+      padding-top: 8px;
+      border-top: 1px dashed rgba(148, 163, 184, 0.16);
+    }
+
+    /* === Essence Enchant Shop Showcase === */
+    .shop-showcase-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 14px;
+      margin-bottom: 16px;
+    }
+    .shop-tier-card {
+      background: linear-gradient(160deg, rgba(17, 24, 39, 0.92), rgba(10, 15, 28, 0.96));
+      border: 1px solid rgba(148, 163, 184, 0.22);
+      border-radius: 14px;
+      padding: 16px;
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.32), inset 0 1px 0 rgba(255, 255, 255, 0.06);
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    .shop-tier-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+    .shop-tier-title {
+      font-size: 1rem;
+      font-weight: 800;
+      margin: 0;
+    }
+    .shop-roll-pill {
+      font-size: 0.72rem;
+      font-weight: 700;
+      padding: 3px 9px;
+      border-radius: 999px;
+      border: 1px solid rgba(255, 255, 255, 0.18);
+      background: rgba(255, 255, 255, 0.06);
+    }
+    .shop-cost-row {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 8px;
+    }
+    .shop-cost-pill {
+      background: rgba(9, 13, 22, 0.75);
+      border: 1px solid rgba(148, 163, 184, 0.16);
+      border-radius: 9px;
+      padding: 7px 8px;
+      text-align: center;
+    }
+    .shop-cost-pill span {
+      display: block;
+      font-size: 0.68rem;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      opacity: 0.85;
+    }
+    .shop-cost-pill strong {
+      display: block;
+      font-size: 0.92rem;
+      margin-top: 2px;
+    }
+    .shop-pool-strip {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 8px;
+      padding: 10px 14px;
+      margin-bottom: 16px;
+      border-radius: 10px;
+      background: rgba(56, 189, 248, 0.08);
+      border: 1px solid rgba(56, 189, 248, 0.25);
+      font-size: 0.82rem;
+      color: var(--text-dim);
+    }
   </style>
   <meta name="robots" content="noai, noimageai" />
   <meta name="copyright" content="One More Expedition — All Rights Reserved" />
@@ -1078,8 +1306,8 @@
     <div class="modal-dialog" id="modalDialogContent"></div>
   </div>
 
-  <script src="assets/js/fishing_data.js?v=20261212c"></script>
-  <script src="assets/js/enchants_data.js?v=20261212c"></script>
-  <script src="assets/pages/fishing.js?v=20261212c"></script>
+  <script src="assets/js/fishing_data.js?v=20261212d"></script>
+  <script src="assets/js/enchants_data.js?v=20261212d"></script>
+  <script src="assets/pages/fishing.js?v=20261212d"></script>
 </body>
 </html>
