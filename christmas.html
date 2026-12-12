@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#38bdf8" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="One More Expedition • KHTN 26.3" />
+  <meta property="og:title" content="Christmas Event — One More Expedition Wiki" />
+  <meta property="og:description" content="Christmas Island, Santa World Boss, Winter Mob Hunt, Token Shop, Dark Auction & Event Commands on One More Expedition." />
+  <meta property="og:url" content="https://tano-dev.github.io/Minecraft-One-More-Expedition-Wiki/christmas.html" />
+  <meta property="og:image" content="https://tano-dev.github.io/Minecraft-One-More-Expedition-Wiki/assets/server-icon.png" />
+  <meta name="robots" content="noai, noimageai" />
+  <meta name="copyright" content="One More Expedition — All Rights Reserved" />
+  <title>Christmas Event — One More Expedition Wiki</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="icon" type="image/png" href="assets/server-icon.png" />
+  <link rel="stylesheet" href="assets/wiki-header.css" />
+  <script src="assets/wiki-lang-sync.js"></script>
+  <script src="assets/wiki-guard.js"></script>
+  <style>
+    :root {
+      --surface: rgba(16, 22, 34, 0.88);
+      --surface-solid: #111827;
+      --border-subtle: rgba(148, 163, 184, 0.18);
+      --text-main: #f1f5f9;
+      --text-dim: #94a3b8;
+      --accent: #38bdf8;
+      --gold: #f5c451;
+      --green: #4ade80;
+      --red: #f87171;
+      --epic: #e879f9;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+      color: var(--text-main);
+      background: #0b1120 url('assets/bg.jpg') no-repeat center center fixed;
+      background-size: cover;
+      min-height: 100vh;
+      line-height: 1.55;
+    }
+    .bg-overlay {
+      position: fixed;
+      inset: 0;
+      z-index: -1;
+      background: radial-gradient(circle at 50% 15%, rgba(14, 116, 144, 0.22) 0%, rgba(7, 10, 18, 0.90) 80%);
+    }
+    .mc-pixel { image-rendering: pixelated; image-rendering: crisp-edges; }
+    .container { max-width: 1220px; margin: 0 auto; padding: 24px 18px 64px; }
+    .hero-card {
+      background: linear-gradient(135deg, rgba(14, 165, 233, 0.18), rgba(15, 23, 42, 0.92), rgba(239, 68, 68, 0.16));
+      border: 1px solid rgba(56, 189, 248, 0.35);
+      border-radius: 18px;
+      padding: 26px 28px;
+      margin-bottom: 22px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 20px;
+      flex-wrap: wrap;
+      box-shadow: 0 12px 36px rgba(0, 0, 0, 0.45);
+    }
+    .hero-eyebrow {
+      font-size: 0.78rem;
+      font-weight: 800;
+      letter-spacing: 0.08em;
+      color: #7dd3fc;
+      text-transform: uppercase;
+      margin-bottom: 6px;
+    }
+    .hero-title { font-size: 2rem; font-weight: 900; color: #fff; margin-bottom: 8px; }
+    .hero-desc { color: var(--text-dim); font-size: 0.94rem; max-width: 720px; }
+    .hero-badges { display: flex; gap: 10px; flex-wrap: wrap; }
+    .hero-pill {
+      background: rgba(15, 23, 42, 0.85);
+      border: 1px solid rgba(56, 189, 248, 0.35);
+      border-radius: 12px;
+      padding: 10px 16px;
+      text-align: center;
+      min-width: 110px;
+    }
+    .hero-pill strong { display: block; font-size: 1.2rem; color: var(--gold); }
+    .hero-pill span { font-size: 0.74rem; color: var(--text-dim); font-weight: 700; }
+
+    .tabs-bar {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+      background: rgba(15, 23, 42, 0.85);
+      backdrop-filter: blur(12px);
+      border: 1px solid var(--border-subtle);
+      border-radius: 14px;
+      padding: 10px;
+      margin-bottom: 20px;
+    }
+    .tab-btn {
+      flex: 1 1 150px;
+      background: rgba(255, 255, 255, 0.03);
+      border: 1px solid rgba(148, 163, 184, 0.16);
+      color: var(--text-dim);
+      font-family: inherit;
+      font-size: 0.85rem;
+      font-weight: 800;
+      padding: 10px 14px;
+      border-radius: 10px;
+      cursor: pointer;
+      transition: all 0.16s ease;
+    }
+    .tab-btn:hover { color: #fff; border-color: rgba(56, 189, 248, 0.45); background: rgba(56, 189, 248, 0.1); }
+    .tab-btn.active {
+      color: #fff;
+      background: linear-gradient(135deg, rgba(14, 165, 233, 0.28), rgba(99, 102, 241, 0.24));
+      border-color: #38bdf8;
+      box-shadow: 0 4px 16px rgba(56, 189, 248, 0.22);
+    }
+
+    .grid-2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(340px, 1fr)); gap: 16px; }
+    .grid-3 { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 14px; }
+    .panel {
+      background: var(--surface);
+      border: 1px solid var(--border-subtle);
+      border-radius: 14px;
+      padding: 18px 20px;
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.28);
+    }
+    .panel h3 { font-size: 1.05rem; font-weight: 800; margin-bottom: 10px; color: #fff; display: flex; align-items: center; gap: 8px; }
+    .panel p, .panel li { font-size: 0.88rem; color: var(--text-dim); }
+    .panel ul { padding-left: 18px; display: flex; flex-direction: column; gap: 6px; }
+    .tag {
+      display: inline-block;
+      font-size: 0.72rem;
+      font-weight: 800;
+      padding: 2px 8px;
+      border-radius: 999px;
+      background: rgba(56, 189, 248, 0.14);
+      border: 1px solid rgba(56, 189, 248, 0.35);
+      color: #7dd3fc;
+    }
+    .shop-table { width: 100%; border-collapse: collapse; font-size: 0.86rem; }
+    .shop-table th, .shop-table td {
+      padding: 10px 12px;
+      border-bottom: 1px solid rgba(148, 163, 184, 0.12);
+      text-align: left;
+    }
+    .shop-table th { color: #7dd3fc; font-weight: 800; font-size: 0.78rem; text-transform: uppercase; }
+    .shop-table tr:hover { background: rgba(255, 255, 255, 0.03); }
+    code {
+      background: rgba(15, 23, 42, 0.9);
+      border: 1px solid rgba(148, 163, 184, 0.25);
+      padding: 2px 6px;
+      border-radius: 6px;
+      color: #fde68a;
+      font-size: 0.82rem;
+    }
+  </style>
+</head>
+<body>
+  <div class="bg-overlay"></div>
+
+  <header class="ome-header">
+    <a href="main.html" class="ome-brand">
+      <img class="ome-brand-icon" src="assets/server-icon.png" alt="OME Logo" />
+      <div class="ome-brand-text">
+        <span class="ome-brand-title">One More Expedition</span>
+        <span class="ome-brand-sub">KHTN Server Wiki • 26.3</span>
+      </div>
+    </a>
+
+    <nav class="ome-nav">
+      <a href="main.html" class="ome-nav-btn" style="border-color: rgba(59, 130, 246, 0.45); color: #93c5fd;">
+        <img src="assets/icons/grass_block_side.png" alt=""/>
+        <span data-i18n="navHome">Trang Chủ</span>
+      </a>
+      <a href="christmas.html" class="ome-nav-btn active" style="color: #7dd3fc; border-color: rgba(56, 189, 248, 0.7);">
+        <img src="assets/icons/nether_star.png" alt=""/>
+        <span data-i18n="navChristmas">Christmas Event</span>
+      </a>
+      <a href="enchants.html" class="ome-nav-btn" style="color: #f5c451; border-color: rgba(245, 196, 81, 0.45);">
+        <img src="assets/icons/enchanted_book.png" alt=""/>
+        <span data-i18n="navEnchants">Bách Khoa Phù Phép</span>
+      </a>
+      <a href="fishing.html" class="ome-nav-btn" style="color: #38bdf8; border-color: rgba(56, 189, 248, 0.45);">
+        <img src="assets/icons/fishing_rod.png" alt=""/>
+        <span data-i18n="navFishing">Bách Khoa Câu Cá</span>
+      </a>
+      <a href="stats.html" class="ome-nav-btn" style="border-color: rgba(245, 196, 81, 0.55); color: #fde68a;">
+        <img src="assets/icons/beacon.png" alt=""/>
+        <span>Server Statistics</span>
+      </a>
+    </nav>
+
+    <div class="ome-header-right">
+      <div class="ome-lang-pill">
+        <button type="button" class="ome-lang-btn" id="xmasLangEn" onclick="setXmasLang('en')">🇺🇸 EN</button>
+        <button type="button" class="ome-lang-btn active" id="xmasLangVi" onclick="setXmasLang('vi')">🇻🇳 VI</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero-card">
+      <div>
+        <div class="hero-eyebrow" id="xmasEyebrow">❄️ SỰ KIỆN MÙA ĐÔNG • EXPEDITION:CHRISTMAS</div>
+        <h1 class="hero-title" id="xmasTitle">🎄 Christmas Event — Đảo Giáng Sinh</h1>
+        <p class="hero-desc" id="xmasDesc">
+          Khám phá Đảo Giáng Sinh, săn 16 cấp Snow Golem &amp; 5 cấp Cave Bat, đánh thức Chuông Giáng Sinh, chiến đấu với Santa World Boss, đấu giá Dark Auction và đổi trang bị giới hạn bằng ❄ Christmas Tokens.
+        </p>
+      </div>
+      <div class="hero-badges">
+        <div class="hero-pill"><strong>/event</strong><span id="pillHub">Mở Hub</span></div>
+        <div class="hero-pill"><strong>/santa</strong><span id="pillBoss">Arena Boss</span></div>
+        <div class="hero-pill"><strong>16 + 5</strong><span id="pillMobs">Cấp Quái</span></div>
+        <div class="hero-pill"><strong>❄ Shop</strong><span id="pillShop">Đồ Giới Hạn</span></div>
+      </div>
+    </section>
+
+    <nav class="tabs-bar" id="xmasTabs">
+      <button class="tab-btn active" data-tab="overview" onclick="switchXmasTab('overview')" id="tabOverview">🎄 Tổng Quan &amp; Tham Gia</button>
+      <button class="tab-btn" data-tab="hunt" onclick="switchXmasTab('hunt')" id="tabHunt">☃️ Săn Quái, Chuông &amp; Santa</button>
+      <button class="tab-btn" data-tab="shop" onclick="switchXmasTab('shop')" id="tabShop">🛒 Token Shop (❄ &amp; $)</button>
+      <button class="tab-btn" data-tab="auction" onclick="switchXmasTab('auction')" id="tabAuction">🔨 Dark Auction &amp; Gift Sack</button>
+    </nav>
+
+    <div id="xmasContent"></div>
+  </main>
+
+  <script src="assets/pages/christmas.js?v=20261212a"></script>
+</body>
+</html>
