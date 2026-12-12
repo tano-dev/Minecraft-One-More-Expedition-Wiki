@@ -1151,6 +1151,12 @@
       border-color: #67e8f9;
       box-shadow: 0 0 32px rgba(34, 211, 238, 0.42), inset 0 1px 0 rgba(207, 250, 254, 0.35);
     }
+    .xmas-neon-info {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 6px;
+    }
     .xmas-neon-badge {
       display: inline-flex;
       align-items: center;
@@ -1164,18 +1170,18 @@
       padding: 3px 10px;
       border-radius: 999px;
       box-shadow: 0 0 12px rgba(34, 211, 238, 0.55);
-      margin-bottom: 6px;
     }
     .xmas-neon-title {
       font-size: 1.12rem;
       font-weight: 900;
       color: #ecfeff;
       text-shadow: 0 0 14px rgba(34, 211, 238, 0.55);
-      margin-bottom: 3px;
+      line-height: 1.3;
     }
     .xmas-neon-sub {
-      font-size: 0.82rem;
+      font-size: 0.85rem;
       color: #bae6fd;
+      line-height: 1.4;
     }
     .xmas-neon-cta {
       display: inline-flex;
@@ -1295,10 +1301,10 @@
         </p>
 
         <a href="christmas.html" class="xmas-neon-banner" id="xmasNeonBanner">
-          <div>
+          <div class="xmas-neon-info">
             <div class="xmas-neon-badge" id="xmasBannerBadge">🎄 SỰ KIỆN ĐANG DIỄN RA</div>
             <div class="xmas-neon-title" id="xmasBannerTitle">❄️ EVENT GIÁNG SINH — ĐẢO GIÁNG SINH &amp; SANTA BOSS</div>
-            <div class="xmas-neon-sub" id="xmasBannerSub">Tham gia bằng <code>/event</code> • <code>/christmas</code> • <code>/santa</code> — Săn Quái 16+5 cấp, Chuông, Token Shop ❄ &amp; Dark Auction!</div>
+            <div class="xmas-neon-sub" id="xmasBannerSub">Tham gia bằng <code>/event</code> • <code>/christmas</code></div>
           </div>
           <span class="xmas-neon-cta" id="xmasBannerCta">Xem Chi Tiết Event ➔</span>
         </a>
