@@ -330,36 +330,93 @@
       color: #e0f2fe;
       background: linear-gradient(transparent, rgba(7, 10, 18, 0.88));
     }
-    .phase-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-      gap: 12px;
-      margin-top: 12px;
-    }
-    .phase-card {
-      background: rgba(11, 16, 28, 0.85);
-      border: 1px solid rgba(148, 163, 184, 0.2);
-      border-radius: 12px;
-      padding: 12px 14px;
+    .phase-timeline {
       display: flex;
       flex-direction: column;
-      gap: 6px;
+      gap: 14px;
+      margin-top: 14px;
     }
+    .phase-row {
+      display: grid;
+      grid-template-columns: minmax(0, 1.35fr) minmax(240px, 0.9fr);
+      gap: 16px;
+      align-items: center;
+      background: rgba(11, 16, 28, 0.88);
+      border: 1px solid rgba(148, 163, 184, 0.2);
+      border-left-width: 4px;
+      border-radius: 14px;
+      padding: 14px 16px;
+      transition: transform 0.16s ease, border-color 0.16s ease, box-shadow 0.16s ease;
+    }
+    .phase-row:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.35);
+    }
+    @media (max-width: 760px) {
+      .phase-row { grid-template-columns: 1fr; }
+    }
+    .phase-info { display: flex; flex-direction: column; gap: 8px; }
     .phase-title {
-      font-size: 0.84rem;
+      font-size: 0.96rem;
       font-weight: 900;
       display: flex;
       align-items: center;
       justify-content: space-between;
-      gap: 6px;
+      gap: 8px;
+      flex-wrap: wrap;
     }
     .phase-hp {
-      font-size: 0.7rem;
+      font-size: 0.72rem;
       font-weight: 800;
-      padding: 2px 7px;
+      padding: 3px 10px;
       border-radius: 999px;
       background: rgba(255, 255, 255, 0.08);
-      color: #e2e8f0;
+      color: #f8fafc;
+    }
+    .phase-bar-track {
+      width: 100%;
+      height: 6px;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.08);
+      overflow: hidden;
+    }
+    .phase-bar-fill { height: 100%; border-radius: 999px; }
+    .phase-skills { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 2px; }
+    .arena-stats-strip {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+      gap: 10px;
+      margin: 12px 0;
+    }
+    .arena-stat-cell {
+      background: rgba(11, 16, 28, 0.75);
+      border: 1px solid rgba(56, 189, 248, 0.25);
+      border-radius: 10px;
+      padding: 9px 12px;
+    }
+    .arena-stat-cell span { display: block; font-size: 0.7rem; color: var(--text-dim); text-transform: uppercase; font-weight: 700; }
+    .arena-stat-cell strong { display: block; font-size: 0.9rem; color: #ecfeff; margin-top: 2px; }
+    .shop-filter-row {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+      margin-bottom: 14px;
+    }
+    .shop-filter-btn {
+      background: rgba(15, 23, 42, 0.85);
+      border: 1px solid rgba(148, 163, 184, 0.22);
+      color: var(--text-dim);
+      font-family: inherit;
+      font-size: 0.78rem;
+      font-weight: 800;
+      padding: 6px 13px;
+      border-radius: 999px;
+      cursor: pointer;
+    }
+    .shop-filter-btn.active {
+      background: rgba(56, 189, 248, 0.2);
+      border-color: #38bdf8;
+      color: #fff;
     }
   </style>
 </head>
@@ -439,6 +496,6 @@
     </div>
   </div>
 
-  <script src="assets/pages/christmas.js?v=20261212d"></script>
+  <script src="assets/pages/christmas.js?v=20261212e"></script>
 </body>
 </html>
