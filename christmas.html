@@ -51,17 +51,19 @@
     .mc-pixel { image-rendering: pixelated; image-rendering: crisp-edges; }
     .container { max-width: 1220px; margin: 0 auto; padding: 24px 18px 64px; }
     .hero-card {
-      background: linear-gradient(135deg, rgba(14, 165, 233, 0.18), rgba(15, 23, 42, 0.92), rgba(239, 68, 68, 0.16));
-      border: 1px solid rgba(56, 189, 248, 0.35);
+      background:
+        linear-gradient(125deg, rgba(8, 47, 73, 0.86) 0%, rgba(15, 23, 42, 0.78) 55%, rgba(12, 18, 32, 0.88) 100%),
+        url('assets/christmas/xmas_1.jpg') center center / cover no-repeat;
+      border: 1.5px solid rgba(56, 189, 248, 0.45);
       border-radius: 18px;
-      padding: 26px 28px;
+      padding: 34px 30px;
       margin-bottom: 22px;
       display: flex;
       justify-content: space-between;
       align-items: center;
       gap: 20px;
       flex-wrap: wrap;
-      box-shadow: 0 12px 36px rgba(0, 0, 0, 0.45);
+      box-shadow: 0 12px 38px rgba(0, 0, 0, 0.52), 0 0 26px rgba(34, 211, 238, 0.16);
     }
     .hero-eyebrow {
       font-size: 0.78rem;
@@ -187,6 +189,114 @@
     .hl-cyan { color: #38bdf8; font-weight: 800; }
     .hl-con { color: #f87171; font-weight: 800; }
     .hl-warn { color: #fb923c; font-weight: 800; }
+
+    /* === Gallery & Lightbox === */
+    .xmas-gallery-panel {
+      margin-top: 18px;
+      background: var(--surface);
+      border: 1px solid rgba(56, 189, 248, 0.25);
+      border-radius: 16px;
+      padding: 18px 20px;
+      box-shadow: 0 8px 28px rgba(0, 0, 0, 0.32);
+    }
+    .xmas-gallery-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 14px;
+    }
+    .xmas-gallery-head h3 {
+      font-size: 1.05rem;
+      font-weight: 800;
+      color: #ecfeff;
+      margin: 0;
+    }
+    .xmas-gallery-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(210px, 1fr));
+      gap: 12px;
+    }
+    .xmas-photo-card {
+      position: relative;
+      border-radius: 12px;
+      overflow: hidden;
+      border: 1px solid rgba(148, 163, 184, 0.22);
+      background: #0b1120;
+      aspect-ratio: 16 / 9;
+      cursor: pointer;
+      transition: transform 0.18s ease, border-color 0.18s ease, box-shadow 0.18s ease;
+    }
+    .xmas-photo-card:hover {
+      transform: translateY(-3px) scale(1.02);
+      border-color: #38bdf8;
+      box-shadow: 0 8px 22px rgba(56, 189, 248, 0.28);
+    }
+    .xmas-photo-card img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+    .xmas-photo-num {
+      position: absolute;
+      bottom: 8px;
+      right: 8px;
+      background: rgba(8, 47, 73, 0.85);
+      color: #bae6fd;
+      font-size: 0.7rem;
+      font-weight: 800;
+      padding: 2px 8px;
+      border-radius: 999px;
+      border: 1px solid rgba(56, 189, 248, 0.45);
+    }
+    .xmas-lightbox {
+      display: none;
+      position: fixed;
+      inset: 0;
+      z-index: 2000;
+      background: rgba(4, 7, 15, 0.90);
+      backdrop-filter: blur(8px);
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+    }
+    .xmas-lightbox.active { display: flex; }
+    .xmas-lb-box {
+      position: relative;
+      max-width: 1120px;
+      width: 100%;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 12px;
+    }
+    .xmas-lb-box img {
+      width: 100%;
+      max-height: 80vh;
+      object-fit: contain;
+      border-radius: 14px;
+      border: 1.5px solid rgba(56, 189, 248, 0.45);
+      box-shadow: 0 20px 60px rgba(0, 0, 0, 0.8);
+    }
+    .xmas-lb-bar {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+    }
+    .xmas-lb-btn {
+      background: rgba(15, 23, 42, 0.9);
+      border: 1px solid rgba(56, 189, 248, 0.45);
+      color: #e0f2fe;
+      font-family: inherit;
+      font-weight: 800;
+      font-size: 0.85rem;
+      padding: 8px 16px;
+      border-radius: 9px;
+      cursor: pointer;
+    }
+    .xmas-lb-btn:hover { background: rgba(14, 165, 233, 0.3); }
   </style>
 </head>
 <body>
@@ -253,6 +363,18 @@
     <div id="xmasContent"></div>
   </main>
 
-  <script src="assets/pages/christmas.js?v=20261212b"></script>
+  <div class="xmas-lightbox" id="xmasLightbox" onclick="if(event.target===this) closeXmasPhoto()">
+    <div class="xmas-lb-box">
+      <img id="xmasLbImg" src="" alt="Christmas Island Screenshot" />
+      <div class="xmas-lb-bar">
+        <button type="button" class="xmas-lb-btn" onclick="stepXmasPhoto(-1)">◀ Prev</button>
+        <span id="xmasLbCount" style="font-size:0.85rem;font-weight:800;color:#bae6fd;">1 / 10</span>
+        <button type="button" class="xmas-lb-btn" onclick="stepXmasPhoto(1)">Next ▶</button>
+        <button type="button" class="xmas-lb-btn" onclick="closeXmasPhoto()" style="border-color:#f87171;color:#fecaca;">✕ Close</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="assets/pages/christmas.js?v=20261212c"></script>
 </body>
 </html>
