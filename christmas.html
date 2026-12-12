@@ -449,41 +449,25 @@
       color: #bae6fd;
       line-height: 1.6;
     }
-    .poem-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
-      gap: 12px;
-      margin: 14px 0;
-    }
-    .poem-stanza {
-      background: rgba(15, 23, 42, 0.72);
-      border: 1px solid rgba(148, 163, 184, 0.18);
-      border-left: 3px solid #38bdf8;
-      border-radius: 11px;
-      padding: 12px 14px;
-      font-size: 0.84rem;
+    .poem-verse-body {
+      max-width: 640px;
+      margin: 0 auto;
+      text-align: center;
+      font-size: 0.94rem;
+      line-height: 1.85;
       color: #e2e8f0;
-      line-height: 1.65;
     }
-    .poem-stanza-num {
-      display: inline-block;
-      font-size: 0.7rem;
-      font-weight: 900;
-      color: #fde68a;
-      background: rgba(245, 196, 81, 0.14);
-      border: 1px solid rgba(245, 196, 81, 0.35);
-      padding: 1px 8px;
-      border-radius: 999px;
-      margin-bottom: 6px;
+    .poem-stanza-line {
+      margin: 16px 0;
     }
-    .poem-stanza strong { color: #7dd3fc; font-weight: 800; }
+    .poem-stanza-line strong { color: #7dd3fc; font-weight: 800; }
     .poem-footer {
       text-align: center;
-      font-size: 0.9rem;
+      font-size: 0.94rem;
       font-weight: 800;
       font-style: italic;
       color: #fde68a;
-      margin-top: 8px;
+      margin-top: 18px;
       text-shadow: 0 0 12px rgba(245, 196, 81, 0.35);
     }
   </style>
@@ -564,6 +548,6 @@
     </div>
   </div>
 
-  <script src="assets/pages/christmas.js?v=20261212f"></script>
+  <script src="assets/pages/christmas.js?v=20261212g"></script>
 </body>
 </html>
