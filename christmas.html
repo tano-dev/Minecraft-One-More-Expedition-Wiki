@@ -418,6 +418,74 @@
       border-color: #38bdf8;
       color: #fff;
     }
+
+    /* === Christmas Poem Card === */
+    .poem-card {
+      background: linear-gradient(145deg, rgba(12, 24, 44, 0.92), rgba(20, 14, 30, 0.90));
+      border: 1.5px solid rgba(56, 189, 248, 0.45);
+      border-radius: 16px;
+      padding: 22px 24px;
+      margin-bottom: 18px;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.42), inset 0 1px 0 rgba(165, 243, 252, 0.16);
+      position: relative;
+      overflow: hidden;
+    }
+    .poem-header {
+      text-align: center;
+      margin-bottom: 14px;
+    }
+    .poem-title {
+      font-size: 1.24rem;
+      font-weight: 900;
+      background: linear-gradient(90deg, #fde68a, #7dd3fc, #fda4af);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      letter-spacing: 0.02em;
+      margin-bottom: 6px;
+    }
+    .poem-intro {
+      font-size: 0.88rem;
+      font-style: italic;
+      color: #bae6fd;
+      line-height: 1.6;
+    }
+    .poem-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 12px;
+      margin: 14px 0;
+    }
+    .poem-stanza {
+      background: rgba(15, 23, 42, 0.72);
+      border: 1px solid rgba(148, 163, 184, 0.18);
+      border-left: 3px solid #38bdf8;
+      border-radius: 11px;
+      padding: 12px 14px;
+      font-size: 0.84rem;
+      color: #e2e8f0;
+      line-height: 1.65;
+    }
+    .poem-stanza-num {
+      display: inline-block;
+      font-size: 0.7rem;
+      font-weight: 900;
+      color: #fde68a;
+      background: rgba(245, 196, 81, 0.14);
+      border: 1px solid rgba(245, 196, 81, 0.35);
+      padding: 1px 8px;
+      border-radius: 999px;
+      margin-bottom: 6px;
+    }
+    .poem-stanza strong { color: #7dd3fc; font-weight: 800; }
+    .poem-footer {
+      text-align: center;
+      font-size: 0.9rem;
+      font-weight: 800;
+      font-style: italic;
+      color: #fde68a;
+      margin-top: 8px;
+      text-shadow: 0 0 12px rgba(245, 196, 81, 0.35);
+    }
   </style>
 </head>
 <body>
@@ -496,6 +564,6 @@
     </div>
   </div>
 
-  <script src="assets/pages/christmas.js?v=20261212e"></script>
+  <script src="assets/pages/christmas.js?v=20261212f"></script>
 </body>
 </html>
