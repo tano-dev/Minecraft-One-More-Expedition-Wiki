@@ -297,6 +297,70 @@
       cursor: pointer;
     }
     .xmas-lb-btn:hover { background: rgba(14, 165, 233, 0.3); }
+
+    /* === Inline Section Screenshots & 5-Phase Boss Cards === */
+    .inline-shot-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+      gap: 10px;
+      margin-top: 12px;
+    }
+    .inline-shot {
+      position: relative;
+      border-radius: 10px;
+      overflow: hidden;
+      border: 1px solid rgba(56, 189, 248, 0.28);
+      background: #0b1120;
+      aspect-ratio: 16 / 9;
+      cursor: pointer;
+      transition: transform 0.16s ease, border-color 0.16s ease, box-shadow 0.16s ease;
+    }
+    .inline-shot:hover {
+      transform: translateY(-2px) scale(1.02);
+      border-color: #38bdf8;
+      box-shadow: 0 6px 18px rgba(56, 189, 248, 0.28);
+    }
+    .inline-shot img { width: 100%; height: 100%; object-fit: cover; display: block; }
+    .inline-shot-cap {
+      position: absolute;
+      inset: auto 0 0 0;
+      padding: 5px 8px;
+      font-size: 0.7rem;
+      font-weight: 800;
+      color: #e0f2fe;
+      background: linear-gradient(transparent, rgba(7, 10, 18, 0.88));
+    }
+    .phase-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 12px;
+      margin-top: 12px;
+    }
+    .phase-card {
+      background: rgba(11, 16, 28, 0.85);
+      border: 1px solid rgba(148, 163, 184, 0.2);
+      border-radius: 12px;
+      padding: 12px 14px;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+    .phase-title {
+      font-size: 0.84rem;
+      font-weight: 900;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 6px;
+    }
+    .phase-hp {
+      font-size: 0.7rem;
+      font-weight: 800;
+      padding: 2px 7px;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.08);
+      color: #e2e8f0;
+    }
   </style>
 </head>
 <body>
@@ -371,6 +435,6 @@
     </div>
   </div>
 
-  <script src="assets/pages/christmas.js?v=20261212c"></script>
+  <script src="assets/pages/christmas.js?v=20261212d"></script>
 </body>
 </html>
