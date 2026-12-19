@@ -85,7 +85,8 @@ window.FISHING_WIKI_DATA = {
       ],
       "environments": [
         "OVERWORLD"
-      ]
+      ],
+      "name_vi": "Gà"
     },
     {
       "id": "cod",
@@ -221,7 +222,8 @@ window.FISHING_WIKI_DATA = {
       "environments": [
         "CAVE",
         "OVERWORLD"
-      ]
+      ],
+      "name_vi": "Cá Tuyết"
     },
     {
       "id": "cow",
@@ -292,7 +294,8 @@ window.FISHING_WIKI_DATA = {
       ],
       "environments": [
         "OVERWORLD"
-      ]
+      ],
+      "name_vi": "Bò"
     },
     {
       "id": "pig",
@@ -347,7 +350,8 @@ window.FISHING_WIKI_DATA = {
       ],
       "environments": [
         "OVERWORLD"
-      ]
+      ],
+      "name_vi": "Heo"
     },
     {
       "id": "pufferfish",
@@ -483,7 +487,8 @@ window.FISHING_WIKI_DATA = {
       "environments": [
         "CAVE",
         "OVERWORLD"
-      ]
+      ],
+      "name_vi": "Cá Nóc"
     },
     {
       "id": "rabbit",
@@ -559,7 +564,8 @@ window.FISHING_WIKI_DATA = {
       ],
       "environments": [
         "OVERWORLD"
-      ]
+      ],
+      "name_vi": "Thỏ"
     },
     {
       "id": "salmon",
@@ -695,7 +701,8 @@ window.FISHING_WIKI_DATA = {
       "environments": [
         "CAVE",
         "OVERWORLD"
-      ]
+      ],
+      "name_vi": "Cá Hồi"
     },
     {
       "id": "sheep",
@@ -761,7 +768,8 @@ window.FISHING_WIKI_DATA = {
       ],
       "environments": [
         "OVERWORLD"
-      ]
+      ],
+      "name_vi": "Cừu"
     },
     {
       "id": "squid",
@@ -897,7 +905,8 @@ window.FISHING_WIKI_DATA = {
       "environments": [
         "CAVE",
         "OVERWORLD"
-      ]
+      ],
+      "name_vi": "Mực"
     },
     {
       "id": "treasure_common",
@@ -936,7 +945,8 @@ window.FISHING_WIKI_DATA = {
       "biomes": [],
       "environments": [
         "OVERWORLD"
-      ]
+      ],
+      "name_vi": "Rương Kho Báu Thường"
     },
     {
       "id": "armadillo",
@@ -981,7 +991,8 @@ window.FISHING_WIKI_DATA = {
       ],
       "environments": [
         "OVERWORLD"
-      ]
+      ],
+      "name_vi": "Tatu"
     },
     {
       "id": "dolphin",
@@ -1036,7 +1047,8 @@ window.FISHING_WIKI_DATA = {
       ],
       "environments": [
         "OVERWORLD"
-      ]
+      ],
+      "name_vi": "Cá Heo"
     },
     {
       "id": "fox",
@@ -1074,7 +1086,8 @@ window.FISHING_WIKI_DATA = {
       ],
       "environments": [
         "OVERWORLD"
-      ]
+      ],
+      "name_vi": "Cáo"
     },
     {
       "id": "frog",
@@ -1124,7 +1137,8 @@ window.FISHING_WIKI_DATA = {
       ],
       "environments": [
         "OVERWORLD"
-      ]
+      ],
+      "name_vi": "Ếch"
     },
     {
       "id": "glow_squid",
@@ -1180,7 +1194,8 @@ window.FISHING_WIKI_DATA = {
       "environments": [
         "CAVE",
         "OVERWORLD"
-      ]
+      ],
+      "name_vi": "Mực Phát Sáng"
     },
     {
       "id": "goat",
@@ -1218,7 +1233,8 @@ window.FISHING_WIKI_DATA = {
       ],
       "environments": [
         "OVERWORLD"
-      ]
+      ],
+      "name_vi": "Dê"
     },
     {
       "id": "llama",
@@ -1263,7 +1279,8 @@ window.FISHING_WIKI_DATA = {
       ],
       "environments": [
         "OVERWORLD"
-      ]
+      ],
+      "name_vi": "Lạc Đà Alpaca"
     },
     {
       "id": "nautilus",
@@ -1328,7 +1345,8 @@ window.FISHING_WIKI_DATA = {
       ],
       "environments": [
         "OVERWORLD"
-      ]
+      ],
+      "name_vi": "Ốc Anh Vũ"
     },
     {
       "id": "ocelot",
@@ -1366,7 +1384,8 @@ window.FISHING_WIKI_DATA = {
       ],
       "environments": [
         "OVERWORLD"
-      ]
+      ],
+      "name_vi": "Mèo Rừng"
     },
     {
       "id": "parrot",
@@ -1411,7 +1430,8 @@ window.FISHING_WIKI_DATA = {
       ],
       "environments": [
         "OVERWORLD"
-      ]
+      ],
+      "name_vi": "Vẹt"
     },
     {
       "id": "polar_bear",
@@ -1461,7 +1481,8 @@ window.FISHING_WIKI_DATA = {
       ],
       "environments": [
         "OVERWORLD"
-      ]
+      ],
+      "name_vi": "Gấu Bắc Cực"
     },
     {
       "id": "treasure_uncommon",
@@ -1500,7 +1521,8 @@ window.FISHING_WIKI_DATA = {
       "biomes": [],
       "environments": [
         "OVERWORLD"
-      ]
+      ],
+      "name_vi": "Rương Kho Báu Ít Gặp"
     },
     {
       "id": "tropical_fish",
@@ -1586,7 +1608,8 @@ window.FISHING_WIKI_DATA = {
       "environments": [
         "CAVE",
         "OVERWORLD"
-      ]
+      ],
+      "name_vi": "Cá Nhiệt Đới"
     },
     {
       "id": "turtle",
@@ -1641,7 +1664,8 @@ window.FISHING_WIKI_DATA = {
       ],
       "environments": [
         "OVERWORLD"
-      ]
+      ],
+      "name_vi": "Rùa"
     },
     {
       "id": "wolf",
@@ -1684,7 +1708,8 @@ window.FISHING_WIKI_DATA = {
       ],
       "environments": [
         "OVERWORLD"
-      ]
+      ],
+      "name_vi": "Sói"
     },
     {
       "id": "axolotl",
@@ -1735,7 +1760,8 @@ window.FISHING_WIKI_DATA = {
       "environments": [
         "CAVE",
         "OVERWORLD"
-      ]
+      ],
+      "name_vi": "Kỳ Giông"
     },
     {
       "id": "mooshroom",
@@ -1780,7 +1806,8 @@ window.FISHING_WIKI_DATA = {
       ],
       "environments": [
         "OVERWORLD"
-      ]
+      ],
+      "name_vi": "Bò Nấm"
     },
     {
       "id": "panda",
@@ -1825,7 +1852,8 @@ window.FISHING_WIKI_DATA = {
       ],
       "environments": [
         "OVERWORLD"
-      ]
+      ],
+      "name_vi": "Gấu Trúc"
     },
     {
       "id": "treasure_rare",
@@ -1864,7 +1892,8 @@ window.FISHING_WIKI_DATA = {
       "biomes": [],
       "environments": [
         "OVERWORLD"
-      ]
+      ],
+      "name_vi": "Rương Kho Báu Hiếm"
     },
     {
       "id": "treasure_epic",
@@ -1903,7 +1932,8 @@ window.FISHING_WIKI_DATA = {
       "biomes": [],
       "environments": [
         "OVERWORLD"
-      ]
+      ],
+      "name_vi": "Rương Kho Báu Sử Thi"
     },
     {
       "id": "treasure_legendary",
@@ -1942,7 +1972,8 @@ window.FISHING_WIKI_DATA = {
       "biomes": [],
       "environments": [
         "OVERWORLD"
-      ]
+      ],
+      "name_vi": "Rương Kho Báu Huyền Thoại"
     },
     {
       "id": "drowned",
@@ -2098,7 +2129,8 @@ window.FISHING_WIKI_DATA = {
       "environments": [
         "CAVE",
         "OVERWORLD"
-      ]
+      ],
+      "name_vi": "Xác Chết Chìm"
     },
     {
       "id": "bogged",
@@ -2538,7 +2570,8 @@ window.FISHING_WIKI_DATA = {
       "environments": [
         "CAVE",
         "OVERWORLD"
-      ]
+      ],
+      "name_vi": "Giám Hộ"
     },
     {
       "id": "glow_squid_of_death",
@@ -2691,7 +2724,8 @@ window.FISHING_WIKI_DATA = {
       ],
       "environments": [
         "OVERWORLD"
-      ]
+      ],
+      "name_vi": "The Creaking"
     },
     {
       "id": "silverfish",
@@ -3486,7 +3520,8 @@ window.FISHING_WIKI_DATA = {
       "environments": [
         "CAVE",
         "OVERWORLD"
-      ]
+      ],
+      "name_vi": "Giám Hộ Cổ Đại"
     },
     {
       "id": "stampede_bull",
@@ -4727,7 +4762,8 @@ window.FISHING_WIKI_DATA = {
       ],
       "environments": [
         "NETHER_LAVA"
-      ]
+      ],
+      "name_vi": "Hoglin Brute"
     },
     {
       "id": "wither_angler",
@@ -4990,7 +5026,8 @@ window.FISHING_WIKI_DATA = {
       ],
       "environments": [
         "NETHER_LAVA"
-      ]
+      ],
+      "name_vi": "Warped Enderman"
     },
     {
       "id": "megalodon",
@@ -5221,7 +5258,8 @@ window.FISHING_WIKI_DATA = {
       ],
       "environments": [
         "CAVE"
-      ]
+      ],
+      "name_vi": "The Warden"
     },
     {
       "id": "magma_golem",
@@ -7462,7 +7500,11 @@ window.FISHING_WIKI_DATA = {
           }
         }
       ],
-      "dropped_by": []
+      "dropped_by": [],
+      "set_bonus_desc_vi": [
+        "§7Ban bước đứng vững chãi và",
+        "§7khả năng câu cá chuẩn xác ở vùng nước ven bờ."
+      ]
     },
     {
       "id": "scale_chestplate",
@@ -7516,7 +7558,11 @@ window.FISHING_WIKI_DATA = {
           }
         }
       ],
-      "dropped_by": []
+      "dropped_by": [],
+      "set_bonus_desc_vi": [
+        "§7Ban bước đứng vững chãi và",
+        "§7khả năng câu cá chuẩn xác ở vùng nước ven bờ."
+      ]
     },
     {
       "id": "scale_helmet",
@@ -7570,7 +7616,11 @@ window.FISHING_WIKI_DATA = {
           }
         }
       ],
-      "dropped_by": []
+      "dropped_by": [],
+      "set_bonus_desc_vi": [
+        "§7Ban bước đứng vững chãi và",
+        "§7khả năng câu cá chuẩn xác ở vùng nước ven bờ."
+      ]
     },
     {
       "id": "scale_leggings",
@@ -7624,7 +7674,11 @@ window.FISHING_WIKI_DATA = {
           }
         }
       ],
-      "dropped_by": []
+      "dropped_by": [],
+      "set_bonus_desc_vi": [
+        "§7Ban bước đứng vững chãi và",
+        "§7khả năng câu cá chuẩn xác ở vùng nước ven bờ."
+      ]
     },
     {
       "id": "hyena_pants_leggings",
@@ -7716,7 +7770,11 @@ window.FISHING_WIKI_DATA = {
           }
         }
       ],
-      "dropped_by": []
+      "dropped_by": [],
+      "set_bonus_desc_vi": [
+        "§7Giáp gia cố hấp thụ đòn nặng",
+        "§7từ Thủy Quái Overworld."
+      ]
     },
     {
       "id": "ironclad_chestplate",
@@ -7771,7 +7829,11 @@ window.FISHING_WIKI_DATA = {
           }
         }
       ],
-      "dropped_by": []
+      "dropped_by": [],
+      "set_bonus_desc_vi": [
+        "§7Giáp gia cố hấp thụ đòn nặng",
+        "§7từ Thủy Quái Overworld."
+      ]
     },
     {
       "id": "ironclad_helmet",
@@ -7826,7 +7888,11 @@ window.FISHING_WIKI_DATA = {
           }
         }
       ],
-      "dropped_by": []
+      "dropped_by": [],
+      "set_bonus_desc_vi": [
+        "§7Giáp gia cố hấp thụ đòn nặng",
+        "§7từ Thủy Quái Overworld."
+      ]
     },
     {
       "id": "ironclad_leggings",
@@ -7881,7 +7947,11 @@ window.FISHING_WIKI_DATA = {
           }
         }
       ],
-      "dropped_by": []
+      "dropped_by": [],
+      "set_bonus_desc_vi": [
+        "§7Giáp gia cố hấp thụ đòn nặng",
+        "§7từ Thủy Quái Overworld."
+      ]
     },
     {
       "id": "deadman_boots",
@@ -7914,7 +7984,11 @@ window.FISHING_WIKI_DATA = {
       "description": "",
       "lore": [],
       "recipes": [],
-      "dropped_by": []
+      "dropped_by": [],
+      "set_bonus_desc_vi": [
+        "§7Dẫn năng lượng oan hồn biển chìm",
+        "§7để tăng §3Tỉ Lệ Thủy Quái§7."
+      ]
     },
     {
       "id": "deadman_chestplate",
@@ -7947,7 +8021,11 @@ window.FISHING_WIKI_DATA = {
       "description": "",
       "lore": [],
       "recipes": [],
-      "dropped_by": []
+      "dropped_by": [],
+      "set_bonus_desc_vi": [
+        "§7Dẫn năng lượng oan hồn biển chìm",
+        "§7để tăng §3Tỉ Lệ Thủy Quái§7."
+      ]
     },
     {
       "id": "deadman_helmet",
@@ -7980,7 +8058,11 @@ window.FISHING_WIKI_DATA = {
       "description": "",
       "lore": [],
       "recipes": [],
-      "dropped_by": []
+      "dropped_by": [],
+      "set_bonus_desc_vi": [
+        "§7Dẫn năng lượng oan hồn biển chìm",
+        "§7để tăng §3Tỉ Lệ Thủy Quái§7."
+      ]
     },
     {
       "id": "deadman_leggings",
@@ -8013,7 +8095,11 @@ window.FISHING_WIKI_DATA = {
       "description": "",
       "lore": [],
       "recipes": [],
-      "dropped_by": []
+      "dropped_by": [],
+      "set_bonus_desc_vi": [
+        "§7Dẫn năng lượng oan hồn biển chìm",
+        "§7để tăng §3Tỉ Lệ Thủy Quái§7."
+      ]
     },
     {
       "id": "magma_scale_boots",
@@ -8068,7 +8154,11 @@ window.FISHING_WIKI_DATA = {
           }
         }
       ],
-      "dropped_by": []
+      "dropped_by": [],
+      "set_bonus_desc_vi": [
+        "§7Khiên chống dung nham bỏng rát",
+        "§7và tăng §6Kháng Nhiệt§7."
+      ]
     },
     {
       "id": "magma_scale_chestplate",
@@ -8123,7 +8213,11 @@ window.FISHING_WIKI_DATA = {
           }
         }
       ],
-      "dropped_by": []
+      "dropped_by": [],
+      "set_bonus_desc_vi": [
+        "§7Khiên chống dung nham bỏng rát",
+        "§7và tăng §6Kháng Nhiệt§7."
+      ]
     },
     {
       "id": "magma_scale_helmet",
@@ -8178,7 +8272,11 @@ window.FISHING_WIKI_DATA = {
           }
         }
       ],
-      "dropped_by": []
+      "dropped_by": [],
+      "set_bonus_desc_vi": [
+        "§7Khiên chống dung nham bỏng rát",
+        "§7và tăng §6Kháng Nhiệt§7."
+      ]
     },
     {
       "id": "magma_scale_leggings",
@@ -8233,7 +8331,11 @@ window.FISHING_WIKI_DATA = {
           }
         }
       ],
-      "dropped_by": []
+      "dropped_by": [],
+      "set_bonus_desc_vi": [
+        "§7Khiên chống dung nham bỏng rát",
+        "§7và tăng §6Kháng Nhiệt§7."
+      ]
     },
     {
       "id": "dreadplate_boots",
@@ -8288,7 +8390,11 @@ window.FISHING_WIKI_DATA = {
           }
         }
       ],
-      "dropped_by": []
+      "dropped_by": [],
+      "set_bonus_desc_vi": [
+        "§7Giáp rèn trong bão, sinh ra cho",
+        "§7các chuyến săn boss và đột kích biển sâu."
+      ]
     },
     {
       "id": "dreadplate_chestplate",
@@ -8343,7 +8449,11 @@ window.FISHING_WIKI_DATA = {
           }
         }
       ],
-      "dropped_by": []
+      "dropped_by": [],
+      "set_bonus_desc_vi": [
+        "§7Giáp rèn trong bão, sinh ra cho",
+        "§7các chuyến săn boss và đột kích biển sâu."
+      ]
     },
     {
       "id": "dreadplate_helmet",
@@ -8398,7 +8508,11 @@ window.FISHING_WIKI_DATA = {
           }
         }
       ],
-      "dropped_by": []
+      "dropped_by": [],
+      "set_bonus_desc_vi": [
+        "§7Giáp rèn trong bão, sinh ra cho",
+        "§7các chuyến săn boss và đột kích biển sâu."
+      ]
     },
     {
       "id": "dreadplate_leggings",
@@ -8453,7 +8567,11 @@ window.FISHING_WIKI_DATA = {
           }
         }
       ],
-      "dropped_by": []
+      "dropped_by": [],
+      "set_bonus_desc_vi": [
+        "§7Giáp rèn trong bão, sinh ra cho",
+        "§7các chuyến săn boss và đột kích biển sâu."
+      ]
     },
     {
       "id": "piglin_crown_helmet",
@@ -8545,7 +8663,11 @@ window.FISHING_WIKI_DATA = {
           }
         }
       ],
-      "dropped_by": []
+      "dropped_by": [],
+      "set_bonus_desc_vi": [
+        "§7Giáp tôi luyện Nether, rèn nên",
+        "§7để chống chịu boss Crimson Isle."
+      ]
     },
     {
       "id": "infernal_plate_chestplate",
@@ -8600,7 +8722,11 @@ window.FISHING_WIKI_DATA = {
           }
         }
       ],
-      "dropped_by": []
+      "dropped_by": [],
+      "set_bonus_desc_vi": [
+        "§7Giáp tôi luyện Nether, rèn nên",
+        "§7để chống chịu boss Crimson Isle."
+      ]
     },
     {
       "id": "infernal_plate_helmet",
@@ -8655,7 +8781,11 @@ window.FISHING_WIKI_DATA = {
           }
         }
       ],
-      "dropped_by": []
+      "dropped_by": [],
+      "set_bonus_desc_vi": [
+        "§7Giáp tôi luyện Nether, rèn nên",
+        "§7để chống chịu boss Crimson Isle."
+      ]
     },
     {
       "id": "infernal_plate_leggings",
@@ -8710,7 +8840,11 @@ window.FISHING_WIKI_DATA = {
           }
         }
       ],
-      "dropped_by": []
+      "dropped_by": [],
+      "set_bonus_desc_vi": [
+        "§7Giáp tôi luyện Nether, rèn nên",
+        "§7để chống chịu boss Crimson Isle."
+      ]
     },
     {
       "id": "voidweaver_boots",
@@ -8765,7 +8899,11 @@ window.FISHING_WIKI_DATA = {
           }
         }
       ],
-      "dropped_by": []
+      "dropped_by": [],
+      "set_bonus_desc_vi": [
+        "§7Dệt dòng chảy Hư Không The End để",
+        "§7tối đa hóa sức mạnh §dCổ Vật §7và §3SCC§7."
+      ]
     },
     {
       "id": "voidweaver_chestplate",
@@ -8820,7 +8958,11 @@ window.FISHING_WIKI_DATA = {
           }
         }
       ],
-      "dropped_by": []
+      "dropped_by": [],
+      "set_bonus_desc_vi": [
+        "§7Dệt dòng chảy Hư Không The End để",
+        "§7tối đa hóa sức mạnh §dCổ Vật §7và §3SCC§7."
+      ]
     },
     {
       "id": "voidweaver_helmet",
@@ -8875,7 +9017,11 @@ window.FISHING_WIKI_DATA = {
           }
         }
       ],
-      "dropped_by": []
+      "dropped_by": [],
+      "set_bonus_desc_vi": [
+        "§7Dệt dòng chảy Hư Không The End để",
+        "§7tối đa hóa sức mạnh §dCổ Vật §7và §3SCC§7."
+      ]
     },
     {
       "id": "voidweaver_leggings",
@@ -8930,7 +9076,11 @@ window.FISHING_WIKI_DATA = {
           }
         }
       ],
-      "dropped_by": []
+      "dropped_by": [],
+      "set_bonus_desc_vi": [
+        "§7Dệt dòng chảy Hư Không The End để",
+        "§7tối đa hóa sức mạnh §dCổ Vật §7và §3SCC§7."
+      ]
     },
     {
       "id": "volcanic_dreadplate_boots",
@@ -8985,7 +9135,11 @@ window.FISHING_WIKI_DATA = {
           }
         }
       ],
-      "dropped_by": []
+      "dropped_by": [],
+      "set_bonus_desc_vi": [
+        "§7Giáp nóng chảy hậu kỳ ban",
+        "§7§6Kháng Nhiệt §7và §9Phòng Thủ §7bậc cao§7."
+      ]
     },
     {
       "id": "volcanic_dreadplate_chestplate",
@@ -9040,7 +9194,11 @@ window.FISHING_WIKI_DATA = {
           }
         }
       ],
-      "dropped_by": []
+      "dropped_by": [],
+      "set_bonus_desc_vi": [
+        "§7Giáp nóng chảy hậu kỳ ban",
+        "§7§6Kháng Nhiệt §7và §9Phòng Thủ §7bậc cao§7."
+      ]
     },
     {
       "id": "volcanic_dreadplate_helmet",
@@ -9095,7 +9253,11 @@ window.FISHING_WIKI_DATA = {
           }
         }
       ],
-      "dropped_by": []
+      "dropped_by": [],
+      "set_bonus_desc_vi": [
+        "§7Giáp nóng chảy hậu kỳ ban",
+        "§7§6Kháng Nhiệt §7và §9Phòng Thủ §7bậc cao§7."
+      ]
     },
     {
       "id": "volcanic_dreadplate_leggings",
@@ -9150,7 +9312,11 @@ window.FISHING_WIKI_DATA = {
           }
         }
       ],
-      "dropped_by": []
+      "dropped_by": [],
+      "set_bonus_desc_vi": [
+        "§7Giáp nóng chảy hậu kỳ ban",
+        "§7§6Kháng Nhiệt §7và §9Phòng Thủ §7bậc cao§7."
+      ]
     },
     {
       "id": "chorus_bait",
@@ -9203,7 +9369,11 @@ window.FISHING_WIKI_DATA = {
           }
         }
       ],
-      "dropped_by": []
+      "dropped_by": [],
+      "description_vi": "Cầm ở tay phụ: +20% Tốc Độ Câu & +4% SCC tại The End.",
+      "lore_vi": [
+        "Cầm ở tay phụ: +20% Tốc Độ Câu & +4% SCC tại The End."
+      ]
     },
     {
       "id": "void_lure",
@@ -9258,7 +9428,11 @@ window.FISHING_WIKI_DATA = {
           }
         }
       ],
-      "dropped_by": []
+      "dropped_by": [],
+      "description_vi": "Cầm ở tay phụ: +30% Tốc Độ Câu, +8% SCC & hòa hợp với bể Hư Không The End.",
+      "lore_vi": [
+        "Cầm ở tay phụ: +30% Tốc Độ Câu, +8% SCC & hòa hợp với bể Hư Không The End."
+      ]
     },
     {
       "id": "abyssal_void_shard",
@@ -9315,6 +9489,10 @@ window.FISHING_WIKI_DATA = {
           "rarity": "EPIC",
           "chance": 75.0
         }
+      ],
+      "description_vi": "Rơi từ Shadow Stalker (65%), Hallowed Seraph (65%), Abyssal Leviathan (75%) & Nullscape Devourer (75%).",
+      "lore_vi": [
+        "Dùng để chế tạo Cần Câu The End & Chuyên Dụng cao cấp."
       ]
     },
     {
@@ -9360,6 +9538,10 @@ window.FISHING_WIKI_DATA = {
           "rarity": "EPIC",
           "chance": 75.0
         }
+      ],
+      "description_vi": "Lõi bất ổn rơi từ Crimson Abomination (75%) & Riftbound Colossus (75%).",
+      "lore_vi": [
+        "Dùng để chế tạo Cần Câu Hellfire, Void Walker & Abyssal Predator."
       ]
     },
     {
@@ -9405,6 +9587,10 @@ window.FISHING_WIKI_DATA = {
           "rarity": "EPIC",
           "chance": 65.0
         }
+      ],
+      "description_vi": "Trái tim nóng chảy rơi từ Ghast Broodmother (65%) & Wailing Ghast Duo (65%).",
+      "lore_vi": [
+        "Dùng để chế tạo Cần Câu Nether & Chuyên Dụng Sử Thi."
       ]
     },
     {
@@ -9456,6 +9642,10 @@ window.FISHING_WIKI_DATA = {
           "rarity": "EPIC",
           "chance": 55.0
         }
+      ],
+      "description_vi": "Mỏ neo sắt bị nguyền rơi từ Dead Rider (65%), Temple Guardian (55%) & Illager Warband (50%).",
+      "lore_vi": [
+        "Dùng để chế tạo Cần Câu Biome, Chill & Chuyên Dụng Sử Thi."
       ]
     },
     {
@@ -9501,6 +9691,10 @@ window.FISHING_WIKI_DATA = {
           "rarity": "EPIC",
           "chance": 70.0
         }
+      ],
+      "description_vi": "Lõi đập rơi từ King Slime (55%) & Megalodon (70%).",
+      "lore_vi": [
+        "Dùng để chế tạo Cần Câu Overworld Sử Thi."
       ]
     },
     {
@@ -9564,6 +9758,10 @@ window.FISHING_WIKI_DATA = {
           "rarity": "LEGENDARY",
           "chance": 100.0
         }
+      ],
+      "description_vi": "Rơi chắc chắn từ Boss The End Huyền Thoại (Void Kraken, Ender Hydra, Chronos Archon, Starlight Wyrm, Void Emperor).",
+      "lore_vi": [
+        "Dùng để rèn Cần Câu The End & Cosmic Huyền Thoại."
       ]
     },
     {
@@ -9609,6 +9807,10 @@ window.FISHING_WIKI_DATA = {
           "rarity": "LEGENDARY",
           "chance": 100.0
         }
+      ],
+      "description_vi": "Rơi chắc chắn từ Poseidon (100%) & The Warden (100%).",
+      "lore_vi": [
+        "Dùng để rèn Cần Câu Overworld Huyền Thoại."
       ]
     },
     {
@@ -9654,6 +9856,10 @@ window.FISHING_WIKI_DATA = {
           "rarity": "LEGENDARY",
           "chance": 100.0
         }
+      ],
+      "description_vi": "Rơi chắc chắn từ Nether Lord (100%) & The Cinder Eclipse (100%).",
+      "lore_vi": [
+        "Dùng để rèn Cần Câu Nether Huyền Thoại."
       ]
     },
     {
@@ -9684,7 +9890,8 @@ window.FISHING_WIKI_DATA = {
       "description": "Empowered putrid flesh.",
       "lore": [],
       "recipes": [],
-      "dropped_by": []
+      "dropped_by": [],
+      "description_vi": "Thịt thối được cường hóa."
     },
     {
       "id": "enchanted_magma_residue",
@@ -9714,7 +9921,8 @@ window.FISHING_WIKI_DATA = {
       "description": "Empowered molten residue.",
       "lore": [],
       "recipes": [],
-      "dropped_by": []
+      "dropped_by": [],
+      "description_vi": "Cặn nóng chảy được cường hóa."
     },
     {
       "id": "enchanted_wet_bone",
@@ -9744,7 +9952,8 @@ window.FISHING_WIKI_DATA = {
       "description": "An enchanted waterlogged bone.",
       "lore": [],
       "recipes": [],
-      "dropped_by": []
+      "dropped_by": [],
+      "description_vi": "Một khúc xương ngâm nước được phù phép."
     },
     {
       "id": "enchanted_battle_scrap",
@@ -9774,7 +9983,8 @@ window.FISHING_WIKI_DATA = {
       "description": "Battle scrap reinforced with enchantment.",
       "lore": [],
       "recipes": [],
-      "dropped_by": []
+      "dropped_by": [],
+      "description_vi": "Mảnh chiến giáp được gia cố bằng phù phép."
     },
     {
       "id": "enchanted_corrupted_gold",
@@ -9804,7 +10014,8 @@ window.FISHING_WIKI_DATA = {
       "description": "Gold refined by nether corruption.",
       "lore": [],
       "recipes": [],
-      "dropped_by": []
+      "dropped_by": [],
+      "description_vi": "Vàng được tinh luyện bởi sự ăn mòn Nether."
     },
     {
       "id": "enchanted_crimson_scale",
@@ -9834,7 +10045,8 @@ window.FISHING_WIKI_DATA = {
       "description": "A scale infused with crimson power.",
       "lore": [],
       "recipes": [],
-      "dropped_by": []
+      "dropped_by": [],
+      "description_vi": "Vảy thấm đẫm sức mạnh đỏ thẫm."
     },
     {
       "id": "enchanted_ghast_membrane",
@@ -9864,7 +10076,8 @@ window.FISHING_WIKI_DATA = {
       "description": "A membrane shimmering with spectral energy.",
       "lore": [],
       "recipes": [],
-      "dropped_by": []
+      "dropped_by": [],
+      "description_vi": "Màng lung linh năng lượng ma quái."
     },
     {
       "id": "enchanted_guardian_scale",
@@ -9894,7 +10107,8 @@ window.FISHING_WIKI_DATA = {
       "description": "A magically hardened guardian scale.",
       "lore": [],
       "recipes": [],
-      "dropped_by": []
+      "dropped_by": [],
+      "description_vi": "Vảy Guardian được hóa cứng bằng phép thuật."
     },
     {
       "id": "enchanted_hyena_fur",
@@ -9924,7 +10138,8 @@ window.FISHING_WIKI_DATA = {
       "description": "Magically enhanced hyena fur.",
       "lore": [],
       "recipes": [],
-      "dropped_by": []
+      "dropped_by": [],
+      "description_vi": "Lông linh cẩu được cường hóa bằng phép thuật."
     },
     {
       "id": "enchanted_mossy_vine",
@@ -9954,7 +10169,8 @@ window.FISHING_WIKI_DATA = {
       "description": "A pulsing mossy vine from the jungle depths.",
       "lore": [],
       "recipes": [],
-      "dropped_by": []
+      "dropped_by": [],
+      "description_vi": "Dây leo rêu đập nhịp từ sâu trong rừng rậm."
     },
     {
       "id": "enchanted_smoldering_rod",
@@ -9984,7 +10200,8 @@ window.FISHING_WIKI_DATA = {
       "description": "A rod pulsing with concentrated flame.",
       "lore": [],
       "recipes": [],
-      "dropped_by": []
+      "dropped_by": [],
+      "description_vi": "Que phát nhịp với ngọn lửa cô đặc."
     },
     {
       "id": "enchanted_spider_silk",
@@ -10014,7 +10231,8 @@ window.FISHING_WIKI_DATA = {
       "description": "Fine spider silk woven through with magic.",
       "lore": [],
       "recipes": [],
-      "dropped_by": []
+      "dropped_by": [],
+      "description_vi": "Tơ nhện mịn được dệt thấm phép thuật."
     },
     {
       "id": "enchanted_strider_hide",
@@ -10044,7 +10262,8 @@ window.FISHING_WIKI_DATA = {
       "description": "Strider hide reinforced with heatproof enchantment.",
       "lore": [],
       "recipes": [],
-      "dropped_by": []
+      "dropped_by": [],
+      "description_vi": "Da Strider gia cố bằng phù phép chống nhiệt."
     },
     {
       "id": "enchanted_warped_tendril",
@@ -10074,7 +10293,8 @@ window.FISHING_WIKI_DATA = {
       "description": "A warped tendril saturated with unstable magic.",
       "lore": [],
       "recipes": [],
-      "dropped_by": []
+      "dropped_by": [],
+      "description_vi": "Tua cuốn dị biến bão hòa phép thuật bất ổn."
     },
     {
       "id": "enchanted_basalt_shell",
@@ -10104,7 +10324,8 @@ window.FISHING_WIKI_DATA = {
       "description": "A shell hardened by volcanic enchantment.",
       "lore": [],
       "recipes": [],
-      "dropped_by": []
+      "dropped_by": [],
+      "description_vi": "Vỏ được hóa cứng bởi phù phép núi lửa."
     },
     {
       "id": "enchanted_dread_soul",
@@ -10134,7 +10355,8 @@ window.FISHING_WIKI_DATA = {
       "description": "A soul amplified by dark magic.",
       "lore": [],
       "recipes": [],
-      "dropped_by": []
+      "dropped_by": [],
+      "description_vi": "Linh hồn được khuếch đại bởi ma thuật bóng tối."
     },
     {
       "id": "enchanted_goblin_tusk",
@@ -10164,7 +10386,8 @@ window.FISHING_WIKI_DATA = {
       "description": "A jagged tusk empowered by nether war magic.",
       "lore": [],
       "recipes": [],
-      "dropped_by": []
+      "dropped_by": [],
+      "description_vi": "Ngà răng lởm chởm cường hóa bởi ma thuật chiến tranh Nether."
     },
     {
       "id": "enchanted_hoglin_tusk",
@@ -10194,7 +10417,8 @@ window.FISHING_WIKI_DATA = {
       "description": "A tusk resonating with brute force.",
       "lore": [],
       "recipes": [],
-      "dropped_by": []
+      "dropped_by": [],
+      "description_vi": "Ngà răng cộng hưởng với sức mạnh thô bạo."
     },
     {
       "id": "enchanted_ironclad_plate",
@@ -10224,7 +10448,8 @@ window.FISHING_WIKI_DATA = {
       "description": "A dense ironclad plate strengthened by enchantment.",
       "lore": [],
       "recipes": [],
-      "dropped_by": []
+      "dropped_by": [],
+      "description_vi": "Tấm giáp sắt dày được gia cố bằng phù phép."
     },
     {
       "id": "enchanted_polar_fur",
@@ -10254,7 +10479,8 @@ window.FISHING_WIKI_DATA = {
       "description": "Magically enhanced polar fur.",
       "lore": [],
       "recipes": [],
-      "dropped_by": []
+      "dropped_by": [],
+      "description_vi": "Lông gấu Bắc Cực được cường hóa bằng phép thuật."
     },
     {
       "id": "enchanted_ravager_scales",
@@ -10284,7 +10510,8 @@ window.FISHING_WIKI_DATA = {
       "description": "Ravager scales hardened with battle magic.",
       "lore": [],
       "recipes": [],
-      "dropped_by": []
+      "dropped_by": [],
+      "description_vi": "Vảy Ravager hóa cứng bằng ma thuật chiến đấu."
     },
     {
       "id": "enchanted_slime_chunk",
@@ -10314,7 +10541,8 @@ window.FISHING_WIKI_DATA = {
       "description": "A sticky slime chunk saturated with magic.",
       "lore": [],
       "recipes": [],
-      "dropped_by": []
+      "dropped_by": [],
+      "description_vi": "Cục slime dính thấm đẫm phép thuật."
     },
     {
       "id": "enchanted_soul_essence",
@@ -10344,7 +10572,8 @@ window.FISHING_WIKI_DATA = {
       "description": "A soul fragment amplified by dark magic.",
       "lore": [],
       "recipes": [],
-      "dropped_by": []
+      "dropped_by": [],
+      "description_vi": "Mảnh linh hồn khuếch đại bởi ma thuật bóng tối."
     },
     {
       "id": "enchanted_wither_bone",
@@ -10374,7 +10603,8 @@ window.FISHING_WIKI_DATA = {
       "description": "A withered relic infused with soulfire decay.",
       "lore": [],
       "recipes": [],
-      "dropped_by": []
+      "dropped_by": [],
+      "description_vi": "Di vật khô héo thấm đẫm lửa linh hồn mục rữa."
     },
     {
       "id": "super_enchanted_battle_scrap",
@@ -10404,7 +10634,8 @@ window.FISHING_WIKI_DATA = {
       "description": "A compact mass of battle scrap humming with war magic.",
       "lore": [],
       "recipes": [],
-      "dropped_by": []
+      "dropped_by": [],
+      "description_vi": "Khối mảnh chiến giáp cô đặc ngân vang ma thuật chiến tranh."
     },
     {
       "id": "enchanted_ice_wing",
@@ -10434,7 +10665,8 @@ window.FISHING_WIKI_DATA = {
       "description": "A frigid wing pulsing with power.",
       "lore": [],
       "recipes": [],
-      "dropped_by": []
+      "dropped_by": [],
+      "description_vi": "Đôi cánh băng giá đập nhịp với sức mạnh."
     },
     {
       "id": "enchanted_table_slab",
@@ -10464,7 +10696,8 @@ window.FISHING_WIKI_DATA = {
       "description": "A mossy slab humming with stored magic.",
       "lore": [],
       "recipes": [],
-      "dropped_by": []
+      "dropped_by": [],
+      "description_vi": "Tấm đá phủ rêu ngân vang phép thuật tích trữ."
     },
     {
       "id": "corrupted_flesh",
@@ -10513,7 +10746,8 @@ window.FISHING_WIKI_DATA = {
           "rarity": "UNCOMMON",
           "chance": 50.0
         }
-      ]
+      ],
+      "description_vi": "Thịt thối từ xác sống."
     },
     {
       "id": "crimson_scale",
@@ -10550,7 +10784,8 @@ window.FISHING_WIKI_DATA = {
           "rarity": "COMMON",
           "chance": 100.0
         }
-      ]
+      ],
+      "description_vi": "Vảy đỏ như máu từ vùng nước đỏ thẫm."
     },
     {
       "id": "lava_fish",
@@ -10587,7 +10822,8 @@ window.FISHING_WIKI_DATA = {
           "rarity": "COMMON",
           "chance": 100.0
         }
-      ]
+      ],
+      "description_vi": "Cá cháy sém kéo lên từ dung nham nóng chảy."
     },
     {
       "id": "magma_residue",
@@ -10636,7 +10872,8 @@ window.FISHING_WIKI_DATA = {
           "rarity": "RARE",
           "chance": 90.0
         }
-      ]
+      ],
+      "description_vi": "Cặn nóng chảy từ sâu trong dung nham."
     },
     {
       "id": "residue",
@@ -10679,7 +10916,8 @@ window.FISHING_WIKI_DATA = {
           "rarity": "UNCOMMON",
           "chance": 75.0
         }
-      ]
+      ],
+      "description_vi": "Cặn phát sáng từ vực sâu."
     },
     {
       "id": "void_scale",
@@ -10742,6 +10980,10 @@ window.FISHING_WIKI_DATA = {
           "rarity": "RARE",
           "chance": 100.0
         }
+      ],
+      "description_vi": "Vảy tối màu lung linh rụng từ cá Hư Không.",
+      "lore_vi": [
+        "Vảy tối màu lung linh rụng từ cá Hư Không."
       ]
     },
     {
@@ -10791,7 +11033,8 @@ window.FISHING_WIKI_DATA = {
           "rarity": "UNCOMMON",
           "chance": 100.0
         }
-      ]
+      ],
+      "description_vi": "Một khúc xương ngâm nước."
     },
     {
       "id": "basalt_shell",
@@ -10834,7 +11077,8 @@ window.FISHING_WIKI_DATA = {
           "rarity": "RARE",
           "chance": 100.0
         }
-      ]
+      ],
+      "description_vi": "Vỏ cứng hình thành từ bazan núi lửa."
     },
     {
       "id": "battle_scrap",
@@ -10883,7 +11127,8 @@ window.FISHING_WIKI_DATA = {
           "rarity": "EPIC",
           "chance": 100.0
         }
-      ]
+      ],
+      "description_vi": "Mảnh kim loại từ một cuộc chạm trán."
     },
     {
       "id": "corrupted_gold",
@@ -10926,7 +11171,8 @@ window.FISHING_WIKI_DATA = {
           "rarity": "RARE",
           "chance": 100.0
         }
-      ]
+      ],
+      "description_vi": "Vàng nhiễm sự ăn mòn Nether."
     },
     {
       "id": "ghast_membrane",
@@ -10975,7 +11221,8 @@ window.FISHING_WIKI_DATA = {
           "rarity": "EPIC",
           "chance": 100.0
         }
-      ]
+      ],
+      "description_vi": "Màng trong suốt từ Ghast."
     },
     {
       "id": "guardian_scale",
@@ -11024,7 +11271,8 @@ window.FISHING_WIKI_DATA = {
           "rarity": "RARE",
           "chance": 85.0
         }
-      ]
+      ],
+      "description_vi": "Vảy cứng từ Guardian."
     },
     {
       "id": "hyena_fur",
@@ -11061,7 +11309,8 @@ window.FISHING_WIKI_DATA = {
           "rarity": "UNCOMMON",
           "chance": 100.0
         }
-      ]
+      ],
+      "description_vi": "Lông thô từ thợ săn đồng cỏ savanna."
     },
     {
       "id": "mossy_vine",
@@ -11098,7 +11347,8 @@ window.FISHING_WIKI_DATA = {
           "rarity": "RARE",
           "chance": 100.0
         }
-      ]
+      ],
+      "description_vi": "Dây leo phủ rêu, nhỏ giọt hơi ẩm rừng rậm."
     },
     {
       "id": "smoldering_rod",
@@ -11135,7 +11385,8 @@ window.FISHING_WIKI_DATA = {
           "rarity": "UNCOMMON",
           "chance": 100.0
         }
-      ]
+      ],
+      "description_vi": "Que vẫn tỏa nhiệt địa ngục."
     },
     {
       "id": "spider_silk",
@@ -11184,7 +11435,8 @@ window.FISHING_WIKI_DATA = {
           "rarity": "RARE",
           "chance": 100.0
         }
-      ]
+      ],
+      "description_vi": "Tơ mịn từ nhện."
     },
     {
       "id": "strider_hide",
@@ -11221,7 +11473,8 @@ window.FISHING_WIKI_DATA = {
           "rarity": "UNCOMMON",
           "chance": 100.0
         }
-      ]
+      ],
+      "description_vi": "Da chịu nhiệt từ Strider."
     },
     {
       "id": "warped_tendril",
@@ -11264,7 +11517,8 @@ window.FISHING_WIKI_DATA = {
           "rarity": "RARE",
           "chance": 100.0
         }
-      ]
+      ],
+      "description_vi": "Tua cuốn xoắn từ rừng dị biến."
     },
     {
       "id": "abyssal_pearl",
@@ -11327,6 +11581,10 @@ window.FISHING_WIKI_DATA = {
           "rarity": "EPIC",
           "chance": 75.0
         }
+      ],
+      "description_vi": "Năng lượng không gian cô đặc từ vực The End.",
+      "lore_vi": [
+        "Năng lượng không gian cô đặc từ vực The End."
       ]
     },
     {
@@ -11382,7 +11640,8 @@ window.FISHING_WIKI_DATA = {
           "rarity": "EPIC",
           "chance": 85.0
         }
-      ]
+      ],
+      "description_vi": "Linh hồn đau đớn từ khu rừng nhợt nhạt."
     },
     {
       "id": "ender_fragment",
@@ -11461,7 +11720,8 @@ window.FISHING_WIKI_DATA = {
           "rarity": "RARE",
           "chance": 80.0
         }
-      ]
+      ],
+      "description_vi": "Mảnh năng lượng Ender tìm thấy ở Nether."
     },
     {
       "id": "hoglin_tusk",
@@ -11498,7 +11758,8 @@ window.FISHING_WIKI_DATA = {
           "rarity": "RARE",
           "chance": 100.0
         }
-      ]
+      ],
+      "description_vi": "Ngà răng khổng lồ từ Hoglin Brute."
     },
     {
       "id": "ironclad_plate",
@@ -11535,7 +11796,8 @@ window.FISHING_WIKI_DATA = {
           "rarity": "UNCOMMON",
           "chance": 50.0
         }
-      ]
+      ],
+      "description_vi": "Tấm sắt dày được tôi cứng."
     },
     {
       "id": "polar_fur",
@@ -11572,7 +11834,8 @@ window.FISHING_WIKI_DATA = {
           "rarity": "RARE",
           "chance": 100.0
         }
-      ]
+      ],
+      "description_vi": "Lông dày từ quái thú băng hà."
     },
     {
       "id": "ravager_scales",
@@ -11609,7 +11872,8 @@ window.FISHING_WIKI_DATA = {
           "rarity": "RARE",
           "chance": 100.0
         }
-      ]
+      ],
+      "description_vi": "Vảy cứng từ quái thú giẫm đạp."
     },
     {
       "id": "shark_tooth",
@@ -11646,7 +11910,8 @@ window.FISHING_WIKI_DATA = {
           "rarity": "RARE",
           "chance": 100.0
         }
-      ]
+      ],
+      "description_vi": "Chiếc răng sắc như dao cạo."
     },
     {
       "id": "slimy_chunk",
@@ -11689,7 +11954,8 @@ window.FISHING_WIKI_DATA = {
           "rarity": "UNCOMMON",
           "chance": 100.0
         }
-      ]
+      ],
+      "description_vi": "Cục dính từ slime."
     },
     {
       "id": "soul_essence",
@@ -11732,7 +11998,8 @@ window.FISHING_WIKI_DATA = {
           "rarity": "RARE",
           "chance": 50.0
         }
-      ]
+      ],
+      "description_vi": "Năng lượng linh hồn cô đặc từ thung lũng."
     },
     {
       "id": "wither_bone",
@@ -11775,7 +12042,8 @@ window.FISHING_WIKI_DATA = {
           "rarity": "RARE",
           "chance": 75.0
         }
-      ]
+      ],
+      "description_vi": "Xương đen tỏa ra sự mục rữa."
     },
     {
       "id": "beast_scale",
@@ -11818,7 +12086,8 @@ window.FISHING_WIKI_DATA = {
           "rarity": "EPIC",
           "chance": 70.0
         }
-      ]
+      ],
+      "description_vi": "Chiếc răng khổng lồ từ mãnh thú cổ đại."
     },
     {
       "id": "crimson_heart",
@@ -11855,7 +12124,8 @@ window.FISHING_WIKI_DATA = {
           "rarity": "EPIC",
           "chance": 100.0
         }
-      ]
+      ],
+      "description_vi": "Trái tim đập nhịp của quái vật đỏ thẫm."
     },
     {
       "id": "dune_spice",
@@ -11892,7 +12162,8 @@ window.FISHING_WIKI_DATA = {
           "rarity": "RARE",
           "chance": 100.0
         }
-      ]
+      ],
+      "description_vi": "Gia vị quý hiếm từ cát nóng thiêu đốt."
     },
     {
       "id": "ice_wing",
@@ -11935,7 +12206,8 @@ window.FISHING_WIKI_DATA = {
           "rarity": "RARE",
           "chance": 75.0
         }
-      ]
+      ],
+      "description_vi": "Mảnh cánh bị đóng băng."
     },
     {
       "id": "phantoms_eye",
@@ -11978,7 +12250,8 @@ window.FISHING_WIKI_DATA = {
           "rarity": "UNCOMMON",
           "chance": 60.0
         }
-      ]
+      ],
+      "description_vi": "Con mắt phát sáng từ Phantom khổng lồ."
     },
     {
       "id": "temple_slab",
@@ -12015,7 +12288,8 @@ window.FISHING_WIKI_DATA = {
           "rarity": "EPIC",
           "chance": 50.0
         }
-      ]
+      ],
+      "description_vi": "Tấm đá phủ rêu nặng từ đền rừng rậm cổ đại."
     },
     {
       "id": "void_core",
@@ -12084,6 +12358,10 @@ window.FISHING_WIKI_DATA = {
           "rarity": "LEGENDARY",
           "chance": 100.0
         }
+      ],
+      "description_vi": "Trái tim đang đập của Leviathan Hư Không huyền thoại.",
+      "lore_vi": [
+        "Trái tim đang đập của Leviathan Hư Không huyền thoại."
       ]
     },
     {
@@ -12114,7 +12392,8 @@ window.FISHING_WIKI_DATA = {
       "description": "Used to repair items in the anvil.",
       "lore": [],
       "recipes": [],
-      "dropped_by": []
+      "dropped_by": [],
+      "description_vi": "Dùng để sửa chữa vật phẩm trong đe rèn."
     },
     {
       "id": "cinder_sigil",
@@ -12151,7 +12430,8 @@ window.FISHING_WIKI_DATA = {
           "rarity": "LEGENDARY",
           "chance": 100.0
         }
-      ]
+      ],
+      "description_vi": "Ấn ký huyền thoại rèn từ nhật thực tro tàn của Wither."
     },
     {
       "id": "kings_crown",
@@ -12188,7 +12468,8 @@ window.FISHING_WIKI_DATA = {
           "rarity": "EPIC",
           "chance": 100.0
         }
-      ]
+      ],
+      "description_vi": "Vương miện của King Slime."
     },
     {
       "id": "molten_fin",
@@ -12225,7 +12506,8 @@ window.FISHING_WIKI_DATA = {
           "rarity": "UNCOMMON",
           "chance": 1.0
         }
-      ]
+      ],
+      "description_vi": "Vây chịu nhiệt giúp di chuyển dễ dàng qua dung nham."
     },
     {
       "id": "poseidons_crown",
@@ -12262,7 +12544,8 @@ window.FISHING_WIKI_DATA = {
           "rarity": "LEGENDARY",
           "chance": 25.0
         }
-      ]
+      ],
+      "description_vi": "Vương miện của kẻ cai trị đại dương."
     },
     {
       "id": "poseidons_tear",
@@ -12299,7 +12582,8 @@ window.FISHING_WIKI_DATA = {
           "rarity": "LEGENDARY",
           "chance": 50.0
         }
-      ]
+      ],
+      "description_vi": "Giọt nước mắt kết tinh của thần biển."
     },
     {
       "id": "starlight_relic",
@@ -12356,6 +12640,10 @@ window.FISHING_WIKI_DATA = {
           "rarity": "LEGENDARY",
           "chance": 100.0
         }
+      ],
+      "description_vi": "Tỏa năng lượng vũ trụ từ bầu trời sâu thẳm của Stellarity.",
+      "lore_vi": [
+        "Tỏa năng lượng vũ trụ từ bầu trời sâu thẳm của Stellarity."
       ]
     },
     {
@@ -12393,7 +12681,8 @@ window.FISHING_WIKI_DATA = {
           "rarity": "LEGENDARY",
           "chance": 100.0
         }
-      ]
+      ],
+      "description_vi": "Lõi nóng chảy từ sâu trong đồng bằng bazan."
     },
     {
       "id": "wardens_echo",
@@ -12436,7 +12725,8 @@ window.FISHING_WIKI_DATA = {
           "rarity": "RARE",
           "chance": 45.0
         }
-      ]
+      ],
+      "description_vi": "Dư chấn từ vực sâu tăm tối."
     },
     {
       "id": "bamboo_zen_rod",
@@ -14333,7 +14623,12 @@ window.FISHING_WIKI_DATA = {
         "Right-click on water to catch nearby fish!"
       ],
       "recipes": [],
-      "dropped_by": []
+      "dropped_by": [],
+      "description_vi": "Xô dùng để bắt cá. Chuột phải vào nước để bắt cá gần đó!",
+      "lore_vi": [
+        "Xô dùng để bắt cá.",
+        "Chuột phải vào nước để bắt cá gần đó!"
+      ]
     },
     {
       "id": "fishing_journal",
@@ -14388,7 +14683,12 @@ window.FISHING_WIKI_DATA = {
           }
         }
       ],
-      "dropped_by": []
+      "dropped_by": [],
+      "description_vi": "Ghi chép những khám phá câu cá của bạn. Chuột phải để mở Bách Khoa.",
+      "lore_vi": [
+        "Ghi chép những khám phá câu cá của bạn.",
+        "Chuột phải để mở Bách Khoa."
+      ]
     },
     {
       "id": "frost_salve",
@@ -14443,7 +14743,12 @@ window.FISHING_WIKI_DATA = {
           }
         }
       ],
-      "dropped_by": []
+      "dropped_by": [],
+      "description_vi": "Chuột phải để giảm nhiệt độ 25. Tiêu hao khi dùng.",
+      "lore_vi": [
+        "Chuột phải để giảm nhiệt độ 25.",
+        "Tiêu hao khi dùng."
+      ]
     },
     {
       "id": "arcane_formula",
@@ -14483,6 +14788,11 @@ window.FISHING_WIKI_DATA = {
           "rarity": "RARE",
           "chance": 100.0
         }
+      ],
+      "description_vi": "Chuột phải để nghiên cứu và nhận +150 Kinh Nghiệm Câu Cá.",
+      "lore_vi": [
+        "Rơi từ Swamp Hag.",
+        "Tiêu hao khi dùng."
       ]
     },
     {
@@ -14538,7 +14848,12 @@ window.FISHING_WIKI_DATA = {
           }
         }
       ],
-      "dropped_by": []
+      "dropped_by": [],
+      "description_vi": "Đặt xuống để ban cho người chơi gần đó +1 Hệ Số Tấn Công Thủy Quái trong 10 block.",
+      "lore_vi": [
+        "Đặt xuống để ban cho người chơi gần đó",
+        "+1 Hệ Số Tấn Công Thủy Quái trong 10 block."
+      ]
     },
     {
       "id": "display_case",
@@ -14572,7 +14887,13 @@ window.FISHING_WIKI_DATA = {
         "Right-click again to swap."
       ],
       "recipes": [],
-      "dropped_by": []
+      "dropped_by": [],
+      "description_vi": "Đặt xuống để trưng bày vật phẩm bên trong. Chuột phải cầm vật phẩm để đặt vào. Chuột phải lần nữa để đổi.",
+      "lore_vi": [
+        "Đặt xuống để trưng bày vật phẩm bên trong.",
+        "Chuột phải cầm vật phẩm để đặt vào.",
+        "Chuột phải lần nữa để đổi."
+      ]
     },
     {
       "id": "magma_filter",
@@ -14629,7 +14950,13 @@ window.FISHING_WIKI_DATA = {
           }
         }
       ],
-      "dropped_by": []
+      "dropped_by": [],
+      "description_vi": "Chuột phải để giảm nhiệt độ 50. Ban kháng nhiệt trong 300 giây. Tiêu hao khi dùng.",
+      "lore_vi": [
+        "Chuột phải để giảm nhiệt độ 50.",
+        "Ban kháng nhiệt trong 300 giây.",
+        "Tiêu hao khi dùng."
+      ]
     },
     {
       "id": "battle_totem_2",
@@ -14685,7 +15012,12 @@ window.FISHING_WIKI_DATA = {
           }
         }
       ],
-      "dropped_by": []
+      "dropped_by": [],
+      "description_vi": "Đặt xuống để ban cho người chơi gần đó +2 Hệ Số Tấn Công Thủy Quái trong 10 block.",
+      "lore_vi": [
+        "Đặt xuống để ban cho người chơi gần đó",
+        "+2 Hệ Số Tấn Công Thủy Quái trong 10 block."
+      ]
     },
     {
       "id": "upgrade_bench",
@@ -14718,7 +15050,12 @@ window.FISHING_WIKI_DATA = {
         "Requires Fishing Level 20 to use."
       ],
       "recipes": [],
-      "dropped_by": []
+      "dropped_by": [],
+      "description_vi": "Đặt xuống để mở menu Nâng Cấp Trang Bị. Yêu cầu Câu Cá Cấp 20 để dùng.",
+      "lore_vi": [
+        "Đặt xuống để mở menu Nâng Cấp Trang Bị.",
+        "Yêu cầu Câu Cá Cấp 20 để dùng."
+      ]
     },
     {
       "id": "battle_totem_3",
@@ -14775,7 +15112,12 @@ window.FISHING_WIKI_DATA = {
           }
         }
       ],
-      "dropped_by": []
+      "dropped_by": [],
+      "description_vi": "Đặt xuống để ban cho người chơi gần đó +3 Hệ Số Tấn Công Thủy Quái trong 10 block.",
+      "lore_vi": [
+        "Đặt xuống để ban cho người chơi gần đó",
+        "+3 Hệ Số Tấn Công Thủy Quái trong 10 block."
+      ]
     },
     {
       "id": "netherite_relic",
@@ -14808,7 +15150,12 @@ window.FISHING_WIKI_DATA = {
         "Place to display this imposing monument."
       ],
       "recipes": [],
-      "dropped_by": []
+      "dropped_by": [],
+      "description_vi": "Bức tượng uy nghi khắc họa đấu sĩ huyền thoại. Đặt xuống để trưng bày tượng đài oai vệ này.",
+      "lore_vi": [
+        "Bức tượng uy nghi khắc họa đấu sĩ huyền thoại.",
+        "Đặt xuống để trưng bày tượng đài oai vệ này."
+      ]
     },
     {
       "id": "treasure_totem",
@@ -14865,7 +15212,12 @@ window.FISHING_WIKI_DATA = {
           }
         }
       ],
-      "dropped_by": []
+      "dropped_by": [],
+      "description_vi": "Đặt xuống để ban cho người chơi gần đó +5 Tỉ Lệ Kho Báu trong 10 block.",
+      "lore_vi": [
+        "Đặt xuống để ban cho người chơi gần đó",
+        "+5 Tỉ Lệ Kho Báu trong 10 block."
+      ]
     },
     {
       "id": "beginner_trident_1",
@@ -15604,7 +15956,8 @@ window.FISHING_WIKI_DATA = {
         }
       ],
       "recipes": [],
-      "dropped_by": []
+      "dropped_by": [],
+      "description_vi": "Bằng chứng của một kỳ nghỉ hè đã đi sai hướng."
     },
     {
       "id": "book",
@@ -15622,7 +15975,8 @@ window.FISHING_WIKI_DATA = {
         }
       ],
       "recipes": [],
-      "dropped_by": []
+      "dropped_by": [],
+      "description_vi": "Mực đã nhòe, nhưng tri thức bên trong vẫn nặng trĩu."
     },
     {
       "id": "charred_scale",
@@ -15640,7 +15994,8 @@ window.FISHING_WIKI_DATA = {
         }
       ],
       "recipes": [],
-      "dropped_by": []
+      "dropped_by": [],
+      "description_vi": "Ấm nóng ngay cả trong mưa đóng băng."
     },
     {
       "id": "clover",
@@ -15658,7 +16013,8 @@ window.FISHING_WIKI_DATA = {
         }
       ],
       "recipes": [],
-      "dropped_by": []
+      "dropped_by": [],
+      "description_vi": "Biểu tượng của may mắn, dù nó chưa giúp được bạn nhiều."
     },
     {
       "id": "driftwood_charm",
@@ -15676,7 +16032,8 @@ window.FISHING_WIKI_DATA = {
         }
       ],
       "recipes": [],
-      "dropped_by": []
+      "dropped_by": [],
+      "description_vi": "Được gọt đẽo bởi một ẩn sĩ kiên nhẫn bên bờ sông."
     },
     {
       "id": "eraser",
@@ -15694,7 +16051,8 @@ window.FISHING_WIKI_DATA = {
         }
       ],
       "recipes": [],
-      "dropped_by": []
+      "dropped_by": [],
+      "description_vi": "Dùng để sửa những lỗi lầm trong quá khứ. Nó đã mòn gần hết."
     },
     {
       "id": "heavy_pebble",
@@ -15712,7 +16070,8 @@ window.FISHING_WIKI_DATA = {
         }
       ],
       "recipes": [],
-      "dropped_by": []
+      "dropped_by": [],
+      "description_vi": "Chìm thẳng xuống đáy nơi cá lớn trốn."
     },
     {
       "id": "rubiks",
@@ -15730,7 +16089,8 @@ window.FISHING_WIKI_DATA = {
         }
       ],
       "recipes": [],
-      "dropped_by": []
+      "dropped_by": [],
+      "description_vi": "Khối lập phương đầy màu sắc hợp nhất ở trạng thái đã giải. Hay là vậy?"
     },
     {
       "id": "rusty_coin",
@@ -15748,7 +16108,8 @@ window.FISHING_WIKI_DATA = {
         }
       ],
       "recipes": [],
-      "dropped_by": []
+      "dropped_by": [],
+      "description_vi": "Vẫn được các thương nhân tham lam chấp nhận."
     },
     {
       "id": "sea_glass",
@@ -15766,7 +16127,8 @@ window.FISHING_WIKI_DATA = {
         }
       ],
       "recipes": [],
-      "dropped_by": []
+      "dropped_by": [],
+      "description_vi": "Được mài nhẵn bởi ngàn con thủy triều."
     },
     {
       "id": "angler_lantern",
@@ -15790,7 +16152,8 @@ window.FISHING_WIKI_DATA = {
         }
       ],
       "recipes": [],
-      "dropped_by": []
+      "dropped_by": [],
+      "description_vi": "Xuyên qua vùng nước đêm tối nhất."
     },
     {
       "id": "ash_vial",
@@ -15813,7 +16176,8 @@ window.FISHING_WIKI_DATA = {
         }
       ],
       "recipes": [],
-      "dropped_by": []
+      "dropped_by": [],
+      "description_vi": "Hấp thụ tia lửa lạc từ các hồ nóng chảy."
     },
     {
       "id": "chorus_chime",
@@ -15836,7 +16200,8 @@ window.FISHING_WIKI_DATA = {
         }
       ],
       "recipes": [],
-      "dropped_by": []
+      "dropped_by": [],
+      "description_vi": "Ngân nhẹ khi cá Hư Không đến gần."
     },
     {
       "id": "coral_brooch",
@@ -15860,7 +16225,8 @@ window.FISHING_WIKI_DATA = {
         }
       ],
       "recipes": [],
-      "dropped_by": []
+      "dropped_by": [],
+      "description_vi": "Ngân nga khe khẽ gần rạn san hô ấm."
     },
     {
       "id": "endstone_fossil",
@@ -15878,7 +16244,8 @@ window.FISHING_WIKI_DATA = {
         }
       ],
       "recipes": [],
-      "dropped_by": []
+      "dropped_by": [],
+      "description_vi": "Sự sống cổ xưa đến khó tin từ trước thời Hư Không."
     },
     {
       "id": "evoker_plushie",
@@ -15896,7 +16263,8 @@ window.FISHING_WIKI_DATA = {
         }
       ],
       "recipes": [],
-      "dropped_by": []
+      "dropped_by": [],
+      "description_vi": "Chạm vào thấy ấm. Tốt nhất đừng chọc nó."
     },
     {
       "id": "monster_plushie",
@@ -15914,7 +16282,8 @@ window.FISHING_WIKI_DATA = {
         }
       ],
       "recipes": [],
-      "dropped_by": []
+      "dropped_by": [],
+      "description_vi": "Một con búp bê nhỏ kỳ lạ. Cũng khá dễ thương theo cách kỳ quặc."
     },
     {
       "id": "piglin_talisman",
@@ -15937,7 +16306,8 @@ window.FISHING_WIKI_DATA = {
         }
       ],
       "recipes": [],
-      "dropped_by": []
+      "dropped_by": [],
+      "description_vi": "Rèn trong xưởng của bastion cho những cuộc đổi chác may mắn."
     },
     {
       "id": "ring",
@@ -15955,7 +16325,8 @@ window.FISHING_WIKI_DATA = {
         }
       ],
       "recipes": [],
-      "dropped_by": []
+      "dropped_by": [],
+      "description_vi": "Con dấu đã mòn, nhưng vàng vẫn lấp lánh dưới lớp bẩn."
     },
     {
       "id": "silver_locket",
@@ -15973,7 +16344,8 @@ window.FISHING_WIKI_DATA = {
         }
       ],
       "recipes": [],
-      "dropped_by": []
+      "dropped_by": [],
+      "description_vi": "Kêu leng keng với những đồng xu ma."
     },
     {
       "id": "skull",
@@ -15991,7 +16363,8 @@ window.FISHING_WIKI_DATA = {
         }
       ],
       "recipes": [],
-      "dropped_by": []
+      "dropped_by": [],
+      "description_vi": "Than ôi, Yorick tội nghiệp! Có lẽ ông ấy không nên ra khơi đến đây."
     },
     {
       "id": "trial_vault",
@@ -16009,7 +16382,8 @@ window.FISHING_WIKI_DATA = {
         }
       ],
       "recipes": [],
-      "dropped_by": []
+      "dropped_by": [],
+      "description_vi": "Kêu lạch cạch khi lắc. Đáng buồn là bạn để quên chìa khóa ở nhà."
     },
     {
       "id": "amber_gem",
@@ -16027,7 +16401,8 @@ window.FISHING_WIKI_DATA = {
         }
       ],
       "recipes": [],
-      "dropped_by": []
+      "dropped_by": [],
+      "description_vi": "Thời gian bị giam trong lồng vàng."
     },
     {
       "id": "blaze_capacitor",
@@ -16050,7 +16425,8 @@ window.FISHING_WIKI_DATA = {
         }
       ],
       "recipes": [],
-      "dropped_by": []
+      "dropped_by": [],
+      "description_vi": "Biến nhiệt magma dư thừa thành những lần thi triển nhanh."
     },
     {
       "id": "citrine_gem",
@@ -16068,7 +16444,8 @@ window.FISHING_WIKI_DATA = {
         }
       ],
       "recipes": [],
-      "dropped_by": []
+      "dropped_by": [],
+      "description_vi": "Mảnh ánh sáng rắn chắc và ấm áp."
     },
     {
       "id": "golden_scales",
@@ -16091,7 +16468,8 @@ window.FISHING_WIKI_DATA = {
         }
       ],
       "recipes": [],
-      "dropped_by": []
+      "dropped_by": [],
+      "description_vi": "Cân mọi mẻ cá bằng vàng ròng."
     },
     {
       "id": "jasper_gem",
@@ -16109,7 +16487,8 @@ window.FISHING_WIKI_DATA = {
         }
       ],
       "recipes": [],
-      "dropped_by": []
+      "dropped_by": [],
+      "description_vi": "Thô ráp và chưa tinh chế, nhưng mạnh mẽ không nhầm lẫn được."
     },
     {
       "id": "kraken_fang",
@@ -16132,7 +16511,8 @@ window.FISHING_WIKI_DATA = {
         }
       ],
       "recipes": [],
-      "dropped_by": []
+      "dropped_by": [],
+      "description_vi": "Vẫn nhỏ giọt dịch tanh mặn."
     },
     {
       "id": "onyx",
@@ -16150,7 +16530,8 @@ window.FISHING_WIKI_DATA = {
         }
       ],
       "recipes": [],
-      "dropped_by": []
+      "dropped_by": [],
+      "description_vi": "Dường như nó hấp thụ ánh sáng xung quanh."
     },
     {
       "id": "ruby_gem",
@@ -16173,7 +16554,8 @@ window.FISHING_WIKI_DATA = {
         }
       ],
       "recipes": [],
-      "dropped_by": []
+      "dropped_by": [],
+      "description_vi": "Viên ngọc đập nhịp với hơi nóng của lòng đất."
     },
     {
       "id": "sapphire_gem",
@@ -16191,7 +16573,8 @@ window.FISHING_WIKI_DATA = {
         }
       ],
       "recipes": [],
-      "dropped_by": []
+      "dropped_by": [],
+      "description_vi": "Lạnh lẽo hơn cả vực sâu nơi nó sinh ra."
     },
     {
       "id": "shulker_gyro",
@@ -16215,7 +16598,8 @@ window.FISHING_WIKI_DATA = {
         }
       ],
       "recipes": [],
-      "dropped_by": []
+      "dropped_by": [],
+      "description_vi": "Giữ vững tư thế của bạn trên vực The End vô tận."
     },
     {
       "id": "soul_hourglass",
@@ -16238,7 +16622,8 @@ window.FISHING_WIKI_DATA = {
         }
       ],
       "recipes": [],
-      "dropped_by": []
+      "dropped_by": [],
+      "description_vi": "Cát xanh chảy ngược lên trái với trọng lực."
     },
     {
       "id": "void_compass",
@@ -16261,7 +16646,8 @@ window.FISHING_WIKI_DATA = {
         }
       ],
       "recipes": [],
-      "dropped_by": []
+      "dropped_by": [],
+      "description_vi": "Chỉ về những gợn sóng vô hình trong vực The End."
     },
     {
       "id": "abyssal_compass",
@@ -16284,7 +16670,8 @@ window.FISHING_WIKI_DATA = {
         }
       ],
       "recipes": [],
-      "dropped_by": []
+      "dropped_by": [],
+      "description_vi": "Kim của nó quay cuồng mỗi khi quái thú đỉnh cao đến gần."
     },
     {
       "id": "amethyst_metronome",
@@ -16313,7 +16700,8 @@ window.FISHING_WIKI_DATA = {
         }
       ],
       "recipes": [],
-      "dropped_by": []
+      "dropped_by": [],
+      "description_vi": "Giữ nhịp thả cần hoàn hảo, mê hoặc."
     },
     {
       "id": "magma_crown_fragment",
@@ -16336,7 +16724,8 @@ window.FISHING_WIKI_DATA = {
         }
       ],
       "recipes": [],
-      "dropped_by": []
+      "dropped_by": [],
+      "description_vi": "Tỏa sự giàu sang đế vương từ lõi Nether."
     },
     {
       "id": "moonlight_crystal",
@@ -16359,7 +16748,8 @@ window.FISHING_WIKI_DATA = {
         }
       ],
       "recipes": [],
-      "dropped_by": []
+      "dropped_by": [],
+      "description_vi": "Bắt giữ bóng ma của tia trăng dưới dạng rắn."
     },
     {
       "id": "obsidian_crucible",
@@ -16382,7 +16772,8 @@ window.FISHING_WIKI_DATA = {
         }
       ],
       "recipes": [],
-      "dropped_by": []
+      "dropped_by": [],
+      "description_vi": "Cô đặc thủy quái bị hạ thành tinh chất thuần khiết."
     },
     {
       "id": "prismatic_pearl",
@@ -16405,7 +16796,8 @@ window.FISHING_WIKI_DATA = {
         }
       ],
       "recipes": [],
-      "dropped_by": []
+      "dropped_by": [],
+      "description_vi": "Khúc xạ ánh sáng vũ trụ từ vách pha lê của Stellarity."
     },
     {
       "id": "rift_lens",
@@ -16428,7 +16820,8 @@ window.FISHING_WIKI_DATA = {
         }
       ],
       "recipes": [],
-      "dropped_by": []
+      "dropped_by": [],
+      "description_vi": "Tiết lộ những khoảng hư không ẩn nơi Leviathan vũ trụ bơi."
     },
     {
       "id": "sirens_harp",
@@ -16451,7 +16844,8 @@ window.FISHING_WIKI_DATA = {
         }
       ],
       "recipes": [],
-      "dropped_by": []
+      "dropped_by": [],
+      "description_vi": "Dụ hai mẻ cá cùng lúc bằng giai điệu ma mị."
     },
     {
       "id": "sunstone",
@@ -16475,7 +16869,8 @@ window.FISHING_WIKI_DATA = {
         }
       ],
       "recipes": [],
-      "dropped_by": []
+      "dropped_by": [],
+      "description_vi": "Cháy với ngọn lửa vĩnh cửu không khói."
     },
     {
       "id": "withered_chalice",
@@ -16498,7 +16893,8 @@ window.FISHING_WIKI_DATA = {
         }
       ],
       "recipes": [],
-      "dropped_by": []
+      "dropped_by": [],
+      "description_vi": "Ban sức mạnh tấn công mãnh liệt chống quái vật Nether."
     },
     {
       "id": "companion_cube",
@@ -16521,7 +16917,8 @@ window.FISHING_WIKI_DATA = {
         }
       ],
       "recipes": [],
-      "dropped_by": []
+      "dropped_by": [],
+      "description_vi": "Nó sẽ không bao giờ dọa đâm bạn, và thực tế là không biết nói."
     },
     {
       "id": "heart_of_leviathan",
@@ -16549,7 +16946,8 @@ window.FISHING_WIKI_DATA = {
         }
       ],
       "recipes": [],
-      "dropped_by": []
+      "dropped_by": [],
+      "description_vi": "Trái tim bất tử của một Titan đại dương."
     },
     {
       "id": "kirby",
@@ -16578,7 +16976,8 @@ window.FISHING_WIKI_DATA = {
         }
       ],
       "recipes": [],
-      "dropped_by": []
+      "dropped_by": [],
+      "description_vi": "Poyo!"
     },
     {
       "id": "nihility_monolith",
@@ -16606,7 +17005,8 @@ window.FISHING_WIKI_DATA = {
         }
       ],
       "recipes": [],
-      "dropped_by": []
+      "dropped_by": [],
+      "description_vi": "Bẻ cong chính xác suất quanh dây câu của bạn."
     },
     {
       "id": "phoenix_ember_orb",
@@ -16634,7 +17034,8 @@ window.FISHING_WIKI_DATA = {
         }
       ],
       "recipes": [],
-      "dropped_by": []
+      "dropped_by": [],
+      "description_vi": "Sinh ra từ ngọn núi lửa nóng nhất ở Incendium."
     },
     {
       "id": "starlight_crown",
@@ -16662,7 +17063,8 @@ window.FISHING_WIKI_DATA = {
         }
       ],
       "recipes": [],
-      "dropped_by": []
+      "dropped_by": [],
+      "description_vi": "Được những ngư dân cổ đại câu cá trên hư không đeo."
     }
   ],
   "recipes": [
@@ -19364,7 +19766,6 @@ window.FISHING_WIKI_DATA = {
           "expedition_fishing:abyssal_protection",
           "expedition_fishing:abyssal_slayer",
           "expedition_fishing:angler_instinct",
-          "expedition_fishing:bait_saver",
           "expedition_fishing:deep_water",
           "expedition_fishing:essence_siphon",
           "expedition_fishing:fishermans_feast",

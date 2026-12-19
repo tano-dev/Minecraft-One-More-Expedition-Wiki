@@ -2115,48 +2115,6 @@ window.ALL_ENCHANTMENTS = [
     ]
   },
   {
-    "id": "expedition_fishing:boss_lure",
-    "namespace": "expedition_fishing",
-    "raw_name": "boss_lure",
-    "name": "Apex Predator",
-    "name_vi": "Apex Predator",
-    "tier": "epic",
-    "tier_order": 2,
-    "max_level": 2,
-    "anvil_cost": 8,
-    "table": false,
-    "table_weight": 1,
-    "tradeable": false,
-    "loot": true,
-    "source_pack": "expedition_fishing",
-    "supported_items": "#minecraft:enchantable/fishing",
-    "gear_categories": [
-      "tool"
-    ],
-    "supported_display": "Fishing Rods",
-    "exclusive_groups": [],
-    "conflicts": [
-      {
-        "id": "expedition_fishing:angler_instinct",
-        "name": "Angler's Instinct"
-      },
-      {
-        "id": "expedition_fishing:sea_creature_chance",
-        "name": "Sea Creature Call"
-      },
-      {
-        "id": "expedition_fishing:treasure_hunter",
-        "name": "Sunken Fortune"
-      }
-    ],
-    "description": "Increases encounter weight of EPIC and LEGENDARY Sea Creature bosses by +15% / +30%.",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"expedition_fishing:boss_lure\":2}}] 1",
-    "desc_vi": "Tăng tỉ lệ gặp Boss Thủy Quái bậc EPIC và LEGENDARY thêm +15% / +30%.",
-    "item_cats": [
-      "fishing_rod"
-    ]
-  },
-  {
     "id": "mt:weapons/assassin_blade",
     "namespace": "mt",
     "raw_name": "weapons/assassin_blade",
@@ -9767,10 +9725,6 @@ window.ALL_ENCHANTMENTS = [
         "name": "Angler's Instinct"
       },
       {
-        "id": "expedition_fishing:boss_lure",
-        "name": "Apex Predator"
-      },
-      {
         "id": "expedition_fishing:treasure_hunter",
         "name": "Sunken Fortune"
       }
@@ -10195,10 +10149,6 @@ window.ALL_ENCHANTMENTS = [
       {
         "id": "expedition_fishing:angler_instinct",
         "name": "Angler's Instinct"
-      },
-      {
-        "id": "expedition_fishing:boss_lure",
-        "name": "Apex Predator"
       },
       {
         "id": "expedition_fishing:sea_creature_chance",
@@ -11077,11 +11027,11 @@ window.ALL_ENCHANTMENTS = [
     "tradeable": false,
     "loot": true,
     "source_pack": "expedition_fishing",
-    "supported_items": "#minecraft:enchantable/weapon",
+    "supported_items": "#enchantencore:weapons",
     "gear_categories": [
       "tool"
     ],
-    "supported_display": "Fishing Rods",
+    "supported_display": "Weapons (Sword, Axe, Spear, Mace, Trident) & Fishing Rods",
     "exclusive_groups": [],
     "conflicts": [],
     "description": "Deals +1.5 bonus base damage per level against Sea Creatures.",
@@ -11089,7 +11039,9 @@ window.ALL_ENCHANTMENTS = [
     "desc_vi": "Gây thêm +1.5 sát thương cơ bản mỗi cấp lên các Thủy Quái khi câu cá.",
     "item_cats": [
       "fishing_rod",
-      "sword"
+      "sword",
+      "axe_mace",
+      "trident_spear"
     ]
   },
   {
@@ -11206,10 +11158,6 @@ window.ALL_ENCHANTMENTS = [
     "supported_display": "Fishing Rods",
     "exclusive_groups": [],
     "conflicts": [
-      {
-        "id": "expedition_fishing:boss_lure",
-        "name": "Apex Predator"
-      },
       {
         "id": "expedition_fishing:sea_creature_chance",
         "name": "Sea Creature Call"
@@ -11459,35 +11407,6 @@ window.ALL_ENCHANTMENTS = [
     "item_cats": [
       "pickaxe",
       "tools"
-    ]
-  },
-  {
-    "id": "expedition_fishing:bait_saver",
-    "namespace": "expedition_fishing",
-    "raw_name": "bait_saver",
-    "name": "Bait Saver",
-    "name_vi": "Bait Saver",
-    "tier": "common",
-    "tier_order": 4,
-    "max_level": 3,
-    "anvil_cost": 2,
-    "table": false,
-    "table_weight": 16,
-    "tradeable": false,
-    "loot": false,
-    "source_pack": "expedition_fishing",
-    "supported_items": "#minecraft:enchantable/fishing",
-    "gear_categories": [
-      "tool"
-    ],
-    "supported_display": "Fishing Rods",
-    "exclusive_groups": [],
-    "conflicts": [],
-    "description": "Grants a 15% / 30% / 45% chance not to consume off-hand Bait when reeling in a catch.",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"expedition_fishing:bait_saver\":3}}] 1",
-    "desc_vi": "Có 15% / 30% / 45% cơ hội không tiêu hao Mồi ở tay phụ khi giật cần.",
-    "item_cats": [
-      "fishing_rod"
     ]
   },
   {
@@ -12593,37 +12512,6 @@ window.ALL_ENCHANTMENTS = [
     ]
   },
   {
-    "id": "enchantsplus:clumsiness_curse",
-    "namespace": "enchantsplus",
-    "raw_name": "clumsiness_curse",
-    "name": "Curse of Clumsiness",
-    "name_vi": "Curse of Clumsiness",
-    "tier": "common",
-    "tier_order": 4,
-    "max_level": 1,
-    "anvil_cost": 8,
-    "table": false,
-    "table_weight": 1,
-    "tradeable": false,
-    "loot": true,
-    "source_pack": "Enchants Plus v2.1 26.3",
-    "supported_items": "#enchantsplus:toolsnsword",
-    "gear_categories": [
-      "weapon",
-      "tool"
-    ],
-    "supported_display": "Weapons & Tools",
-    "exclusive_groups": [],
-    "conflicts": [],
-    "description": "Attacks and mining have a chance to miss or drop the held item.",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantsplus:clumsiness_curse\":1}}] 1",
-    "desc_vi": "Khi đánh hoặc đào có tỉ lệ đánh trượt hoặc làm rơi vật phẩm đang cầm.",
-    "item_cats": [
-      "sword",
-      "tools"
-    ]
-  },
-  {
     "id": "enchantencore:color_blindness_curse",
     "namespace": "enchantencore",
     "raw_name": "color_blindness_curse",
@@ -13570,41 +13458,6 @@ window.ALL_ENCHANTMENTS = [
     "desc_vi": "Áp bộ lọc tầm nhìn tối đen như Hư Không (Void) khi mặc.",
     "item_cats": [
       "armor"
-    ]
-  },
-  {
-    "id": "enchantencore:welfare_curse",
-    "namespace": "enchantencore",
-    "raw_name": "welfare_curse",
-    "name": "Curse of Welfare",
-    "name_vi": "Curse of Welfare",
-    "tier": "common",
-    "tier_order": 4,
-    "max_level": 1,
-    "anvil_cost": 8,
-    "table": false,
-    "table_weight": 1,
-    "tradeable": false,
-    "loot": true,
-    "source_pack": "enchantments_encore",
-    "supported_items": "#enchantencore:all_tools",
-    "gear_categories": [
-      "tool",
-      "weapon"
-    ],
-    "supported_display": "Tools & Weapons",
-    "exclusive_groups": [],
-    "conflicts": [
-      {
-        "id": "enchantencore:gluttony",
-        "name": "Gluttony"
-      }
-    ],
-    "description": "Shares or drains durability and resources when moving with the cursed item.",
-    "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:welfare_curse\":1}}] 1",
-    "desc_vi": "Chia sẻ hoặc rút cạn độ bền và tài nguyên khi di chuyển cùng vật phẩm bị nguyền.",
-    "item_cats": [
-      "tools"
     ]
   },
   {
@@ -15183,10 +15036,6 @@ window.ALL_ENCHANTMENTS = [
       {
         "id": "enchantencore:crab_claw",
         "name": "Crab Claw"
-      },
-      {
-        "id": "enchantencore:welfare_curse",
-        "name": "Curse of Welfare"
       }
     ],
     "description": "Pulls nearby dropped items toward the holder within a 2 to 10 block radius (+2 blocks per level).",

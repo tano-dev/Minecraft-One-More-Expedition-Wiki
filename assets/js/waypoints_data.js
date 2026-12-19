@@ -10,6 +10,7 @@ const WAYPOINTS_DATA = [
     "name_vi": "Waypoint Lock",
     "base_item": "iron_ingot + iron_nugget",
     "base_label": "Public / Locked Toggle",
+    "base_label_vi": "Chuyển Công Khai / Khóa",
     "pattern": [
       "IN ",
       "   ",
@@ -38,6 +39,7 @@ const WAYPOINTS_DATA = [
     "name_vi": "Totem of Homecoming",
     "base_item": "amethyst_shard + echo_shard",
     "base_label": "Bind to Waypoint Hub",
+    "base_label_vi": "Liên kết với Waypoint Hub",
     "pattern": [
       " a ",
       "sas",
@@ -66,6 +68,7 @@ const WAYPOINTS_DATA = [
     "name_vi": "Acacia Waypoint Hub",
     "base_item": "acacia_planks",
     "base_label": "Acacia Planks",
+    "base_label_vi": "Ván Acacia",
     "pattern": [
       " X ",
       "EBE",
@@ -87,7 +90,7 @@ const WAYPOINTS_DATA = [
       "1x Ngọc Ender (Ender Pearl)",
       "2x Vàng Thô (Raw Gold)",
       "1x Thảm Tím (Purple Carpet)",
-      "3x Acacia Planks"
+      "3x Ván Acacia (Acacia Planks)"
     ]
   },
   {
@@ -100,6 +103,7 @@ const WAYPOINTS_DATA = [
     "name_vi": "Andesite Waypoint Hub",
     "base_item": "polished_andesite",
     "base_label": "Polished Andesite",
+    "base_label_vi": "Đá Andesite Đánh Bóng",
     "pattern": [
       " X ",
       "EBE",
@@ -121,7 +125,7 @@ const WAYPOINTS_DATA = [
       "1x Ngọc Ender (Ender Pearl)",
       "2x Vàng Thô (Raw Gold)",
       "1x Thảm Tím (Purple Carpet)",
-      "3x Polished Andesite"
+      "3x Đá Andesite Đánh Bóng (Polished Andesite)"
     ]
   },
   {
@@ -134,6 +138,7 @@ const WAYPOINTS_DATA = [
     "name_vi": "Bamboo Waypoint Hub",
     "base_item": "bamboo_planks",
     "base_label": "Bamboo Planks",
+    "base_label_vi": "Ván Tre",
     "pattern": [
       " X ",
       "EBE",
@@ -155,7 +160,7 @@ const WAYPOINTS_DATA = [
       "1x Ngọc Ender (Ender Pearl)",
       "2x Vàng Thô (Raw Gold)",
       "1x Thảm Tím (Purple Carpet)",
-      "3x Bamboo Planks"
+      "3x Ván Tre (Bamboo Planks)"
     ]
   },
   {
@@ -168,6 +173,7 @@ const WAYPOINTS_DATA = [
     "name_vi": "Basalt Waypoint Hub",
     "base_item": "polished_basalt",
     "base_label": "Polished Basalt",
+    "base_label_vi": "Đá Bazan Đánh Bóng",
     "pattern": [
       " X ",
       "EBE",
@@ -189,7 +195,7 @@ const WAYPOINTS_DATA = [
       "1x Ngọc Ender (Ender Pearl)",
       "2x Vàng Thô (Raw Gold)",
       "1x Thảm Tím (Purple Carpet)",
-      "3x Polished Basalt"
+      "3x Đá Bazan Đánh Bóng (Polished Basalt)"
     ]
   },
   {
@@ -202,6 +208,7 @@ const WAYPOINTS_DATA = [
     "name_vi": "Birch Waypoint Hub",
     "base_item": "birch_planks",
     "base_label": "Birch Planks",
+    "base_label_vi": "Ván Bạch Dương",
     "pattern": [
       " X ",
       "EBE",
@@ -223,7 +230,7 @@ const WAYPOINTS_DATA = [
       "1x Ngọc Ender (Ender Pearl)",
       "2x Vàng Thô (Raw Gold)",
       "1x Thảm Tím (Purple Carpet)",
-      "3x Birch Planks"
+      "3x Ván Bạch Dương (Birch Planks)"
     ]
   },
   {
@@ -236,6 +243,7 @@ const WAYPOINTS_DATA = [
     "name_vi": "Blackstone Waypoint Hub",
     "base_item": "polished_blackstone",
     "base_label": "Polished Blackstone",
+    "base_label_vi": "Đá Đen Đánh Bóng",
     "pattern": [
       " X ",
       "EBE",
@@ -257,7 +265,7 @@ const WAYPOINTS_DATA = [
       "1x Ngọc Ender (Ender Pearl)",
       "2x Vàng Thô (Raw Gold)",
       "1x Thảm Tím (Purple Carpet)",
-      "3x Polished Blackstone"
+      "3x Đá Đen Đánh Bóng (Polished Blackstone)"
     ]
   },
   {
@@ -270,6 +278,7 @@ const WAYPOINTS_DATA = [
     "name_vi": "Cherry Waypoint Hub",
     "base_item": "cherry_planks",
     "base_label": "Cherry Planks",
+    "base_label_vi": "Ván Anh Đào",
     "pattern": [
       " X ",
       "EBE",
@@ -291,7 +300,7 @@ const WAYPOINTS_DATA = [
       "1x Ngọc Ender (Ender Pearl)",
       "2x Vàng Thô (Raw Gold)",
       "1x Thảm Tím (Purple Carpet)",
-      "3x Cherry Planks"
+      "3x Ván Anh Đào (Cherry Planks)"
     ]
   },
   {
@@ -304,6 +313,7 @@ const WAYPOINTS_DATA = [
     "name_vi": "Cinnabar Waypoint Hub",
     "base_item": "polished_cinnabar",
     "base_label": "Polished Cinnabar",
+    "base_label_vi": "Chu Sa Đánh Bóng",
     "pattern": [
       " X ",
       "EBE",
@@ -325,7 +335,7 @@ const WAYPOINTS_DATA = [
       "1x Ngọc Ender (Ender Pearl)",
       "2x Vàng Thô (Raw Gold)",
       "1x Thảm Tím (Purple Carpet)",
-      "3x Polished Cinnabar"
+      "3x Chu Sa Đánh Bóng (Polished Cinnabar)"
     ]
   },
   {
@@ -338,6 +348,7 @@ const WAYPOINTS_DATA = [
     "name_vi": "Copper Waypoint Hub",
     "base_item": "copper_block",
     "base_label": "Copper Block",
+    "base_label_vi": "Khối Đồng",
     "pattern": [
       " X ",
       "EBE",
@@ -359,7 +370,7 @@ const WAYPOINTS_DATA = [
       "1x Ngọc Ender (Ender Pearl)",
       "2x Vàng Thô (Raw Gold)",
       "1x Thảm Tím (Purple Carpet)",
-      "3x Copper Block"
+      "3x Khối Đồng (Copper Block)"
     ]
   },
   {
@@ -372,6 +383,7 @@ const WAYPOINTS_DATA = [
     "name_vi": "Crimson Waypoint Hub",
     "base_item": "crimson_planks",
     "base_label": "Crimson Planks",
+    "base_label_vi": "Ván Đỏ Thẫm",
     "pattern": [
       " X ",
       "EBE",
@@ -393,7 +405,7 @@ const WAYPOINTS_DATA = [
       "1x Ngọc Ender (Ender Pearl)",
       "2x Vàng Thô (Raw Gold)",
       "1x Thảm Tím (Purple Carpet)",
-      "3x Crimson Planks"
+      "3x Ván Đỏ Thẫm (Crimson Planks)"
     ]
   },
   {
@@ -406,6 +418,7 @@ const WAYPOINTS_DATA = [
     "name_vi": "Dark Oak Waypoint Hub",
     "base_item": "dark_oak_planks",
     "base_label": "Dark Oak Planks",
+    "base_label_vi": "Ván Sồi Sẫm",
     "pattern": [
       " X ",
       "EBE",
@@ -427,7 +440,7 @@ const WAYPOINTS_DATA = [
       "1x Ngọc Ender (Ender Pearl)",
       "2x Vàng Thô (Raw Gold)",
       "1x Thảm Tím (Purple Carpet)",
-      "3x Dark Oak Planks"
+      "3x Ván Sồi Sẫm (Dark Oak Planks)"
     ]
   },
   {
@@ -440,6 +453,7 @@ const WAYPOINTS_DATA = [
     "name_vi": "Dark Prismarine Waypoint Hub",
     "base_item": "dark_prismarine",
     "base_label": "Dark Prismarine",
+    "base_label_vi": "Lăng Trụ Sẫm",
     "pattern": [
       " X ",
       "EBE",
@@ -461,7 +475,7 @@ const WAYPOINTS_DATA = [
       "1x Ngọc Ender (Ender Pearl)",
       "2x Vàng Thô (Raw Gold)",
       "1x Thảm Tím (Purple Carpet)",
-      "3x Dark Prismarine"
+      "3x Lăng Trụ Sẫm (Dark Prismarine)"
     ]
   },
   {
@@ -474,6 +488,7 @@ const WAYPOINTS_DATA = [
     "name_vi": "Deepslate Waypoint Hub",
     "base_item": "polished_deepslate",
     "base_label": "Polished Deepslate",
+    "base_label_vi": "Đá Sâu Đánh Bóng",
     "pattern": [
       " X ",
       "EBE",
@@ -495,7 +510,7 @@ const WAYPOINTS_DATA = [
       "1x Ngọc Ender (Ender Pearl)",
       "2x Vàng Thô (Raw Gold)",
       "1x Thảm Tím (Purple Carpet)",
-      "3x Polished Deepslate"
+      "3x Đá Sâu Đánh Bóng (Polished Deepslate)"
     ]
   },
   {
@@ -508,6 +523,7 @@ const WAYPOINTS_DATA = [
     "name_vi": "Diamond Waypoint Hub",
     "base_item": "diamond_block",
     "base_label": "Diamond Block",
+    "base_label_vi": "Khối Kim Cương",
     "pattern": [
       " X ",
       "EBE",
@@ -529,7 +545,7 @@ const WAYPOINTS_DATA = [
       "1x Ngọc Ender (Ender Pearl)",
       "2x Vàng Thô (Raw Gold)",
       "1x Thảm Tím (Purple Carpet)",
-      "3x Diamond Block"
+      "3x Khối Kim Cương (Diamond Block)"
     ]
   },
   {
@@ -542,6 +558,7 @@ const WAYPOINTS_DATA = [
     "name_vi": "Diorite Waypoint Hub",
     "base_item": "polished_diorite",
     "base_label": "Polished Diorite",
+    "base_label_vi": "Đá Diorite Đánh Bóng",
     "pattern": [
       " X ",
       "EBE",
@@ -563,7 +580,7 @@ const WAYPOINTS_DATA = [
       "1x Ngọc Ender (Ender Pearl)",
       "2x Vàng Thô (Raw Gold)",
       "1x Thảm Tím (Purple Carpet)",
-      "3x Polished Diorite"
+      "3x Đá Diorite Đánh Bóng (Polished Diorite)"
     ]
   },
   {
@@ -576,6 +593,7 @@ const WAYPOINTS_DATA = [
     "name_vi": "Emerald Waypoint Hub",
     "base_item": "emerald_block",
     "base_label": "Emerald Block",
+    "base_label_vi": "Khối Lục Bảo",
     "pattern": [
       " X ",
       "EBE",
@@ -597,7 +615,7 @@ const WAYPOINTS_DATA = [
       "1x Ngọc Ender (Ender Pearl)",
       "2x Vàng Thô (Raw Gold)",
       "1x Thảm Tím (Purple Carpet)",
-      "3x Emerald Block"
+      "3x Khối Lục Bảo (Emerald Block)"
     ]
   },
   {
@@ -610,6 +628,7 @@ const WAYPOINTS_DATA = [
     "name_vi": "End Stone Waypoint Hub",
     "base_item": "end_stone_bricks",
     "base_label": "End Stone Bricks",
+    "base_label_vi": "Gạch Đá End",
     "pattern": [
       " X ",
       "EBE",
@@ -631,7 +650,7 @@ const WAYPOINTS_DATA = [
       "1x Ngọc Ender (Ender Pearl)",
       "2x Vàng Thô (Raw Gold)",
       "1x Thảm Tím (Purple Carpet)",
-      "3x End Stone Bricks"
+      "3x Gạch Đá End (End Stone Bricks)"
     ]
   },
   {
@@ -644,6 +663,7 @@ const WAYPOINTS_DATA = [
     "name_vi": "Exposed Copper Waypoint Hub",
     "base_item": "exposed_copper",
     "base_label": "Exposed Copper",
+    "base_label_vi": "Đồng Phong Hóa",
     "pattern": [
       " X ",
       "EBE",
@@ -665,7 +685,7 @@ const WAYPOINTS_DATA = [
       "1x Ngọc Ender (Ender Pearl)",
       "2x Vàng Thô (Raw Gold)",
       "1x Thảm Tím (Purple Carpet)",
-      "3x Exposed Copper"
+      "3x Đồng Phong Hóa (Exposed Copper)"
     ]
   },
   {
@@ -678,6 +698,7 @@ const WAYPOINTS_DATA = [
     "name_vi": "Golden Waypoint Hub",
     "base_item": "gold_block",
     "base_label": "Gold Block",
+    "base_label_vi": "Khối Vàng",
     "pattern": [
       " X ",
       "EBE",
@@ -699,7 +720,7 @@ const WAYPOINTS_DATA = [
       "1x Ngọc Ender (Ender Pearl)",
       "2x Vàng Thô (Raw Gold)",
       "1x Thảm Tím (Purple Carpet)",
-      "3x Gold Block"
+      "3x Khối Vàng (Gold Block)"
     ]
   },
   {
@@ -712,6 +733,7 @@ const WAYPOINTS_DATA = [
     "name_vi": "Granite Waypoint Hub",
     "base_item": "polished_granite",
     "base_label": "Polished Granite",
+    "base_label_vi": "Đá Granite Đánh Bóng",
     "pattern": [
       " X ",
       "EBE",
@@ -733,7 +755,7 @@ const WAYPOINTS_DATA = [
       "1x Ngọc Ender (Ender Pearl)",
       "2x Vàng Thô (Raw Gold)",
       "1x Thảm Tím (Purple Carpet)",
-      "3x Polished Granite"
+      "3x Đá Granite Đánh Bóng (Polished Granite)"
     ]
   },
   {
@@ -746,6 +768,7 @@ const WAYPOINTS_DATA = [
     "name_vi": "Hay Waypoint Hub",
     "base_item": "hay_block",
     "base_label": "Hay Block",
+    "base_label_vi": "Khối Rơm",
     "pattern": [
       " X ",
       "EBE",
@@ -767,7 +790,7 @@ const WAYPOINTS_DATA = [
       "1x Ngọc Ender (Ender Pearl)",
       "2x Vàng Thô (Raw Gold)",
       "1x Thảm Tím (Purple Carpet)",
-      "3x Hay Block"
+      "3x Khối Rơm (Hay Block)"
     ]
   },
   {
@@ -780,6 +803,7 @@ const WAYPOINTS_DATA = [
     "name_vi": "Iron Waypoint Hub",
     "base_item": "iron_block",
     "base_label": "Iron Block",
+    "base_label_vi": "Khối Sắt",
     "pattern": [
       " X ",
       "EBE",
@@ -801,7 +825,7 @@ const WAYPOINTS_DATA = [
       "1x Ngọc Ender (Ender Pearl)",
       "2x Vàng Thô (Raw Gold)",
       "1x Thảm Tím (Purple Carpet)",
-      "3x Iron Block"
+      "3x Khối Sắt (Iron Block)"
     ]
   },
   {
@@ -814,6 +838,7 @@ const WAYPOINTS_DATA = [
     "name_vi": "Jungle Waypoint Hub",
     "base_item": "jungle_planks",
     "base_label": "Jungle Planks",
+    "base_label_vi": "Ván Gỗ Rừng",
     "pattern": [
       " X ",
       "EBE",
@@ -835,7 +860,7 @@ const WAYPOINTS_DATA = [
       "1x Ngọc Ender (Ender Pearl)",
       "2x Vàng Thô (Raw Gold)",
       "1x Thảm Tím (Purple Carpet)",
-      "3x Jungle Planks"
+      "3x Ván Gỗ Rừng (Jungle Planks)"
     ]
   },
   {
@@ -848,6 +873,7 @@ const WAYPOINTS_DATA = [
     "name_vi": "Lodestone Waypoint Hub",
     "base_item": "lodestone",
     "base_label": "Lodestone",
+    "base_label_vi": "Đá Nam Châm",
     "pattern": [
       " X ",
       "EBE",
@@ -869,7 +895,7 @@ const WAYPOINTS_DATA = [
       "1x Ngọc Ender (Ender Pearl)",
       "2x Vàng Thô (Raw Gold)",
       "1x Thảm Tím (Purple Carpet)",
-      "3x Lodestone"
+      "3x Đá Nam Châm (Lodestone)"
     ]
   },
   {
@@ -882,6 +908,7 @@ const WAYPOINTS_DATA = [
     "name_vi": "Mangrove Waypoint Hub",
     "base_item": "mangrove_planks",
     "base_label": "Mangrove Planks",
+    "base_label_vi": "Ván Đước",
     "pattern": [
       " X ",
       "EBE",
@@ -903,7 +930,7 @@ const WAYPOINTS_DATA = [
       "1x Ngọc Ender (Ender Pearl)",
       "2x Vàng Thô (Raw Gold)",
       "1x Thảm Tím (Purple Carpet)",
-      "3x Mangrove Planks"
+      "3x Ván Đước (Mangrove Planks)"
     ]
   },
   {
@@ -916,6 +943,7 @@ const WAYPOINTS_DATA = [
     "name_vi": "Melon Waypoint Hub",
     "base_item": "melon",
     "base_label": "Melon",
+    "base_label_vi": "Dưa Hấu",
     "pattern": [
       " X ",
       "EBE",
@@ -937,7 +965,7 @@ const WAYPOINTS_DATA = [
       "1x Ngọc Ender (Ender Pearl)",
       "2x Vàng Thô (Raw Gold)",
       "1x Thảm Tím (Purple Carpet)",
-      "3x Melon"
+      "3x Dưa Hấu (Melon)"
     ]
   },
   {
@@ -950,6 +978,7 @@ const WAYPOINTS_DATA = [
     "name_vi": "Netherite Waypoint Hub",
     "base_item": "netherite_block",
     "base_label": "Netherite Block",
+    "base_label_vi": "Khối Netherite",
     "pattern": [
       " X ",
       "EBE",
@@ -971,7 +1000,7 @@ const WAYPOINTS_DATA = [
       "1x Ngọc Ender (Ender Pearl)",
       "2x Vàng Thô (Raw Gold)",
       "1x Thảm Tím (Purple Carpet)",
-      "3x Netherite Block"
+      "3x Khối Netherite (Netherite Block)"
     ]
   },
   {
@@ -984,6 +1013,7 @@ const WAYPOINTS_DATA = [
     "name_vi": "Oak Waypoint Hub",
     "base_item": "oak_planks",
     "base_label": "Oak Planks",
+    "base_label_vi": "Ván Sồi",
     "pattern": [
       " X ",
       "EBE",
@@ -1005,7 +1035,7 @@ const WAYPOINTS_DATA = [
       "1x Ngọc Ender (Ender Pearl)",
       "2x Vàng Thô (Raw Gold)",
       "1x Thảm Tím (Purple Carpet)",
-      "3x Oak Planks"
+      "3x Ván Sồi (Oak Planks)"
     ]
   },
   {
@@ -1018,6 +1048,7 @@ const WAYPOINTS_DATA = [
     "name_vi": "Obsidian Waypoint Hub",
     "base_item": "obsidian",
     "base_label": "Obsidian",
+    "base_label_vi": "Hắc Diện Thạch",
     "pattern": [
       " X ",
       "EBE",
@@ -1039,7 +1070,7 @@ const WAYPOINTS_DATA = [
       "1x Ngọc Ender (Ender Pearl)",
       "2x Vàng Thô (Raw Gold)",
       "1x Thảm Tím (Purple Carpet)",
-      "3x Obsidian"
+      "3x Hắc Diện Thạch (Obsidian)"
     ]
   },
   {
@@ -1052,6 +1083,7 @@ const WAYPOINTS_DATA = [
     "name_vi": "Oxidized Copper Waypoint Hub",
     "base_item": "oxidized_copper",
     "base_label": "Oxidized Copper",
+    "base_label_vi": "Đồng Oxy Hóa",
     "pattern": [
       " X ",
       "EBE",
@@ -1073,7 +1105,7 @@ const WAYPOINTS_DATA = [
       "1x Ngọc Ender (Ender Pearl)",
       "2x Vàng Thô (Raw Gold)",
       "1x Thảm Tím (Purple Carpet)",
-      "3x Oxidized Copper"
+      "3x Đồng Oxy Hóa (Oxidized Copper)"
     ]
   },
   {
@@ -1086,6 +1118,7 @@ const WAYPOINTS_DATA = [
     "name_vi": "Packed Mud Waypoint Hub",
     "base_item": "mud_bricks",
     "base_label": "Mud Bricks",
+    "base_label_vi": "Gạch Bùn",
     "pattern": [
       " X ",
       "EBE",
@@ -1107,7 +1140,7 @@ const WAYPOINTS_DATA = [
       "1x Ngọc Ender (Ender Pearl)",
       "2x Vàng Thô (Raw Gold)",
       "1x Thảm Tím (Purple Carpet)",
-      "3x Mud Bricks"
+      "3x Gạch Bùn (Mud Bricks)"
     ]
   },
   {
@@ -1120,6 +1153,7 @@ const WAYPOINTS_DATA = [
     "name_vi": "Pale Oak Waypoint Hub",
     "base_item": "pale_oak_planks",
     "base_label": "Pale Oak Planks",
+    "base_label_vi": "Ván Sồi Nhạt",
     "pattern": [
       " X ",
       "EBE",
@@ -1141,7 +1175,7 @@ const WAYPOINTS_DATA = [
       "1x Ngọc Ender (Ender Pearl)",
       "2x Vàng Thô (Raw Gold)",
       "1x Thảm Tím (Purple Carpet)",
-      "3x Pale Oak Planks"
+      "3x Ván Sồi Nhạt (Pale Oak Planks)"
     ]
   },
   {
@@ -1154,6 +1188,7 @@ const WAYPOINTS_DATA = [
     "name_vi": "Poplar Waypoint Hub",
     "base_item": "poplar_planks",
     "base_label": "Poplar Planks",
+    "base_label_vi": "Ván Dương",
     "pattern": [
       " X ",
       "EBE",
@@ -1175,7 +1210,7 @@ const WAYPOINTS_DATA = [
       "1x Ngọc Ender (Ender Pearl)",
       "2x Vàng Thô (Raw Gold)",
       "1x Thảm Tím (Purple Carpet)",
-      "3x Poplar Planks"
+      "3x Ván Dương (Poplar Planks)"
     ]
   },
   {
@@ -1188,6 +1223,7 @@ const WAYPOINTS_DATA = [
     "name_vi": "Prismarine Waypoint Hub",
     "base_item": "prismarine_bricks",
     "base_label": "Prismarine Bricks",
+    "base_label_vi": "Gạch Lăng Trụ",
     "pattern": [
       " X ",
       "EBE",
@@ -1209,7 +1245,7 @@ const WAYPOINTS_DATA = [
       "1x Ngọc Ender (Ender Pearl)",
       "2x Vàng Thô (Raw Gold)",
       "1x Thảm Tím (Purple Carpet)",
-      "3x Prismarine Bricks"
+      "3x Gạch Lăng Trụ (Prismarine Bricks)"
     ]
   },
   {
@@ -1222,6 +1258,7 @@ const WAYPOINTS_DATA = [
     "name_vi": "Pumpkin Waypoint Hub",
     "base_item": "pumpkin",
     "base_label": "Pumpkin",
+    "base_label_vi": "Bí Ngô",
     "pattern": [
       " X ",
       "EBE",
@@ -1243,7 +1280,7 @@ const WAYPOINTS_DATA = [
       "1x Ngọc Ender (Ender Pearl)",
       "2x Vàng Thô (Raw Gold)",
       "1x Thảm Tím (Purple Carpet)",
-      "3x Pumpkin"
+      "3x Bí Ngô (Pumpkin)"
     ]
   },
   {
@@ -1256,6 +1293,7 @@ const WAYPOINTS_DATA = [
     "name_vi": "Purpur Waypoint Hub",
     "base_item": "purpur_pillar",
     "base_label": "Purpur Pillar",
+    "base_label_vi": "Cột Purpur",
     "pattern": [
       " X ",
       "EBE",
@@ -1277,7 +1315,7 @@ const WAYPOINTS_DATA = [
       "1x Ngọc Ender (Ender Pearl)",
       "2x Vàng Thô (Raw Gold)",
       "1x Thảm Tím (Purple Carpet)",
-      "3x Purpur Pillar"
+      "3x Cột Purpur (Purpur Pillar)"
     ]
   },
   {
@@ -1290,6 +1328,7 @@ const WAYPOINTS_DATA = [
     "name_vi": "Quartz Waypoint Hub",
     "base_item": "quartz_pillar",
     "base_label": "Quartz Pillar",
+    "base_label_vi": "Cột Thạch Anh",
     "pattern": [
       " X ",
       "EBE",
@@ -1311,7 +1350,7 @@ const WAYPOINTS_DATA = [
       "1x Ngọc Ender (Ender Pearl)",
       "2x Vàng Thô (Raw Gold)",
       "1x Thảm Tím (Purple Carpet)",
-      "3x Quartz Pillar"
+      "3x Cột Thạch Anh (Quartz Pillar)"
     ]
   },
   {
@@ -1324,6 +1363,7 @@ const WAYPOINTS_DATA = [
     "name_vi": "Red Nether Brick Waypoint Hub",
     "base_item": "red_nether_bricks",
     "base_label": "Red Nether Bricks",
+    "base_label_vi": "Gạch Nether Đỏ",
     "pattern": [
       " X ",
       "EBE",
@@ -1345,7 +1385,7 @@ const WAYPOINTS_DATA = [
       "1x Ngọc Ender (Ender Pearl)",
       "2x Vàng Thô (Raw Gold)",
       "1x Thảm Tím (Purple Carpet)",
-      "3x Red Nether Bricks"
+      "3x Gạch Nether Đỏ (Red Nether Bricks)"
     ]
   },
   {
@@ -1358,6 +1398,7 @@ const WAYPOINTS_DATA = [
     "name_vi": "Red Sandstone Waypoint Hub",
     "base_item": "cut_red_sandstone",
     "base_label": "Cut Red Sandstone",
+    "base_label_vi": "Đá Cát Đỏ Cắt",
     "pattern": [
       " X ",
       "EBE",
@@ -1379,7 +1420,7 @@ const WAYPOINTS_DATA = [
       "1x Ngọc Ender (Ender Pearl)",
       "2x Vàng Thô (Raw Gold)",
       "1x Thảm Tím (Purple Carpet)",
-      "3x Cut Red Sandstone"
+      "3x Đá Cát Đỏ Cắt (Cut Red Sandstone)"
     ]
   },
   {
@@ -1392,6 +1433,7 @@ const WAYPOINTS_DATA = [
     "name_vi": "Redstone Waypoint Hub",
     "base_item": "redstone_block",
     "base_label": "Redstone Block",
+    "base_label_vi": "Khối Đá Đỏ",
     "pattern": [
       " X ",
       "EBE",
@@ -1413,7 +1455,7 @@ const WAYPOINTS_DATA = [
       "1x Ngọc Ender (Ender Pearl)",
       "2x Vàng Thô (Raw Gold)",
       "1x Thảm Tím (Purple Carpet)",
-      "3x Redstone Block"
+      "3x Khối Đá Đỏ (Redstone Block)"
     ]
   },
   {
@@ -1426,6 +1468,7 @@ const WAYPOINTS_DATA = [
     "name_vi": "Resin Waypoint Hub",
     "base_item": "resin_bricks",
     "base_label": "Resin Bricks",
+    "base_label_vi": "Gạch Nhựa",
     "pattern": [
       " X ",
       "EBE",
@@ -1447,7 +1490,7 @@ const WAYPOINTS_DATA = [
       "1x Ngọc Ender (Ender Pearl)",
       "2x Vàng Thô (Raw Gold)",
       "1x Thảm Tím (Purple Carpet)",
-      "3x Resin Bricks"
+      "3x Gạch Nhựa (Resin Bricks)"
     ]
   },
   {
@@ -1460,6 +1503,7 @@ const WAYPOINTS_DATA = [
     "name_vi": "Sandstone Waypoint Hub",
     "base_item": "cut_sandstone",
     "base_label": "Cut Sandstone",
+    "base_label_vi": "Đá Cát Cắt",
     "pattern": [
       " X ",
       "EBE",
@@ -1481,7 +1525,7 @@ const WAYPOINTS_DATA = [
       "1x Ngọc Ender (Ender Pearl)",
       "2x Vàng Thô (Raw Gold)",
       "1x Thảm Tím (Purple Carpet)",
-      "3x Cut Sandstone"
+      "3x Đá Cát Cắt (Cut Sandstone)"
     ]
   },
   {
@@ -1494,6 +1538,7 @@ const WAYPOINTS_DATA = [
     "name_vi": "Sculk Waypoint Hub",
     "base_item": "sculk",
     "base_label": "Sculk",
+    "base_label_vi": "Sculk",
     "pattern": [
       " X ",
       "EBE",
@@ -1515,7 +1560,7 @@ const WAYPOINTS_DATA = [
       "1x Ngọc Ender (Ender Pearl)",
       "2x Vàng Thô (Raw Gold)",
       "1x Thảm Tím (Purple Carpet)",
-      "3x Sculk"
+      "3x Sculk (Sculk)"
     ]
   },
   {
@@ -1528,6 +1573,7 @@ const WAYPOINTS_DATA = [
     "name_vi": "Spruce Waypoint Hub",
     "base_item": "spruce_planks",
     "base_label": "Spruce Planks",
+    "base_label_vi": "Ván Vân Sam",
     "pattern": [
       " X ",
       "EBE",
@@ -1549,7 +1595,7 @@ const WAYPOINTS_DATA = [
       "1x Ngọc Ender (Ender Pearl)",
       "2x Vàng Thô (Raw Gold)",
       "1x Thảm Tím (Purple Carpet)",
-      "3x Spruce Planks"
+      "3x Ván Vân Sam (Spruce Planks)"
     ]
   },
   {
@@ -1562,6 +1608,7 @@ const WAYPOINTS_DATA = [
     "name_vi": "Tuff Waypoint Hub",
     "base_item": "polished_tuff",
     "base_label": "Polished Tuff",
+    "base_label_vi": "Đá Túp Đánh Bóng",
     "pattern": [
       " X ",
       "EBE",
@@ -1583,7 +1630,7 @@ const WAYPOINTS_DATA = [
       "1x Ngọc Ender (Ender Pearl)",
       "2x Vàng Thô (Raw Gold)",
       "1x Thảm Tím (Purple Carpet)",
-      "3x Polished Tuff"
+      "3x Đá Túp Đánh Bóng (Polished Tuff)"
     ]
   },
   {
@@ -1596,6 +1643,7 @@ const WAYPOINTS_DATA = [
     "name_vi": "Warped Waypoint Hub",
     "base_item": "warped_planks",
     "base_label": "Warped Planks",
+    "base_label_vi": "Ván Kì Dị",
     "pattern": [
       " X ",
       "EBE",
@@ -1617,7 +1665,7 @@ const WAYPOINTS_DATA = [
       "1x Ngọc Ender (Ender Pearl)",
       "2x Vàng Thô (Raw Gold)",
       "1x Thảm Tím (Purple Carpet)",
-      "3x Warped Planks"
+      "3x Ván Kì Dị (Warped Planks)"
     ]
   },
   {
@@ -1630,6 +1678,7 @@ const WAYPOINTS_DATA = [
     "name_vi": "Weathered Copper Waypoint Hub",
     "base_item": "weathered_copper",
     "base_label": "Weathered Copper",
+    "base_label_vi": "Đồng Rỉ Sét",
     "pattern": [
       " X ",
       "EBE",
@@ -1651,7 +1700,7 @@ const WAYPOINTS_DATA = [
       "1x Ngọc Ender (Ender Pearl)",
       "2x Vàng Thô (Raw Gold)",
       "1x Thảm Tím (Purple Carpet)",
-      "3x Weathered Copper"
+      "3x Đồng Rỉ Sét (Weathered Copper)"
     ]
   }
 ];

@@ -1196,7 +1196,7 @@
       </a>
       <a href="christmas.html" class="ome-nav-btn">
         <img src="assets/icons/nether_star.png" alt=""/>
-        <span>Christmas Event</span>
+        <span data-ome-vi="Sự Kiện Giáng Sinh">Christmas Event</span>
       </a>
       <a href="enchants.html" class="ome-nav-btn active">
         <img src="assets/icons/enchanted_book.png" alt=""/>
@@ -1204,11 +1204,11 @@
       </a>
       <a href="stats.html" class="ome-nav-btn">
         <img src="assets/icons/beacon.png" alt=""/>
-        <span>Server Statistics</span>
+        <span data-ome-vi="Thống Kê Server">Server Statistics</span>
       </a>
       <a href="changelog.html" class="ome-nav-btn">
         <img src="assets/icons/writable_book.png" alt=""/>
-        <span>Update &amp; Changelog</span>
+        <span data-ome-vi="Cập Nhật &amp; Nhật Ký">Update &amp; Changelog</span>
       </a>
     </nav>
 
@@ -1368,7 +1368,7 @@
         <img src="assets/icons/enchanted_book.png" id="srcModalIcon" alt="" class="modal-book-icon mc-pixel" />
         <div>
           <h3 class="modal-title" id="srcModalTitle" style="color:#f5c451;">Enchanting Table</h3>
-          <div class="modal-id" id="srcModalSub">Detailed Drop &amp; Roll Breakdown</div>
+          <div class="modal-id" id="srcModalSub" data-ome-vi="Phân Tích Chi Tiết Tỉ Lệ Rơi &amp; Roll">Detailed Drop &amp; Roll Breakdown</div>
         </div>
       </div>
       <div id="srcModalBody" style="font-size:0.86rem;color:#e2e8f0;line-height:1.6;"></div>
@@ -1391,29 +1391,29 @@
       <div class="modal-alert" id="modalAlert"></div>
 
       <div class="modal-desc">
-        <div class="modal-desc-label">Effect &amp; Per-Level Scaling</div>
+        <div class="modal-desc-label" data-ome-vi="Hiệu Ứng &amp; Tăng Theo Cấp">Effect &amp; Per-Level Scaling</div>
         <div id="modalDesc"></div>
       </div>
 
       <div class="specs-grid">
         <div class="spec-item">
-          <div class="spec-label">Rarity Tier</div>
+          <div class="spec-label" data-ome-vi="Bậc Độ Hiếm">Rarity Tier</div>
           <div class="spec-val" id="specTier">Ultimate</div>
         </div>
         <div class="spec-item">
-          <div class="spec-label">Max Level</div>
+          <div class="spec-label" data-ome-vi="Cấp Tối Đa">Max Level</div>
           <div class="spec-val" id="specMaxLv">V (5)</div>
         </div>
         <div class="spec-item">
-          <div class="spec-label">Base Anvil Cost</div>
+          <div class="spec-label" data-ome-vi="Chi Phí Đe Cơ Bản">Base Anvil Cost</div>
           <div class="spec-val" id="specAnvil">4 Levels</div>
         </div>
         <div class="spec-item">
-          <div class="spec-label">How to Obtain</div>
+          <div class="spec-label" data-ome-vi="Cách Nhận Được">How to Obtain</div>
           <div class="spec-val" id="specSource">Loot Chests</div>
         </div>
         <div class="spec-item" style="grid-column: 1 / -1;">
-          <div class="spec-label">Compatible Equipment</div>
+          <div class="spec-label" data-ome-vi="Trang Bị Tương Thích">Compatible Equipment</div>
           <div class="spec-val" id="specGear">Armor</div>
         </div>
       </div>
@@ -1469,12 +1469,14 @@
   <div class="editor-save-bar" id="editorSaveBar">
     <span id="dirtyCountLabel" style="font-size:0.84rem; font-weight:700; color:#fde68a;">0 thay đổi</span>
     <button type="button" class="save-btn-ghost" id="discardChangesBtn">↩️ Hủy</button>
-    <button type="button" class="save-btn-primary" id="syncChangesBtn">💾 Save &amp; Sync Datapack</button>
+    <button type="button" class="save-btn-primary" id="syncChangesBtn" data-ome-vi="💾 Lưu &amp; Đồng Bộ Datapack">💾 Save &amp; Sync Datapack</button>
   </div>
 
-  <div class="toast-msg" id="toastMsg">Copied /give command!</div>
+  <div class="toast-msg" id="toastMsg" data-ome-vi="Đã sao chép lệnh /give!">Copied /give command!</div>
 
   <script src="assets/js/enchants_data.js?v=20261208_2"></script>
+  <script src="assets/js/enchants_lang_bridge.js?v=1"></script>
   <script src="assets/pages/enchants.js?v=20261208_2"></script>
+  <script src="assets/js/ui_lang_bridge.js?v=1"></script>
 </body>
 </html>

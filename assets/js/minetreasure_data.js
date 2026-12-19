@@ -371,10 +371,20 @@ const MINE_TREASURE_DATA = {
       "in damage and will always do crit damage.",
       "Fireworks are silent and go further."
      ],
+     "lore_vi": [
+      "Kỹ năng:",
+      "Mũi tên Nỏ tăng 150%",
+      "sát thương và luôn gây chí mạng.",
+      "Pháo hoa im lặng và bay xa hơn."
+     ],
      "enchants": [],
      "attrs": [
       "Armor: 2.5",
       "Armor Toughness: 2.5"
+     ],
+     "attrs_vi": [
+      "Giáp: 2.5",
+      "Độ Bền Giáp: 2.5"
      ],
      "ref_id": "mt:chests/badlands/badlands_helmet",
      "variants": 37,
@@ -391,6 +401,9 @@ const MINE_TREASURE_DATA = {
      "lore": [],
      "enchants": [
       "Random Enchantment"
+     ],
+     "enchants_vi": [
+      "Phù Phép Ngẫu Nhiên"
      ],
      "attrs": [],
      "ref_id": "mt:chests/badlands/mineshaft",
@@ -430,6 +443,11 @@ const MINE_TREASURE_DATA = {
         "treasure spawning for",
         "30 seconds"
        ],
+       "lore_vi": [
+        "Chuột phải để tăng",
+        "tỉ lệ sinh kho báu trong",
+        "30 giây"
+       ],
        "enchants": [],
        "attrs": [],
        "ref_id": "mt:charms/common",
@@ -460,6 +478,9 @@ const MINE_TREASURE_DATA = {
        "is_custom": true,
        "lore": [
         "Deals decent damage."
+       ],
+       "lore_vi": [
+        "Gây sát thương khá ổn."
        ],
        "enchants": [],
        "attrs": [],
@@ -646,6 +667,9 @@ const MINE_TREASURE_DATA = {
        "enchants": [
         "Random Enchant (Lv 6)"
        ],
+       "enchants_vi": [
+        "Phù Phép Ngẫu Nhiên (Cấp 6)"
+       ],
        "attrs": [],
        "pct": 3.23,
        "icon": "assets/icons/mc/book.png"
@@ -661,6 +685,9 @@ const MINE_TREASURE_DATA = {
        "lore": [],
        "enchants": [
         "Random Enchant (Lv 16)"
+       ],
+       "enchants_vi": [
+        "Phù Phép Ngẫu Nhiên (Cấp 16)"
        ],
        "attrs": [],
        "pct": 3.23,
@@ -698,7 +725,14 @@ const MINE_TREASURE_DATA = {
         "Throws a short-fused TNT,",
         "same velocity as potion."
        ],
+       "lore_vi": [
+        "Ném TNT cháy nhanh,",
+        "cùng vận tốc với thuốc ném."
+       ],
        "enchants": [
+        "Grenade 1"
+       ],
+       "enchants_vi": [
         "Grenade 1"
        ],
        "attrs": [],
@@ -719,6 +753,11 @@ const MINE_TREASURE_DATA = {
         "Full immunity to explosions,",
         "breaks if user is damaged."
        ],
+       "lore_vi": [
+        "Kỹ năng:",
+        "Miễn nhiễm hoàn toàn nổ,",
+        "vỡ nếu người dùng bị thương."
+       ],
        "enchants": [],
        "attrs": [],
        "ref_id": "mt:custom_items/boomproof_hat",
@@ -737,6 +776,10 @@ const MINE_TREASURE_DATA = {
         "Holds the Mineshaft",
         "loot table."
        ],
+       "lore_vi": [
+        "Chứa bảng vật phẩm",
+        "của Mineshaft."
+       ],
        "enchants": [],
        "attrs": [],
        "pct": 3.45,
@@ -754,6 +797,11 @@ const MINE_TREASURE_DATA = {
         "Right click to increase",
         "treasure spawning for",
         "2 minutes"
+       ],
+       "lore_vi": [
+        "Chuột phải để tăng",
+        "tỉ lệ sinh kho báu trong",
+        "2 phút"
        ],
        "enchants": [],
        "attrs": [],
@@ -955,6 +1003,9 @@ const MINE_TREASURE_DATA = {
        "enchants": [
         "Random Enchant (Lv 30)"
        ],
+       "enchants_vi": [
+        "Phù Phép Ngẫu Nhiên (Cấp 30)"
+       ],
        "attrs": [],
        "pct": 3.45,
        "icon": "assets/icons/mc/book.png"
@@ -991,6 +1042,10 @@ const MINE_TREASURE_DATA = {
         "A deadly firework rocket capable of",
         "eliminating an Iron Golem in 5 hits."
        ],
+       "lore_vi": [
+        "Pháo hoa chí mạng có thể",
+        "hạ Iron Golem trong 5 đòn."
+       ],
        "enchants": [],
        "attrs": [],
        "pct": 12.5,
@@ -1008,6 +1063,11 @@ const MINE_TREASURE_DATA = {
         "Right click on a block to put a",
         "ticking time bomb detonating in",
         "5 seconds after placement."
+       ],
+       "lore_vi": [
+        "Chuột phải vào khối để đặt",
+        "bom hẹn giờ phát nổ sau",
+        "5 giây kể từ khi đặt."
        ],
        "enchants": [],
        "attrs": [],
@@ -1028,6 +1088,11 @@ const MINE_TREASURE_DATA = {
         "treasure spawning for",
         "5 minutes"
        ],
+       "lore_vi": [
+        "Chuột phải để tăng",
+        "tỉ lệ sinh kho báu trong",
+        "5 phút"
+       ],
        "enchants": [],
        "attrs": [],
        "ref_id": "mt:charms/epic",
@@ -1045,6 +1110,9 @@ const MINE_TREASURE_DATA = {
        "lore": [],
        "enchants": [
         "Random Enchant (Lv 50)"
+       ],
+       "enchants_vi": [
+        "Phù Phép Ngẫu Nhiên (Cấp 50)"
        ],
        "attrs": [],
        "pct": 18.75,
@@ -1104,6 +1172,10 @@ const MINE_TREASURE_DATA = {
         "Be careful when placing as it",
         "explodes upon being touched."
        ],
+       "lore_vi": [
+        "Cẩn thận khi đặt vì nó",
+        "sẽ nổ ngay khi bị chạm vào."
+       ],
        "enchants": [],
        "attrs": [],
        "pct": 12.5,
@@ -1157,10 +1229,20 @@ const MINE_TREASURE_DATA = {
         "in damage and will always do crit damage.",
         "Fireworks are silent and go further."
        ],
+       "lore_vi": [
+        "Kỹ năng:",
+        "Mũi tên Nỏ tăng 150%",
+        "sát thương và luôn gây chí mạng.",
+        "Pháo hoa im lặng và bay xa hơn."
+       ],
        "enchants": [],
        "attrs": [
         "Armor: 2.5",
         "Armor Toughness: 2.5"
+       ],
+       "attrs_vi": [
+        "Giáp: 2.5",
+        "Độ Bền Giáp: 2.5"
        ],
        "ref_id": "mt:chests/badlands/badlands_helmet",
        "is_exclusive": true,
@@ -1180,6 +1262,11 @@ const MINE_TREASURE_DATA = {
         "treasure spawning for",
         "10 minutes"
        ],
+       "lore_vi": [
+        "Chuột phải để tăng",
+        "tỉ lệ sinh kho báu trong",
+        "10 phút"
+       ],
        "enchants": [],
        "attrs": [],
        "ref_id": "mt:charms/legendary",
@@ -1198,7 +1285,14 @@ const MINE_TREASURE_DATA = {
         "Throws a short-fused TNT,",
         "same velocity as potion."
        ],
+       "lore_vi": [
+        "Ném TNT cháy nhanh,",
+        "cùng vận tốc với thuốc ném."
+       ],
        "enchants": [
+        "Grenade 1"
+       ],
+       "enchants_vi": [
         "Grenade 1"
        ],
        "attrs": [],
@@ -1217,6 +1311,10 @@ const MINE_TREASURE_DATA = {
        "lore": [
         "A deadly firework rocket capable",
         "of killing an Iron Golem in 2 hits."
+       ],
+       "lore_vi": [
+        "Pháo hoa chí mạng có thể",
+        "giết Iron Golem trong 2 đòn."
        ],
        "enchants": [],
        "attrs": [],
@@ -1307,6 +1405,10 @@ const MINE_TREASURE_DATA = {
         "Movement Speed: 0.05–0.05",
         "Movement Speed: 0.05–0.05"
        ],
+       "attrs_vi": [
+        "Tốc Độ Di Chuyển: 0.05–0.05",
+        "Tốc Độ Di Chuyển: 0.05–0.05"
+       ],
        "pct": 5.88,
        "icon": "assets/icons/mc/crossbow.png"
       },
@@ -1321,6 +1423,10 @@ const MINE_TREASURE_DATA = {
        "lore": [
         "Does a ton of damage and blinds",
         "the opponents on a direct hit."
+       ],
+       "lore_vi": [
+        "Gây sát thương cực lớn và làm mù",
+        "đối thủ khi trúng trực diện."
        ],
        "enchants": [],
        "attrs": [],
@@ -1366,12 +1472,24 @@ const MINE_TREASURE_DATA = {
       "Standing completely still grants",
       "full immunity to projectiles."
      ],
+     "lore_vi": [
+      "Kỹ năng:",
+      "Đứng yên hoàn toàn giúp",
+      "miễn nhiễm hoàn toàn với đạn."
+     ],
      "enchants": [
+      "Basalt Boots 1"
+     ],
+     "enchants_vi": [
       "Basalt Boots 1"
      ],
      "attrs": [
       "Armor: 2.5",
       "Armor Toughness: 2.5"
+     ],
+     "attrs_vi": [
+      "Giáp: 2.5",
+      "Độ Bền Giáp: 2.5"
      ],
      "ref_id": "mt:chests/basalt/basalt_boots",
      "variants": 36,
@@ -1395,6 +1513,10 @@ const MINE_TREASURE_DATA = {
         "Gives the user Strength I and",
         "Fire Resistance for 2 minutes."
        ],
+       "lore_vi": [
+        "Ban Sức Mạnh I và",
+        "Kháng Lửa trong 2 phút."
+       ],
        "enchants": [],
        "attrs": [],
        "ref_id": "mt:custom_items/fiery_flesh",
@@ -1413,6 +1535,11 @@ const MINE_TREASURE_DATA = {
         "Right click to increase",
         "treasure spawning for",
         "30 seconds"
+       ],
+       "lore_vi": [
+        "Chuột phải để tăng",
+        "tỉ lệ sinh kho báu trong",
+        "30 giây"
        ],
        "enchants": [],
        "attrs": [],
@@ -1600,6 +1727,9 @@ const MINE_TREASURE_DATA = {
        "enchants": [
         "Random Enchant (Lv 6)"
        ],
+       "enchants_vi": [
+        "Phù Phép Ngẫu Nhiên (Cấp 6)"
+       ],
        "attrs": [],
        "pct": 3.57,
        "icon": "assets/icons/mc/book.png"
@@ -1615,6 +1745,9 @@ const MINE_TREASURE_DATA = {
        "lore": [],
        "enchants": [
         "Random Enchant (Lv 16)"
+       ],
+       "enchants_vi": [
+        "Phù Phép Ngẫu Nhiên (Cấp 16)"
        ],
        "attrs": [],
        "pct": 3.57,
@@ -1638,6 +1771,10 @@ const MINE_TREASURE_DATA = {
         "Gives the user Strength I and",
         "Fire Resistance for 2 minutes."
        ],
+       "lore_vi": [
+        "Ban Sức Mạnh I và",
+        "Kháng Lửa trong 2 phút."
+       ],
        "enchants": [],
        "attrs": [],
        "ref_id": "mt:custom_items/fiery_flesh",
@@ -1656,6 +1793,11 @@ const MINE_TREASURE_DATA = {
         "Right click to increase",
         "treasure spawning for",
         "2 minutes"
+       ],
+       "lore_vi": [
+        "Chuột phải để tăng",
+        "tỉ lệ sinh kho báu trong",
+        "2 phút"
        ],
        "enchants": [],
        "attrs": [],
@@ -1843,6 +1985,9 @@ const MINE_TREASURE_DATA = {
        "enchants": [
         "Random Enchant (Lv 30)"
        ],
+       "enchants_vi": [
+        "Phù Phép Ngẫu Nhiên (Cấp 30)"
+       ],
        "attrs": [],
        "pct": 3.45,
        "icon": "assets/icons/mc/book.png"
@@ -1866,6 +2011,12 @@ const MINE_TREASURE_DATA = {
         "Ability:",
         "When activated armor values are",
         "increased by 20% for 20 seconds."
+       ],
+       "lore_vi": [
+        "RUNE",
+        "Kỹ năng:",
+        "Khi kích hoạt, giá trị giáp",
+        "tăng 20% trong 20 giây."
        ],
        "enchants": [],
        "attrs": [],
@@ -1899,6 +2050,11 @@ const MINE_TREASURE_DATA = {
         "Right click to increase",
         "treasure spawning for",
         "5 minutes"
+       ],
+       "lore_vi": [
+        "Chuột phải để tăng",
+        "tỉ lệ sinh kho báu trong",
+        "5 phút"
        ],
        "enchants": [],
        "attrs": [],
@@ -2044,6 +2200,9 @@ const MINE_TREASURE_DATA = {
        "enchants": [
         "Random Enchant (Lv 50)"
        ],
+       "enchants_vi": [
+        "Phù Phép Ngẫu Nhiên (Cấp 50)"
+       ],
        "attrs": [],
        "pct": 8.33,
        "icon": "assets/icons/mc/book.png"
@@ -2109,12 +2268,24 @@ const MINE_TREASURE_DATA = {
         "Standing completely still grants",
         "full immunity to projectiles."
        ],
+       "lore_vi": [
+        "Kỹ năng:",
+        "Đứng yên hoàn toàn giúp",
+        "miễn nhiễm hoàn toàn với đạn."
+       ],
        "enchants": [
+        "Basalt Boots 1"
+       ],
+       "enchants_vi": [
         "Basalt Boots 1"
        ],
        "attrs": [
         "Armor: 2.5",
         "Armor Toughness: 2.5"
+       ],
+       "attrs_vi": [
+        "Giáp: 2.5",
+        "Độ Bền Giáp: 2.5"
        ],
        "ref_id": "mt:chests/basalt/basalt_boots",
        "is_exclusive": true,
@@ -2132,6 +2303,10 @@ const MINE_TREASURE_DATA = {
        "lore": [
         "Ability:",
         "Insta-mines nether-related blocks"
+       ],
+       "lore_vi": [
+        "Kỹ năng:",
+        "Đào tức thì các khối liên quan Nether"
        ],
        "enchants": [],
        "attrs": [],
@@ -2152,6 +2327,12 @@ const MINE_TREASURE_DATA = {
         "Ability:",
         "When activated armor values are",
         "increased by 20% for 20 seconds."
+       ],
+       "lore_vi": [
+        "RUNE",
+        "Kỹ năng:",
+        "Khi kích hoạt, giá trị giáp",
+        "tăng 20% trong 20 giây."
        ],
        "enchants": [],
        "attrs": [],
@@ -2199,6 +2380,11 @@ const MINE_TREASURE_DATA = {
         "Right click to increase",
         "treasure spawning for",
         "10 minutes"
+       ],
+       "lore_vi": [
+        "Chuột phải để tăng",
+        "tỉ lệ sinh kho báu trong",
+        "10 phút"
        ],
        "enchants": [],
        "attrs": [],
@@ -2385,10 +2571,19 @@ const MINE_TREASURE_DATA = {
       "Every hit deals 2 true damage",
       "against enemies with Regeneration."
      ],
+     "lore_vi": [
+      "Kỹ năng:",
+      "Mỗi đòn gây 2 sát thương chuẩn",
+      "lên kẻ địch có Hồi Phục."
+     ],
      "enchants": [],
      "attrs": [
       "Armor Toughness: 3",
       "Armor: 7.5"
+     ],
+     "attrs_vi": [
+      "Độ Bền Giáp: 3",
+      "Giáp: 7.5"
      ],
      "ref_id": "mt:chests/crimson/crimson_chestplate",
      "variants": 32,
@@ -2412,6 +2607,11 @@ const MINE_TREASURE_DATA = {
         "Right click to increase",
         "treasure spawning for",
         "30 seconds"
+       ],
+       "lore_vi": [
+        "Chuột phải để tăng",
+        "tỉ lệ sinh kho báu trong",
+        "30 giây"
        ],
        "enchants": [],
        "attrs": [],
@@ -2627,6 +2827,9 @@ const MINE_TREASURE_DATA = {
        "enchants": [
         "Stored: Looting 3"
        ],
+       "enchants_vi": [
+        "Lưu Trữ: Looting 3"
+       ],
        "attrs": [],
        "pct": 3.57,
        "icon": "assets/icons/mc/enchanted_book.png"
@@ -2663,6 +2866,10 @@ const MINE_TREASURE_DATA = {
         "Gives Strength III for",
         "20 seconds"
        ],
+       "lore_vi": [
+        "Ban Sức Mạnh III trong",
+        "20 giây"
+       ],
        "enchants": [],
        "attrs": [],
        "ref_id": "mt:custom_items/blood_soup",
@@ -2695,6 +2902,11 @@ const MINE_TREASURE_DATA = {
         "Right click to increase",
         "treasure spawning for",
         "2 minutes"
+       ],
+       "lore_vi": [
+        "Chuột phải để tăng",
+        "tỉ lệ sinh kho báu trong",
+        "2 phút"
        ],
        "enchants": [],
        "attrs": [],
@@ -2896,6 +3108,9 @@ const MINE_TREASURE_DATA = {
        "enchants": [
         "Stored: Looting 3"
        ],
+       "enchants_vi": [
+        "Lưu Trữ: Looting 3"
+       ],
        "attrs": [],
        "pct": 2.86,
        "icon": "assets/icons/mc/enchanted_book.png"
@@ -2946,6 +3161,10 @@ const MINE_TREASURE_DATA = {
         "Gives Strength III for",
         "20 seconds"
        ],
+       "lore_vi": [
+        "Ban Sức Mạnh III trong",
+        "20 giây"
+       ],
        "enchants": [],
        "attrs": [],
        "ref_id": "mt:custom_items/blood_soup",
@@ -2982,6 +3201,14 @@ const MINE_TREASURE_DATA = {
         "reduces armor values by 15% for",
         "10 seconds."
        ],
+       "lore_vi": [
+        "RUNE",
+        "Kỹ năng:",
+        "Khi kích hoạt, đòn đánh kế tiếp xóa",
+        "hiệu ứng Hấp Thụ của kẻ địch và",
+        "giảm giá trị giáp 15% trong",
+        "10 giây."
+       ],
        "enchants": [],
        "attrs": [],
        "ref_id": "mt:runes/piglin_jealousy",
@@ -3004,7 +3231,18 @@ const MINE_TREASURE_DATA = {
         "7.5 Attack Damage",
         "1.5 Attack Speed"
        ],
+       "lore_vi": [
+        "Kỹ năng:",
+        "Kẻ địch dưới nửa máu",
+        "nhận thêm 10 sát thương.",
+        "Khi cầm trên tay chính:",
+        "7.5 Sát thương tấn công",
+        "1.5 Tốc độ đánh"
+       ],
        "enchants": [
+        "Sharpened Sword 1"
+       ],
+       "enchants_vi": [
         "Sharpened Sword 1"
        ],
        "attrs": [],
@@ -3039,6 +3277,11 @@ const MINE_TREASURE_DATA = {
         "Right click to increase",
         "treasure spawning for",
         "5 minutes"
+       ],
+       "lore_vi": [
+        "Chuột phải để tăng",
+        "tỉ lệ sinh kho báu trong",
+        "5 phút"
        ],
        "enchants": [],
        "attrs": [],
@@ -3127,6 +3370,9 @@ const MINE_TREASURE_DATA = {
        "lore": [],
        "enchants": [
         "Random Enchant (Lv 50)"
+       ],
+       "enchants_vi": [
+        "Phù Phép Ngẫu Nhiên (Cấp 50)"
        ],
        "attrs": [],
        "pct": 9.68,
@@ -3221,10 +3467,19 @@ const MINE_TREASURE_DATA = {
         "Every hit deals 2 true damage",
         "against enemies with Regeneration."
        ],
+       "lore_vi": [
+        "Kỹ năng:",
+        "Mỗi đòn gây 2 sát thương chuẩn",
+        "lên kẻ địch có Hồi Phục."
+       ],
        "enchants": [],
        "attrs": [
         "Armor Toughness: 3",
         "Armor: 7.5"
+       ],
+       "attrs_vi": [
+        "Độ Bền Giáp: 3",
+        "Giáp: 7.5"
        ],
        "ref_id": "mt:chests/crimson/crimson_chestplate",
        "is_exclusive": true,
@@ -3242,6 +3497,10 @@ const MINE_TREASURE_DATA = {
        "lore": [
         "Gives Strength III for",
         "20 seconds"
+       ],
+       "lore_vi": [
+        "Ban Sức Mạnh III trong",
+        "20 giây"
        ],
        "enchants": [],
        "attrs": [],
@@ -3264,6 +3523,14 @@ const MINE_TREASURE_DATA = {
         "the enemy's Absorption effect and",
         "reduces armor values by 15% for",
         "10 seconds."
+       ],
+       "lore_vi": [
+        "RUNE",
+        "Kỹ năng:",
+        "Khi kích hoạt, đòn đánh kế tiếp xóa",
+        "hiệu ứng Hấp Thụ của kẻ địch và",
+        "giảm giá trị giáp 15% trong",
+        "10 giây."
        ],
        "enchants": [],
        "attrs": [],
@@ -3311,6 +3578,11 @@ const MINE_TREASURE_DATA = {
         "Right click to increase",
         "treasure spawning for",
         "10 minutes"
+       ],
+       "lore_vi": [
+        "Chuột phải để tăng",
+        "tỉ lệ sinh kho báu trong",
+        "10 phút"
        ],
        "enchants": [],
        "attrs": [],
@@ -3448,13 +3720,30 @@ const MINE_TREASURE_DATA = {
       "12 Attack Damage",
       "0.75 Attack Speed"
      ],
+     "lore_vi": [
+      "Kỹ năng:",
+      "Khi đánh trúng kẻ địch có",
+      "25% tạo vụ nổ",
+      "gây 2 trái tim sát thương chuẩn.",
+      "Khi cầm trên tay chính:",
+      "12 Sát thương tấn công",
+      "0.75 Tốc độ đánh"
+     ],
      "enchants": [
+      "Barbaric Axe 1"
+     ],
+     "enchants_vi": [
       "Barbaric Axe 1"
      ],
      "attrs": [
       "Attack Speed: -4",
       "Attack Speed: 0.75",
       "Attack Damage: 11"
+     ],
+     "attrs_vi": [
+      "Tốc Độ Tấn Công: -4",
+      "Tốc Độ Tấn Công: 0.75",
+      "Sát Thương Tấn Công: 11"
      ],
      "ref_id": "mt:chests/dark_forest/barbaric_axe",
      "variants": 23,
@@ -3472,12 +3761,23 @@ const MINE_TREASURE_DATA = {
       "Ability:",
       "Axes deal 25% more damage."
      ],
+     "lore_vi": [
+      "Kỹ năng:",
+      "Rìu gây thêm 25% sát thương."
+     ],
      "enchants": [
+      "Dark Forest Chestplate 1"
+     ],
+     "enchants_vi": [
       "Dark Forest Chestplate 1"
      ],
      "attrs": [
       "Armor Toughness: 3",
       "Armor: 8"
+     ],
+     "attrs_vi": [
+      "Độ Bền Giáp: 3",
+      "Giáp: 8"
      ],
      "ref_id": "mt:chests/dark_forest/dark_forest_chestplate",
      "variants": 22,
@@ -3500,6 +3800,10 @@ const MINE_TREASURE_DATA = {
        "lore": [
         "An invisible item frame",
         "which makes the item glow."
+       ],
+       "lore_vi": [
+        "Khung vật phẩm tàng hình",
+        "khiến vật phẩm phát sáng."
        ],
        "enchants": [],
        "attrs": [],
@@ -3546,6 +3850,11 @@ const MINE_TREASURE_DATA = {
         "Right click to increase",
         "treasure spawning for",
         "30 seconds"
+       ],
+       "lore_vi": [
+        "Chuột phải để tăng",
+        "tỉ lệ sinh kho báu trong",
+        "30 giây"
        ],
        "enchants": [],
        "attrs": [],
@@ -3705,6 +4014,9 @@ const MINE_TREASURE_DATA = {
        "enchants": [
         "Random Enchant (Lv 5)"
        ],
+       "enchants_vi": [
+        "Phù Phép Ngẫu Nhiên (Cấp 5)"
+       ],
        "attrs": [],
        "pct": 5.0,
        "icon": "assets/icons/mc/iron_pickaxe.png"
@@ -3749,6 +4061,9 @@ const MINE_TREASURE_DATA = {
        "enchants": [
         "Random Enchant (Lv 6)"
        ],
+       "enchants_vi": [
+        "Phù Phép Ngẫu Nhiên (Cấp 6)"
+       ],
        "attrs": [],
        "pct": 2.5,
        "icon": "assets/icons/mc/book.png"
@@ -3764,6 +4079,9 @@ const MINE_TREASURE_DATA = {
        "lore": [],
        "enchants": [
         "Random Enchant (Lv 16)"
+       ],
+       "enchants_vi": [
+        "Phù Phép Ngẫu Nhiên (Cấp 16)"
        ],
        "attrs": [],
        "pct": 2.5,
@@ -3786,6 +4104,10 @@ const MINE_TREASURE_DATA = {
        "lore": [
         "Grants Haste II to everyone in a",
         "20 block radius every 2s, 20 times."
+       ],
+       "lore_vi": [
+        "Ban Đào Nhanh II cho mọi người trong",
+        "bán kính 20 block mỗi 2 giây, 20 lần."
        ],
        "enchants": [],
        "attrs": [],
@@ -3820,6 +4142,11 @@ const MINE_TREASURE_DATA = {
         "treasure spawning for",
         "2 minutes"
        ],
+       "lore_vi": [
+        "Chuột phải để tăng",
+        "tỉ lệ sinh kho báu trong",
+        "2 phút"
+       ],
        "enchants": [],
        "attrs": [],
        "ref_id": "mt:charms/rare",
@@ -3851,6 +4178,9 @@ const MINE_TREASURE_DATA = {
        "lore": [],
        "enchants": [
         "Random Enchant (Lv 18)"
+       ],
+       "enchants_vi": [
+        "Phù Phép Ngẫu Nhiên (Cấp 18)"
        ],
        "attrs": [],
        "pct": 11.11,
@@ -3980,6 +4310,9 @@ const MINE_TREASURE_DATA = {
        "enchants": [
         "Random Enchant (Lv 30)"
        ],
+       "enchants_vi": [
+        "Phù Phép Ngẫu Nhiên (Cấp 30)"
+       ],
        "attrs": [],
        "pct": 3.7,
        "icon": "assets/icons/mc/book.png"
@@ -4029,6 +4362,9 @@ const MINE_TREASURE_DATA = {
        "lore": [
         "Hint: use this on a spawner."
        ],
+       "lore_vi": [
+        "Gợi ý: dùng vật này lên bệ triệu hồi."
+       ],
        "enchants": [],
        "attrs": [],
        "pct": 12.5,
@@ -4046,9 +4382,16 @@ const MINE_TREASURE_DATA = {
         "When activated teleports the user a short",
         "distance away, replacing them with Jo-."
        ],
+       "lore_vi": [
+        "Khi kích hoạt, dịch chuyển người dùng một",
+        "khoảng ngắn, thay thế bằng Jo-."
+       ],
        "enchants": [],
        "attrs": [
         "Attack Speed: 0.05"
+       ],
+       "attrs_vi": [
+        "Tốc Độ Tấn Công: 0.05"
        ],
        "ref_id": "mt:totems/shade",
        "pct": 4.17,
@@ -4066,6 +4409,11 @@ const MINE_TREASURE_DATA = {
         "Right click to increase",
         "treasure spawning for",
         "5 minutes"
+       ],
+       "lore_vi": [
+        "Chuột phải để tăng",
+        "tỉ lệ sinh kho báu trong",
+        "5 phút"
        ],
        "enchants": [],
        "attrs": [],
@@ -4098,6 +4446,9 @@ const MINE_TREASURE_DATA = {
        "lore": [],
        "enchants": [
         "Random Enchant (Lv 50)"
+       ],
+       "enchants_vi": [
+        "Phù Phép Ngẫu Nhiên (Cấp 50)"
        ],
        "attrs": [],
        "pct": 12.5,
@@ -4182,13 +4533,30 @@ const MINE_TREASURE_DATA = {
         "12 Attack Damage",
         "0.75 Attack Speed"
        ],
+       "lore_vi": [
+        "Kỹ năng:",
+        "Khi đánh trúng kẻ địch có",
+        "25% tạo vụ nổ",
+        "gây 2 trái tim sát thương chuẩn.",
+        "Khi cầm trên tay chính:",
+        "12 Sát thương tấn công",
+        "0.75 Tốc độ đánh"
+       ],
        "enchants": [
+        "Barbaric Axe 1"
+       ],
+       "enchants_vi": [
         "Barbaric Axe 1"
        ],
        "attrs": [
         "Attack Speed: -4",
         "Attack Speed: 0.75",
         "Attack Damage: 11"
+       ],
+       "attrs_vi": [
+        "Tốc Độ Tấn Công: -4",
+        "Tốc Độ Tấn Công: 0.75",
+        "Sát Thương Tấn Công: 11"
        ],
        "ref_id": "mt:chests/dark_forest/barbaric_axe",
        "is_exclusive": true,
@@ -4207,12 +4575,23 @@ const MINE_TREASURE_DATA = {
         "Ability:",
         "Axes deal 25% more damage."
        ],
+       "lore_vi": [
+        "Kỹ năng:",
+        "Rìu gây thêm 25% sát thương."
+       ],
        "enchants": [
+        "Dark Forest Chestplate 1"
+       ],
+       "enchants_vi": [
         "Dark Forest Chestplate 1"
        ],
        "attrs": [
         "Armor Toughness: 3",
         "Armor: 8"
+       ],
+       "attrs_vi": [
+        "Độ Bền Giáp: 3",
+        "Giáp: 8"
        ],
        "ref_id": "mt:chests/dark_forest/dark_forest_chestplate",
        "is_exclusive": true,
@@ -4260,6 +4639,11 @@ const MINE_TREASURE_DATA = {
         "treasure spawning for",
         "10 minutes"
        ],
+       "lore_vi": [
+        "Chuột phải để tăng",
+        "tỉ lệ sinh kho báu trong",
+        "10 phút"
+       ],
        "enchants": [],
        "attrs": [],
        "ref_id": "mt:charms/legendary",
@@ -4278,9 +4662,16 @@ const MINE_TREASURE_DATA = {
         "When activated teleports the user a short",
         "distance away, replacing them with Jo-."
        ],
+       "lore_vi": [
+        "Khi kích hoạt, dịch chuyển người dùng một",
+        "khoảng ngắn, thay thế bằng Jo-."
+       ],
        "enchants": [],
        "attrs": [
         "Attack Speed: 0.05"
+       ],
+       "attrs_vi": [
+        "Tốc Độ Tấn Công: 0.05"
        ],
        "ref_id": "mt:totems/shade",
        "pct": 5.88,
@@ -4399,13 +4790,28 @@ const MINE_TREASURE_DATA = {
       "damage and speed by 25%. Hunger",
       "drains extremely fast in this mode."
      ],
+     "lore_vi": [
+      "Kỹ năng:",
+      "Khi ngồi xuống, người dùng rút",
+      "độ đói để tăng sát thương",
+      "tấn công và tốc độ thêm 25%. Độ đói",
+      "giảm cực nhanh ở chế độ này."
+     ],
      "enchants": [
+      "Deep Dark Leggings 1"
+     ],
+     "enchants_vi": [
       "Deep Dark Leggings 1"
      ],
      "attrs": [
       "Sneaking Speed: 10",
       "Armor Toughness: 2.5",
       "Armor: 5.5"
+     ],
+     "attrs_vi": [
+      "Tốc Độ Ngồi: 10",
+      "Độ Bền Giáp: 2.5",
+      "Giáp: 5.5"
      ],
      "ref_id": "mt:chests/deep_dark/deep_dark_legs",
      "variants": 43,
@@ -4429,13 +4835,31 @@ const MINE_TREASURE_DATA = {
       "12 Attack Damage",
       "0.75 Attack Speed"
      ],
+     "lore_vi": [
+      "Kỹ năng:",
+      "Khi đánh trúng đối thủ có 15%",
+      "làm suy sụp tinh thần, giảm",
+      "máu tối đa 25% và vô hiệu hóa",
+      "hiệu ứng Hồi Phục trong 10 giây.",
+      "Khi cầm trên tay chính:",
+      "12 Sát thương tấn công",
+      "0.75 Tốc độ đánh"
+     ],
      "enchants": [
+      "Rift Axe 1"
+     ],
+     "enchants_vi": [
       "Rift Axe 1"
      ],
      "attrs": [
       "Attack Speed: -4",
       "Attack Speed: 0.75",
       "Attack Damage: 11"
+     ],
+     "attrs_vi": [
+      "Tốc Độ Tấn Công: -4",
+      "Tốc Độ Tấn Công: 0.75",
+      "Sát Thương Tấn Công: 11"
      ],
      "ref_id": "mt:chests/deep_dark/rift_axe",
      "variants": 23,
@@ -4460,7 +4884,15 @@ const MINE_TREASURE_DATA = {
         "Instantly kills a Warden",
         "on a direct hit. One use."
        ],
+       "lore_vi": [
+        "Kỹ năng:",
+        "Hạ Warden tức thì",
+        "khi trúng trực diện. Dùng một lần."
+       ],
        "enchants": [
+        "Warden Killer 1"
+       ],
+       "enchants_vi": [
         "Warden Killer 1"
        ],
        "attrs": [],
@@ -4481,9 +4913,17 @@ const MINE_TREASURE_DATA = {
         "3 Attack Damage",
         "4 Attack Speed"
        ],
+       "lore_vi": [
+        "Khi cầm trên tay chính:",
+        "3 Sát thương tấn công",
+        "4 Tốc độ đánh"
+       ],
        "enchants": [],
        "attrs": [
         "Attack Damage: 2–2"
+       ],
+       "attrs_vi": [
+        "Sát Thương Tấn Công: 2–2"
        ],
        "pct": 3.45,
        "icon": "assets/icons/mc/stone_hoe.png"
@@ -4500,6 +4940,11 @@ const MINE_TREASURE_DATA = {
         "Right click to increase",
         "treasure spawning for",
         "30 seconds"
+       ],
+       "lore_vi": [
+        "Chuột phải để tăng",
+        "tỉ lệ sinh kho báu trong",
+        "30 giây"
        ],
        "enchants": [],
        "attrs": [],
@@ -4659,6 +5104,9 @@ const MINE_TREASURE_DATA = {
        "enchants": [
         "Random Enchant (Lv 6)"
        ],
+       "enchants_vi": [
+        "Phù Phép Ngẫu Nhiên (Cấp 6)"
+       ],
        "attrs": [],
        "pct": 3.45,
        "icon": "assets/icons/mc/book.png"
@@ -4674,6 +5122,9 @@ const MINE_TREASURE_DATA = {
        "lore": [],
        "enchants": [
         "Random Enchant (Lv 16)"
+       ],
+       "enchants_vi": [
+        "Phù Phép Ngẫu Nhiên (Cấp 16)"
        ],
        "attrs": [],
        "pct": 3.45,
@@ -4698,6 +5149,11 @@ const MINE_TREASURE_DATA = {
         "Right Click on sculk-related blocks to",
         "clear a large area of them in an instant."
        ],
+       "lore_vi": [
+        "Kỹ năng:",
+        "Chuột phải vào các khối liên quan sculk để",
+        "xóa sạch một vùng rộng lớn tức thì."
+       ],
        "enchants": [],
        "attrs": [],
        "pct": 8.33,
@@ -4715,6 +5171,10 @@ const MINE_TREASURE_DATA = {
         "A Shrieker that can",
         "spawn the warden."
        ],
+       "lore_vi": [
+        "Một Shrieker có thể",
+        "triệu hồi Warden."
+       ],
        "enchants": [],
        "attrs": [],
        "pct": 4.17,
@@ -4731,6 +5191,10 @@ const MINE_TREASURE_DATA = {
        "lore": [
         "Gives Strength II",
         "and Speed II or 4s"
+       ],
+       "lore_vi": [
+        "Ban Sức Mạnh II",
+        "và Tăng Tốc II trong 4 giây"
        ],
        "enchants": [],
        "attrs": [],
@@ -4750,6 +5214,11 @@ const MINE_TREASURE_DATA = {
         "Right click to increase",
         "treasure spawning for",
         "2 minutes"
+       ],
+       "lore_vi": [
+        "Chuột phải để tăng",
+        "tỉ lệ sinh kho báu trong",
+        "2 phút"
        ],
        "enchants": [],
        "attrs": [],
@@ -4881,6 +5350,9 @@ const MINE_TREASURE_DATA = {
        "enchants": [
         "Random Enchant (Lv 30)"
        ],
+       "enchants_vi": [
+        "Phù Phép Ngẫu Nhiên (Cấp 30)"
+       ],
        "attrs": [],
        "pct": 4.17,
        "icon": "assets/icons/mc/book.png"
@@ -4904,6 +5376,11 @@ const MINE_TREASURE_DATA = {
         "Right Click on sculk-related blocks to",
         "clear a large area of them in an instant."
        ],
+       "lore_vi": [
+        "Kỹ năng:",
+        "Chuột phải vào các khối liên quan sculk để",
+        "xóa sạch một vùng rộng lớn tức thì."
+       ],
        "enchants": [],
        "attrs": [],
        "pct": 8.33,
@@ -4920,6 +5397,10 @@ const MINE_TREASURE_DATA = {
        "lore": [
         "Gives Strength II",
         "and Speed II or 4s"
+       ],
+       "lore_vi": [
+        "Ban Sức Mạnh II",
+        "và Tăng Tốc II trong 4 giây"
        ],
        "enchants": [],
        "attrs": [],
@@ -4939,6 +5420,11 @@ const MINE_TREASURE_DATA = {
         "Right click to increase",
         "treasure spawning for",
         "5 minutes"
+       ],
+       "lore_vi": [
+        "Chuột phải để tăng",
+        "tỉ lệ sinh kho báu trong",
+        "5 phút"
        ],
        "enchants": [],
        "attrs": [],
@@ -4985,6 +5471,9 @@ const MINE_TREASURE_DATA = {
        "lore": [],
        "enchants": [
         "Random Enchant (Lv 50)"
+       ],
+       "enchants_vi": [
+        "Phù Phép Ngẫu Nhiên (Cấp 50)"
        ],
        "attrs": [],
        "pct": 12.5,
@@ -5112,13 +5601,31 @@ const MINE_TREASURE_DATA = {
         "12 Attack Damage",
         "0.75 Attack Speed"
        ],
+       "lore_vi": [
+        "Kỹ năng:",
+        "Khi đánh trúng đối thủ có 15%",
+        "làm suy sụp tinh thần, giảm",
+        "máu tối đa 25% và vô hiệu hóa",
+        "hiệu ứng Hồi Phục trong 10 giây.",
+        "Khi cầm trên tay chính:",
+        "12 Sát thương tấn công",
+        "0.75 Tốc độ đánh"
+       ],
        "enchants": [
+        "Rift Axe 1"
+       ],
+       "enchants_vi": [
         "Rift Axe 1"
        ],
        "attrs": [
         "Attack Speed: -4",
         "Attack Speed: 0.75",
         "Attack Damage: 11"
+       ],
+       "attrs_vi": [
+        "Tốc Độ Tấn Công: -4",
+        "Tốc Độ Tấn Công: 0.75",
+        "Sát Thương Tấn Công: 11"
        ],
        "ref_id": "mt:chests/deep_dark/rift_axe",
        "is_exclusive": true,
@@ -5140,13 +5647,28 @@ const MINE_TREASURE_DATA = {
         "damage and speed by 25%. Hunger",
         "drains extremely fast in this mode."
        ],
+       "lore_vi": [
+        "Kỹ năng:",
+        "Khi ngồi xuống, người dùng rút",
+        "độ đói để tăng sát thương",
+        "tấn công và tốc độ thêm 25%. Độ đói",
+        "giảm cực nhanh ở chế độ này."
+       ],
        "enchants": [
+        "Deep Dark Leggings 1"
+       ],
+       "enchants_vi": [
         "Deep Dark Leggings 1"
        ],
        "attrs": [
         "Sneaking Speed: 10",
         "Armor Toughness: 2.5",
         "Armor: 5.5"
+       ],
+       "attrs_vi": [
+        "Tốc Độ Ngồi: 10",
+        "Độ Bền Giáp: 2.5",
+        "Giáp: 5.5"
        ],
        "ref_id": "mt:chests/deep_dark/deep_dark_legs",
        "is_exclusive": true,
@@ -5165,6 +5687,11 @@ const MINE_TREASURE_DATA = {
         "Right click to increase",
         "treasure spawning for",
         "10 minutes"
+       ],
+       "lore_vi": [
+        "Chuột phải để tăng",
+        "tỉ lệ sinh kho báu trong",
+        "10 phút"
        ],
        "enchants": [],
        "attrs": [],
@@ -5185,6 +5712,11 @@ const MINE_TREASURE_DATA = {
         "Right Click on sculk-related blocks to",
         "clear a large area of them in an instant."
        ],
+       "lore_vi": [
+        "Kỹ năng:",
+        "Chuột phải vào các khối liên quan sculk để",
+        "xóa sạch một vùng rộng lớn tức thì."
+       ],
        "enchants": [],
        "attrs": [],
        "pct": 8.0,
@@ -5201,6 +5733,10 @@ const MINE_TREASURE_DATA = {
        "lore": [
         "Gives Strength II",
         "and Speed II or 4s"
+       ],
+       "lore_vi": [
+        "Ban Sức Mạnh II",
+        "và Tăng Tốc II trong 4 giây"
        ],
        "enchants": [],
        "attrs": [],
@@ -5381,12 +5917,24 @@ const MINE_TREASURE_DATA = {
       "8 Attack Damage",
       "1.5 Attack Speed"
      ],
+     "lore_vi": [
+      "Khi cầm trên tay chính:",
+      "8 Sát thương tấn công",
+      "1.5 Tốc độ đánh"
+     ],
      "enchants": [
       "Random Enchant (Lv 50)"
+     ],
+     "enchants_vi": [
+      "Phù Phép Ngẫu Nhiên (Cấp 50)"
      ],
      "attrs": [
       "Attack Speed: -2.5",
       "Attack Damage: 7"
+     ],
+     "attrs_vi": [
+      "Tốc Độ Tấn Công: -2.5",
+      "Sát Thương Tấn Công: 7"
      ],
      "ref_id": "mt:chests/default/netherite_swords",
      "variants": 24,
@@ -5406,11 +5954,22 @@ const MINE_TREASURE_DATA = {
       "Armor is worn, the user gains permanent",
       "Resistance I and 25% more health."
      ],
+     "lore_vi": [
+      "Kỹ năng:",
+      "Khi mặc đủ bộ Giáp Refined Netherite,",
+      "người dùng nhận Kháng Cự I",
+      "vĩnh viễn và thêm 25% máu."
+     ],
      "enchants": [],
      "attrs": [
       "Knockback Resistance: 0.1",
       "Armor Toughness: 2.5",
       "Armor: 2.5"
+     ],
+     "attrs_vi": [
+      "Kháng Đẩy Lùi: 0.1",
+      "Độ Bền Giáp: 2.5",
+      "Giáp: 2.5"
      ],
      "ref_id": "mt:chests/default/refined_boots",
      "variants": 18,
@@ -5430,11 +5989,22 @@ const MINE_TREASURE_DATA = {
       "Armor is worn, the user gains permanent",
       "Resistance I and 25% more health."
      ],
+     "lore_vi": [
+      "Kỹ năng:",
+      "Khi mặc đủ bộ Giáp Refined Netherite,",
+      "người dùng nhận Kháng Cự I",
+      "vĩnh viễn và thêm 25% máu."
+     ],
      "enchants": [],
      "attrs": [
       "Knockback Resistance: 0.1",
       "Armor Toughness: 2.5",
       "Armor: 7.5"
+     ],
+     "attrs_vi": [
+      "Kháng Đẩy Lùi: 0.1",
+      "Độ Bền Giáp: 2.5",
+      "Giáp: 7.5"
      ],
      "ref_id": "mt:chests/default/refined_chestplate",
      "variants": 13,
@@ -5454,11 +6024,22 @@ const MINE_TREASURE_DATA = {
       "Armor is worn, the user gains permanent",
       "Resistance I and 25% more health."
      ],
+     "lore_vi": [
+      "Kỹ năng:",
+      "Khi mặc đủ bộ Giáp Refined Netherite,",
+      "người dùng nhận Kháng Cự I",
+      "vĩnh viễn và thêm 25% máu."
+     ],
      "enchants": [],
      "attrs": [
       "Knockback Resistance: 0.1",
       "Armor Toughness: 2.5",
       "Armor: 2.5"
+     ],
+     "attrs_vi": [
+      "Kháng Đẩy Lùi: 0.1",
+      "Độ Bền Giáp: 2.5",
+      "Giáp: 2.5"
      ],
      "ref_id": "mt:chests/default/refined_helmet",
      "variants": 18,
@@ -5478,11 +6059,22 @@ const MINE_TREASURE_DATA = {
       "Armor is worn, the user gains permanent",
       "Resistance I and 25% more health."
      ],
+     "lore_vi": [
+      "Kỹ năng:",
+      "Khi mặc đủ bộ Giáp Refined Netherite,",
+      "người dùng nhận Kháng Cự I",
+      "vĩnh viễn và thêm 25% máu."
+     ],
      "enchants": [],
      "attrs": [
       "Knockback Resistance: 0.1",
       "Armor Toughness: 2.5",
       "Armor: 5.5"
+     ],
+     "attrs_vi": [
+      "Kháng Đẩy Lùi: 0.1",
+      "Độ Bền Giáp: 2.5",
+      "Giáp: 5.5"
      ],
      "ref_id": "mt:chests/default/refined_leggings",
      "variants": 18,
@@ -5506,6 +6098,10 @@ const MINE_TREASURE_DATA = {
         "Woah! Normie Bread? Gives one",
         "extra hunger bar? Awesome!"
        ],
+       "lore_vi": [
+        "Ồ! Bánh mì Normie? Cho thêm một",
+        "thanh đói? Tuyệt vời!"
+       ],
        "enchants": [],
        "attrs": [],
        "pct": 5.88,
@@ -5523,6 +6119,11 @@ const MINE_TREASURE_DATA = {
         "Right click to increase",
         "treasure spawning for",
         "30 seconds"
+       ],
+       "lore_vi": [
+        "Chuột phải để tăng",
+        "tỉ lệ sinh kho báu trong",
+        "30 giây"
        ],
        "enchants": [],
        "attrs": [],
@@ -5597,6 +6198,9 @@ const MINE_TREASURE_DATA = {
        "lore": [],
        "enchants": [
         "Random Enchant (Lv 12)"
+       ],
+       "enchants_vi": [
+        "Phù Phép Ngẫu Nhiên (Cấp 12)"
        ],
        "attrs": [],
        "pct": 8.82,
@@ -5712,6 +6316,9 @@ const MINE_TREASURE_DATA = {
        "enchants": [
         "Random Enchant (Lv 12)"
        ],
+       "enchants_vi": [
+        "Phù Phép Ngẫu Nhiên (Cấp 12)"
+       ],
        "attrs": [],
        "pct": 5.88,
        "icon": "assets/icons/mc/leather_helmet.png"
@@ -5727,6 +6334,9 @@ const MINE_TREASURE_DATA = {
        "lore": [],
        "enchants": [
         "Random Enchant (Lv 12)"
+       ],
+       "enchants_vi": [
+        "Phù Phép Ngẫu Nhiên (Cấp 12)"
        ],
        "attrs": [],
        "pct": 5.88,
@@ -5744,6 +6354,9 @@ const MINE_TREASURE_DATA = {
        "enchants": [
         "Random Enchant (Lv 8)"
        ],
+       "enchants_vi": [
+        "Phù Phép Ngẫu Nhiên (Cấp 8)"
+       ],
        "attrs": [],
        "pct": 5.88,
        "icon": "assets/icons/mc/leather_leggings.png"
@@ -5760,6 +6373,9 @@ const MINE_TREASURE_DATA = {
        "enchants": [
         "Random Enchant (Lv 12)"
        ],
+       "enchants_vi": [
+        "Phù Phép Ngẫu Nhiên (Cấp 12)"
+       ],
        "attrs": [],
        "pct": 5.88,
        "icon": "assets/icons/mc/leather_boots.png"
@@ -5775,6 +6391,9 @@ const MINE_TREASURE_DATA = {
        "lore": [],
        "enchants": [
         "Stored: Unbreaking 2"
+       ],
+       "enchants_vi": [
+        "Lưu Trữ: Unbreaking 2"
        ],
        "attrs": [],
        "pct": 2.94,
@@ -5797,6 +6416,9 @@ const MINE_TREASURE_DATA = {
        "lore": [
         "Hint: use this on a spawner."
        ],
+       "lore_vi": [
+        "Gợi ý: dùng vật này lên bệ triệu hồi."
+       ],
        "enchants": [],
        "attrs": [],
        "pct": 9.09,
@@ -5814,6 +6436,11 @@ const MINE_TREASURE_DATA = {
         "Right click to increase",
         "treasure spawning for",
         "2 minutes"
+       ],
+       "lore_vi": [
+        "Chuột phải để tăng",
+        "tỉ lệ sinh kho báu trong",
+        "2 phút"
        ],
        "enchants": [],
        "attrs": [],
@@ -5959,6 +6586,9 @@ const MINE_TREASURE_DATA = {
        "enchants": [
         "Random Enchant (Lv 22)"
        ],
+       "enchants_vi": [
+        "Phù Phép Ngẫu Nhiên (Cấp 22)"
+       ],
        "attrs": [],
        "pct": 3.03,
        "icon": "assets/icons/mc/iron_helmet.png"
@@ -5974,6 +6604,9 @@ const MINE_TREASURE_DATA = {
        "lore": [],
        "enchants": [
         "Random Enchant (Lv 22)"
+       ],
+       "enchants_vi": [
+        "Phù Phép Ngẫu Nhiên (Cấp 22)"
        ],
        "attrs": [],
        "pct": 3.03,
@@ -5991,6 +6624,9 @@ const MINE_TREASURE_DATA = {
        "enchants": [
         "Random Enchant (Lv 22)"
        ],
+       "enchants_vi": [
+        "Phù Phép Ngẫu Nhiên (Cấp 22)"
+       ],
        "attrs": [],
        "pct": 3.03,
        "icon": "assets/icons/mc/iron_leggings.png"
@@ -6006,6 +6642,9 @@ const MINE_TREASURE_DATA = {
        "lore": [],
        "enchants": [
         "Random Enchant (Lv 22)"
+       ],
+       "enchants_vi": [
+        "Phù Phép Ngẫu Nhiên (Cấp 22)"
        ],
        "attrs": [],
        "pct": 3.03,
@@ -6023,6 +6662,9 @@ const MINE_TREASURE_DATA = {
        "enchants": [
         "Random Enchant (Lv 22)"
        ],
+       "enchants_vi": [
+        "Phù Phép Ngẫu Nhiên (Cấp 22)"
+       ],
        "attrs": [],
        "pct": 3.03,
        "icon": "assets/icons/mc/iron_axe.png"
@@ -6039,6 +6681,9 @@ const MINE_TREASURE_DATA = {
        "enchants": [
         "Random Enchant (Lv 22)"
        ],
+       "enchants_vi": [
+        "Phù Phép Ngẫu Nhiên (Cấp 22)"
+       ],
        "attrs": [],
        "pct": 3.03,
        "icon": "assets/icons/mc/iron_pickaxe.png"
@@ -6054,6 +6699,9 @@ const MINE_TREASURE_DATA = {
        "lore": [],
        "enchants": [
         "Random Enchant (Lv 30)"
+       ],
+       "enchants_vi": [
+        "Phù Phép Ngẫu Nhiên (Cấp 30)"
        ],
        "attrs": [],
        "pct": 3.03,
@@ -6078,6 +6726,11 @@ const MINE_TREASURE_DATA = {
         "treasure spawning for",
         "5 minutes"
        ],
+       "lore_vi": [
+        "Chuột phải để tăng",
+        "tỉ lệ sinh kho báu trong",
+        "5 phút"
+       ],
        "enchants": [],
        "attrs": [],
        "ref_id": "mt:charms/epic",
@@ -6096,6 +6749,11 @@ const MINE_TREASURE_DATA = {
         "Right click on a block to put a",
         "ticking time bomb detonating in",
         "5 seconds after placement."
+       ],
+       "lore_vi": [
+        "Chuột phải vào khối để đặt",
+        "bom hẹn giờ phát nổ sau",
+        "5 giây kể từ khi đặt."
        ],
        "enchants": [],
        "attrs": [],
@@ -6170,6 +6828,9 @@ const MINE_TREASURE_DATA = {
        "lore": [],
        "enchants": [
         "Random Enchant (Lv 50)"
+       ],
+       "enchants_vi": [
+        "Phù Phép Ngẫu Nhiên (Cấp 50)"
        ],
        "attrs": [],
        "pct": 9.68,
@@ -6257,6 +6918,9 @@ const MINE_TREASURE_DATA = {
        "enchants": [
         "Random Enchant (Lv 50)"
        ],
+       "enchants_vi": [
+        "Phù Phép Ngẫu Nhiên (Cấp 50)"
+       ],
        "attrs": [],
        "pct": 3.23,
        "icon": "assets/icons/mc/diamond_shovel.png"
@@ -6272,6 +6936,9 @@ const MINE_TREASURE_DATA = {
        "lore": [],
        "enchants": [
         "Random Enchant (Lv 50)"
+       ],
+       "enchants_vi": [
+        "Phù Phép Ngẫu Nhiên (Cấp 50)"
        ],
        "attrs": [],
        "pct": 3.23,
@@ -6289,6 +6956,9 @@ const MINE_TREASURE_DATA = {
        "enchants": [
         "Random Enchant (Lv 50)"
        ],
+       "enchants_vi": [
+        "Phù Phép Ngẫu Nhiên (Cấp 50)"
+       ],
        "attrs": [],
        "pct": 3.23,
        "icon": "assets/icons/mc/diamond_axe.png"
@@ -6304,6 +6974,9 @@ const MINE_TREASURE_DATA = {
        "lore": [],
        "enchants": [
         "Random Enchant (Lv 30)"
+       ],
+       "enchants_vi": [
+        "Phù Phép Ngẫu Nhiên (Cấp 30)"
        ],
        "attrs": [],
        "pct": 3.23,
@@ -6321,6 +6994,9 @@ const MINE_TREASURE_DATA = {
        "enchants": [
         "Random Enchant (Lv 30)"
        ],
+       "enchants_vi": [
+        "Phù Phép Ngẫu Nhiên (Cấp 30)"
+       ],
        "attrs": [],
        "pct": 3.23,
        "icon": "assets/icons/mc/diamond_chestplate.png"
@@ -6337,6 +7013,9 @@ const MINE_TREASURE_DATA = {
        "enchants": [
         "Random Enchant (Lv 30)"
        ],
+       "enchants_vi": [
+        "Phù Phép Ngẫu Nhiên (Cấp 30)"
+       ],
        "attrs": [],
        "pct": 3.23,
        "icon": "assets/icons/mc/diamond_leggings.png"
@@ -6352,6 +7031,9 @@ const MINE_TREASURE_DATA = {
        "lore": [],
        "enchants": [
         "Random Enchant (Lv 30)"
+       ],
+       "enchants_vi": [
+        "Phù Phép Ngẫu Nhiên (Cấp 30)"
        ],
        "attrs": [],
        "pct": 3.23,
@@ -6391,11 +7073,22 @@ const MINE_TREASURE_DATA = {
         "Armor is worn, the user gains permanent",
         "Resistance I and 25% more health."
        ],
+       "lore_vi": [
+        "Kỹ năng:",
+        "Khi mặc đủ bộ Giáp Refined Netherite,",
+        "người dùng nhận Kháng Cự I",
+        "vĩnh viễn và thêm 25% máu."
+       ],
        "enchants": [],
        "attrs": [
         "Knockback Resistance: 0.1",
         "Armor Toughness: 2.5",
         "Armor: 2.5"
+       ],
+       "attrs_vi": [
+        "Kháng Đẩy Lùi: 0.1",
+        "Độ Bền Giáp: 2.5",
+        "Giáp: 2.5"
        ],
        "ref_id": "mt:chests/default/refined_helmet",
        "is_exclusive": true,
@@ -6416,11 +7109,22 @@ const MINE_TREASURE_DATA = {
         "Armor is worn, the user gains permanent",
         "Resistance I and 25% more health."
        ],
+       "lore_vi": [
+        "Kỹ năng:",
+        "Khi mặc đủ bộ Giáp Refined Netherite,",
+        "người dùng nhận Kháng Cự I",
+        "vĩnh viễn và thêm 25% máu."
+       ],
        "enchants": [],
        "attrs": [
         "Knockback Resistance: 0.1",
         "Armor Toughness: 2.5",
         "Armor: 7.5"
+       ],
+       "attrs_vi": [
+        "Kháng Đẩy Lùi: 0.1",
+        "Độ Bền Giáp: 2.5",
+        "Giáp: 7.5"
        ],
        "ref_id": "mt:chests/default/refined_chestplate",
        "is_exclusive": true,
@@ -6441,11 +7145,22 @@ const MINE_TREASURE_DATA = {
         "Armor is worn, the user gains permanent",
         "Resistance I and 25% more health."
        ],
+       "lore_vi": [
+        "Kỹ năng:",
+        "Khi mặc đủ bộ Giáp Refined Netherite,",
+        "người dùng nhận Kháng Cự I",
+        "vĩnh viễn và thêm 25% máu."
+       ],
        "enchants": [],
        "attrs": [
         "Knockback Resistance: 0.1",
         "Armor Toughness: 2.5",
         "Armor: 5.5"
+       ],
+       "attrs_vi": [
+        "Kháng Đẩy Lùi: 0.1",
+        "Độ Bền Giáp: 2.5",
+        "Giáp: 5.5"
        ],
        "ref_id": "mt:chests/default/refined_leggings",
        "is_exclusive": true,
@@ -6466,11 +7181,22 @@ const MINE_TREASURE_DATA = {
         "Armor is worn, the user gains permanent",
         "Resistance I and 25% more health."
        ],
+       "lore_vi": [
+        "Kỹ năng:",
+        "Khi mặc đủ bộ Giáp Refined Netherite,",
+        "người dùng nhận Kháng Cự I",
+        "vĩnh viễn và thêm 25% máu."
+       ],
        "enchants": [],
        "attrs": [
         "Knockback Resistance: 0.1",
         "Armor Toughness: 2.5",
         "Armor: 2.5"
+       ],
+       "attrs_vi": [
+        "Kháng Đẩy Lùi: 0.1",
+        "Độ Bền Giáp: 2.5",
+        "Giáp: 2.5"
        ],
        "ref_id": "mt:chests/default/refined_boots",
        "is_exclusive": true,
@@ -6490,6 +7216,11 @@ const MINE_TREASURE_DATA = {
         "treasure spawning for",
         "10 minutes"
        ],
+       "lore_vi": [
+        "Chuột phải để tăng",
+        "tỉ lệ sinh kho báu trong",
+        "10 phút"
+       ],
        "enchants": [],
        "attrs": [],
        "ref_id": "mt:charms/legendary",
@@ -6508,6 +7239,11 @@ const MINE_TREASURE_DATA = {
         "Right click on a block to put a",
         "ticking time bomb detonating in",
         "5 seconds after placement."
+       ],
+       "lore_vi": [
+        "Chuột phải vào khối để đặt",
+        "bom hẹn giờ phát nổ sau",
+        "5 giây kể từ khi đặt."
        ],
        "enchants": [],
        "attrs": [],
@@ -6625,6 +7361,9 @@ const MINE_TREASURE_DATA = {
        "enchants": [
         "Random Enchant (Lv 30)"
        ],
+       "enchants_vi": [
+        "Phù Phép Ngẫu Nhiên (Cấp 30)"
+       ],
        "attrs": [],
        "pct": 3.85,
        "icon": "assets/icons/mc/diamond_helmet.png"
@@ -6640,6 +7379,9 @@ const MINE_TREASURE_DATA = {
        "lore": [],
        "enchants": [
         "Random Enchant (Lv 30)"
+       ],
+       "enchants_vi": [
+        "Phù Phép Ngẫu Nhiên (Cấp 30)"
        ],
        "attrs": [],
        "pct": 3.85,
@@ -6657,6 +7399,9 @@ const MINE_TREASURE_DATA = {
        "enchants": [
         "Random Enchant (Lv 30)"
        ],
+       "enchants_vi": [
+        "Phù Phép Ngẫu Nhiên (Cấp 30)"
+       ],
        "attrs": [],
        "pct": 3.85,
        "icon": "assets/icons/mc/diamond_leggings.png"
@@ -6672,6 +7417,9 @@ const MINE_TREASURE_DATA = {
        "lore": [],
        "enchants": [
         "Random Enchant (Lv 30)"
+       ],
+       "enchants_vi": [
+        "Phù Phép Ngẫu Nhiên (Cấp 30)"
        ],
        "attrs": [],
        "pct": 3.85,
@@ -6709,12 +7457,28 @@ const MINE_TREASURE_DATA = {
       "8 Attack Damage",
       "1.75 Attack Speed"
      ],
+     "lore_vi": [
+      "Kỹ năng:",
+      "Sau đòn đánh đầu lên kẻ địch, sát thương",
+      "tăng gấp đôi trong 3 giây với",
+      "hồi chiêu 30 giây.",
+      "Khi cầm trên tay chính:",
+      "8 Sát thương tấn công",
+      "1.75 Tốc độ đánh"
+     ],
      "enchants": [
+      "Assassin Blade 1"
+     ],
+     "enchants_vi": [
       "Assassin Blade 1"
      ],
      "attrs": [
       "Attack Speed: -2.1",
       "Attack Damage: 7"
+     ],
+     "attrs_vi": [
+      "Tốc Độ Tấn Công: -2.1",
+      "Sát Thương Tấn Công: 7"
      ],
      "ref_id": "mt:chests/desert/assassin_sword",
      "variants": 24,
@@ -6734,7 +7498,16 @@ const MINE_TREASURE_DATA = {
       "20% when under 5 hearts and",
       "40% when under 2.5 hearts."
      ],
+     "lore_vi": [
+      "Kỹ năng:",
+      "Tăng sát thương tấn công thêm",
+      "20% khi dưới 5 trái tim và",
+      "40% khi dưới 2.5 trái tim."
+     ],
      "enchants": [
+      "Desert Chestplate 1"
+     ],
+     "enchants_vi": [
       "Desert Chestplate 1"
      ],
      "attrs": [
@@ -6742,6 +7515,12 @@ const MINE_TREASURE_DATA = {
       "Attack Damage: 0.025",
       "Armor Toughness: 3",
       "Armor: 8"
+     ],
+     "attrs_vi": [
+      "Kháng Đẩy Lùi: 0.1",
+      "Sát Thương Tấn Công: 0.025",
+      "Độ Bền Giáp: 3",
+      "Giáp: 8"
      ],
      "ref_id": "mt:chests/desert/desert_chestplate",
      "variants": 29,
@@ -6758,6 +7537,9 @@ const MINE_TREASURE_DATA = {
      "lore": [],
      "enchants": [
       "Random Enchantment"
+     ],
+     "enchants_vi": [
+      "Phù Phép Ngẫu Nhiên"
      ],
      "attrs": [],
      "ref_id": "mt:chests/desert/desert_pyramid",
@@ -6782,6 +7564,11 @@ const MINE_TREASURE_DATA = {
         "Right click to increase",
         "treasure spawning for",
         "30 seconds"
+       ],
+       "lore_vi": [
+        "Chuột phải để tăng",
+        "tỉ lệ sinh kho báu trong",
+        "30 giây"
        ],
        "enchants": [],
        "attrs": [],
@@ -7263,6 +8050,9 @@ const MINE_TREASURE_DATA = {
        "enchants": [
         "Random Enchant (Lv 6)"
        ],
+       "enchants_vi": [
+        "Phù Phép Ngẫu Nhiên (Cấp 6)"
+       ],
        "attrs": [],
        "pct": 1.16,
        "icon": "assets/icons/mc/book.png"
@@ -7278,6 +8068,9 @@ const MINE_TREASURE_DATA = {
        "lore": [],
        "enchants": [
         "Random Enchant (Lv 16)"
+       ],
+       "enchants_vi": [
+        "Phù Phép Ngẫu Nhiên (Cấp 16)"
        ],
        "attrs": [],
        "pct": 1.16,
@@ -7318,6 +8111,11 @@ const MINE_TREASURE_DATA = {
         "treasure spawning for",
         "2 minutes"
        ],
+       "lore_vi": [
+        "Chuột phải để tăng",
+        "tỉ lệ sinh kho báu trong",
+        "2 phút"
+       ],
        "enchants": [],
        "attrs": [],
        "ref_id": "mt:charms/rare",
@@ -7335,6 +8133,10 @@ const MINE_TREASURE_DATA = {
        "lore": [
         "This does not seem so holy,",
         "perhaps I should eat it?"
+       ],
+       "lore_vi": [
+        "Thứ này trông chẳng thiêng liêng lắm,",
+        "có lẽ ta nên ăn nó?"
        ],
        "enchants": [],
        "attrs": [],
@@ -7647,6 +8449,9 @@ const MINE_TREASURE_DATA = {
        "enchants": [
         "Random Enchant (Lv 30)"
        ],
+       "enchants_vi": [
+        "Phù Phép Ngẫu Nhiên (Cấp 30)"
+       ],
        "attrs": [],
        "pct": 1.75,
        "icon": "assets/icons/mc/book.png"
@@ -7672,6 +8477,13 @@ const MINE_TREASURE_DATA = {
         "increased by 20% and movement is",
         "increased by 10% for 10 seconds."
        ],
+       "lore_vi": [
+        "RUNE",
+        "Kỹ năng:",
+        "Khi kích hoạt, sát thương tấn công",
+        "tăng 20% và tốc độ di chuyển",
+        "tăng 10% trong 10 giây."
+       ],
        "enchants": [],
        "attrs": [],
        "ref_id": "mt:runes/assassin_instinct",
@@ -7690,6 +8502,10 @@ const MINE_TREASURE_DATA = {
         "Contains the Desert",
         "Temple loot table."
        ],
+       "lore_vi": [
+        "Chứa bảng vật phẩm",
+        "của Đền Sa Mạc."
+       ],
        "enchants": [],
        "attrs": [],
        "pct": 3.7,
@@ -7707,9 +8523,16 @@ const MINE_TREASURE_DATA = {
         "Activation gives Strength IV",
         "and blindings all enemies"
        ],
+       "lore_vi": [
+        "Khi kích hoạt ban Sức Mạnh IV",
+        "và làm mù mọi kẻ địch"
+       ],
        "enchants": [],
        "attrs": [
         "Attack Damage: 0.05"
+       ],
+       "attrs_vi": [
+        "Sát Thương Tấn Công: 0.05"
        ],
        "ref_id": "mt:totems/assassin",
        "pct": 3.7,
@@ -7727,6 +8550,11 @@ const MINE_TREASURE_DATA = {
         "Right click to increase",
         "treasure spawning for",
         "5 minutes"
+       ],
+       "lore_vi": [
+        "Chuột phải để tăng",
+        "tỉ lệ sinh kho báu trong",
+        "5 phút"
        ],
        "enchants": [],
        "attrs": [],
@@ -7802,6 +8630,9 @@ const MINE_TREASURE_DATA = {
        "enchants": [
         "Random Enchant (Lv 50)"
        ],
+       "enchants_vi": [
+        "Phù Phép Ngẫu Nhiên (Cấp 50)"
+       ],
        "attrs": [],
        "pct": 11.11,
        "icon": "assets/icons/mc/book.png"
@@ -7874,6 +8705,9 @@ const MINE_TREASURE_DATA = {
        "enchants": [
         "Random Enchant (Lv 50)"
        ],
+       "enchants_vi": [
+        "Phù Phép Ngẫu Nhiên (Cấp 50)"
+       ],
        "attrs": [],
        "pct": 3.7,
        "icon": "assets/icons/mc/golden_boots.png"
@@ -7889,6 +8723,9 @@ const MINE_TREASURE_DATA = {
        "lore": [],
        "enchants": [
         "Random Enchant (Lv 50)"
+       ],
+       "enchants_vi": [
+        "Phù Phép Ngẫu Nhiên (Cấp 50)"
        ],
        "attrs": [],
        "pct": 3.7,
@@ -7906,6 +8743,9 @@ const MINE_TREASURE_DATA = {
        "enchants": [
         "Random Enchant (Lv 50)"
        ],
+       "enchants_vi": [
+        "Phù Phép Ngẫu Nhiên (Cấp 50)"
+       ],
        "attrs": [],
        "pct": 3.7,
        "icon": "assets/icons/mc/golden_chestplate.png"
@@ -7921,6 +8761,9 @@ const MINE_TREASURE_DATA = {
        "lore": [],
        "enchants": [
         "Random Enchant (Lv 50)"
+       ],
+       "enchants_vi": [
+        "Phù Phép Ngẫu Nhiên (Cấp 50)"
        ],
        "attrs": [],
        "pct": 3.7,
@@ -7949,12 +8792,28 @@ const MINE_TREASURE_DATA = {
         "8 Attack Damage",
         "1.75 Attack Speed"
        ],
+       "lore_vi": [
+        "Kỹ năng:",
+        "Sau đòn đánh đầu lên kẻ địch, sát thương",
+        "tăng gấp đôi trong 3 giây với",
+        "hồi chiêu 30 giây.",
+        "Khi cầm trên tay chính:",
+        "8 Sát thương tấn công",
+        "1.75 Tốc độ đánh"
+       ],
        "enchants": [
+        "Assassin Blade 1"
+       ],
+       "enchants_vi": [
         "Assassin Blade 1"
        ],
        "attrs": [
         "Attack Speed: -2.1",
         "Attack Damage: 7"
+       ],
+       "attrs_vi": [
+        "Tốc Độ Tấn Công: -2.1",
+        "Sát Thương Tấn Công: 7"
        ],
        "ref_id": "mt:chests/desert/assassin_sword",
        "is_exclusive": true,
@@ -7975,7 +8834,16 @@ const MINE_TREASURE_DATA = {
         "20% when under 5 hearts and",
         "40% when under 2.5 hearts."
        ],
+       "lore_vi": [
+        "Kỹ năng:",
+        "Tăng sát thương tấn công thêm",
+        "20% khi dưới 5 trái tim và",
+        "40% khi dưới 2.5 trái tim."
+       ],
        "enchants": [
+        "Desert Chestplate 1"
+       ],
+       "enchants_vi": [
         "Desert Chestplate 1"
        ],
        "attrs": [
@@ -7983,6 +8851,12 @@ const MINE_TREASURE_DATA = {
         "Attack Damage: 0.025",
         "Armor Toughness: 3",
         "Armor: 8"
+       ],
+       "attrs_vi": [
+        "Kháng Đẩy Lùi: 0.1",
+        "Sát Thương Tấn Công: 0.025",
+        "Độ Bền Giáp: 3",
+        "Giáp: 8"
        ],
        "ref_id": "mt:chests/desert/desert_chestplate",
        "is_exclusive": true,
@@ -8001,6 +8875,11 @@ const MINE_TREASURE_DATA = {
         "Right click to increase",
         "treasure spawning for",
         "10 minutes"
+       ],
+       "lore_vi": [
+        "Chuột phải để tăng",
+        "tỉ lệ sinh kho báu trong",
+        "10 phút"
        ],
        "enchants": [],
        "attrs": [],
@@ -8023,6 +8902,13 @@ const MINE_TREASURE_DATA = {
         "increased by 20% and movement is",
         "increased by 10% for 10 seconds."
        ],
+       "lore_vi": [
+        "RUNE",
+        "Kỹ năng:",
+        "Khi kích hoạt, sát thương tấn công",
+        "tăng 20% và tốc độ di chuyển",
+        "tăng 10% trong 10 giây."
+       ],
        "enchants": [],
        "attrs": [],
        "pct": 7.41,
@@ -8040,9 +8926,16 @@ const MINE_TREASURE_DATA = {
         "Activation gives Strength IV",
         "and blindings all enemies"
        ],
+       "lore_vi": [
+        "Khi kích hoạt ban Sức Mạnh IV",
+        "và làm mù mọi kẻ địch"
+       ],
        "enchants": [],
        "attrs": [
         "Attack Damage: 0.05"
+       ],
+       "attrs_vi": [
+        "Sát Thương Tấn Công: 0.05"
        ],
        "ref_id": "mt:totems/assassin",
        "pct": 3.7,
@@ -8130,6 +9023,9 @@ const MINE_TREASURE_DATA = {
        "enchants": [
         "Random Enchant (Lv 50)"
        ],
+       "enchants_vi": [
+        "Phù Phép Ngẫu Nhiên (Cấp 50)"
+       ],
        "attrs": [],
        "pct": 7.41,
        "icon": "assets/icons/mc/golden_boots.png"
@@ -8145,6 +9041,9 @@ const MINE_TREASURE_DATA = {
        "lore": [],
        "enchants": [
         "Random Enchant (Lv 50)"
+       ],
+       "enchants_vi": [
+        "Phù Phép Ngẫu Nhiên (Cấp 50)"
        ],
        "attrs": [],
        "pct": 7.41,
@@ -8162,6 +9061,9 @@ const MINE_TREASURE_DATA = {
        "enchants": [
         "Random Enchant (Lv 50)"
        ],
+       "enchants_vi": [
+        "Phù Phép Ngẫu Nhiên (Cấp 50)"
+       ],
        "attrs": [],
        "pct": 7.41,
        "icon": "assets/icons/mc/golden_chestplate.png"
@@ -8177,6 +9079,9 @@ const MINE_TREASURE_DATA = {
        "lore": [],
        "enchants": [
         "Random Enchant (Lv 50)"
+       ],
+       "enchants_vi": [
+        "Phù Phép Ngẫu Nhiên (Cấp 50)"
        ],
        "attrs": [],
        "pct": 7.41,
@@ -8237,12 +9142,24 @@ const MINE_TREASURE_DATA = {
       "50% increased Attack Speed",
       "to grounded targets."
      ],
+     "lore_vi": [
+      "Kỹ năng:",
+      "Tăng 50% Tốc độ đánh",
+      "lên mục tiêu đứng dưới đất."
+     ],
      "enchants": [
+      "Dripstone Helmet 1"
+     ],
+     "enchants_vi": [
       "Dripstone Helmet 1"
      ],
      "attrs": [
       "Armor: 2.5",
       "Armor Toughness: 2.5"
+     ],
+     "attrs_vi": [
+      "Giáp: 2.5",
+      "Độ Bền Giáp: 2.5"
      ],
      "ref_id": "mt:chests/dripstone/dripstone_helmet",
      "variants": 37,
@@ -8266,6 +9183,11 @@ const MINE_TREASURE_DATA = {
         "Right click to increase",
         "treasure spawning for",
         "30 seconds"
+       ],
+       "lore_vi": [
+        "Chuột phải để tăng",
+        "tỉ lệ sinh kho báu trong",
+        "30 giây"
        ],
        "enchants": [],
        "attrs": [],
@@ -8411,6 +9333,9 @@ const MINE_TREASURE_DATA = {
        "enchants": [
         "Random Enchant (Lv 16)"
        ],
+       "enchants_vi": [
+        "Phù Phép Ngẫu Nhiên (Cấp 16)"
+       ],
        "attrs": [],
        "pct": 5.26,
        "icon": "assets/icons/mc/iron_shovel.png"
@@ -8469,6 +9394,9 @@ const MINE_TREASURE_DATA = {
        "enchants": [
         "Random Enchant (Lv 16)"
        ],
+       "enchants_vi": [
+        "Phù Phép Ngẫu Nhiên (Cấp 16)"
+       ],
        "attrs": [],
        "pct": 5.0,
        "icon": "assets/icons/mc/iron_sword.png"
@@ -8499,6 +9427,9 @@ const MINE_TREASURE_DATA = {
        "enchants": [
         "Random Enchant (Lv 16)"
        ],
+       "enchants_vi": [
+        "Phù Phép Ngẫu Nhiên (Cấp 16)"
+       ],
        "attrs": [],
        "pct": 2.63,
        "icon": "assets/icons/mc/iron_chestplate.png"
@@ -8514,6 +9445,9 @@ const MINE_TREASURE_DATA = {
        "lore": [],
        "enchants": [
         "Random Enchant (Lv 16)"
+       ],
+       "enchants_vi": [
+        "Phù Phép Ngẫu Nhiên (Cấp 16)"
        ],
        "attrs": [],
        "pct": 2.63,
@@ -8587,6 +9521,9 @@ const MINE_TREASURE_DATA = {
        "enchants": [
         "Random Enchant (Lv 6)"
        ],
+       "enchants_vi": [
+        "Phù Phép Ngẫu Nhiên (Cấp 6)"
+       ],
        "attrs": [],
        "pct": 2.63,
        "icon": "assets/icons/mc/book.png"
@@ -8602,6 +9539,9 @@ const MINE_TREASURE_DATA = {
        "lore": [],
        "enchants": [
         "Random Enchant (Lv 16)"
+       ],
+       "enchants_vi": [
+        "Phù Phép Ngẫu Nhiên (Cấp 16)"
        ],
        "attrs": [],
        "pct": 2.63,
@@ -8625,6 +9565,11 @@ const MINE_TREASURE_DATA = {
         "Right click to increase",
         "treasure spawning for",
         "2 minutes"
+       ],
+       "lore_vi": [
+        "Chuột phải để tăng",
+        "tỉ lệ sinh kho báu trong",
+        "2 phút"
        ],
        "enchants": [],
        "attrs": [],
@@ -8826,6 +9771,9 @@ const MINE_TREASURE_DATA = {
        "enchants": [
         "Random Enchant (Lv 22)"
        ],
+       "enchants_vi": [
+        "Phù Phép Ngẫu Nhiên (Cấp 22)"
+       ],
        "attrs": [],
        "pct": 2.7,
        "icon": "assets/icons/mc/copper_helmet.png"
@@ -8841,6 +9789,9 @@ const MINE_TREASURE_DATA = {
        "lore": [],
        "enchants": [
         "Random Enchant (Lv 22)"
+       ],
+       "enchants_vi": [
+        "Phù Phép Ngẫu Nhiên (Cấp 22)"
        ],
        "attrs": [],
        "pct": 2.7,
@@ -8858,6 +9809,9 @@ const MINE_TREASURE_DATA = {
        "enchants": [
         "Random Enchant (Lv 22)"
        ],
+       "enchants_vi": [
+        "Phù Phép Ngẫu Nhiên (Cấp 22)"
+       ],
        "attrs": [],
        "pct": 2.7,
        "icon": "assets/icons/mc/copper_leggings.png"
@@ -8873,6 +9827,9 @@ const MINE_TREASURE_DATA = {
        "lore": [],
        "enchants": [
         "Random Enchant (Lv 22)"
+       ],
+       "enchants_vi": [
+        "Phù Phép Ngẫu Nhiên (Cấp 22)"
        ],
        "attrs": [],
        "pct": 2.7,
@@ -8890,6 +9847,9 @@ const MINE_TREASURE_DATA = {
        "enchants": [
         "Random Enchant (Lv 22)"
        ],
+       "enchants_vi": [
+        "Phù Phép Ngẫu Nhiên (Cấp 22)"
+       ],
        "attrs": [],
        "pct": 2.7,
        "icon": "assets/icons/mc/copper_sword.png"
@@ -8906,6 +9866,9 @@ const MINE_TREASURE_DATA = {
        "enchants": [
         "Random Enchant (Lv 22)"
        ],
+       "enchants_vi": [
+        "Phù Phép Ngẫu Nhiên (Cấp 22)"
+       ],
        "attrs": [],
        "pct": 2.7,
        "icon": "assets/icons/mc/copper_shovel.png"
@@ -8921,6 +9884,9 @@ const MINE_TREASURE_DATA = {
        "lore": [],
        "enchants": [
         "Random Enchant (Lv 30)"
+       ],
+       "enchants_vi": [
+        "Phù Phép Ngẫu Nhiên (Cấp 30)"
        ],
        "attrs": [],
        "pct": 2.7,
@@ -8944,6 +9910,10 @@ const MINE_TREASURE_DATA = {
         "Damages all enemies on ground in a",
         "10 block radius every 2s, 10 times."
        ],
+       "lore_vi": [
+        "Gây sát thương lên mọi kẻ địch trên mặt đất",
+        "trong bán kính 10 block mỗi 2 giây, 10 lần."
+       ],
        "enchants": [],
        "attrs": [],
        "ref_id": "mt:custom_items/floor_is_spikes",
@@ -8965,6 +9935,13 @@ const MINE_TREASURE_DATA = {
         "15 blocks ahead, increasing in",
         "width per 5th block."
        ],
+       "lore_vi": [
+        "RUNE",
+        "Kỹ năng:",
+        "Khi kích hoạt, Dripstone rơi xuống",
+        "phía trước 15 block, độ rộng",
+        "tăng mỗi 5 block."
+       ],
        "enchants": [],
        "attrs": [],
        "ref_id": "mt:runes/dripstone_rain",
@@ -8981,6 +9958,9 @@ const MINE_TREASURE_DATA = {
        "is_custom": true,
        "lore": [
         "Hint: use this on a spawner."
+       ],
+       "lore_vi": [
+        "Gợi ý: dùng vật này lên bệ triệu hồi."
        ],
        "enchants": [],
        "attrs": [],
@@ -9002,7 +9982,17 @@ const MINE_TREASURE_DATA = {
         "the fall damage into damage in a",
         "small area. One use only."
        ],
+       "lore_vi": [
+        "Kỹ năng:",
+        "Rơi từ độ cao hơn",
+        "10 block sẽ chuyển",
+        "sát thương rơi thành sát thương",
+        "trong một vùng nhỏ. Chỉ dùng một lần."
+       ],
        "enchants": [
+        "Feather Falling 7"
+       ],
+       "enchants_vi": [
         "Feather Falling 7"
        ],
        "attrs": [],
@@ -9022,6 +10012,11 @@ const MINE_TREASURE_DATA = {
         "Right click to increase",
         "treasure spawning for",
         "5 minutes"
+       ],
+       "lore_vi": [
+        "Chuột phải để tăng",
+        "tỉ lệ sinh kho báu trong",
+        "5 phút"
        ],
        "enchants": [],
        "attrs": [],
@@ -9097,6 +10092,9 @@ const MINE_TREASURE_DATA = {
        "enchants": [
         "Random Enchant (Lv 50)"
        ],
+       "enchants_vi": [
+        "Phù Phép Ngẫu Nhiên (Cấp 50)"
+       ],
        "attrs": [],
        "pct": 11.54,
        "icon": "assets/icons/mc/book.png"
@@ -9155,6 +10153,9 @@ const MINE_TREASURE_DATA = {
        "enchants": [
         "Random Enchant (Lv 30)"
        ],
+       "enchants_vi": [
+        "Phù Phép Ngẫu Nhiên (Cấp 30)"
+       ],
        "attrs": [],
        "pct": 3.85,
        "icon": "assets/icons/mc/diamond_chestplate.png"
@@ -9170,6 +10171,9 @@ const MINE_TREASURE_DATA = {
        "lore": [],
        "enchants": [
         "Random Enchant (Lv 30)"
+       ],
+       "enchants_vi": [
+        "Phù Phép Ngẫu Nhiên (Cấp 30)"
        ],
        "attrs": [],
        "pct": 3.85,
@@ -9187,6 +10191,9 @@ const MINE_TREASURE_DATA = {
        "enchants": [
         "Random Enchant (Lv 30)"
        ],
+       "enchants_vi": [
+        "Phù Phép Ngẫu Nhiên (Cấp 30)"
+       ],
        "attrs": [],
        "pct": 3.85,
        "icon": "assets/icons/mc/diamond_sword.png"
@@ -9202,6 +10209,9 @@ const MINE_TREASURE_DATA = {
        "lore": [],
        "enchants": [
         "Random Enchant (Lv 30)"
+       ],
+       "enchants_vi": [
+        "Phù Phép Ngẫu Nhiên (Cấp 30)"
        ],
        "attrs": [],
        "pct": 3.85,
@@ -9240,12 +10250,24 @@ const MINE_TREASURE_DATA = {
         "50% increased Attack Speed",
         "to grounded targets."
        ],
+       "lore_vi": [
+        "Kỹ năng:",
+        "Tăng 50% Tốc độ đánh",
+        "lên mục tiêu đứng dưới đất."
+       ],
        "enchants": [
+        "Dripstone Helmet 1"
+       ],
+       "enchants_vi": [
         "Dripstone Helmet 1"
        ],
        "attrs": [
         "Armor: 2.5",
         "Armor Toughness: 2.5"
+       ],
+       "attrs_vi": [
+        "Giáp: 2.5",
+        "Độ Bền Giáp: 2.5"
        ],
        "ref_id": "mt:chests/dripstone/dripstone_helmet",
        "is_exclusive": true,
@@ -9264,6 +10286,11 @@ const MINE_TREASURE_DATA = {
         "Right click to increase",
         "treasure spawning for",
         "10 minutes"
+       ],
+       "lore_vi": [
+        "Chuột phải để tăng",
+        "tỉ lệ sinh kho báu trong",
+        "10 phút"
        ],
        "enchants": [],
        "attrs": [],
@@ -9286,6 +10313,13 @@ const MINE_TREASURE_DATA = {
         "15 blocks ahead, increasing in",
         "width per 5th block."
        ],
+       "lore_vi": [
+        "RUNE",
+        "Kỹ năng:",
+        "Khi kích hoạt, Dripstone rơi xuống",
+        "phía trước 15 block, độ rộng",
+        "tăng mỗi 5 block."
+       ],
        "enchants": [],
        "attrs": [],
        "ref_id": "mt:runes/dripstone_rain",
@@ -9307,7 +10341,17 @@ const MINE_TREASURE_DATA = {
         "the fall damage into damage in a",
         "small area. One use only."
        ],
+       "lore_vi": [
+        "Kỹ năng:",
+        "Rơi từ độ cao hơn",
+        "10 block sẽ chuyển",
+        "sát thương rơi thành sát thương",
+        "trong một vùng nhỏ. Chỉ dùng một lần."
+       ],
        "enchants": [
+        "Feather Falling 7"
+       ],
+       "enchants_vi": [
         "Feather Falling 7"
        ],
        "attrs": [],
@@ -9326,6 +10370,10 @@ const MINE_TREASURE_DATA = {
        "lore": [
         "Ability:",
         "Insta-mines dirt and other blocks"
+       ],
+       "lore_vi": [
+        "Kỹ năng:",
+        "Đào tức thì đất và các khối khác"
        ],
        "enchants": [],
        "attrs": [],
@@ -9472,11 +10520,23 @@ const MINE_TREASURE_DATA = {
       "1 heart of true damage. While",
       "slowing the enemies as well."
      ],
+     "lore_vi": [
+      "Kỹ năng:",
+      "Khi Ender Pearl ném trúng đất,",
+      "kẻ địch trong vùng 4x4 nhận",
+      "1 trái tim sát thương chuẩn, đồng thời",
+      "bị làm chậm."
+     ],
      "enchants": [],
      "attrs": [
       "Armor: 2.5",
       "Armor Toughness: 2.5",
       "Knockback Resistance: 0.05"
+     ],
+     "attrs_vi": [
+      "Giáp: 2.5",
+      "Độ Bền Giáp: 2.5",
+      "Kháng Đẩy Lùi: 0.05"
      ],
      "ref_id": "mt:chests/end/end_boots",
      "variants": 36,
@@ -9500,6 +10560,10 @@ const MINE_TREASURE_DATA = {
         "A firework rocket used for",
         "traveling great distances."
        ],
+       "lore_vi": [
+        "Pháo hoa dùng để",
+        "bay đi xa."
+       ],
        "enchants": [],
        "attrs": [],
        "ref_id": "mt:custom_items/better_flight_rocket",
@@ -9518,6 +10582,11 @@ const MINE_TREASURE_DATA = {
         "Right click to increase",
         "treasure spawning for",
         "30 seconds"
+       ],
+       "lore_vi": [
+        "Chuột phải để tăng",
+        "tỉ lệ sinh kho báu trong",
+        "30 giây"
        ],
        "enchants": [],
        "attrs": [],
@@ -9663,6 +10732,9 @@ const MINE_TREASURE_DATA = {
        "enchants": [
         "Random Enchant (Lv 6)"
        ],
+       "enchants_vi": [
+        "Phù Phép Ngẫu Nhiên (Cấp 6)"
+       ],
        "attrs": [],
        "pct": 4.76,
        "icon": "assets/icons/mc/book.png"
@@ -9678,6 +10750,9 @@ const MINE_TREASURE_DATA = {
        "lore": [],
        "enchants": [
         "Random Enchant (Lv 16)"
+       ],
+       "enchants_vi": [
+        "Phù Phép Ngẫu Nhiên (Cấp 16)"
        ],
        "attrs": [],
        "pct": 4.76,
@@ -9701,6 +10776,10 @@ const MINE_TREASURE_DATA = {
         "A firework rocket used for",
         "traveling great distances."
        ],
+       "lore_vi": [
+        "Pháo hoa dùng để",
+        "bay đi xa."
+       ],
        "enchants": [],
        "attrs": [],
        "ref_id": "mt:custom_items/better_flight_rocket",
@@ -9719,6 +10798,10 @@ const MINE_TREASURE_DATA = {
         "A firework rocket used for",
         "traveling decent distances."
        ],
+       "lore_vi": [
+        "Pháo hoa dùng để",
+        "bay một quãng khá xa."
+       ],
        "enchants": [],
        "attrs": [],
        "ref_id": "mt:custom_items/flight_5",
@@ -9736,6 +10819,10 @@ const MINE_TREASURE_DATA = {
        "lore": [
         "A firework rocket used for",
         "traveling decent distances."
+       ],
+       "lore_vi": [
+        "Pháo hoa dùng để",
+        "bay một quãng khá xa."
        ],
        "enchants": [],
        "attrs": [],
@@ -9755,6 +10842,11 @@ const MINE_TREASURE_DATA = {
         "Right click to increase",
         "treasure spawning for",
         "2 minutes"
+       ],
+       "lore_vi": [
+        "Chuột phải để tăng",
+        "tỉ lệ sinh kho báu trong",
+        "2 phút"
        ],
        "enchants": [],
        "attrs": [],
@@ -9886,6 +10978,9 @@ const MINE_TREASURE_DATA = {
        "enchants": [
         "Random Enchant (Lv 30)"
        ],
+       "enchants_vi": [
+        "Phù Phép Ngẫu Nhiên (Cấp 30)"
+       ],
        "attrs": [],
        "pct": 4.0,
        "icon": "assets/icons/mc/book.png"
@@ -9907,6 +11002,10 @@ const MINE_TREASURE_DATA = {
        "lore": [
         "A firework rocket used for",
         "traveling great distances."
+       ],
+       "lore_vi": [
+        "Pháo hoa dùng để",
+        "bay đi xa."
        ],
        "enchants": [],
        "attrs": [],
@@ -9930,6 +11029,14 @@ const MINE_TREASURE_DATA = {
         "8 seconds. Ender Pearls are disabled",
         "in a 8x8 area around the user."
        ],
+       "lore_vi": [
+        "RUNE",
+        "Kỹ năng:",
+        "Khi dùng, người chơi không bị đẩy lùi",
+        "và sát thương tăng 10% trong",
+        "8 giây. Ender Pearl bị vô hiệu hóa",
+        "trong vùng 8x8 quanh người dùng."
+       ],
        "enchants": [],
        "attrs": [],
        "ref_id": "mt:runes/endruption",
@@ -9949,9 +11056,17 @@ const MINE_TREASURE_DATA = {
         "increases build reach by",
         "2 blocks."
        ],
+       "lore_vi": [
+        "Đặt vào tay phụ",
+        "tăng tầm xây dựng thêm",
+        "2 block."
+       ],
        "enchants": [],
        "attrs": [
         "Block Interaction Range: 2"
+       ],
+       "attrs_vi": [
+        "Tầm Tương Tác Khối: 2"
        ],
        "pct": 4.76,
        "icon": "assets/icons/mc/golden_carrot.png"
@@ -9983,6 +11098,10 @@ const MINE_TREASURE_DATA = {
         "A firework rocket used for",
         "traveling decent distances."
        ],
+       "lore_vi": [
+        "Pháo hoa dùng để",
+        "bay một quãng khá xa."
+       ],
        "enchants": [],
        "attrs": [],
        "ref_id": "mt:custom_items/flight_5",
@@ -10001,6 +11120,11 @@ const MINE_TREASURE_DATA = {
         "Right click to increase",
         "treasure spawning for",
         "5 minutes"
+       ],
+       "lore_vi": [
+        "Chuột phải để tăng",
+        "tỉ lệ sinh kho báu trong",
+        "5 phút"
        ],
        "enchants": [],
        "attrs": [],
@@ -10062,6 +11186,9 @@ const MINE_TREASURE_DATA = {
        "enchants": [
         "Random Enchant (Lv 50)"
        ],
+       "enchants_vi": [
+        "Phù Phép Ngẫu Nhiên (Cấp 50)"
+       ],
        "attrs": [],
        "pct": 14.29,
        "icon": "assets/icons/mc/book.png"
@@ -10101,11 +11228,23 @@ const MINE_TREASURE_DATA = {
         "1 heart of true damage. While",
         "slowing the enemies as well."
        ],
+       "lore_vi": [
+        "Kỹ năng:",
+        "Khi Ender Pearl ném trúng đất,",
+        "kẻ địch trong vùng 4x4 nhận",
+        "1 trái tim sát thương chuẩn, đồng thời",
+        "bị làm chậm."
+       ],
        "enchants": [],
        "attrs": [
         "Armor: 2.5",
         "Armor Toughness: 2.5",
         "Knockback Resistance: 0.05"
+       ],
+       "attrs_vi": [
+        "Giáp: 2.5",
+        "Độ Bền Giáp: 2.5",
+        "Kháng Đẩy Lùi: 0.05"
        ],
        "ref_id": "mt:chests/end/end_boots",
        "is_exclusive": true,
@@ -10123,6 +11262,10 @@ const MINE_TREASURE_DATA = {
        "lore": [
         "The greatest firework rocket for",
         "traveling, lasts for 1900 blocks."
+       ],
+       "lore_vi": [
+        "Pháo hoa tuyệt nhất để",
+        "bay, kéo dài 1900 block."
        ],
        "enchants": [],
        "attrs": [],
@@ -10145,6 +11288,14 @@ const MINE_TREASURE_DATA = {
         "8 seconds. Ender Pearls are disabled",
         "in a 8x8 area around the user."
        ],
+       "lore_vi": [
+        "RUNE",
+        "Kỹ năng:",
+        "Khi dùng, người chơi không bị đẩy lùi",
+        "và sát thương tăng 10% trong",
+        "8 giây. Ender Pearl bị vô hiệu hóa",
+        "trong vùng 8x8 quanh người dùng."
+       ],
        "enchants": [],
        "attrs": [],
        "ref_id": "mt:runes/endruption",
@@ -10163,6 +11314,11 @@ const MINE_TREASURE_DATA = {
         "Right click to increase",
         "treasure spawning for",
         "10 minutes"
+       ],
+       "lore_vi": [
+        "Chuột phải để tăng",
+        "tỉ lệ sinh kho báu trong",
+        "10 phút"
        ],
        "enchants": [],
        "attrs": [],
@@ -10274,12 +11430,25 @@ const MINE_TREASURE_DATA = {
       "gains 40% increased attack DMG &",
       "immunity to magic, must be sunny."
      ],
+     "lore_vi": [
+      "Kỹ năng:",
+      "Khi tiếp xúc ánh sáng trời, người dùng",
+      "tăng 40% sát thương và",
+      "miễn nhiễm phép, phải có nắng."
+     ],
      "enchants": [
+      "Flower Helmet 1"
+     ],
+     "enchants_vi": [
       "Flower Helmet 1"
      ],
      "attrs": [
       "Armor: 2.5",
       "Armor Toughness: 2.5"
+     ],
+     "attrs_vi": [
+      "Giáp: 2.5",
+      "Độ Bền Giáp: 2.5"
      ],
      "ref_id": "mt:chests/flower/flower_helmet",
      "variants": 37,
@@ -10304,9 +11473,17 @@ const MINE_TREASURE_DATA = {
         "2 Attack Damage",
         "4 Attack Speed"
        ],
+       "lore_vi": [
+        "Khi cầm trên tay chính:",
+        "2 Sát thương tấn công",
+        "4 Tốc độ đánh"
+       ],
        "enchants": [],
        "attrs": [
         "Attack Damage: 2–2"
+       ],
+       "attrs_vi": [
+        "Sát Thương Tấn Công: 2–2"
        ],
        "pct": 2.44,
        "icon": "assets/icons/mc/wooden_hoe.png"
@@ -10323,6 +11500,11 @@ const MINE_TREASURE_DATA = {
         "Right click to increase",
         "treasure spawning for",
         "30 seconds"
+       ],
+       "lore_vi": [
+        "Chuột phải để tăng",
+        "tỉ lệ sinh kho báu trong",
+        "30 giây"
        ],
        "enchants": [],
        "attrs": [],
@@ -10552,6 +11734,9 @@ const MINE_TREASURE_DATA = {
        "enchants": [
         "Random Enchant (Lv 6)"
        ],
+       "enchants_vi": [
+        "Phù Phép Ngẫu Nhiên (Cấp 6)"
+       ],
        "attrs": [],
        "pct": 2.44,
        "icon": "assets/icons/mc/book.png"
@@ -10567,6 +11752,9 @@ const MINE_TREASURE_DATA = {
        "lore": [],
        "enchants": [
         "Random Enchant (Lv 16)"
+       ],
+       "enchants_vi": [
+        "Phù Phép Ngẫu Nhiên (Cấp 16)"
        ],
        "attrs": [],
        "pct": 2.44,
@@ -10632,6 +11820,10 @@ const MINE_TREASURE_DATA = {
         "Gives Instant Health I and",
         "Regeneration II for 10s"
        ],
+       "lore_vi": [
+        "Ban Hồi Máu Tức Thời I và",
+        "Hồi Phục II trong 10 giây"
+       ],
        "enchants": [],
        "attrs": [],
        "ref_id": "mt:custom_items/flower_pie",
@@ -10649,6 +11841,10 @@ const MINE_TREASURE_DATA = {
        "lore": [
         "Heals everyone in a 10 block",
         "radius every 2s, 10 times."
+       ],
+       "lore_vi": [
+        "Hồi máu cho mọi người trong bán kính",
+        "10 block mỗi 2 giây, 10 lần."
        ],
        "enchants": [],
        "attrs": [],
@@ -10669,9 +11865,17 @@ const MINE_TREASURE_DATA = {
         "4 Attack Damage",
         "4 Attack Speed"
        ],
+       "lore_vi": [
+        "Khi cầm trên tay chính:",
+        "4 Sát thương tấn công",
+        "4 Tốc độ đánh"
+       ],
        "enchants": [],
        "attrs": [
         "Attack Damage: 3–3"
+       ],
+       "attrs_vi": [
+        "Sát Thương Tấn Công: 3–3"
        ],
        "pct": 3.12,
        "icon": "assets/icons/mc/stone_hoe.png"
@@ -10688,6 +11892,11 @@ const MINE_TREASURE_DATA = {
         "Right click to increase",
         "treasure spawning for",
         "2 minutes"
+       ],
+       "lore_vi": [
+        "Chuột phải để tăng",
+        "tỉ lệ sinh kho báu trong",
+        "2 phút"
        ],
        "enchants": [],
        "attrs": [],
@@ -10945,6 +12154,9 @@ const MINE_TREASURE_DATA = {
        "enchants": [
         "Stored: Mending 1"
        ],
+       "enchants_vi": [
+        "Lưu Trữ: Mending 1"
+       ],
        "attrs": [],
        "pct": 3.12,
        "icon": "assets/icons/mc/enchanted_book.png"
@@ -10974,6 +12186,9 @@ const MINE_TREASURE_DATA = {
        "lore": [],
        "enchants": [
         "Random Enchant (Lv 30)"
+       ],
+       "enchants_vi": [
+        "Phù Phép Ngẫu Nhiên (Cấp 30)"
        ],
        "attrs": [],
        "pct": 3.12,
@@ -11011,6 +12226,10 @@ const MINE_TREASURE_DATA = {
         "Gives Instant Health I and",
         "Regeneration II for 10s"
        ],
+       "lore_vi": [
+        "Ban Hồi Máu Tức Thời I và",
+        "Hồi Phục II trong 10 giây"
+       ],
        "enchants": [],
        "attrs": [],
        "ref_id": "mt:custom_items/flower_pie",
@@ -11032,6 +12251,13 @@ const MINE_TREASURE_DATA = {
         "user a tiny amount and cleanses",
         "the user of negative status effects."
        ],
+       "lore_vi": [
+        "RUNE",
+        "Kỹ năng:",
+        "Khi kích hoạt, làm no nhẹ và hồi máu",
+        "cho người dùng một lượng nhỏ, đồng thời",
+        "thanh tẩy hiệu ứng tiêu cực."
+       ],
        "enchants": [],
        "attrs": [],
        "ref_id": "mt:runes/heal_purification",
@@ -11051,13 +12277,26 @@ const MINE_TREASURE_DATA = {
         "10 Attack Damage",
         "1 Attack Speed"
        ],
+       "lore_vi": [
+        "Khi cầm trên tay chính:",
+        "10 Sát thương tấn công",
+        "1 Tốc độ đánh"
+       ],
        "enchants": [
         "Random Enchant (Lv 50)"
+       ],
+       "enchants_vi": [
+        "Phù Phép Ngẫu Nhiên (Cấp 50)"
        ],
        "attrs": [
         "Attack Speed: 1–1",
         "Attack Speed: -4",
         "Attack Damage: 9–9"
+       ],
+       "attrs_vi": [
+        "Tốc Độ Tấn Công: 1–1",
+        "Tốc Độ Tấn Công: -4",
+        "Sát Thương Tấn Công: 9–9"
        ],
        "pct": 4.0,
        "icon": "assets/icons/mc/iron_axe.png"
@@ -11075,13 +12314,26 @@ const MINE_TREASURE_DATA = {
         "6 Attack Damage",
         "1.2 Attack Speed"
        ],
+       "lore_vi": [
+        "Khi cầm trên tay chính:",
+        "6 Sát thương tấn công",
+        "1.2 Tốc độ đánh"
+       ],
        "enchants": [
         "Random Enchant (Lv 50)"
+       ],
+       "enchants_vi": [
+        "Phù Phép Ngẫu Nhiên (Cấp 50)"
        ],
        "attrs": [
         "Attack Speed: 1.2–1.2",
         "Attack Speed: -4",
         "Attack Damage: 5–5"
+       ],
+       "attrs_vi": [
+        "Tốc Độ Tấn Công: 1.2–1.2",
+        "Tốc Độ Tấn Công: -4",
+        "Sát Thương Tấn Công: 5–5"
        ],
        "pct": 4.0,
        "icon": "assets/icons/mc/iron_shovel.png"
@@ -11099,11 +12351,22 @@ const MINE_TREASURE_DATA = {
         "4 Attack Damage",
         "4 Attack Speed"
        ],
+       "lore_vi": [
+        "Khi cầm trên tay chính:",
+        "4 Sát thương tấn công",
+        "4 Tốc độ đánh"
+       ],
        "enchants": [
         "Random Enchant (Lv 50)"
        ],
+       "enchants_vi": [
+        "Phù Phép Ngẫu Nhiên (Cấp 50)"
+       ],
        "attrs": [
         "Attack Damage: 3–3"
+       ],
+       "attrs_vi": [
+        "Sát Thương Tấn Công: 3–3"
        ],
        "pct": 4.0,
        "icon": "assets/icons/mc/iron_hoe.png"
@@ -11120,6 +12383,11 @@ const MINE_TREASURE_DATA = {
         "Right click to increase",
         "treasure spawning for",
         "5 minutes"
+       ],
+       "lore_vi": [
+        "Chuột phải để tăng",
+        "tỉ lệ sinh kho báu trong",
+        "5 phút"
        ],
        "enchants": [],
        "attrs": [],
@@ -11195,6 +12463,9 @@ const MINE_TREASURE_DATA = {
        "enchants": [
         "Random Enchant (Lv 50)"
        ],
+       "enchants_vi": [
+        "Phù Phép Ngẫu Nhiên (Cấp 50)"
+       ],
        "attrs": [],
        "pct": 12.0,
        "icon": "assets/icons/mc/book.png"
@@ -11247,12 +12518,25 @@ const MINE_TREASURE_DATA = {
         "gains 40% increased attack DMG &",
         "immunity to magic, must be sunny."
        ],
+       "lore_vi": [
+        "Kỹ năng:",
+        "Khi tiếp xúc ánh sáng trời, người dùng",
+        "tăng 40% sát thương và",
+        "miễn nhiễm phép, phải có nắng."
+       ],
        "enchants": [
+        "Flower Helmet 1"
+       ],
+       "enchants_vi": [
         "Flower Helmet 1"
        ],
        "attrs": [
         "Armor: 2.5",
         "Armor Toughness: 2.5"
+       ],
+       "attrs_vi": [
+        "Giáp: 2.5",
+        "Độ Bền Giáp: 2.5"
        ],
        "ref_id": "mt:chests/flower/flower_helmet",
        "is_exclusive": true,
@@ -11270,6 +12554,10 @@ const MINE_TREASURE_DATA = {
        "lore": [
         "Gives Instant Health I and",
         "Regeneration II for 10s"
+       ],
+       "lore_vi": [
+        "Ban Hồi Máu Tức Thời I và",
+        "Hồi Phục II trong 10 giây"
        ],
        "enchants": [],
        "attrs": [],
@@ -11290,6 +12578,11 @@ const MINE_TREASURE_DATA = {
         "treasure spawning for",
         "10 minutes"
        ],
+       "lore_vi": [
+        "Chuột phải để tăng",
+        "tỉ lệ sinh kho báu trong",
+        "10 phút"
+       ],
        "enchants": [],
        "attrs": [],
        "ref_id": "mt:charms/legendary",
@@ -11307,6 +12600,10 @@ const MINE_TREASURE_DATA = {
        "lore": [
         "This bottle gives 500",
         "experience when consumed."
+       ],
+       "lore_vi": [
+        "Chai này cho 500",
+        "kinh nghiệm khi uống."
        ],
        "enchants": [],
        "attrs": [],
@@ -11329,6 +12626,13 @@ const MINE_TREASURE_DATA = {
         "user a tiny amount and cleanses",
         "the user of negative status effects."
        ],
+       "lore_vi": [
+        "RUNE",
+        "Kỹ năng:",
+        "Khi kích hoạt, làm no nhẹ và hồi máu",
+        "cho người dùng một lượng nhỏ, đồng thời",
+        "thanh tẩy hiệu ứng tiêu cực."
+       ],
        "enchants": [],
        "attrs": [],
        "ref_id": "mt:runes/heal_purification",
@@ -11348,13 +12652,26 @@ const MINE_TREASURE_DATA = {
         "9 Attack Damage",
         "2.6 Attack Speed"
        ],
+       "lore_vi": [
+        "Khi cầm trên tay chính:",
+        "9 Sát thương tấn công",
+        "2.6 Tốc độ đánh"
+       ],
        "enchants": [
         "Random Enchant (Lv 50)"
+       ],
+       "enchants_vi": [
+        "Phù Phép Ngẫu Nhiên (Cấp 50)"
        ],
        "attrs": [
         "Attack Speed: 2.6–2.6",
         "Attack Speed: -4",
         "Attack Damage: 8–8"
+       ],
+       "attrs_vi": [
+        "Tốc Độ Tấn Công: 2.6–2.6",
+        "Tốc Độ Tấn Công: -4",
+        "Sát Thương Tấn Công: 8–8"
        ],
        "pct": 4.35,
        "icon": "assets/icons/mc/diamond_axe.png"
@@ -11372,13 +12689,26 @@ const MINE_TREASURE_DATA = {
         "7 Attack Damage",
         "1.6 Attack Speed"
        ],
+       "lore_vi": [
+        "Khi cầm trên tay chính:",
+        "7 Sát thương tấn công",
+        "1.6 Tốc độ đánh"
+       ],
        "enchants": [
         "Random Enchant (Lv 50)"
+       ],
+       "enchants_vi": [
+        "Phù Phép Ngẫu Nhiên (Cấp 50)"
        ],
        "attrs": [
         "Attack Speed: 1.6–1.6",
         "Attack Speed: -4",
         "Attack Damage: 6–6"
+       ],
+       "attrs_vi": [
+        "Tốc Độ Tấn Công: 1.6–1.6",
+        "Tốc Độ Tấn Công: -4",
+        "Sát Thương Tấn Công: 6–6"
        ],
        "pct": 4.35,
        "icon": "assets/icons/mc/diamond_shovel.png"
@@ -11396,11 +12726,22 @@ const MINE_TREASURE_DATA = {
         "6 Attack Damage",
         "4 Attack Speed"
        ],
+       "lore_vi": [
+        "Khi cầm trên tay chính:",
+        "6 Sát thương tấn công",
+        "4 Tốc độ đánh"
+       ],
        "enchants": [
         "Random Enchant (Lv 50)"
        ],
+       "enchants_vi": [
+        "Phù Phép Ngẫu Nhiên (Cấp 50)"
+       ],
        "attrs": [
         "Attack Damage: 5–5"
+       ],
+       "attrs_vi": [
+        "Sát Thương Tấn Công: 5–5"
        ],
        "pct": 4.35,
        "icon": "assets/icons/mc/diamond_hoe.png"
@@ -11458,6 +12799,9 @@ const MINE_TREASURE_DATA = {
        "lore": [],
        "enchants": [
         "Random Enchant (Lv 60)"
+       ],
+       "enchants_vi": [
+        "Phù Phép Ngẫu Nhiên (Cấp 60)"
        ],
        "attrs": [],
        "pct": 13.04,
@@ -11524,12 +12868,25 @@ const MINE_TREASURE_DATA = {
       "the armor values of the enemy by 17.5% for",
       "3 seconds, also reduces speed by 25%."
      ],
+     "lore_vi": [
+      "Kỹ năng:",
+      "Khi bị đánh có 20% giảm",
+      "giá trị giáp của kẻ địch 17.5% trong",
+      "3 giây, đồng thời giảm tốc độ 25%."
+     ],
      "enchants": [
+      "Ice Shoes 1"
+     ],
+     "enchants_vi": [
       "Ice Shoes 1"
      ],
      "attrs": [
       "Armor: 2.5",
       "Armor Toughness: 2.5"
+     ],
+     "attrs_vi": [
+      "Giáp: 2.5",
+      "Độ Bền Giáp: 2.5"
      ],
      "ref_id": "mt:chests/ice/ice_boots",
      "variants": 36,
@@ -11551,12 +12908,27 @@ const MINE_TREASURE_DATA = {
       "7 Attack Damage",
       "1.75 Attack Speed"
      ],
+     "lore_vi": [
+      "Kỹ năng:",
+      "Đòn đánh gây 1.5 sát thương xuyên giáp",
+      "và gây Làm Chậm I trong 1 giây.",
+      "Khi cầm trên tay chính:",
+      "7 Sát thương tấn công",
+      "1.75 Tốc độ đánh"
+     ],
      "enchants": [
+      "Ice Sword 1"
+     ],
+     "enchants_vi": [
       "Ice Sword 1"
      ],
      "attrs": [
       "Attack Speed: -2.1",
       "Attack Damage: 6"
+     ],
+     "attrs_vi": [
+      "Tốc Độ Tấn Công: -2.1",
+      "Sát Thương Tấn Công: 6"
      ],
      "ref_id": "mt:chests/ice/ice_sword",
      "variants": 24,
@@ -11608,6 +12980,10 @@ const MINE_TREASURE_DATA = {
         "An arrow applying Slowness VII and",
         "Mining Fatigue IV for 5 seconds in hit."
        ],
+       "lore_vi": [
+        "Mũi tên gây Làm Chậm VII và",
+        "Mệt Mỏi Khi Đào IV trong 5 giây khi trúng."
+       ],
        "enchants": [],
        "attrs": [],
        "pct": 3.7,
@@ -11625,6 +13001,11 @@ const MINE_TREASURE_DATA = {
         "Right click to increase",
         "treasure spawning for",
         "30 seconds"
+       ],
+       "lore_vi": [
+        "Chuột phải để tăng",
+        "tỉ lệ sinh kho báu trong",
+        "30 giây"
        ],
        "enchants": [],
        "attrs": [],
@@ -11798,6 +13179,9 @@ const MINE_TREASURE_DATA = {
        "enchants": [
         "Random Enchant (Lv 6)"
        ],
+       "enchants_vi": [
+        "Phù Phép Ngẫu Nhiên (Cấp 6)"
+       ],
        "attrs": [],
        "pct": 3.7,
        "icon": "assets/icons/mc/book.png"
@@ -11813,6 +13197,9 @@ const MINE_TREASURE_DATA = {
        "lore": [],
        "enchants": [
         "Random Enchant (Lv 16)"
+       ],
+       "enchants_vi": [
+        "Phù Phép Ngẫu Nhiên (Cấp 16)"
        ],
        "attrs": [],
        "pct": 3.7,
@@ -11835,6 +13222,10 @@ const MINE_TREASURE_DATA = {
        "lore": [
         "Gives Resistance I 2 min",
         "& Regeneration I for 30s"
+       ],
+       "lore_vi": [
+        "Ban Kháng Cự I 2 phút",
+        "& Hồi Phục I trong 30 giây"
        ],
        "enchants": [],
        "attrs": [],
@@ -11868,6 +13259,11 @@ const MINE_TREASURE_DATA = {
         "Right click to increase",
         "treasure spawning for",
         "2 minutes"
+       ],
+       "lore_vi": [
+        "Chuột phải để tăng",
+        "tỉ lệ sinh kho báu trong",
+        "2 phút"
        ],
        "enchants": [],
        "attrs": [],
@@ -12027,6 +13423,9 @@ const MINE_TREASURE_DATA = {
        "enchants": [
         "Random Enchant (Lv 30)"
        ],
+       "enchants_vi": [
+        "Phù Phép Ngẫu Nhiên (Cấp 30)"
+       ],
        "attrs": [],
        "pct": 5.26,
        "icon": "assets/icons/mc/book.png"
@@ -12052,6 +13451,13 @@ const MINE_TREASURE_DATA = {
         "platform underneath your feet for",
         "10 seconds."
        ],
+       "lore_vi": [
+        "RUNE",
+        "Kỹ năng:",
+        "Khi kích hoạt, tạo nền băng 3x3",
+        "dưới chân trong",
+        "10 giây."
+       ],
        "enchants": [],
        "attrs": [],
        "ref_id": "mt:runes/ice_platform",
@@ -12069,6 +13475,10 @@ const MINE_TREASURE_DATA = {
        "lore": [
         "Gives Resistance I 2 min",
         "& Regeneration I for 30s"
+       ],
+       "lore_vi": [
+        "Ban Kháng Cự I 2 phút",
+        "& Hồi Phục I trong 30 giây"
        ],
        "enchants": [],
        "attrs": [],
@@ -12102,6 +13512,11 @@ const MINE_TREASURE_DATA = {
         "Right click to increase",
         "treasure spawning for",
         "5 minutes"
+       ],
+       "lore_vi": [
+        "Chuột phải để tăng",
+        "tỉ lệ sinh kho báu trong",
+        "5 phút"
        ],
        "enchants": [],
        "attrs": [],
@@ -12148,6 +13563,9 @@ const MINE_TREASURE_DATA = {
        "lore": [],
        "enchants": [
         "Random Enchant (Lv 50)"
+       ],
+       "enchants_vi": [
+        "Phù Phép Ngẫu Nhiên (Cấp 50)"
        ],
        "attrs": [],
        "pct": 16.67,
@@ -12215,12 +13633,25 @@ const MINE_TREASURE_DATA = {
         "the armor values of the enemy by 17.5% for",
         "3 seconds, also reduces speed by 25%."
        ],
+       "lore_vi": [
+        "Kỹ năng:",
+        "Khi bị đánh có 20% giảm",
+        "giá trị giáp của kẻ địch 17.5% trong",
+        "3 giây, đồng thời giảm tốc độ 25%."
+       ],
        "enchants": [
+        "Ice Shoes 1"
+       ],
+       "enchants_vi": [
         "Ice Shoes 1"
        ],
        "attrs": [
         "Armor: 2.5",
         "Armor Toughness: 2.5"
+       ],
+       "attrs_vi": [
+        "Giáp: 2.5",
+        "Độ Bền Giáp: 2.5"
        ],
        "ref_id": "mt:chests/ice/ice_boots",
        "is_exclusive": true,
@@ -12243,12 +13674,27 @@ const MINE_TREASURE_DATA = {
         "7 Attack Damage",
         "1.75 Attack Speed"
        ],
+       "lore_vi": [
+        "Kỹ năng:",
+        "Đòn đánh gây 1.5 sát thương xuyên giáp",
+        "và gây Làm Chậm I trong 1 giây.",
+        "Khi cầm trên tay chính:",
+        "7 Sát thương tấn công",
+        "1.75 Tốc độ đánh"
+       ],
        "enchants": [
+        "Ice Sword 1"
+       ],
+       "enchants_vi": [
         "Ice Sword 1"
        ],
        "attrs": [
         "Attack Speed: -2.1",
         "Attack Damage: 6"
+       ],
+       "attrs_vi": [
+        "Tốc Độ Tấn Công: -2.1",
+        "Sát Thương Tấn Công: 6"
        ],
        "ref_id": "mt:chests/ice/ice_sword",
        "is_exclusive": true,
@@ -12269,6 +13715,13 @@ const MINE_TREASURE_DATA = {
         "When activated creates a 3x3 ice",
         "platform underneath your feet for",
         "10 seconds."
+       ],
+       "lore_vi": [
+        "RUNE",
+        "Kỹ năng:",
+        "Khi kích hoạt, tạo nền băng 3x3",
+        "dưới chân trong",
+        "10 giây."
        ],
        "enchants": [],
        "attrs": [],
@@ -12303,6 +13756,11 @@ const MINE_TREASURE_DATA = {
         "treasure spawning for",
         "10 minutes"
        ],
+       "lore_vi": [
+        "Chuột phải để tăng",
+        "tỉ lệ sinh kho báu trong",
+        "10 phút"
+       ],
        "enchants": [],
        "attrs": [],
        "ref_id": "mt:charms/legendary",
@@ -12323,7 +13781,16 @@ const MINE_TREASURE_DATA = {
         "gains additional pierce",
         "and deals 2 true damage."
        ],
+       "lore_vi": [
+        "Kỹ năng:",
+        "Mũi tên gây Làm Chậm II,",
+        "tăng xuyên giáp",
+        "và gây 2 sát thương chuẩn."
+       ],
        "enchants": [
+        "Stray Bow 1"
+       ],
+       "enchants_vi": [
         "Stray Bow 1"
        ],
        "attrs": [],
@@ -12341,6 +13808,10 @@ const MINE_TREASURE_DATA = {
        "lore": [
         "Gives Resistance I 2 min",
         "& Regeneration I for 30s"
+       ],
+       "lore_vi": [
+        "Ban Kháng Cự I 2 phút",
+        "& Hồi Phục I trong 30 giây"
        ],
        "enchants": [],
        "attrs": [],
@@ -12460,12 +13931,23 @@ const MINE_TREASURE_DATA = {
       "When worn the user gains",
       "permanent Strength II in jungles."
      ],
+     "lore_vi": [
+      "Kỹ năng:",
+      "Khi đeo, người dùng nhận",
+      "Sức Mạnh II vĩnh viễn trong rừng rậm."
+     ],
      "enchants": [],
      "attrs": [
       "Armor: 2.5",
       "Armor Toughness: 2.5",
       "Movement Speed: 0.3",
       "Safe Fall Distance: 100"
+     ],
+     "attrs_vi": [
+      "Giáp: 2.5",
+      "Độ Bền Giáp: 2.5",
+      "Tốc Độ Di Chuyển: 0.3",
+      "Khoảng Rơi An Toàn: 100"
      ],
      "ref_id": "mt:chests/jungle/jungle_shoes",
      "variants": 36,
@@ -12488,13 +13970,30 @@ const MINE_TREASURE_DATA = {
       "12 Attack Damage",
       "0.75 Attack Speed"
      ],
+     "lore_vi": [
+      "Kỹ năng:",
+      "Đòn liên tiếp cho +10% tốc độ",
+      "đánh và +5% sát thương mỗi đòn.",
+      "Tối đa 50% và 25%.",
+      "Khi cầm trên tay chính:",
+      "12 Sát thương tấn công",
+      "0.75 Tốc độ đánh"
+     ],
      "enchants": [
+      "Rumble Axe 1"
+     ],
+     "enchants_vi": [
       "Rumble Axe 1"
      ],
      "attrs": [
       "Attack Speed: -4",
       "Attack Speed: 0.75",
       "Attack Damage: 11"
+     ],
+     "attrs_vi": [
+      "Tốc Độ Tấn Công: -4",
+      "Tốc Độ Tấn Công: 0.75",
+      "Sát Thương Tấn Công: 11"
      ],
      "ref_id": "mt:chests/jungle/rumble_axe",
      "variants": 23,
@@ -12533,11 +14032,21 @@ const MINE_TREASURE_DATA = {
         "8 Attack Damage",
         "0.6 Attack Speed"
        ],
+       "lore_vi": [
+        "Khi cầm trên tay chính:",
+        "8 Sát thương tấn công",
+        "0.6 Tốc độ đánh"
+       ],
        "enchants": [],
        "attrs": [
         "Attack Damage: 7–7",
         "Attack Speed: -4",
         "Attack Speed: 0.6–0.6"
+       ],
+       "attrs_vi": [
+        "Sát Thương Tấn Công: 7–7",
+        "Tốc Độ Tấn Công: -4",
+        "Tốc Độ Tấn Công: 0.6–0.6"
        ],
        "pct": 2.94,
        "icon": "assets/icons/mc/stone_axe.png"
@@ -12554,6 +14063,11 @@ const MINE_TREASURE_DATA = {
         "Right click to increase",
         "treasure spawning for",
         "30 seconds"
+       ],
+       "lore_vi": [
+        "Chuột phải để tăng",
+        "tỉ lệ sinh kho báu trong",
+        "30 giây"
        ],
        "enchants": [],
        "attrs": [],
@@ -12741,6 +14255,9 @@ const MINE_TREASURE_DATA = {
        "enchants": [
         "Random Enchant (Lv 6)"
        ],
+       "enchants_vi": [
+        "Phù Phép Ngẫu Nhiên (Cấp 6)"
+       ],
        "attrs": [],
        "pct": 2.94,
        "icon": "assets/icons/mc/book.png"
@@ -12756,6 +14273,9 @@ const MINE_TREASURE_DATA = {
        "lore": [],
        "enchants": [
         "Random Enchant (Lv 16)"
+       ],
+       "enchants_vi": [
+        "Phù Phép Ngẫu Nhiên (Cấp 16)"
        ],
        "attrs": [],
        "pct": 2.94,
@@ -12779,6 +14299,10 @@ const MINE_TREASURE_DATA = {
         "A deadly arrow, applies Poison II,",
         "Blindness and Slowness IV for 7 seconds."
        ],
+       "lore_vi": [
+        "Mũi tên chết chóc, gây Độc II,",
+        "Mù Lòa và Làm Chậm IV trong 7 giây."
+       ],
        "enchants": [],
        "attrs": [],
        "pct": 10.53,
@@ -12795,6 +14319,10 @@ const MINE_TREASURE_DATA = {
        "lore": [
         "Ability:",
         "Insta-mines dirt and other blocks"
+       ],
+       "lore_vi": [
+        "Kỹ năng:",
+        "Đào tức thì đất và các khối khác"
        ],
        "enchants": [],
        "attrs": [],
@@ -12816,6 +14344,10 @@ const MINE_TREASURE_DATA = {
         "Armor: 2–2",
         "Armor Toughness: 1–1"
        ],
+       "attrs_vi": [
+        "Giáp: 2–2",
+        "Độ Bền Giáp: 1–1"
+       ],
        "pct": 5.26,
        "icon": "assets/icons/mc/creeper_head.png"
       },
@@ -12833,6 +14365,10 @@ const MINE_TREASURE_DATA = {
         "Armor: 2–2",
         "Armor Toughness: 1–1"
        ],
+       "attrs_vi": [
+        "Giáp: 2–2",
+        "Độ Bền Giáp: 1–1"
+       ],
        "pct": 5.26,
        "icon": "assets/icons/mc/skeleton_skull.png"
       },
@@ -12848,6 +14384,11 @@ const MINE_TREASURE_DATA = {
         "Right click to increase",
         "treasure spawning for",
         "2 minutes"
+       ],
+       "lore_vi": [
+        "Chuột phải để tăng",
+        "tỉ lệ sinh kho báu trong",
+        "2 phút"
        ],
        "enchants": [],
        "attrs": [],
@@ -12936,6 +14477,9 @@ const MINE_TREASURE_DATA = {
        "lore": [
         "A dispenser full of arrows."
        ],
+       "lore_vi": [
+        "Một máy phát đầy mũi tên."
+       ],
        "enchants": [],
        "attrs": [],
        "pct": 5.26,
@@ -12952,6 +14496,9 @@ const MINE_TREASURE_DATA = {
        "lore": [],
        "enchants": [
         "Random Enchant (Lv 30)"
+       ],
+       "enchants_vi": [
+        "Phù Phép Ngẫu Nhiên (Cấp 30)"
        ],
        "attrs": [],
        "pct": 5.26,
@@ -12975,6 +14522,10 @@ const MINE_TREASURE_DATA = {
         "A deadly arrow, applies Poison II,",
         "Blindness and Slowness IV for 7 seconds."
        ],
+       "lore_vi": [
+        "Mũi tên chết chóc, gây Độc II,",
+        "Mù Lòa và Làm Chậm IV trong 7 giây."
+       ],
        "enchants": [],
        "attrs": [],
        "pct": 14.29,
@@ -12994,6 +14545,13 @@ const MINE_TREASURE_DATA = {
         "When activated increases movement",
         "by 40% and attack speed by 20% for",
         "10 seconds."
+       ],
+       "lore_vi": [
+        "RUNE",
+        "Kỹ năng:",
+        "Khi kích hoạt, tăng tốc độ di chuyển",
+        "40% và tốc độ đánh 20% trong",
+        "10 giây."
        ],
        "enchants": [],
        "attrs": [],
@@ -13015,6 +14573,10 @@ const MINE_TREASURE_DATA = {
         "Armor: 4–6",
         "Armor Toughness: 4–4"
        ],
+       "attrs_vi": [
+        "Giáp: 4–6",
+        "Độ Bền Giáp: 4–4"
+       ],
        "pct": 4.76,
        "icon": "assets/icons/mc/player_head.png"
       },
@@ -13032,6 +14594,10 @@ const MINE_TREASURE_DATA = {
         "Armor: 3.5–3.5",
         "Armor Toughness: 3.5–3.5"
        ],
+       "attrs_vi": [
+        "Giáp: 3.5–3.5",
+        "Độ Bền Giáp: 3.5–3.5"
+       ],
        "pct": 4.76,
        "icon": "assets/icons/mc/wither_skeleton_skull.png"
       },
@@ -13047,6 +14613,11 @@ const MINE_TREASURE_DATA = {
         "Right click to increase",
         "treasure spawning for",
         "5 minutes"
+       ],
+       "lore_vi": [
+        "Chuột phải để tăng",
+        "tỉ lệ sinh kho báu trong",
+        "5 phút"
        ],
        "enchants": [],
        "attrs": [],
@@ -13108,6 +14679,9 @@ const MINE_TREASURE_DATA = {
        "enchants": [
         "Random Enchant (Lv 50)"
        ],
+       "enchants_vi": [
+        "Phù Phép Ngẫu Nhiên (Cấp 50)"
+       ],
        "attrs": [],
        "pct": 14.29,
        "icon": "assets/icons/mc/book.png"
@@ -13145,12 +14719,23 @@ const MINE_TREASURE_DATA = {
         "When worn the user gains",
         "permanent Strength II in jungles."
        ],
+       "lore_vi": [
+        "Kỹ năng:",
+        "Khi đeo, người dùng nhận",
+        "Sức Mạnh II vĩnh viễn trong rừng rậm."
+       ],
        "enchants": [],
        "attrs": [
         "Armor: 2.5",
         "Armor Toughness: 2.5",
         "Movement Speed: 0.3",
         "Safe Fall Distance: 100"
+       ],
+       "attrs_vi": [
+        "Giáp: 2.5",
+        "Độ Bền Giáp: 2.5",
+        "Tốc Độ Di Chuyển: 0.3",
+        "Khoảng Rơi An Toàn: 100"
        ],
        "ref_id": "mt:chests/jungle/jungle_shoes",
        "is_exclusive": true,
@@ -13174,13 +14759,30 @@ const MINE_TREASURE_DATA = {
         "12 Attack Damage",
         "0.75 Attack Speed"
        ],
+       "lore_vi": [
+        "Kỹ năng:",
+        "Đòn liên tiếp cho +10% tốc độ",
+        "đánh và +5% sát thương mỗi đòn.",
+        "Tối đa 50% và 25%.",
+        "Khi cầm trên tay chính:",
+        "12 Sát thương tấn công",
+        "0.75 Tốc độ đánh"
+       ],
        "enchants": [
+        "Rumble Axe 1"
+       ],
+       "enchants_vi": [
         "Rumble Axe 1"
        ],
        "attrs": [
         "Attack Speed: -4",
         "Attack Speed: 0.75",
         "Attack Damage: 11"
+       ],
+       "attrs_vi": [
+        "Tốc Độ Tấn Công: -4",
+        "Tốc Độ Tấn Công: 0.75",
+        "Sát Thương Tấn Công: 11"
        ],
        "ref_id": "mt:chests/jungle/rumble_axe",
        "is_exclusive": true,
@@ -13199,6 +14801,11 @@ const MINE_TREASURE_DATA = {
         "Right click to increase",
         "treasure spawning for",
         "10 minutes"
+       ],
+       "lore_vi": [
+        "Chuột phải để tăng",
+        "tỉ lệ sinh kho báu trong",
+        "10 phút"
        ],
        "enchants": [],
        "attrs": [],
@@ -13220,6 +14827,13 @@ const MINE_TREASURE_DATA = {
         "When activated increases movement",
         "by 40% and attack speed by 20% for",
         "10 seconds."
+       ],
+       "lore_vi": [
+        "RUNE",
+        "Kỹ năng:",
+        "Khi kích hoạt, tăng tốc độ di chuyển",
+        "40% và tốc độ đánh 20% trong",
+        "10 giây."
        ],
        "enchants": [],
        "attrs": [],
@@ -13366,12 +14980,26 @@ const MINE_TREASURE_DATA = {
       "dealing 5 hearts of magic damage.",
       "Radius of 10 blocks."
      ],
+     "lore_vi": [
+      "Kỹ năng:",
+      "Kẻ địch đánh người dùng có",
+      "33% bị gai phản đòn",
+      "gây 5 trái tim sát thương phép.",
+      "Bán kính 10 block."
+     ],
      "enchants": [
+      "Lush Leggings 1"
+     ],
+     "enchants_vi": [
       "Lush Leggings 1"
      ],
      "attrs": [
       "Armor Toughness: 2.5",
       "Armor: 5.5"
+     ],
+     "attrs_vi": [
+      "Độ Bền Giáp: 2.5",
+      "Giáp: 5.5"
      ],
      "ref_id": "mt:chests/lush_caves/lush_caves_leggings",
      "variants": 43,
@@ -13394,6 +15022,10 @@ const MINE_TREASURE_DATA = {
        "lore": [
         "An invisible item frame",
         "which makes the item glow."
+       ],
+       "lore_vi": [
+        "Khung vật phẩm tàng hình",
+        "khiến vật phẩm phát sáng."
        ],
        "enchants": [],
        "attrs": [],
@@ -13440,6 +15072,11 @@ const MINE_TREASURE_DATA = {
         "Right click to increase",
         "treasure spawning for",
         "30 seconds"
+       ],
+       "lore_vi": [
+        "Chuột phải để tăng",
+        "tỉ lệ sinh kho báu trong",
+        "30 giây"
        ],
        "enchants": [],
        "attrs": [],
@@ -13627,6 +15264,9 @@ const MINE_TREASURE_DATA = {
        "enchants": [
         "Random Enchant (Lv 6)"
        ],
+       "enchants_vi": [
+        "Phù Phép Ngẫu Nhiên (Cấp 6)"
+       ],
        "attrs": [],
        "pct": 3.57,
        "icon": "assets/icons/mc/book.png"
@@ -13642,6 +15282,9 @@ const MINE_TREASURE_DATA = {
        "lore": [],
        "enchants": [
         "Random Enchant (Lv 16)"
+       ],
+       "enchants_vi": [
+        "Phù Phép Ngẫu Nhiên (Cấp 16)"
        ],
        "attrs": [],
        "pct": 3.57,
@@ -13679,6 +15322,9 @@ const MINE_TREASURE_DATA = {
        "lore": [
         "Hint: use this on a spawner."
        ],
+       "lore_vi": [
+        "Gợi ý: dùng vật này lên bệ triệu hồi."
+       ],
        "enchants": [],
        "attrs": [],
        "pct": 11.54,
@@ -13710,6 +15356,11 @@ const MINE_TREASURE_DATA = {
         "Right click to increase",
         "treasure spawning for",
         "2 minutes"
+       ],
+       "lore_vi": [
+        "Chuột phải để tăng",
+        "tỉ lệ sinh kho báu trong",
+        "2 phút"
        ],
        "enchants": [],
        "attrs": [],
@@ -13841,6 +15492,9 @@ const MINE_TREASURE_DATA = {
        "enchants": [
         "Random Enchant (Lv 30)"
        ],
+       "enchants_vi": [
+        "Phù Phép Ngẫu Nhiên (Cấp 30)"
+       ],
        "attrs": [],
        "pct": 3.85,
        "icon": "assets/icons/mc/book.png"
@@ -13892,6 +15546,10 @@ const MINE_TREASURE_DATA = {
         "This bottle gives 500",
         "experience when consumed."
        ],
+       "lore_vi": [
+        "Chai này cho 500",
+        "kinh nghiệm khi uống."
+       ],
        "enchants": [],
        "attrs": [],
        "ref_id": "mt:custom_items/juicy_experience_drink",
@@ -13910,6 +15568,10 @@ const MINE_TREASURE_DATA = {
         "An invisible item frame",
         "which makes the item glow."
        ],
+       "lore_vi": [
+        "Khung vật phẩm tàng hình",
+        "khiến vật phẩm phát sáng."
+       ],
        "enchants": [],
        "attrs": [],
        "pct": 6.67,
@@ -13927,6 +15589,11 @@ const MINE_TREASURE_DATA = {
         "Right click to increase",
         "treasure spawning for",
         "5 minutes"
+       ],
+       "lore_vi": [
+        "Chuột phải để tăng",
+        "tỉ lệ sinh kho báu trong",
+        "5 phút"
        ],
        "enchants": [],
        "attrs": [],
@@ -13947,6 +15614,11 @@ const MINE_TREASURE_DATA = {
         "Walking gives a small",
         "amount of experience."
        ],
+       "lore_vi": [
+        "Kỹ năng:",
+        "Đi bộ cho một lượng nhỏ",
+        "kinh nghiệm."
+       ],
        "enchants": [],
        "attrs": [],
        "ref_id": "mt:custom_items/experient_trousers",
@@ -13964,6 +15636,10 @@ const MINE_TREASURE_DATA = {
        "lore": [
         "Shrink (04:00)",
         "Works on players only"
+       ],
+       "lore_vi": [
+        "Thu Nhỏ (04:00)",
+        "Chỉ tác dụng lên người chơi"
        ],
        "enchants": [],
        "attrs": [],
@@ -14109,6 +15785,10 @@ const MINE_TREASURE_DATA = {
         "Stored: Mending 1",
         "Stored: Unbreaking 3"
        ],
+       "enchants_vi": [
+        "Lưu Trữ: Mending 1",
+        "Lưu Trữ: Unbreaking 3"
+       ],
        "attrs": [],
        "pct": 3.33,
        "icon": "assets/icons/mc/enchanted_book.png"
@@ -14134,12 +15814,26 @@ const MINE_TREASURE_DATA = {
         "dealing 5 hearts of magic damage.",
         "Radius of 10 blocks."
        ],
+       "lore_vi": [
+        "Kỹ năng:",
+        "Kẻ địch đánh người dùng có",
+        "33% bị gai phản đòn",
+        "gây 5 trái tim sát thương phép.",
+        "Bán kính 10 block."
+       ],
        "enchants": [
+        "Lush Leggings 1"
+       ],
+       "enchants_vi": [
         "Lush Leggings 1"
        ],
        "attrs": [
         "Armor Toughness: 2.5",
         "Armor: 5.5"
+       ],
+       "attrs_vi": [
+        "Độ Bền Giáp: 2.5",
+        "Giáp: 5.5"
        ],
        "ref_id": "mt:chests/lush_caves/lush_caves_leggings",
        "is_exclusive": true,
@@ -14158,6 +15852,11 @@ const MINE_TREASURE_DATA = {
         "Right click to increase",
         "treasure spawning for",
         "10 minutes"
+       ],
+       "lore_vi": [
+        "Chuột phải để tăng",
+        "tỉ lệ sinh kho báu trong",
+        "10 phút"
        ],
        "enchants": [],
        "attrs": [],
@@ -14190,6 +15889,10 @@ const MINE_TREASURE_DATA = {
        "lore": [
         "This bottle gives 500",
         "experience when consumed."
+       ],
+       "lore_vi": [
+        "Chai này cho 500",
+        "kinh nghiệm khi uống."
        ],
        "enchants": [],
        "attrs": [],
@@ -14236,6 +15939,10 @@ const MINE_TREASURE_DATA = {
        "lore": [
         "Shrink (08:00)",
         "Works on players only"
+       ],
+       "lore_vi": [
+        "Thu Nhỏ (08:00)",
+        "Chỉ tác dụng lên người chơi"
        ],
        "enchants": [],
        "attrs": [],
@@ -14429,11 +16136,21 @@ const MINE_TREASURE_DATA = {
       "When worn the user gains permanent",
       "Resistance I and Fire Resistance I."
      ],
+     "lore_vi": [
+      "Kỹ năng:",
+      "Khi đeo, người dùng nhận",
+      "Kháng Cự I và Kháng Lửa I vĩnh viễn."
+     ],
      "enchants": [],
      "attrs": [
       "Knockback Resistance: 0.15",
       "Armor Toughness: 3",
       "Armor: 5.5"
+     ],
+     "attrs_vi": [
+      "Kháng Đẩy Lùi: 0.15",
+      "Độ Bền Giáp: 3",
+      "Giáp: 5.5"
      ],
      "ref_id": "mt:chests/mountain/mountain_leggings",
      "variants": 40,
@@ -14471,6 +16188,11 @@ const MINE_TREASURE_DATA = {
         "Right click to increase",
         "treasure spawning for",
         "30 seconds"
+       ],
+       "lore_vi": [
+        "Chuột phải để tăng",
+        "tỉ lệ sinh kho báu trong",
+        "30 giây"
        ],
        "enchants": [],
        "attrs": [],
@@ -14602,6 +16324,9 @@ const MINE_TREASURE_DATA = {
        "enchants": [
         "Random Enchant (Lv 16)"
        ],
+       "enchants_vi": [
+        "Phù Phép Ngẫu Nhiên (Cấp 16)"
+       ],
        "attrs": [],
        "pct": 6.67,
        "icon": "assets/icons/mc/iron_axe.png"
@@ -14617,6 +16342,9 @@ const MINE_TREASURE_DATA = {
        "lore": [],
        "enchants": [
         "Random Enchant (Lv 16)"
+       ],
+       "enchants_vi": [
+        "Phù Phép Ngẫu Nhiên (Cấp 16)"
        ],
        "attrs": [],
        "pct": 6.67,
@@ -14648,6 +16376,9 @@ const MINE_TREASURE_DATA = {
        "enchants": [
         "Random Enchant (Lv 16)"
        ],
+       "enchants_vi": [
+        "Phù Phép Ngẫu Nhiên (Cấp 16)"
+       ],
        "attrs": [],
        "pct": 3.33,
        "icon": "assets/icons/mc/iron_helmet.png"
@@ -14663,6 +16394,9 @@ const MINE_TREASURE_DATA = {
        "lore": [],
        "enchants": [
         "Random Enchant (Lv 16)"
+       ],
+       "enchants_vi": [
+        "Phù Phép Ngẫu Nhiên (Cấp 16)"
        ],
        "attrs": [],
        "pct": 3.33,
@@ -14680,6 +16414,9 @@ const MINE_TREASURE_DATA = {
        "enchants": [
         "Random Enchant (Lv 6)"
        ],
+       "enchants_vi": [
+        "Phù Phép Ngẫu Nhiên (Cấp 6)"
+       ],
        "attrs": [],
        "pct": 3.33,
        "icon": "assets/icons/mc/book.png"
@@ -14695,6 +16432,9 @@ const MINE_TREASURE_DATA = {
        "lore": [],
        "enchants": [
         "Random Enchant (Lv 16)"
+       ],
+       "enchants_vi": [
+        "Phù Phép Ngẫu Nhiên (Cấp 16)"
        ],
        "attrs": [],
        "pct": 3.33,
@@ -14732,6 +16472,10 @@ const MINE_TREASURE_DATA = {
         "Step Height (04:00)",
         "Works on players only"
        ],
+       "lore_vi": [
+        "Chiều Cao Bước (04:00)",
+        "Chỉ tác dụng lên người chơi"
+       ],
        "enchants": [],
        "attrs": [],
        "ref_id": "mt:custom_items/goat_potion_short",
@@ -14750,6 +16494,11 @@ const MINE_TREASURE_DATA = {
         "Right click to increase",
         "treasure spawning for",
         "2 minutes"
+       ],
+       "lore_vi": [
+        "Chuột phải để tăng",
+        "tỉ lệ sinh kho báu trong",
+        "2 phút"
        ],
        "enchants": [],
        "attrs": [],
@@ -14881,6 +16630,9 @@ const MINE_TREASURE_DATA = {
        "enchants": [
         "Random Enchant (Lv 30)"
        ],
+       "enchants_vi": [
+        "Phù Phép Ngẫu Nhiên (Cấp 30)"
+       ],
        "attrs": [],
        "pct": 3.85,
        "icon": "assets/icons/mc/book.png"
@@ -14902,6 +16654,9 @@ const MINE_TREASURE_DATA = {
        "lore": [
         "Hint: use this on a spawner."
        ],
+       "lore_vi": [
+        "Gợi ý: dùng vật này lên bệ triệu hồi."
+       ],
        "enchants": [],
        "attrs": [],
        "pct": 11.54,
@@ -14918,6 +16673,10 @@ const MINE_TREASURE_DATA = {
        "lore": [
         "Step Height (08:00)",
         "Works on players only"
+       ],
+       "lore_vi": [
+        "Chiều Cao Bước (08:00)",
+        "Chỉ tác dụng lên người chơi"
        ],
        "enchants": [],
        "attrs": [],
@@ -14937,6 +16696,11 @@ const MINE_TREASURE_DATA = {
         "Right click to increase",
         "treasure spawning for",
         "5 minutes"
+       ],
+       "lore_vi": [
+        "Chuột phải để tăng",
+        "tỉ lệ sinh kho báu trong",
+        "5 phút"
        ],
        "enchants": [],
        "attrs": [],
@@ -15026,6 +16790,9 @@ const MINE_TREASURE_DATA = {
        "enchants": [
         "Random Enchant (Lv 50)"
        ],
+       "enchants_vi": [
+        "Phù Phép Ngẫu Nhiên (Cấp 50)"
+       ],
        "attrs": [],
        "pct": 11.54,
        "icon": "assets/icons/mc/book.png"
@@ -15077,11 +16844,21 @@ const MINE_TREASURE_DATA = {
         "When worn the user gains permanent",
         "Resistance I and Fire Resistance I."
        ],
+       "lore_vi": [
+        "Kỹ năng:",
+        "Khi đeo, người dùng nhận",
+        "Kháng Cự I và Kháng Lửa I vĩnh viễn."
+       ],
        "enchants": [],
        "attrs": [
         "Knockback Resistance: 0.15",
         "Armor Toughness: 3",
         "Armor: 5.5"
+       ],
+       "attrs_vi": [
+        "Kháng Đẩy Lùi: 0.15",
+        "Độ Bền Giáp: 3",
+        "Giáp: 5.5"
        ],
        "ref_id": "mt:chests/mountain/mountain_leggings",
        "is_exclusive": true,
@@ -15098,6 +16875,9 @@ const MINE_TREASURE_DATA = {
        "is_custom": true,
        "lore": [
         "Hint: use this on a spawner."
+       ],
+       "lore_vi": [
+        "Gợi ý: dùng vật này lên bệ triệu hồi."
        ],
        "enchants": [],
        "attrs": [],
@@ -15116,6 +16896,11 @@ const MINE_TREASURE_DATA = {
         "Right click to increase",
         "treasure spawning for",
         "10 minutes"
+       ],
+       "lore_vi": [
+        "Chuột phải để tăng",
+        "tỉ lệ sinh kho báu trong",
+        "10 phút"
        ],
        "enchants": [],
        "attrs": [],
@@ -15137,6 +16922,13 @@ const MINE_TREASURE_DATA = {
         "in a 30 block radius applying",
         "Weakness, Speed and Glowing",
         "to opponents for 4 seconds."
+       ],
+       "lore_vi": [
+        "Kỹ năng:",
+        "Thổi tù và khiến kẻ địch trong",
+        "bán kính 30 block hoảng sợ, gây",
+        "Yếu Ớt, Tăng Tốc và Phát Sáng",
+        "trong 4 giây."
        ],
        "enchants": [],
        "attrs": [],
@@ -15269,13 +17061,26 @@ const MINE_TREASURE_DATA = {
       "12.5% increased armor when above",
       "half, -12.5% when under half health."
      ],
+     "lore_vi": [
+      "Kỹ năng:",
+      "Tăng 12.5% giáp khi trên",
+      "nửa máu, -12.5% khi dưới nửa máu."
+     ],
      "enchants": [
+      "Mushroom Boots 1"
+     ],
+     "enchants_vi": [
       "Mushroom Boots 1"
      ],
      "attrs": [
       "Armor Toughness: 2",
       "Armor: 2.5",
       "Max Health: 4"
+     ],
+     "attrs_vi": [
+      "Độ Bền Giáp: 2",
+      "Giáp: 2.5",
+      "Máu Tối Đa: 4"
      ],
      "ref_id": "mt:chests/mushroom/mushroom_boots",
      "variants": 27,
@@ -15299,6 +17104,16 @@ const MINE_TREASURE_DATA = {
       "-10% Speed",
       "Unbreakable"
      ],
+     "lore_vi": [
+      "Kỹ năng:",
+      "Nhận Hồi Phục II trong 5",
+      "giây khi đỡ sát thương.",
+      "Khi cầm tay chính / tay phụ:",
+      "+1 Giáp",
+      "+1 Độ bền giáp",
+      "-10% Tốc độ",
+      "Không thể phá vỡ"
+     ],
      "enchants": [],
      "attrs": [
       "Movement Speed: -0.1",
@@ -15307,6 +17122,14 @@ const MINE_TREASURE_DATA = {
       "Movement Speed: -0.1",
       "Armor: 1",
       "Armor Toughness: 1"
+     ],
+     "attrs_vi": [
+      "Tốc Độ Di Chuyển: -0.1",
+      "Giáp: 1",
+      "Độ Bền Giáp: 1",
+      "Tốc Độ Di Chuyển: -0.1",
+      "Giáp: 1",
+      "Độ Bền Giáp: 1"
      ],
      "ref_id": "mt:chests/mushroom/mushroom_shield",
      "variants": 9,
@@ -15359,6 +17182,10 @@ const MINE_TREASURE_DATA = {
         "In the sky we fly high,",
         "while avoiding the sneak."
        ],
+       "lore_vi": [
+        "Trên bầu trời ta bay cao,",
+        "trong khi tránh ngồi xuống."
+       ],
        "enchants": [],
        "attrs": [],
        "pct": 11.54,
@@ -15404,6 +17231,11 @@ const MINE_TREASURE_DATA = {
         "Right click to increase",
         "treasure spawning for",
         "30 seconds"
+       ],
+       "lore_vi": [
+        "Chuột phải để tăng",
+        "tỉ lệ sinh kho báu trong",
+        "30 giây"
        ],
        "enchants": [],
        "attrs": [],
@@ -15549,6 +17381,9 @@ const MINE_TREASURE_DATA = {
        "enchants": [
         "Random Enchant (Lv 6)"
        ],
+       "enchants_vi": [
+        "Phù Phép Ngẫu Nhiên (Cấp 6)"
+       ],
        "attrs": [],
        "pct": 3.85,
        "icon": "assets/icons/mc/book.png"
@@ -15564,6 +17399,9 @@ const MINE_TREASURE_DATA = {
        "lore": [],
        "enchants": [
         "Random Enchant (Lv 16)"
+       ],
+       "enchants_vi": [
+        "Phù Phép Ngẫu Nhiên (Cấp 16)"
        ],
        "attrs": [],
        "pct": 3.85,
@@ -15585,6 +17423,9 @@ const MINE_TREASURE_DATA = {
        "is_custom": true,
        "lore": [
         "Hint: use this on a spawner."
+       ],
+       "lore_vi": [
+        "Gợi ý: dùng vật này lên bệ triệu hồi."
        ],
        "enchants": [],
        "attrs": [],
@@ -15631,6 +17472,10 @@ const MINE_TREASURE_DATA = {
         "Gives Regeneration IV 10s",
         "and Strength II for 30s"
        ],
+       "lore_vi": [
+        "Ban Hồi Phục IV 10 giây",
+        "và Sức Mạnh II trong 30 giây"
+       ],
        "enchants": [],
        "attrs": [],
        "pct": 4.55,
@@ -15649,10 +17494,19 @@ const MINE_TREASURE_DATA = {
         "8 Attack Damage",
         "0.8 Attack Speed"
        ],
+       "lore_vi": [
+        "Khi cầm trên tay chính:",
+        "8 Sát thương tấn công",
+        "0.8 Tốc độ đánh"
+       ],
        "enchants": [],
        "attrs": [
         "Attack Damage: 7–7",
         "Attack Speed: -3.2"
+       ],
+       "attrs_vi": [
+        "Sát Thương Tấn Công: 7–7",
+        "Tốc Độ Tấn Công: -3.2"
        ],
        "pct": 4.55,
        "icon": "assets/icons/mc/iron_axe.png"
@@ -15669,6 +17523,11 @@ const MINE_TREASURE_DATA = {
         "Right click to increase",
         "treasure spawning for",
         "2 minutes"
+       ],
+       "lore_vi": [
+        "Chuột phải để tăng",
+        "tỉ lệ sinh kho báu trong",
+        "2 phút"
        ],
        "enchants": [],
        "attrs": [],
@@ -15758,6 +17617,9 @@ const MINE_TREASURE_DATA = {
        "enchants": [
         "Random Enchant (Lv 30)"
        ],
+       "enchants_vi": [
+        "Phù Phép Ngẫu Nhiên (Cấp 30)"
+       ],
        "attrs": [],
        "pct": 4.55,
        "icon": "assets/icons/mc/book.png"
@@ -15778,6 +17640,9 @@ const MINE_TREASURE_DATA = {
        "is_custom": true,
        "lore": [
         "Hint: use this on a spawner."
+       ],
+       "lore_vi": [
+        "Gợi ý: dùng vật này lên bệ triệu hồi."
        ],
        "enchants": [],
        "attrs": [],
@@ -15811,6 +17676,11 @@ const MINE_TREASURE_DATA = {
         "treasure spawning for",
         "5 minutes"
        ],
+       "lore_vi": [
+        "Chuột phải để tăng",
+        "tỉ lệ sinh kho báu trong",
+        "5 phút"
+       ],
        "enchants": [],
        "attrs": [],
        "ref_id": "mt:charms/epic",
@@ -15828,6 +17698,10 @@ const MINE_TREASURE_DATA = {
        "lore": [
         "Enlarge (04:00)",
         "Works on players only"
+       ],
+       "lore_vi": [
+        "Phóng To (04:00)",
+        "Chỉ tác dụng lên người chơi"
        ],
        "enchants": [],
        "attrs": [],
@@ -15901,6 +17775,9 @@ const MINE_TREASURE_DATA = {
        "lore": [],
        "enchants": [
         "Random Enchant (Lv 50)"
+       ],
+       "enchants_vi": [
+        "Phù Phép Ngẫu Nhiên (Cấp 50)"
        ],
        "attrs": [],
        "pct": 9.68,
@@ -15995,13 +17872,26 @@ const MINE_TREASURE_DATA = {
         "12.5% increased armor when above",
         "half, -12.5% when under half health."
        ],
+       "lore_vi": [
+        "Kỹ năng:",
+        "Tăng 12.5% giáp khi trên",
+        "nửa máu, -12.5% khi dưới nửa máu."
+       ],
        "enchants": [
+        "Mushroom Boots 1"
+       ],
+       "enchants_vi": [
         "Mushroom Boots 1"
        ],
        "attrs": [
         "Armor Toughness: 2",
         "Armor: 2.5",
         "Max Health: 4"
+       ],
+       "attrs_vi": [
+        "Độ Bền Giáp: 2",
+        "Giáp: 2.5",
+        "Máu Tối Đa: 4"
        ],
        "ref_id": "mt:chests/mushroom/mushroom_boots",
        "is_exclusive": true,
@@ -16026,6 +17916,16 @@ const MINE_TREASURE_DATA = {
         "-10% Speed",
         "Unbreakable"
        ],
+       "lore_vi": [
+        "Kỹ năng:",
+        "Nhận Hồi Phục II trong 5",
+        "giây khi đỡ sát thương.",
+        "Khi cầm tay chính / tay phụ:",
+        "+1 Giáp",
+        "+1 Độ bền giáp",
+        "-10% Tốc độ",
+        "Không thể phá vỡ"
+       ],
        "enchants": [],
        "attrs": [
         "Movement Speed: -0.1",
@@ -16034,6 +17934,14 @@ const MINE_TREASURE_DATA = {
         "Movement Speed: -0.1",
         "Armor: 1",
         "Armor Toughness: 1"
+       ],
+       "attrs_vi": [
+        "Tốc Độ Di Chuyển: -0.1",
+        "Giáp: 1",
+        "Độ Bền Giáp: 1",
+        "Tốc Độ Di Chuyển: -0.1",
+        "Giáp: 1",
+        "Độ Bền Giáp: 1"
        ],
        "ref_id": "mt:chests/mushroom/mushroom_shield",
        "is_exclusive": true,
@@ -16053,6 +17961,11 @@ const MINE_TREASURE_DATA = {
         "treasure spawning for",
         "10 minutes"
        ],
+       "lore_vi": [
+        "Chuột phải để tăng",
+        "tỉ lệ sinh kho báu trong",
+        "10 phút"
+       ],
        "enchants": [],
        "attrs": [],
        "ref_id": "mt:charms/legendary",
@@ -16070,6 +17983,10 @@ const MINE_TREASURE_DATA = {
        "lore": [
         "Enlarge (08:00)",
         "Works on players only"
+       ],
+       "lore_vi": [
+        "Phóng To (08:00)",
+        "Chỉ tác dụng lên người chơi"
        ],
        "enchants": [],
        "attrs": [],
@@ -16227,12 +18144,24 @@ const MINE_TREASURE_DATA = {
       "Deals 33% extra melee damage to",
       "enemies with the Resistance effect."
      ],
+     "lore_vi": [
+      "Kỹ năng:",
+      "Gây thêm 33% sát thương cận chiến",
+      "lên kẻ địch có hiệu ứng Kháng Cự."
+     ],
      "enchants": [
+      "Nether Leggings 1"
+     ],
+     "enchants_vi": [
       "Nether Leggings 1"
      ],
      "attrs": [
       "Armor Toughness: 2.5",
       "Armor: 5.5"
+     ],
+     "attrs_vi": [
+      "Độ Bền Giáp: 2.5",
+      "Giáp: 5.5"
      ],
      "ref_id": "mt:chests/nether/nether_leggings",
      "variants": 43,
@@ -16256,6 +18185,11 @@ const MINE_TREASURE_DATA = {
         "Right click to increase",
         "treasure spawning for",
         "30 seconds"
+       ],
+       "lore_vi": [
+        "Chuột phải để tăng",
+        "tỉ lệ sinh kho báu trong",
+        "30 giây"
        ],
        "enchants": [],
        "attrs": [],
@@ -16499,6 +18433,9 @@ const MINE_TREASURE_DATA = {
        "enchants": [
         "Random Enchant (Lv 6)"
        ],
+       "enchants_vi": [
+        "Phù Phép Ngẫu Nhiên (Cấp 6)"
+       ],
        "attrs": [],
        "pct": 2.86,
        "icon": "assets/icons/mc/book.png"
@@ -16514,6 +18451,9 @@ const MINE_TREASURE_DATA = {
        "lore": [],
        "enchants": [
         "Random Enchant (Lv 16)"
+       ],
+       "enchants_vi": [
+        "Phù Phép Ngẫu Nhiên (Cấp 16)"
        ],
        "attrs": [],
        "pct": 2.86,
@@ -16536,6 +18476,9 @@ const MINE_TREASURE_DATA = {
        "lore": [
         "Is already fully charged."
        ],
+       "lore_vi": [
+        "Đã được sạc đầy."
+       ],
        "enchants": [],
        "attrs": [],
        "pct": 2.94,
@@ -16553,6 +18496,11 @@ const MINE_TREASURE_DATA = {
         "Right click to increase",
         "treasure spawning for",
         "2 minutes"
+       ],
+       "lore_vi": [
+        "Chuột phải để tăng",
+        "tỉ lệ sinh kho báu trong",
+        "2 phút"
        ],
        "enchants": [],
        "attrs": [],
@@ -16756,6 +18704,11 @@ const MINE_TREASURE_DATA = {
         "Stored: Fire Aspect 2",
         "Stored: Fire Protection 4"
        ],
+       "enchants_vi": [
+        "Lưu Trữ: Flame 1",
+        "Lưu Trữ: Fire Aspect 2",
+        "Lưu Trữ: Fire Protection 4"
+       ],
        "attrs": [],
        "pct": 2.94,
        "icon": "assets/icons/mc/enchanted_book.png"
@@ -16805,6 +18758,9 @@ const MINE_TREASURE_DATA = {
        "lore": [
         "Hint: use this on a spawner."
        ],
+       "lore_vi": [
+        "Gợi ý: dùng vật này lên bệ triệu hồi."
+       ],
        "enchants": [],
        "attrs": [],
        "pct": 8.82,
@@ -16820,6 +18776,9 @@ const MINE_TREASURE_DATA = {
        "is_custom": true,
        "lore": [
         "Is already fully charged."
+       ],
+       "lore_vi": [
+        "Đã được sạc đầy."
        ],
        "enchants": [],
        "attrs": [],
@@ -16841,6 +18800,14 @@ const MINE_TREASURE_DATA = {
         "the enemy's Absorption effect and",
         "reduces armor values by 15% for",
         "10 seconds."
+       ],
+       "lore_vi": [
+        "RUNE",
+        "Kỹ năng:",
+        "Khi kích hoạt, đòn đánh kế tiếp xóa",
+        "hiệu ứng Hấp Thụ của kẻ địch và",
+        "giảm giá trị giáp 15% trong",
+        "10 giây."
        ],
        "enchants": [],
        "attrs": [],
@@ -16864,12 +18831,27 @@ const MINE_TREASURE_DATA = {
         "7.5 Attack Damage",
         "1.5 Attack Speed"
        ],
+       "lore_vi": [
+        "Kỹ năng:",
+        "Có 25% gây Wither II",
+        "trong 7 giây khi đánh trúng kẻ địch.",
+        "Khi cầm trên tay chính:",
+        "7.5 Sát thương tấn công",
+        "1.5 Tốc độ đánh"
+       ],
        "enchants": [
+        "Wither Sword 1"
+       ],
+       "enchants_vi": [
         "Wither Sword 1"
        ],
        "attrs": [
         "Attack Speed: -2.5–-2.5",
         "Attack Damage: 6.5–6.5"
+       ],
+       "attrs_vi": [
+        "Tốc Độ Tấn Công: -2.5–-2.5",
+        "Sát Thương Tấn Công: 6.5–6.5"
        ],
        "pct": 2.94,
        "icon": "assets/icons/mc/stone_sword.png"
@@ -16901,6 +18883,11 @@ const MINE_TREASURE_DATA = {
         "Right click to increase",
         "treasure spawning for",
         "5 minutes"
+       ],
+       "lore_vi": [
+        "Chuột phải để tăng",
+        "tỉ lệ sinh kho báu trong",
+        "5 phút"
        ],
        "enchants": [],
        "attrs": [],
@@ -17004,6 +18991,9 @@ const MINE_TREASURE_DATA = {
        "enchants": [
         "Random Enchant (Lv 50)"
        ],
+       "enchants_vi": [
+        "Phù Phép Ngẫu Nhiên (Cấp 50)"
+       ],
        "attrs": [],
        "pct": 8.82,
        "icon": "assets/icons/mc/book.png"
@@ -17083,12 +19073,24 @@ const MINE_TREASURE_DATA = {
         "Deals 33% extra melee damage to",
         "enemies with the Resistance effect."
        ],
+       "lore_vi": [
+        "Kỹ năng:",
+        "Gây thêm 33% sát thương cận chiến",
+        "lên kẻ địch có hiệu ứng Kháng Cự."
+       ],
        "enchants": [
+        "Nether Leggings 1"
+       ],
+       "enchants_vi": [
         "Nether Leggings 1"
        ],
        "attrs": [
         "Armor Toughness: 2.5",
         "Armor: 5.5"
+       ],
+       "attrs_vi": [
+        "Độ Bền Giáp: 2.5",
+        "Giáp: 5.5"
        ],
        "ref_id": "mt:chests/nether/nether_leggings",
        "is_exclusive": true,
@@ -17105,6 +19107,9 @@ const MINE_TREASURE_DATA = {
        "is_custom": true,
        "lore": [
         "Hint: use this on a spawner."
+       ],
+       "lore_vi": [
+        "Gợi ý: dùng vật này lên bệ triệu hồi."
        ],
        "enchants": [],
        "attrs": [],
@@ -17127,6 +19132,14 @@ const MINE_TREASURE_DATA = {
         "reduces armor values by 15% for",
         "10 seconds."
        ],
+       "lore_vi": [
+        "RUNE",
+        "Kỹ năng:",
+        "Khi kích hoạt, đòn đánh kế tiếp xóa",
+        "hiệu ứng Hấp Thụ của kẻ địch và",
+        "giảm giá trị giáp 15% trong",
+        "10 giây."
+       ],
        "enchants": [],
        "attrs": [],
        "ref_id": "mt:runes/piglin_jealousy",
@@ -17147,6 +19160,12 @@ const MINE_TREASURE_DATA = {
         "or activating a totem will",
         "will rid the Strength effect."
        ],
+       "lore_vi": [
+        "Ban Sức Mạnh II vĩnh viễn",
+        "lưu ý: Chết/Uống Sữa",
+        "hoặc kích hoạt totem sẽ",
+        "xóa hiệu ứng Sức Mạnh."
+       ],
        "enchants": [],
        "attrs": [],
        "pct": 3.85,
@@ -17162,6 +19181,9 @@ const MINE_TREASURE_DATA = {
        "is_custom": true,
        "lore": [
         "Is already fully charged."
+       ],
+       "lore_vi": [
+        "Đã được sạc đầy."
        ],
        "enchants": [],
        "attrs": [],
@@ -17194,6 +19216,11 @@ const MINE_TREASURE_DATA = {
         "Right click to increase",
         "treasure spawning for",
         "10 minutes"
+       ],
+       "lore_vi": [
+        "Chuột phải để tăng",
+        "tỉ lệ sinh kho báu trong",
+        "10 phút"
        ],
        "enchants": [],
        "attrs": [],
@@ -17332,7 +19359,15 @@ const MINE_TREASURE_DATA = {
       "+2.5 Entity Reach and +5",
       "Block Reach while in water."
      ],
+     "lore_vi": [
+      "Kỹ năng:",
+      "+2.5 Tầm tương tác thực thể và +5",
+      "Tầm tương tác khối khi ở trong nước."
+     ],
      "enchants": [
+      "Ocean Chestplate 1"
+     ],
+     "enchants_vi": [
       "Ocean Chestplate 1"
      ],
      "attrs": [
@@ -17342,6 +19377,14 @@ const MINE_TREASURE_DATA = {
       "Knockback Resistance: 0.1",
       "Armor Toughness: 3",
       "Armor: 8"
+     ],
+     "attrs_vi": [
+      "Tốc Độ Đào Dưới Nước: 10",
+      "Cộng Oxy: 10",
+      "Hiệu Quả Di Chuyển Dưới Nước: 4",
+      "Kháng Đẩy Lùi: 0.1",
+      "Độ Bền Giáp: 3",
+      "Giáp: 8"
      ],
      "ref_id": "mt:chests/ocean/ocean_chestplate",
      "variants": 29,
@@ -17365,12 +19408,29 @@ const MINE_TREASURE_DATA = {
       "8 Attack Damage",
       "0.8 Attack Speed"
      ],
+     "lore_vi": [
+      "Kỹ năng:",
+      "Sát thương ném tăng 150%,",
+      "25% gây Ướt khi trúng,",
+      "giảm Giáp & Tốc độ 25% trong 5 giây.",
+      "Luôn gây Ướt nếu mục tiêu đã ướt.",
+      "Khi cầm trên tay chính:",
+      "8 Sát thương tấn công",
+      "0.8 Tốc độ đánh"
+     ],
      "enchants": [
+      "Oceanic Spear 1"
+     ],
+     "enchants_vi": [
       "Oceanic Spear 1"
      ],
      "attrs": [
       "Attack Damage: 7",
       "Attack Speed: -3.2"
+     ],
+     "attrs_vi": [
+      "Sát Thương Tấn Công: 7",
+      "Tốc Độ Tấn Công: -3.2"
      ],
      "ref_id": "mt:chests/ocean/oceanic_spear",
      "variants": 13,
@@ -17404,12 +19464,24 @@ const MINE_TREASURE_DATA = {
       "8 Attack Damage",
       "0.8 Attack Speed"
      ],
+     "lore_vi": [
+      "Khi cầm trên tay chính:",
+      "8 Sát thương tấn công",
+      "0.8 Tốc độ đánh"
+     ],
      "enchants": [
       "Random Enchant (Lv 50)"
+     ],
+     "enchants_vi": [
+      "Phù Phép Ngẫu Nhiên (Cấp 50)"
      ],
      "attrs": [
       "Attack Damage: 7",
       "Attack Speed: -3.2"
+     ],
+     "attrs_vi": [
+      "Sát Thương Tấn Công: 7",
+      "Tốc Độ Tấn Công: -3.2"
      ],
      "ref_id": "mt:chests/ocean/trident",
      "variants": 13,
@@ -17461,6 +19533,11 @@ const MINE_TREASURE_DATA = {
         "Right click to increase",
         "treasure spawning for",
         "30 seconds"
+       ],
+       "lore_vi": [
+        "Chuột phải để tăng",
+        "tỉ lệ sinh kho báu trong",
+        "30 giây"
        ],
        "enchants": [],
        "attrs": [],
@@ -17620,6 +19697,9 @@ const MINE_TREASURE_DATA = {
        "enchants": [
         "Random Enchant (Lv 30)"
        ],
+       "enchants_vi": [
+        "Phù Phép Ngẫu Nhiên (Cấp 30)"
+       ],
        "attrs": [],
        "pct": 5.26,
        "icon": "assets/icons/mc/leather_helmet.png"
@@ -17635,6 +19715,9 @@ const MINE_TREASURE_DATA = {
        "lore": [],
        "enchants": [
         "Random Enchant (Lv 30)"
+       ],
+       "enchants_vi": [
+        "Phù Phép Ngẫu Nhiên (Cấp 30)"
        ],
        "attrs": [],
        "pct": 5.26,
@@ -17652,6 +19735,9 @@ const MINE_TREASURE_DATA = {
        "enchants": [
         "Random Enchant (Lv 30)"
        ],
+       "enchants_vi": [
+        "Phù Phép Ngẫu Nhiên (Cấp 30)"
+       ],
        "attrs": [],
        "pct": 5.26,
        "icon": "assets/icons/mc/stone_axe.png"
@@ -17667,6 +19753,9 @@ const MINE_TREASURE_DATA = {
        "lore": [],
        "enchants": [
         "Random Enchant (Lv 30)"
+       ],
+       "enchants_vi": [
+        "Phù Phép Ngẫu Nhiên (Cấp 30)"
        ],
        "attrs": [],
        "pct": 5.26,
@@ -17684,6 +19773,9 @@ const MINE_TREASURE_DATA = {
        "enchants": [
         "Random Enchant (Lv 6)"
        ],
+       "enchants_vi": [
+        "Phù Phép Ngẫu Nhiên (Cấp 6)"
+       ],
        "attrs": [],
        "pct": 5.26,
        "icon": "assets/icons/mc/book.png"
@@ -17699,6 +19791,9 @@ const MINE_TREASURE_DATA = {
        "lore": [],
        "enchants": [
         "Random Enchant (Lv 16)"
+       ],
+       "enchants_vi": [
+        "Phù Phép Ngẫu Nhiên (Cấp 16)"
        ],
        "attrs": [],
        "pct": 5.26,
@@ -17737,6 +19832,11 @@ const MINE_TREASURE_DATA = {
         "treasure spawning for",
         "2 minutes"
        ],
+       "lore_vi": [
+        "Chuột phải để tăng",
+        "tỉ lệ sinh kho báu trong",
+        "2 phút"
+       ],
        "enchants": [],
        "attrs": [],
        "ref_id": "mt:charms/rare",
@@ -17754,6 +19854,9 @@ const MINE_TREASURE_DATA = {
        "lore": [],
        "enchants": [
         "Random Enchant (Lv 30)"
+       ],
+       "enchants_vi": [
+        "Phù Phép Ngẫu Nhiên (Cấp 30)"
        ],
        "attrs": [],
        "pct": 40.0,
@@ -17869,6 +19972,9 @@ const MINE_TREASURE_DATA = {
        "enchants": [
         "Random Enchant (Lv 30)"
        ],
+       "enchants_vi": [
+        "Phù Phép Ngẫu Nhiên (Cấp 30)"
+       ],
        "attrs": [],
        "pct": 5.26,
        "icon": "assets/icons/mc/fishing_rod.png"
@@ -17887,6 +19993,11 @@ const MINE_TREASURE_DATA = {
         "Stored: Channeling 1",
         "Stored: Impaling 5"
        ],
+       "enchants_vi": [
+        "Lưu Trữ: Loyalty 3",
+        "Lưu Trữ: Channeling 1",
+        "Lưu Trữ: Impaling 5"
+       ],
        "attrs": [],
        "pct": 5.26,
        "icon": "assets/icons/mc/enchanted_book.png"
@@ -17902,6 +20013,9 @@ const MINE_TREASURE_DATA = {
        "lore": [],
        "enchants": [
         "Stored: Riptide 3"
+       ],
+       "enchants_vi": [
+        "Lưu Trữ: Riptide 3"
        ],
        "attrs": [],
        "pct": 5.26,
@@ -17920,6 +20034,11 @@ const MINE_TREASURE_DATA = {
         "Stored: Aqua Affinity 1",
         "Stored: Respiration 3",
         "Stored: Depth Strider 3"
+       ],
+       "enchants_vi": [
+        "Lưu Trữ: Aqua Affinity 1",
+        "Lưu Trữ: Respiration 3",
+        "Lưu Trữ: Depth Strider 3"
        ],
        "attrs": [],
        "pct": 5.26,
@@ -17942,6 +20061,9 @@ const MINE_TREASURE_DATA = {
        "lore": [
         "Hint: use this on a spawner."
        ],
+       "lore_vi": [
+        "Gợi ý: dùng vật này lên bệ triệu hồi."
+       ],
        "enchants": [],
        "attrs": [],
        "pct": 10.0,
@@ -17961,6 +20083,12 @@ const MINE_TREASURE_DATA = {
         "When activated deletes water",
         "in a 4x4 area for 10 seconds"
        ],
+       "lore_vi": [
+        "RUNE",
+        "Kỹ năng:",
+        "Khi kích hoạt, xóa nước",
+        "trong vùng 4x4 trong 10 giây"
+       ],
        "enchants": [],
        "attrs": [],
        "ref_id": "mt:runes/sponge_master",
@@ -17979,6 +20107,11 @@ const MINE_TREASURE_DATA = {
         "Right click to increase",
         "treasure spawning for",
         "5 minutes"
+       ],
+       "lore_vi": [
+        "Chuột phải để tăng",
+        "tỉ lệ sinh kho báu trong",
+        "5 phút"
        ],
        "enchants": [],
        "attrs": [],
@@ -18082,6 +20215,9 @@ const MINE_TREASURE_DATA = {
        "enchants": [
         "Random Enchant (Lv 50)"
        ],
+       "enchants_vi": [
+        "Phù Phép Ngẫu Nhiên (Cấp 50)"
+       ],
        "attrs": [],
        "pct": 10.0,
        "icon": "assets/icons/mc/book.png"
@@ -18175,7 +20311,15 @@ const MINE_TREASURE_DATA = {
         "+2.5 Entity Reach and +5",
         "Block Reach while in water."
        ],
+       "lore_vi": [
+        "Kỹ năng:",
+        "+2.5 Tầm tương tác thực thể và +5",
+        "Tầm tương tác khối khi ở trong nước."
+       ],
        "enchants": [
+        "Ocean Chestplate 1"
+       ],
+       "enchants_vi": [
         "Ocean Chestplate 1"
        ],
        "attrs": [
@@ -18185,6 +20329,14 @@ const MINE_TREASURE_DATA = {
         "Knockback Resistance: 0.1",
         "Armor Toughness: 3",
         "Armor: 8"
+       ],
+       "attrs_vi": [
+        "Tốc Độ Đào Dưới Nước: 10",
+        "Cộng Oxy: 10",
+        "Hiệu Quả Di Chuyển Dưới Nước: 4",
+        "Kháng Đẩy Lùi: 0.1",
+        "Độ Bền Giáp: 3",
+        "Giáp: 8"
        ],
        "ref_id": "mt:chests/ocean/ocean_chestplate",
        "is_exclusive": true,
@@ -18209,12 +20361,29 @@ const MINE_TREASURE_DATA = {
         "8 Attack Damage",
         "0.8 Attack Speed"
        ],
+       "lore_vi": [
+        "Kỹ năng:",
+        "Sát thương ném tăng 150%,",
+        "25% gây Ướt khi trúng,",
+        "giảm Giáp & Tốc độ 25% trong 5 giây.",
+        "Luôn gây Ướt nếu mục tiêu đã ướt.",
+        "Khi cầm trên tay chính:",
+        "8 Sát thương tấn công",
+        "0.8 Tốc độ đánh"
+       ],
        "enchants": [
+        "Oceanic Spear 1"
+       ],
+       "enchants_vi": [
         "Oceanic Spear 1"
        ],
        "attrs": [
         "Attack Damage: 7",
         "Attack Speed: -3.2"
+       ],
+       "attrs_vi": [
+        "Sát Thương Tấn Công: 7",
+        "Tốc Độ Tấn Công: -3.2"
        ],
        "ref_id": "mt:chests/ocean/oceanic_spear",
        "is_exclusive": true,
@@ -18234,12 +20403,24 @@ const MINE_TREASURE_DATA = {
         "8 Attack Damage",
         "0.8 Attack Speed"
        ],
+       "lore_vi": [
+        "Khi cầm trên tay chính:",
+        "8 Sát thương tấn công",
+        "0.8 Tốc độ đánh"
+       ],
        "enchants": [
         "Random Enchant (Lv 50)"
+       ],
+       "enchants_vi": [
+        "Phù Phép Ngẫu Nhiên (Cấp 50)"
        ],
        "attrs": [
         "Attack Damage: 7",
         "Attack Speed: -3.2"
+       ],
+       "attrs_vi": [
+        "Sát Thương Tấn Công: 7",
+        "Tốc Độ Tấn Công: -3.2"
        ],
        "ref_id": "mt:chests/ocean/trident",
        "is_exclusive": true,
@@ -18259,6 +20440,11 @@ const MINE_TREASURE_DATA = {
         "treasure spawning for",
         "10 minutes"
        ],
+       "lore_vi": [
+        "Chuột phải để tăng",
+        "tỉ lệ sinh kho báu trong",
+        "10 phút"
+       ],
        "enchants": [],
        "attrs": [],
        "ref_id": "mt:charms/legendary",
@@ -18275,6 +20461,9 @@ const MINE_TREASURE_DATA = {
        "is_custom": true,
        "lore": [
         "Hint: use this on a spawner."
+       ],
+       "lore_vi": [
+        "Gợi ý: dùng vật này lên bệ triệu hồi."
        ],
        "enchants": [],
        "attrs": [],
@@ -18294,6 +20483,12 @@ const MINE_TREASURE_DATA = {
         "Ability:",
         "When activated deletes water",
         "in a 4x4 area for 10 seconds"
+       ],
+       "lore_vi": [
+        "RUNE",
+        "Kỹ năng:",
+        "Khi kích hoạt, xóa nước",
+        "trong vùng 4x4 trong 10 giây"
        ],
        "enchants": [],
        "attrs": [],
@@ -18329,6 +20524,11 @@ const MINE_TREASURE_DATA = {
         "Movement Speed: 0.075",
         "Armor: -1",
         "Armor Toughness: -1"
+       ],
+       "attrs_vi": [
+        "Tốc Độ Di Chuyển: 0.075",
+        "Giáp: -1",
+        "Độ Bền Giáp: -1"
        ],
        "pct": 3.33,
        "icon": "assets/icons/mc/shield.png"
@@ -18501,10 +20701,19 @@ const MINE_TREASURE_DATA = {
       "Golden edibles give extra buffs",
       "after consuming them."
      ],
+     "lore_vi": [
+      "Kỹ năng:",
+      "Thực phẩm vàng cho thêm buff",
+      "sau khi ăn."
+     ],
      "enchants": [],
      "attrs": [
       "Armor: 2.5",
       "Armor Toughness: 2.5"
+     ],
+     "attrs_vi": [
+      "Giáp: 2.5",
+      "Độ Bền Giáp: 2.5"
      ],
      "ref_id": "mt:chests/savanna/savanna_helmet",
      "variants": 37,
@@ -18532,6 +20741,12 @@ const MINE_TREASURE_DATA = {
         "Movement Speed: 0.25–0.25",
         "Armor: 2–2"
        ],
+       "attrs_vi": [
+        "Độ Bền Giáp: 2–2",
+        "Lực Nhảy: 0.25–0.25",
+        "Tốc Độ Di Chuyển: 0.25–0.25",
+        "Giáp: 2–2"
+       ],
        "pct": 3.85,
        "icon": "assets/icons/mc/leather_horse_armor.png"
       },
@@ -18547,6 +20762,11 @@ const MINE_TREASURE_DATA = {
         "Right click to increase",
         "treasure spawning for",
         "30 seconds"
+       ],
+       "lore_vi": [
+        "Chuột phải để tăng",
+        "tỉ lệ sinh kho báu trong",
+        "30 giây"
        ],
        "enchants": [],
        "attrs": [],
@@ -18678,6 +20898,9 @@ const MINE_TREASURE_DATA = {
        "enchants": [
         "Random Enchant (Lv 12)"
        ],
+       "enchants_vi": [
+        "Phù Phép Ngẫu Nhiên (Cấp 12)"
+       ],
        "attrs": [],
        "pct": 7.69,
        "icon": "assets/icons/mc/stone_pickaxe.png"
@@ -18722,6 +20945,9 @@ const MINE_TREASURE_DATA = {
        "enchants": [
         "Random Enchant (Lv 6)"
        ],
+       "enchants_vi": [
+        "Phù Phép Ngẫu Nhiên (Cấp 6)"
+       ],
        "attrs": [],
        "pct": 3.85,
        "icon": "assets/icons/mc/book.png"
@@ -18737,6 +20963,9 @@ const MINE_TREASURE_DATA = {
        "lore": [],
        "enchants": [
         "Random Enchant (Lv 16)"
+       ],
+       "enchants_vi": [
+        "Phù Phép Ngẫu Nhiên (Cấp 16)"
        ],
        "attrs": [],
        "pct": 3.85,
@@ -18759,6 +20988,9 @@ const MINE_TREASURE_DATA = {
        "lore": [
         "Hint: use this on a spawner."
        ],
+       "lore_vi": [
+        "Gợi ý: dùng vật này lên bệ triệu hồi."
+       ],
        "enchants": [],
        "attrs": [],
        "pct": 10.34,
@@ -18777,6 +21009,11 @@ const MINE_TREASURE_DATA = {
         "treasure spawning for",
         "2 minutes"
        ],
+       "lore_vi": [
+        "Chuột phải để tăng",
+        "tỉ lệ sinh kho báu trong",
+        "2 phút"
+       ],
        "enchants": [],
        "attrs": [],
        "ref_id": "mt:charms/rare",
@@ -18794,6 +21031,9 @@ const MINE_TREASURE_DATA = {
        "lore": [],
        "enchants": [
         "Random Enchant (Lv 20)"
+       ],
+       "enchants_vi": [
+        "Phù Phép Ngẫu Nhiên (Cấp 20)"
        ],
        "attrs": [],
        "pct": 75.0,
@@ -18980,6 +21220,10 @@ const MINE_TREASURE_DATA = {
         "Stored: Piercing 4",
         "Stored: Quick Charge 3"
        ],
+       "enchants_vi": [
+        "Lưu Trữ: Piercing 4",
+        "Lưu Trữ: Quick Charge 3"
+       ],
        "attrs": [],
        "pct": 3.45,
        "icon": "assets/icons/mc/enchanted_book.png"
@@ -18996,6 +21240,10 @@ const MINE_TREASURE_DATA = {
        "enchants": [
         "Stored: Multishot 1",
         "Stored: Quick Charge 3"
+       ],
+       "enchants_vi": [
+        "Lưu Trữ: Multishot 1",
+        "Lưu Trữ: Quick Charge 3"
        ],
        "attrs": [],
        "pct": 3.45,
@@ -19037,6 +21285,14 @@ const MINE_TREASURE_DATA = {
         "and Resistance II for 20 seconds in",
         "a 10 block radius!"
        ],
+       "lore_vi": [
+        "RUNE",
+        "Kỹ năng:",
+        "Khi kích hoạt, ban Sức Mạnh III, Hồi Phục IV",
+        "và Kháng Cự II cho mọi thực thể cưỡi được",
+        "trong 20 giây trong",
+        "bán kính 10 block!"
+       ],
        "enchants": [],
        "attrs": [],
        "pct": 11.11,
@@ -19054,6 +21310,11 @@ const MINE_TREASURE_DATA = {
         "Right click to increase",
         "treasure spawning for",
         "5 minutes"
+       ],
+       "lore_vi": [
+        "Chuột phải để tăng",
+        "tỉ lệ sinh kho báu trong",
+        "5 phút"
        ],
        "enchants": [],
        "attrs": [],
@@ -19157,6 +21418,9 @@ const MINE_TREASURE_DATA = {
        "enchants": [
         "Random Enchant (Lv 50)"
        ],
+       "enchants_vi": [
+        "Phù Phép Ngẫu Nhiên (Cấp 50)"
+       ],
        "attrs": [],
        "pct": 16.67,
        "icon": "assets/icons/mc/book.png"
@@ -19194,10 +21458,19 @@ const MINE_TREASURE_DATA = {
         "Golden edibles give extra buffs",
         "after consuming them."
        ],
+       "lore_vi": [
+        "Kỹ năng:",
+        "Thực phẩm vàng cho thêm buff",
+        "sau khi ăn."
+       ],
        "enchants": [],
        "attrs": [
         "Armor: 2.5",
         "Armor Toughness: 2.5"
+       ],
+       "attrs_vi": [
+        "Giáp: 2.5",
+        "Độ Bền Giáp: 2.5"
        ],
        "ref_id": "mt:chests/savanna/savanna_helmet",
        "is_exclusive": true,
@@ -19216,6 +21489,11 @@ const MINE_TREASURE_DATA = {
         "Right click to increase",
         "treasure spawning for",
         "10 minutes"
+       ],
+       "lore_vi": [
+        "Chuột phải để tăng",
+        "tỉ lệ sinh kho báu trong",
+        "10 phút"
        ],
        "enchants": [],
        "attrs": [],
@@ -19238,6 +21516,14 @@ const MINE_TREASURE_DATA = {
         "entities Strength III, Regeneration IV",
         "and Resistance II for 20 seconds in",
         "a 10 block radius!"
+       ],
+       "lore_vi": [
+        "RUNE",
+        "Kỹ năng:",
+        "Khi kích hoạt, ban Sức Mạnh III, Hồi Phục IV",
+        "và Kháng Cự II cho mọi thực thể cưỡi được",
+        "trong 20 giây trong",
+        "bán kính 10 block!"
        ],
        "enchants": [],
        "attrs": [],
@@ -19271,7 +21557,15 @@ const MINE_TREASURE_DATA = {
         "Shots deal additional 3 true",
         "damage, works with rockets."
        ],
+       "lore_vi": [
+        "Kỹ năng:",
+        "Phát bắn gây thêm 3 sát thương",
+        "chuẩn, dùng được với pháo hoa."
+       ],
        "enchants": [
+        "Drylands Piercer 1"
+       ],
+       "enchants_vi": [
         "Drylands Piercer 1"
        ],
        "attrs": [],
@@ -19294,6 +21588,13 @@ const MINE_TREASURE_DATA = {
         "Jump Strength: 0.25–0.75",
         "Movement Speed: 0.5–1",
         "Armor: 2.25–4.5"
+       ],
+       "attrs_vi": [
+        "Độ Bền Giáp: 2–4",
+        "Chiều Cao Bước: 1–3",
+        "Lực Nhảy: 0.25–0.75",
+        "Tốc Độ Di Chuyển: 0.5–1",
+        "Giáp: 2.25–4.5"
        ],
        "pct": 4.76,
        "icon": "assets/icons/mc/golden_horse_armor.png"
@@ -19423,12 +21724,24 @@ const MINE_TREASURE_DATA = {
       "Gains Resistance II when the",
       "wearer has 10 health or below."
      ],
+     "lore_vi": [
+      "Kỹ năng:",
+      "Nhận Kháng Cự II khi",
+      "người đeo còn 10 máu trở xuống."
+     ],
      "enchants": [
+      "Soul Valley Helmet 1"
+     ],
+     "enchants_vi": [
       "Soul Valley Helmet 1"
      ],
      "attrs": [
       "Armor: 2.5",
       "Armor Toughness: 2.5"
+     ],
+     "attrs_vi": [
+      "Giáp: 2.5",
+      "Độ Bền Giáp: 2.5"
      ],
      "ref_id": "mt:chests/soul_valley/soul_helmet",
      "variants": 37,
@@ -19451,13 +21764,30 @@ const MINE_TREASURE_DATA = {
       "1.75 Attack Speed",
       "3.5 Reach"
      ],
+     "lore_vi": [
+      "Kỹ năng:",
+      "Hồi lại một trái tim khi",
+      "đánh trúng kẻ địch.",
+      "Khi cầm trên tay chính:",
+      "12 Sát thương tấn công",
+      "1.75 Tốc độ đánh",
+      "3.5 Tầm với"
+     ],
      "enchants": [
+      "Soul Scythe 1"
+     ],
+     "enchants_vi": [
       "Soul Scythe 1"
      ],
      "attrs": [
       "Attack Speed: -2.1",
       "Attack Damage: 11",
       "Entity Interaction Range: 0.5"
+     ],
+     "attrs_vi": [
+      "Tốc Độ Tấn Công: -2.1",
+      "Sát Thương Tấn Công: 11",
+      "Tầm Tương Tác Thực Thể: 0.5"
      ],
      "ref_id": "mt:chests/soul_valley/soul_scythe",
      "variants": 24,
@@ -19480,6 +21810,9 @@ const MINE_TREASURE_DATA = {
        "lore": [
         "Hint: use this on a spawner."
        ],
+       "lore_vi": [
+        "Gợi ý: dùng vật này lên bệ triệu hồi."
+       ],
        "enchants": [],
        "attrs": [],
        "pct": 9.09,
@@ -19497,6 +21830,11 @@ const MINE_TREASURE_DATA = {
         "Right click to increase",
         "treasure spawning for",
         "30 seconds"
+       ],
+       "lore_vi": [
+        "Chuột phải để tăng",
+        "tỉ lệ sinh kho báu trong",
+        "30 giây"
        ],
        "enchants": [],
        "attrs": [],
@@ -19712,6 +22050,9 @@ const MINE_TREASURE_DATA = {
        "enchants": [
         "Random Enchant (Lv 6)"
        ],
+       "enchants_vi": [
+        "Phù Phép Ngẫu Nhiên (Cấp 6)"
+       ],
        "attrs": [],
        "pct": 3.03,
        "icon": "assets/icons/mc/book.png"
@@ -19727,6 +22068,9 @@ const MINE_TREASURE_DATA = {
        "lore": [],
        "enchants": [
         "Random Enchant (Lv 16)"
+       ],
+       "enchants_vi": [
+        "Phù Phép Ngẫu Nhiên (Cấp 16)"
        ],
        "attrs": [],
        "pct": 3.03,
@@ -19749,6 +22093,9 @@ const MINE_TREASURE_DATA = {
        "lore": [
         "Hint: use this on a spawner."
        ],
+       "lore_vi": [
+        "Gợi ý: dùng vật này lên bệ triệu hồi."
+       ],
        "enchants": [],
        "attrs": [],
        "pct": 7.14,
@@ -19765,6 +22112,10 @@ const MINE_TREASURE_DATA = {
        "lore": [
         "Reach (04:00)",
         "Works on players only"
+       ],
+       "lore_vi": [
+        "Tầm Với (04:00)",
+        "Chỉ tác dụng lên người chơi"
        ],
        "enchants": [],
        "attrs": [],
@@ -19797,6 +22148,11 @@ const MINE_TREASURE_DATA = {
         "Right click to increase",
         "treasure spawning for",
         "2 minutes"
+       ],
+       "lore_vi": [
+        "Chuột phải để tăng",
+        "tỉ lệ sinh kho báu trong",
+        "2 phút"
        ],
        "enchants": [],
        "attrs": [],
@@ -20012,6 +22368,9 @@ const MINE_TREASURE_DATA = {
        "enchants": [
         "Random Enchant (Lv 30)"
        ],
+       "enchants_vi": [
+        "Phù Phép Ngẫu Nhiên (Cấp 30)"
+       ],
        "attrs": [],
        "pct": 2.38,
        "icon": "assets/icons/mc/book.png"
@@ -20034,6 +22393,10 @@ const MINE_TREASURE_DATA = {
         "Spawns a random undead mobs teamed",
         "with player, dies after 20s, 10 times."
        ],
+       "lore_vi": [
+        "Triệu hồi một mob undead ngẫu nhiên",
+        "cùng phe người chơi, chết sau 20 giây, 10 lần."
+       ],
        "enchants": [],
        "attrs": [],
        "pct": 3.23,
@@ -20051,6 +22414,10 @@ const MINE_TREASURE_DATA = {
         "Reach (08:00)",
         "Works on players only"
        ],
+       "lore_vi": [
+        "Tầm Với (08:00)",
+        "Chỉ tác dụng lên người chơi"
+       ],
        "enchants": [],
        "attrs": [],
        "pct": 3.23,
@@ -20066,6 +22433,9 @@ const MINE_TREASURE_DATA = {
        "is_custom": true,
        "lore": [
         "Hint: use this on a spawner."
+       ],
+       "lore_vi": [
+        "Gợi ý: dùng vật này lên bệ triệu hồi."
        ],
        "enchants": [],
        "attrs": [],
@@ -20098,6 +22468,11 @@ const MINE_TREASURE_DATA = {
         "Right click to increase",
         "treasure spawning for",
         "5 minutes"
+       ],
+       "lore_vi": [
+        "Chuột phải để tăng",
+        "tỉ lệ sinh kho báu trong",
+        "5 phút"
        ],
        "enchants": [],
        "attrs": [],
@@ -20201,6 +22576,9 @@ const MINE_TREASURE_DATA = {
        "enchants": [
         "Random Enchant (Lv 50)"
        ],
+       "enchants_vi": [
+        "Phù Phép Ngẫu Nhiên (Cấp 50)"
+       ],
        "attrs": [],
        "pct": 9.68,
        "icon": "assets/icons/mc/book.png"
@@ -20284,13 +22662,30 @@ const MINE_TREASURE_DATA = {
         "1.75 Attack Speed",
         "3.5 Reach"
        ],
+       "lore_vi": [
+        "Kỹ năng:",
+        "Hồi lại một trái tim khi",
+        "đánh trúng kẻ địch.",
+        "Khi cầm trên tay chính:",
+        "12 Sát thương tấn công",
+        "1.75 Tốc độ đánh",
+        "3.5 Tầm với"
+       ],
        "enchants": [
+        "Soul Scythe 1"
+       ],
+       "enchants_vi": [
         "Soul Scythe 1"
        ],
        "attrs": [
         "Attack Speed: -2.1",
         "Attack Damage: 11",
         "Entity Interaction Range: 0.5"
+       ],
+       "attrs_vi": [
+        "Tốc Độ Tấn Công: -2.1",
+        "Sát Thương Tấn Công: 11",
+        "Tầm Tương Tác Thực Thể: 0.5"
        ],
        "ref_id": "mt:chests/soul_valley/soul_scythe",
        "is_exclusive": true,
@@ -20310,12 +22705,24 @@ const MINE_TREASURE_DATA = {
         "Gains Resistance II when the",
         "wearer has 10 health or below."
        ],
+       "lore_vi": [
+        "Kỹ năng:",
+        "Nhận Kháng Cự II khi",
+        "người đeo còn 10 máu trở xuống."
+       ],
        "enchants": [
+        "Soul Valley Helmet 1"
+       ],
+       "enchants_vi": [
         "Soul Valley Helmet 1"
        ],
        "attrs": [
         "Armor: 2.5",
         "Armor Toughness: 2.5"
+       ],
+       "attrs_vi": [
+        "Giáp: 2.5",
+        "Độ Bền Giáp: 2.5"
        ],
        "ref_id": "mt:chests/soul_valley/soul_helmet",
        "is_exclusive": true,
@@ -20334,6 +22741,10 @@ const MINE_TREASURE_DATA = {
         "Reach (08:00)",
         "Works on players only"
        ],
+       "lore_vi": [
+        "Tầm Với (08:00)",
+        "Chỉ tác dụng lên người chơi"
+       ],
        "enchants": [],
        "attrs": [],
        "pct": 3.85,
@@ -20349,6 +22760,9 @@ const MINE_TREASURE_DATA = {
        "is_custom": true,
        "lore": [
         "Hint: use this on a spawner."
+       ],
+       "lore_vi": [
+        "Gợi ý: dùng vật này lên bệ triệu hồi."
        ],
        "enchants": [],
        "attrs": [],
@@ -20395,6 +22809,11 @@ const MINE_TREASURE_DATA = {
         "Right click to increase",
         "treasure spawning for",
         "10 minutes"
+       ],
+       "lore_vi": [
+        "Chuột phải để tăng",
+        "tỉ lệ sinh kho báu trong",
+        "10 phút"
        ],
        "enchants": [],
        "attrs": [],
@@ -20545,13 +22964,28 @@ const MINE_TREASURE_DATA = {
       "to all enemies. Also granting the user",
       "immunity to most negative effects."
      ],
+     "lore_vi": [
+      "Kỹ năng:",
+      "Có 15% bị mất rác khi bị đánh",
+      "gây debuff ngẫu nhiên lên mọi kẻ địch.",
+      "Đồng thời ban người dùng",
+      "miễn nhiễm hầu hết hiệu ứng tiêu cực."
+     ],
      "enchants": [
+      "Swamp Chestplate 1"
+     ],
+     "enchants_vi": [
       "Swamp Chestplate 1"
      ],
      "attrs": [
       "Knockback Resistance: 0.05",
       "Armor Toughness: 3",
       "Armor: 7.5"
+     ],
+     "attrs_vi": [
+      "Kháng Đẩy Lùi: 0.05",
+      "Độ Bền Giáp: 3",
+      "Giáp: 7.5"
      ],
      "ref_id": "mt:chests/swamp/swamp_chestplate",
      "variants": 32,
@@ -20573,10 +23007,22 @@ const MINE_TREASURE_DATA = {
       "7 Attack Damage",
       "1.75 Attack Speed"
      ],
+     "lore_vi": [
+      "Kỹ năng:",
+      "Chuột phải để bắn một mũi tên",
+      "ngẫu nhiên với hiệu ứng ngẫu nhiên.",
+      "Khi cầm trên tay chính:",
+      "7 Sát thương tấn công",
+      "1.75 Tốc độ đánh"
+     ],
      "enchants": [],
      "attrs": [
       "Attack Speed: -2.1",
       "Attack Damage: 6"
+     ],
+     "attrs_vi": [
+      "Tốc Độ Tấn Công: -2.1",
+      "Sát Thương Tấn Công: 6"
      ],
      "ref_id": "mt:chests/swamp/toxic_machette",
      "variants": 24,
@@ -20600,6 +23046,11 @@ const MINE_TREASURE_DATA = {
         "Right click to increase",
         "treasure spawning for",
         "30 seconds"
+       ],
+       "lore_vi": [
+        "Chuột phải để tăng",
+        "tỉ lệ sinh kho báu trong",
+        "30 giây"
        ],
        "enchants": [],
        "attrs": [],
@@ -20773,6 +23224,9 @@ const MINE_TREASURE_DATA = {
        "enchants": [
         "Random Enchant (Lv 15)"
        ],
+       "enchants_vi": [
+        "Phù Phép Ngẫu Nhiên (Cấp 15)"
+       ],
        "attrs": [],
        "pct": 3.57,
        "icon": "assets/icons/mc/book.png"
@@ -20808,6 +23262,9 @@ const MINE_TREASURE_DATA = {
        "lore": [
         "Hint: use this on a spawner."
        ],
+       "lore_vi": [
+        "Gợi ý: dùng vật này lên bệ triệu hồi."
+       ],
        "enchants": [],
        "attrs": [],
        "pct": 12.0,
@@ -20839,6 +23296,11 @@ const MINE_TREASURE_DATA = {
         "Right click to increase",
         "treasure spawning for",
         "2 minutes"
+       ],
+       "lore_vi": [
+        "Chuột phải để tăng",
+        "tỉ lệ sinh kho báu trong",
+        "2 phút"
        ],
        "enchants": [],
        "attrs": [],
@@ -20998,6 +23460,9 @@ const MINE_TREASURE_DATA = {
        "enchants": [
         "Random Enchant (Lv 30)"
        ],
+       "enchants_vi": [
+        "Phù Phép Ngẫu Nhiên (Cấp 30)"
+       ],
        "attrs": [],
        "pct": 4.0,
        "icon": "assets/icons/mc/book.png"
@@ -21015,6 +23480,10 @@ const MINE_TREASURE_DATA = {
        "attrs": [
         "Armor Toughness: 1–1",
         "Armor: 1–1"
+       ],
+       "attrs_vi": [
+        "Độ Bền Giáp: 1–1",
+        "Giáp: 1–1"
        ],
        "pct": 4.0,
        "icon": "assets/icons/mc/leather_boots.png"
@@ -21094,6 +23563,11 @@ const MINE_TREASURE_DATA = {
         "treasure spawning for",
         "5 minutes"
        ],
+       "lore_vi": [
+        "Chuột phải để tăng",
+        "tỉ lệ sinh kho báu trong",
+        "5 phút"
+       ],
        "enchants": [],
        "attrs": [],
        "ref_id": "mt:charms/epic",
@@ -21125,6 +23599,9 @@ const MINE_TREASURE_DATA = {
        "lore": [],
        "enchants": [
         "Random Enchant (Lv 50)"
+       ],
+       "enchants_vi": [
+        "Phù Phép Ngẫu Nhiên (Cấp 50)"
        ],
        "attrs": [],
        "pct": 16.67,
@@ -21207,13 +23684,28 @@ const MINE_TREASURE_DATA = {
         "to all enemies. Also granting the user",
         "immunity to most negative effects."
        ],
+       "lore_vi": [
+        "Kỹ năng:",
+        "Có 15% bị mất rác khi bị đánh",
+        "gây debuff ngẫu nhiên lên mọi kẻ địch.",
+        "Đồng thời ban người dùng",
+        "miễn nhiễm hầu hết hiệu ứng tiêu cực."
+       ],
        "enchants": [
+        "Swamp Chestplate 1"
+       ],
+       "enchants_vi": [
         "Swamp Chestplate 1"
        ],
        "attrs": [
         "Knockback Resistance: 0.05",
         "Armor Toughness: 3",
         "Armor: 7.5"
+       ],
+       "attrs_vi": [
+        "Kháng Đẩy Lùi: 0.05",
+        "Độ Bền Giáp: 3",
+        "Giáp: 7.5"
        ],
        "ref_id": "mt:chests/swamp/swamp_chestplate",
        "is_exclusive": true,
@@ -21236,10 +23728,22 @@ const MINE_TREASURE_DATA = {
         "7 Attack Damage",
         "1.75 Attack Speed"
        ],
+       "lore_vi": [
+        "Kỹ năng:",
+        "Chuột phải để bắn một mũi tên",
+        "ngẫu nhiên với hiệu ứng ngẫu nhiên.",
+        "Khi cầm trên tay chính:",
+        "7 Sát thương tấn công",
+        "1.75 Tốc độ đánh"
+       ],
        "enchants": [],
        "attrs": [
         "Attack Speed: -2.1",
         "Attack Damage: 6"
+       ],
+       "attrs_vi": [
+        "Tốc Độ Tấn Công: -2.1",
+        "Sát Thương Tấn Công: 6"
        ],
        "ref_id": "mt:chests/swamp/toxic_machette",
        "is_exclusive": true,
@@ -21259,6 +23763,11 @@ const MINE_TREASURE_DATA = {
         "treasure spawning for",
         "10 minutes"
        ],
+       "lore_vi": [
+        "Chuột phải để tăng",
+        "tỉ lệ sinh kho báu trong",
+        "10 phút"
+       ],
        "enchants": [],
        "attrs": [],
        "ref_id": "mt:charms/legendary",
@@ -21277,6 +23786,11 @@ const MINE_TREASURE_DATA = {
         "Takes a while to eat...",
         "but gives Strength V for",
         "8s, shredding everything"
+       ],
+       "lore_vi": [
+        "Ăn hơi lâu...",
+        "nhưng ban Sức Mạnh V trong",
+        "8 giây, xé nát mọi thứ"
        ],
        "enchants": [],
        "attrs": [],
@@ -21492,13 +24006,25 @@ const MINE_TREASURE_DATA = {
       "Ability:",
       "Replenishes hunger as you walk."
      ],
+     "lore_vi": [
+      "Kỹ năng:",
+      "Hồi phục độ đói khi bạn đi bộ."
+     ],
      "enchants": [
+      "Taiga Pants 1"
+     ],
+     "enchants_vi": [
       "Taiga Pants 1"
      ],
      "attrs": [
       "Movement Speed: 0.3",
       "Armor Toughness: 3",
       "Armor: 6"
+     ],
+     "attrs_vi": [
+      "Tốc Độ Di Chuyển: 0.3",
+      "Độ Bền Giáp: 3",
+      "Giáp: 6"
      ],
      "ref_id": "mt:chests/taiga/taiga_pants",
      "variants": 42,
@@ -21522,6 +24048,11 @@ const MINE_TREASURE_DATA = {
         "Right click to increase",
         "treasure spawning for",
         "30 seconds"
+       ],
+       "lore_vi": [
+        "Chuột phải để tăng",
+        "tỉ lệ sinh kho báu trong",
+        "30 giây"
        ],
        "enchants": [],
        "attrs": [],
@@ -21723,6 +24254,9 @@ const MINE_TREASURE_DATA = {
        "enchants": [
         "Random Enchant (Lv 6)"
        ],
+       "enchants_vi": [
+        "Phù Phép Ngẫu Nhiên (Cấp 6)"
+       ],
        "attrs": [],
        "pct": 3.85,
        "icon": "assets/icons/mc/book.png"
@@ -21738,6 +24272,9 @@ const MINE_TREASURE_DATA = {
        "lore": [],
        "enchants": [
         "Random Enchant (Lv 16)"
+       ],
+       "enchants_vi": [
+        "Phù Phép Ngẫu Nhiên (Cấp 16)"
        ],
        "attrs": [],
        "pct": 3.85,
@@ -21765,6 +24302,14 @@ const MINE_TREASURE_DATA = {
         "random compatible enchantment from",
         "the enchanting pool (vanilla max)."
        ],
+       "lore_vi": [
+        "RUNE",
+        "Kỹ năng:",
+        "Cầm một giáp hoặc vũ khí ở",
+        "tay phụ và chuột phải để nhận một",
+        "phù phép tương thích ngẫu nhiên từ",
+        "bể phù phép (tối đa vanilla)."
+       ],
        "enchants": [],
        "attrs": [],
        "ref_id": "mt:runes/mysterichant",
@@ -21783,6 +24328,11 @@ const MINE_TREASURE_DATA = {
         "Right click to increase",
         "treasure spawning for",
         "2 minutes"
+       ],
+       "lore_vi": [
+        "Chuột phải để tăng",
+        "tỉ lệ sinh kho báu trong",
+        "2 phút"
        ],
        "enchants": [],
        "attrs": [],
@@ -22012,6 +24562,9 @@ const MINE_TREASURE_DATA = {
        "enchants": [
         "Random Enchant (Lv 30)"
        ],
+       "enchants_vi": [
+        "Phù Phép Ngẫu Nhiên (Cấp 30)"
+       ],
        "attrs": [],
        "pct": 3.23,
        "icon": "assets/icons/mc/book.png"
@@ -22038,6 +24591,14 @@ const MINE_TREASURE_DATA = {
         "random compatible enchantment from",
         "the enchanting pool (vanilla max)."
        ],
+       "lore_vi": [
+        "RUNE",
+        "Kỹ năng:",
+        "Cầm một giáp hoặc vũ khí ở",
+        "tay phụ và chuột phải để nhận một",
+        "phù phép tương thích ngẫu nhiên từ",
+        "bể phù phép (tối đa vanilla)."
+       ],
        "enchants": [],
        "attrs": [],
        "ref_id": "mt:runes/mysterichant",
@@ -22056,6 +24617,11 @@ const MINE_TREASURE_DATA = {
         "Right click to increase",
         "treasure spawning for",
         "5 minutes"
+       ],
+       "lore_vi": [
+        "Chuột phải để tăng",
+        "tỉ lệ sinh kho báu trong",
+        "5 phút"
        ],
        "enchants": [],
        "attrs": [],
@@ -22102,6 +24668,9 @@ const MINE_TREASURE_DATA = {
        "lore": [],
        "enchants": [
         "Random Enchant (Lv 50)"
+       ],
+       "enchants_vi": [
+        "Phù Phép Ngẫu Nhiên (Cấp 50)"
        ],
        "attrs": [],
        "pct": 15.79,
@@ -22195,13 +24764,25 @@ const MINE_TREASURE_DATA = {
         "Ability:",
         "Replenishes hunger as you walk."
        ],
+       "lore_vi": [
+        "Kỹ năng:",
+        "Hồi phục độ đói khi bạn đi bộ."
+       ],
        "enchants": [
+        "Taiga Pants 1"
+       ],
+       "enchants_vi": [
         "Taiga Pants 1"
        ],
        "attrs": [
         "Movement Speed: 0.3",
         "Armor Toughness: 3",
         "Armor: 6"
+       ],
+       "attrs_vi": [
+        "Tốc Độ Di Chuyển: 0.3",
+        "Độ Bền Giáp: 3",
+        "Giáp: 6"
        ],
        "ref_id": "mt:chests/taiga/taiga_pants",
        "is_exclusive": true,
@@ -22220,6 +24801,11 @@ const MINE_TREASURE_DATA = {
         "Right click to increase",
         "treasure spawning for",
         "10 minutes"
+       ],
+       "lore_vi": [
+        "Chuột phải để tăng",
+        "tỉ lệ sinh kho báu trong",
+        "10 phút"
        ],
        "enchants": [],
        "attrs": [],
@@ -22243,6 +24829,14 @@ const MINE_TREASURE_DATA = {
         "random compatible enchantment from",
         "the enchanting pool (vanilla max)."
        ],
+       "lore_vi": [
+        "RUNE",
+        "Kỹ năng:",
+        "Cầm một giáp hoặc vũ khí ở",
+        "tay phụ và chuột phải để nhận một",
+        "phù phép tương thích ngẫu nhiên từ",
+        "bể phù phép (tối đa vanilla)."
+       ],
        "enchants": [],
        "attrs": [],
        "ref_id": "mt:runes/mysterichant",
@@ -22259,6 +24853,9 @@ const MINE_TREASURE_DATA = {
        "is_custom": true,
        "lore": [
         "Hint: use this on a spawner."
+       ],
+       "lore_vi": [
+        "Gợi ý: dùng vật này lên bệ triệu hồi."
        ],
        "enchants": [],
        "attrs": [],
@@ -22278,6 +24875,12 @@ const MINE_TREASURE_DATA = {
         "damage to an entity in its scope.",
         "Costs 5 levels per use.",
         "Range of 300 blocks."
+       ],
+       "lore_vi": [
+        "Nạp tia laser gây sát thương khủng khiếp",
+        "lên thực thể trong tầm ngắm.",
+        "Tốn 5 cấp độ mỗi lần dùng.",
+        "Tầm xa 300 block."
        ],
        "enchants": [],
        "attrs": [],
@@ -22408,12 +25011,25 @@ const MINE_TREASURE_DATA = {
       "receives 2.5 seconds of stackable",
       "50% movement reduction."
      ],
+     "lore_vi": [
+      "Kỹ năng:",
+      "Khi trúng đạn, kẻ địch nhận",
+      "2.5 giây giảm 50% tốc độ",
+      "có thể cộng dồn."
+     ],
      "enchants": [
+      "Warped Helmet 1"
+     ],
+     "enchants_vi": [
       "Warped Helmet 1"
      ],
      "attrs": [
       "Armor: 2.5",
       "Armor Toughness: 2.5"
+     ],
+     "attrs_vi": [
+      "Giáp: 2.5",
+      "Độ Bền Giáp: 2.5"
      ],
      "ref_id": "mt:chests/warped/warped_helmet",
      "variants": 37,
@@ -22437,6 +25053,11 @@ const MINE_TREASURE_DATA = {
         "Right click to increase",
         "treasure spawning for",
         "30 seconds"
+       ],
+       "lore_vi": [
+        "Chuột phải để tăng",
+        "tỉ lệ sinh kho báu trong",
+        "30 giây"
        ],
        "enchants": [],
        "attrs": [],
@@ -22624,6 +25245,9 @@ const MINE_TREASURE_DATA = {
        "enchants": [
         "Stored: Fortune 1"
        ],
+       "enchants_vi": [
+        "Lưu Trữ: Fortune 1"
+       ],
        "attrs": [],
        "pct": 3.57,
        "icon": "assets/icons/mc/enchanted_book.png"
@@ -22688,6 +25312,11 @@ const MINE_TREASURE_DATA = {
         "Right click to increase",
         "treasure spawning for",
         "2 minutes"
+       ],
+       "lore_vi": [
+        "Chuột phải để tăng",
+        "tỉ lệ sinh kho báu trong",
+        "2 phút"
        ],
        "enchants": [],
        "attrs": [],
@@ -22889,6 +25518,9 @@ const MINE_TREASURE_DATA = {
        "enchants": [
         "Stored: Fortune 3"
        ],
+       "enchants_vi": [
+        "Lưu Trữ: Fortune 3"
+       ],
        "attrs": [],
        "pct": 3.03,
        "icon": "assets/icons/mc/enchanted_book.png"
@@ -22955,6 +25587,12 @@ const MINE_TREASURE_DATA = {
         "When activated armor values are",
         "increased by 20% for 20 seconds."
        ],
+       "lore_vi": [
+        "RUNE",
+        "Kỹ năng:",
+        "Khi kích hoạt, giá trị giáp",
+        "tăng 20% trong 20 giây."
+       ],
        "enchants": [],
        "attrs": [],
        "pct": 6.25,
@@ -22988,6 +25626,12 @@ const MINE_TREASURE_DATA = {
         "When activated all projectiles in a 50",
         "block radius have their motion reversed."
        ],
+       "lore_vi": [
+        "RUNE",
+        "Kỹ năng:",
+        "Khi kích hoạt, mọi đạn trong bán kính 50",
+        "block bị đảo ngược hướng bay."
+       ],
        "enchants": [],
        "attrs": [],
        "ref_id": "mt:runes/reverse",
@@ -23008,7 +25652,16 @@ const MINE_TREASURE_DATA = {
         "the enemy that was shot",
         "when sneaking."
        ],
+       "lore_vi": [
+        "Kỹ năng:",
+        "Dịch chuyển người dùng tới",
+        "kẻ địch vừa bị bắn",
+        "khi ngồi xuống."
+       ],
        "enchants": [
+        "Warped Bow 1"
+       ],
+       "enchants_vi": [
         "Warped Bow 1"
        ],
        "attrs": [],
@@ -23041,6 +25694,11 @@ const MINE_TREASURE_DATA = {
         "Right click to increase",
         "treasure spawning for",
         "5 minutes"
+       ],
+       "lore_vi": [
+        "Chuột phải để tăng",
+        "tỉ lệ sinh kho báu trong",
+        "5 phút"
        ],
        "enchants": [],
        "attrs": [],
@@ -23129,6 +25787,9 @@ const MINE_TREASURE_DATA = {
        "lore": [],
        "enchants": [
         "Random Enchant (Lv 50)"
+       ],
+       "enchants_vi": [
+        "Phù Phép Ngẫu Nhiên (Cấp 50)"
        ],
        "attrs": [],
        "pct": 9.38,
@@ -23224,12 +25885,25 @@ const MINE_TREASURE_DATA = {
         "receives 2.5 seconds of stackable",
         "50% movement reduction."
        ],
+       "lore_vi": [
+        "Kỹ năng:",
+        "Khi trúng đạn, kẻ địch nhận",
+        "2.5 giây giảm 50% tốc độ",
+        "có thể cộng dồn."
+       ],
        "enchants": [
+        "Warped Helmet 1"
+       ],
+       "enchants_vi": [
         "Warped Helmet 1"
        ],
        "attrs": [
         "Armor: 2.5",
         "Armor Toughness: 2.5"
+       ],
+       "attrs_vi": [
+        "Giáp: 2.5",
+        "Độ Bền Giáp: 2.5"
        ],
        "ref_id": "mt:chests/warped/warped_helmet",
        "is_exclusive": true,
@@ -23249,6 +25923,12 @@ const MINE_TREASURE_DATA = {
         "Ability:",
         "When activated armor values are",
         "increased by 20% for 20 seconds."
+       ],
+       "lore_vi": [
+        "RUNE",
+        "Kỹ năng:",
+        "Khi kích hoạt, giá trị giáp",
+        "tăng 20% trong 20 giây."
        ],
        "enchants": [],
        "attrs": [],
@@ -23297,6 +25977,12 @@ const MINE_TREASURE_DATA = {
         "When activated all projectiles in a 50",
         "block radius have their motion reversed."
        ],
+       "lore_vi": [
+        "RUNE",
+        "Kỹ năng:",
+        "Khi kích hoạt, mọi đạn trong bán kính 50",
+        "block bị đảo ngược hướng bay."
+       ],
        "enchants": [],
        "attrs": [],
        "ref_id": "mt:runes/reverse",
@@ -23330,6 +26016,11 @@ const MINE_TREASURE_DATA = {
         "Right click to increase",
         "treasure spawning for",
         "10 minutes"
+       ],
+       "lore_vi": [
+        "Chuột phải để tăng",
+        "tỉ lệ sinh kho báu trong",
+        "10 phút"
        ],
        "enchants": [],
        "attrs": [],
@@ -23481,12 +26172,28 @@ const MINE_TREASURE_DATA = {
       "8 Attack Damage",
       "1.75 Attack Speed"
      ],
+     "lore_vi": [
+      "Kỹ năng:",
+      "Đánh trúng kẻ địch có 25% gây",
+      "Gió Giật giảm 25% Sát thương tấn công và",
+      "Kháng đẩy lùi về 0 trong 5 giây.",
+      "Khi cầm trên tay chính:",
+      "8 Sát thương tấn công",
+      "1.75 Tốc độ đánh"
+     ],
      "enchants": [
+      "Hurricane Sword 1"
+     ],
+     "enchants_vi": [
       "Hurricane Sword 1"
      ],
      "attrs": [
       "Attack Speed: -2.1",
       "Attack Damage: 7"
+     ],
+     "attrs_vi": [
+      "Tốc Độ Tấn Công: -2.1",
+      "Sát Thương Tấn Công: 7"
      ],
      "ref_id": "mt:chests/wind/hurricane_sword",
      "variants": 24,
@@ -23507,6 +26214,14 @@ const MINE_TREASURE_DATA = {
       "hand and right click for a random",
       "knockback enchantment. Max for",
       "Hurricane Sword is X, else V."
+     ],
+     "lore_vi": [
+      "RUNE",
+      "Kỹ năng:",
+      "Cầm một giáp hoặc vũ khí ở tay phụ",
+      "và chuột phải để nhận một phù phép",
+      "đẩy lùi ngẫu nhiên. Tối đa cho",
+      "Hurricane Sword là X, còn lại là V."
      ],
      "enchants": [],
      "attrs": [],
@@ -23529,13 +26244,28 @@ const MINE_TREASURE_DATA = {
       "weapon by 10% per knockback level.",
       "Caps at 100%."
      ],
+     "lore_vi": [
+      "Kỹ năng:",
+      "Khi đeo, vũ khí có phù phép",
+      "đẩy lùi tăng sát thương của vũ khí đó",
+      "10% mỗi cấp đẩy lùi.",
+      "Tối đa 100%."
+     ],
      "enchants": [
+      "Wind Chestplate 1"
+     ],
+     "enchants_vi": [
       "Wind Chestplate 1"
      ],
      "attrs": [
       "Movement Speed: 0.05",
       "Armor Toughness: 3",
       "Armor: 7.5"
+     ],
+     "attrs_vi": [
+      "Tốc Độ Di Chuyển: 0.05",
+      "Độ Bền Giáp: 3",
+      "Giáp: 7.5"
      ],
      "ref_id": "mt:chests/wind/wind_chestplate",
      "variants": 32,
@@ -23573,6 +26303,11 @@ const MINE_TREASURE_DATA = {
         "Right click to increase",
         "treasure spawning for",
         "30 seconds"
+       ],
+       "lore_vi": [
+        "Chuột phải để tăng",
+        "tỉ lệ sinh kho báu trong",
+        "30 giây"
        ],
        "enchants": [],
        "attrs": [],
@@ -23760,6 +26495,9 @@ const MINE_TREASURE_DATA = {
        "enchants": [
         "Random Enchant (Lv 6)"
        ],
+       "enchants_vi": [
+        "Phù Phép Ngẫu Nhiên (Cấp 6)"
+       ],
        "attrs": [],
        "pct": 3.12,
        "icon": "assets/icons/mc/book.png"
@@ -23775,6 +26513,9 @@ const MINE_TREASURE_DATA = {
        "lore": [],
        "enchants": [
         "Random Enchant (Lv 16)"
+       ],
+       "enchants_vi": [
+        "Phù Phép Ngẫu Nhiên (Cấp 16)"
        ],
        "attrs": [],
        "pct": 3.12,
@@ -23797,6 +26538,9 @@ const MINE_TREASURE_DATA = {
        "lore": [
         "Hint: use this on a spawner."
        ],
+       "lore_vi": [
+        "Gợi ý: dùng vật này lên bệ triệu hồi."
+       ],
        "enchants": [],
        "attrs": [],
        "pct": 8.33,
@@ -23813,7 +26557,13 @@ const MINE_TREASURE_DATA = {
        "lore": [
         "Throws a kinetic-charged bomb"
        ],
+       "lore_vi": [
+        "Ném một quả bom tích động năng"
+       ],
        "enchants": [
+        "Kinetic Bomb 1"
+       ],
+       "enchants_vi": [
         "Kinetic Bomb 1"
        ],
        "attrs": [],
@@ -23836,6 +26586,14 @@ const MINE_TREASURE_DATA = {
         "hand and right click for a random",
         "knockback enchantment. Max for",
         "Hurricane Sword is X, else V."
+       ],
+       "lore_vi": [
+        "RUNE",
+        "Kỹ năng:",
+        "Cầm một giáp hoặc vũ khí ở tay phụ",
+        "và chuột phải để nhận một phù phép",
+        "đẩy lùi ngẫu nhiên. Tối đa cho",
+        "Hurricane Sword là X, còn lại là V."
        ],
        "enchants": [],
        "attrs": [],
@@ -23869,6 +26627,11 @@ const MINE_TREASURE_DATA = {
         "Right click to increase",
         "treasure spawning for",
         "2 minutes"
+       ],
+       "lore_vi": [
+        "Chuột phải để tăng",
+        "tỉ lệ sinh kho báu trong",
+        "2 phút"
        ],
        "enchants": [],
        "attrs": [],
@@ -24084,6 +26847,9 @@ const MINE_TREASURE_DATA = {
        "enchants": [
         "Random Enchant (Lv 30)"
        ],
+       "enchants_vi": [
+        "Phù Phép Ngẫu Nhiên (Cấp 30)"
+       ],
        "attrs": [],
        "pct": 2.78,
        "icon": "assets/icons/mc/book.png"
@@ -24119,7 +26885,13 @@ const MINE_TREASURE_DATA = {
        "lore": [
         "Throws a kinetic-charged bomb"
        ],
+       "lore_vi": [
+        "Ném một quả bom tích động năng"
+       ],
        "enchants": [
+        "Kinetic Bomb 1"
+       ],
+       "enchants_vi": [
         "Kinetic Bomb 1"
        ],
        "attrs": [],
@@ -24138,6 +26910,10 @@ const MINE_TREASURE_DATA = {
        "lore": [
         "Lightness (04:00)",
         "Works on players only"
+       ],
+       "lore_vi": [
+        "Nhẹ Nhàng (04:00)",
+        "Chỉ tác dụng lên người chơi"
        ],
        "enchants": [],
        "attrs": [],
@@ -24160,6 +26936,14 @@ const MINE_TREASURE_DATA = {
         "knockback enchantment. Max for",
         "Hurricane Sword is X, else V."
        ],
+       "lore_vi": [
+        "RUNE",
+        "Kỹ năng:",
+        "Cầm một giáp hoặc vũ khí ở tay phụ",
+        "và chuột phải để nhận một phù phép",
+        "đẩy lùi ngẫu nhiên. Tối đa cho",
+        "Hurricane Sword là X, còn lại là V."
+       ],
        "enchants": [],
        "attrs": [],
        "pct": 4.17,
@@ -24179,6 +26963,10 @@ const MINE_TREASURE_DATA = {
         "Armor: 3.5",
         "Armor Toughness: 2"
        ],
+       "attrs_vi": [
+        "Giáp: 3.5",
+        "Độ Bền Giáp: 2"
+       ],
        "pct": 4.17,
        "icon": "assets/icons/mc/player_head.png"
       },
@@ -24194,6 +26982,11 @@ const MINE_TREASURE_DATA = {
         "Right click to increase",
         "treasure spawning for",
         "5 minutes"
+       ],
+       "lore_vi": [
+        "Chuột phải để tăng",
+        "tỉ lệ sinh kho báu trong",
+        "5 phút"
        ],
        "enchants": [],
        "attrs": [],
@@ -24254,6 +27047,9 @@ const MINE_TREASURE_DATA = {
        "lore": [],
        "enchants": [
         "Random Enchant (Lv 50)"
+       ],
+       "enchants_vi": [
+        "Phù Phép Ngẫu Nhiên (Cấp 50)"
        ],
        "attrs": [],
        "pct": 12.5,
@@ -24336,13 +27132,28 @@ const MINE_TREASURE_DATA = {
         "weapon by 10% per knockback level.",
         "Caps at 100%."
        ],
+       "lore_vi": [
+        "Kỹ năng:",
+        "Khi đeo, vũ khí có phù phép",
+        "đẩy lùi tăng sát thương của vũ khí đó",
+        "10% mỗi cấp đẩy lùi.",
+        "Tối đa 100%."
+       ],
        "enchants": [
+        "Wind Chestplate 1"
+       ],
+       "enchants_vi": [
         "Wind Chestplate 1"
        ],
        "attrs": [
         "Movement Speed: 0.05",
         "Armor Toughness: 3",
         "Armor: 7.5"
+       ],
+       "attrs_vi": [
+        "Tốc Độ Di Chuyển: 0.05",
+        "Độ Bền Giáp: 3",
+        "Giáp: 7.5"
        ],
        "ref_id": "mt:chests/wind/wind_chestplate",
        "is_exclusive": true,
@@ -24366,12 +27177,28 @@ const MINE_TREASURE_DATA = {
         "8 Attack Damage",
         "1.75 Attack Speed"
        ],
+       "lore_vi": [
+        "Kỹ năng:",
+        "Đánh trúng kẻ địch có 25% gây",
+        "Gió Giật giảm 25% Sát thương tấn công và",
+        "Kháng đẩy lùi về 0 trong 5 giây.",
+        "Khi cầm trên tay chính:",
+        "8 Sát thương tấn công",
+        "1.75 Tốc độ đánh"
+       ],
        "enchants": [
+        "Hurricane Sword 1"
+       ],
+       "enchants_vi": [
         "Hurricane Sword 1"
        ],
        "attrs": [
         "Attack Speed: -2.1",
         "Attack Damage: 7"
+       ],
+       "attrs_vi": [
+        "Tốc Độ Tấn Công: -2.1",
+        "Sát Thương Tấn Công: 7"
        ],
        "ref_id": "mt:chests/wind/hurricane_sword",
        "is_exclusive": true,
@@ -24405,6 +27232,11 @@ const MINE_TREASURE_DATA = {
         "treasure spawning for",
         "10 minutes"
        ],
+       "lore_vi": [
+        "Chuột phải để tăng",
+        "tỉ lệ sinh kho báu trong",
+        "10 phút"
+       ],
        "enchants": [],
        "attrs": [],
        "ref_id": "mt:charms/legendary",
@@ -24422,7 +27254,13 @@ const MINE_TREASURE_DATA = {
        "lore": [
         "Throws a kinetic-charged bomb"
        ],
+       "lore_vi": [
+        "Ném một quả bom tích động năng"
+       ],
        "enchants": [
+        "Kinetic Bomb 1"
+       ],
+       "enchants_vi": [
         "Kinetic Bomb 1"
        ],
        "attrs": [],
@@ -24441,6 +27279,10 @@ const MINE_TREASURE_DATA = {
        "lore": [
         "Lightness (08:00)",
         "Works on players only"
+       ],
+       "lore_vi": [
+        "Nhẹ Nhàng (08:00)",
+        "Chỉ tác dụng lên người chơi"
        ],
        "enchants": [],
        "attrs": [],
@@ -24986,6 +27828,10 @@ const MINE_TREASURE_DATA = {
      "Movement Speed: 0.05–0.05",
      "Movement Speed: 0.05–0.05"
     ],
+    "attrs_vi": [
+     "Tốc Độ Di Chuyển: 0.05–0.05",
+     "Tốc Độ Di Chuyển: 0.05–0.05"
+    ],
     "id": "mt:chests/mythical/weapon",
     "pct": 5.0,
     "icon": "assets/icons/mc/crossbow.png"
@@ -25063,13 +27909,26 @@ const MINE_TREASURE_DATA = {
      "9 Attack Damage",
      "2.6 Attack Speed"
     ],
+    "lore_vi": [
+     "Khi cầm trên tay chính:",
+     "9 Sát thương tấn công",
+     "2.6 Tốc độ đánh"
+    ],
     "enchants": [
      "Random Enchant (Lv 50)"
+    ],
+    "enchants_vi": [
+     "Phù Phép Ngẫu Nhiên (Cấp 50)"
     ],
     "attrs": [
      "Attack Speed: 2.6–2.6",
      "Attack Speed: -4",
      "Attack Damage: 8–8"
+    ],
+    "attrs_vi": [
+     "Tốc Độ Tấn Công: 2.6–2.6",
+     "Tốc Độ Tấn Công: -4",
+     "Sát Thương Tấn Công: 8–8"
     ],
     "id": "mt:chests/mythical/weapon",
     "pct": 5.0,
@@ -25163,7 +28022,15 @@ const MINE_TREASURE_DATA = {
      "Shots deal additional 3 true",
      "damage, works with rockets."
     ],
+    "lore_vi": [
+     "Kỹ năng:",
+     "Phát bắn gây thêm 3 sát thương",
+     "chuẩn, dùng được với pháo hoa."
+    ],
     "enchants": [
+     "Drylands Piercer 1"
+    ],
+    "enchants_vi": [
      "Drylands Piercer 1"
     ],
     "attrs": [],
@@ -25214,10 +28081,19 @@ const MINE_TREASURE_DATA = {
      "10 Attack Damage",
      "1.5 Attack Speed"
     ],
+    "lore_vi": [
+     "Khi cầm trên tay chính:",
+     "10 Sát thương tấn công",
+     "1.5 Tốc độ đánh"
+    ],
     "enchants": [],
     "attrs": [
      "Attack Damage: 9",
      "Attack Speed: -2.5"
+    ],
+    "attrs_vi": [
+     "Sát Thương Tấn Công: 9",
+     "Tốc Độ Tấn Công: -2.5"
     ],
     "id": "mt:chests/mythical/weapon",
     "pct": 5.0,
@@ -25236,6 +28112,12 @@ const MINE_TREASURE_DATA = {
      "damage to an entity in its scope.",
      "Costs 5 levels per use.",
      "Range of 300 blocks."
+    ],
+    "lore_vi": [
+     "Nạp tia laser gây sát thương khủng khiếp",
+     "lên thực thể trong tầm ngắm.",
+     "Tốn 5 cấp độ mỗi lần dùng.",
+     "Tầm xa 300 block."
     ],
     "enchants": [],
     "attrs": [],
@@ -25273,7 +28155,15 @@ const MINE_TREASURE_DATA = {
      "Insta mines in 3x3, sneak to stop",
      "NOTE: 3x3 DOES NOT SPAWN TREASURES!"
     ],
+    "lore_vi": [
+     "Kỹ năng:",
+     "Đào tức thì 3x3, ngồi xuống để dừng",
+     "LƯU Ý: 3x3 KHÔNG SINH KHO BÁU!"
+    ],
     "enchants": [
+     "Giga Bore 1"
+    ],
+    "enchants_vi": [
      "Giga Bore 1"
     ],
     "attrs": [],
@@ -25369,6 +28259,11 @@ const MINE_TREASURE_DATA = {
      "total blocks mined by",
      "25 thousand blocks."
     ],
+    "lore_vi": [
+     "Chuột phải để tăng",
+     "tổng số khối đã đào thêm",
+     "25 nghìn khối."
+    ],
     "enchants": [],
     "attrs": [],
     "id": "mt:chests/mythical/utility",
@@ -25387,6 +28282,10 @@ const MINE_TREASURE_DATA = {
      "Mine a stone-related block to",
      "spawn a legendary treasure"
     ],
+    "lore_vi": [
+     "Đào một khối liên quan đến đá để",
+     "sinh kho báu huyền thoại"
+    ],
     "enchants": [],
     "attrs": [],
     "id": "mt:chests/mythical/utility",
@@ -25404,6 +28303,10 @@ const MINE_TREASURE_DATA = {
     "lore": [
      "Mine a stone-related block to",
      "spawn an epic treasure"
+    ],
+    "lore_vi": [
+     "Đào một khối liên quan đến đá để",
+     "sinh kho báu sử thi"
     ],
     "enchants": [],
     "attrs": [],
@@ -25444,6 +28347,13 @@ const MINE_TREASURE_DATA = {
     "increased by 20% and movement is",
     "increased by 10% for 10 seconds."
    ],
+   "lore_vi": [
+    "RUNE",
+    "Kỹ năng:",
+    "Khi kích hoạt, sát thương tấn công",
+    "tăng 20% và tốc độ di chuyển",
+    "tăng 10% trong 10 giây."
+   ],
    "enchants": [],
    "attrs": [],
    "id": "mt:runes/assassin_instinct",
@@ -25463,6 +28373,12 @@ const MINE_TREASURE_DATA = {
     "Ability:",
     "When activated armor values are",
     "increased by 20% for 20 seconds."
+   ],
+   "lore_vi": [
+    "RUNE",
+    "Kỹ năng:",
+    "Khi kích hoạt, giá trị giáp",
+    "tăng 20% trong 20 giây."
    ],
    "enchants": [],
    "attrs": [],
@@ -25484,6 +28400,13 @@ const MINE_TREASURE_DATA = {
     "When activated Dripstone falls",
     "15 blocks ahead, increasing in",
     "width per 5th block."
+   ],
+   "lore_vi": [
+    "RUNE",
+    "Kỹ năng:",
+    "Khi kích hoạt, Dripstone rơi xuống",
+    "phía trước 15 block, độ rộng",
+    "tăng mỗi 5 block."
    ],
    "enchants": [],
    "attrs": [],
@@ -25507,6 +28430,14 @@ const MINE_TREASURE_DATA = {
     "8 seconds. Ender Pearls are disabled",
     "in a 8x8 area around the user."
    ],
+   "lore_vi": [
+    "RUNE",
+    "Kỹ năng:",
+    "Khi dùng, người chơi không bị đẩy lùi",
+    "và sát thương tăng 10% trong",
+    "8 giây. Ender Pearl bị vô hiệu hóa",
+    "trong vùng 8x8 quanh người dùng."
+   ],
    "enchants": [],
    "attrs": [],
    "id": "mt:runes/endruption",
@@ -25528,6 +28459,13 @@ const MINE_TREASURE_DATA = {
     "user a tiny amount and cleanses",
     "the user of negative status effects."
    ],
+   "lore_vi": [
+    "RUNE",
+    "Kỹ năng:",
+    "Khi kích hoạt, làm no nhẹ và hồi máu",
+    "cho người dùng một lượng nhỏ, đồng thời",
+    "thanh tẩy hiệu ứng tiêu cực."
+   ],
    "enchants": [],
    "attrs": [],
    "id": "mt:runes/heal_purification",
@@ -25548,6 +28486,13 @@ const MINE_TREASURE_DATA = {
     "When activated creates a 3x3 ice",
     "platform underneath your feet for",
     "10 seconds."
+   ],
+   "lore_vi": [
+    "RUNE",
+    "Kỹ năng:",
+    "Khi kích hoạt, tạo nền băng 3x3",
+    "dưới chân trong",
+    "10 giây."
    ],
    "enchants": [],
    "attrs": [],
@@ -25571,6 +28516,14 @@ const MINE_TREASURE_DATA = {
     "knockback enchantment. Max for",
     "Hurricane Sword is X, else V."
    ],
+   "lore_vi": [
+    "RUNE",
+    "Kỹ năng:",
+    "Cầm một giáp hoặc vũ khí ở tay phụ",
+    "và chuột phải để nhận một phù phép",
+    "đẩy lùi ngẫu nhiên. Tối đa cho",
+    "Hurricane Sword là X, còn lại là V."
+   ],
    "enchants": [],
    "attrs": [],
    "id": "mt:runes/knockchant",
@@ -25592,6 +28545,14 @@ const MINE_TREASURE_DATA = {
     "your offhand and right click for a",
     "random compatible enchantment from",
     "the enchanting pool (vanilla max)."
+   ],
+   "lore_vi": [
+    "RUNE",
+    "Kỹ năng:",
+    "Cầm một giáp hoặc vũ khí ở",
+    "tay phụ và chuột phải để nhận một",
+    "phù phép tương thích ngẫu nhiên từ",
+    "bể phù phép (tối đa vanilla)."
    ],
    "enchants": [],
    "attrs": [],
@@ -25615,6 +28576,14 @@ const MINE_TREASURE_DATA = {
     "reduces armor values by 15% for",
     "10 seconds."
    ],
+   "lore_vi": [
+    "RUNE",
+    "Kỹ năng:",
+    "Khi kích hoạt, đòn đánh kế tiếp xóa",
+    "hiệu ứng Hấp Thụ của kẻ địch và",
+    "giảm giá trị giáp 15% trong",
+    "10 giây."
+   ],
    "enchants": [],
    "attrs": [],
    "id": "mt:runes/piglin_jealousy",
@@ -25634,6 +28603,12 @@ const MINE_TREASURE_DATA = {
     "Ability:",
     "When activated all projectiles in a 50",
     "block radius have their motion reversed."
+   ],
+   "lore_vi": [
+    "RUNE",
+    "Kỹ năng:",
+    "Khi kích hoạt, mọi đạn trong bán kính 50",
+    "block bị đảo ngược hướng bay."
    ],
    "enchants": [],
    "attrs": [],
@@ -25656,6 +28631,13 @@ const MINE_TREASURE_DATA = {
     "by 40% and attack speed by 20% for",
     "10 seconds."
    ],
+   "lore_vi": [
+    "RUNE",
+    "Kỹ năng:",
+    "Khi kích hoạt, tăng tốc độ di chuyển",
+    "40% và tốc độ đánh 20% trong",
+    "10 giây."
+   ],
    "enchants": [],
    "attrs": [],
    "id": "mt:runes/roaring_jungle",
@@ -25675,6 +28657,12 @@ const MINE_TREASURE_DATA = {
     "Ability:",
     "When activated deletes water",
     "in a 4x4 area for 10 seconds"
+   ],
+   "lore_vi": [
+    "RUNE",
+    "Kỹ năng:",
+    "Khi kích hoạt, xóa nước",
+    "trong vùng 4x4 trong 10 giây"
    ],
    "enchants": [],
    "attrs": [],
@@ -25696,9 +28684,16 @@ const MINE_TREASURE_DATA = {
     "Activation gives Strength IV",
     "and blindings all enemies"
    ],
+   "lore_vi": [
+    "Khi kích hoạt ban Sức Mạnh IV",
+    "và làm mù mọi kẻ địch"
+   ],
    "enchants": [],
    "attrs": [
     "Attack Damage: 0.05"
+   ],
+   "attrs_vi": [
+    "Sát Thương Tấn Công: 0.05"
    ],
    "id": "mt:totems/assassin",
    "pct": 100.0,
@@ -25716,9 +28711,16 @@ const MINE_TREASURE_DATA = {
     "When activated teleports the user a short",
     "distance away, replacing them with Jo-."
    ],
+   "lore_vi": [
+    "Khi kích hoạt, dịch chuyển người dùng một",
+    "khoảng ngắn, thay thế bằng Jo-."
+   ],
    "enchants": [],
    "attrs": [
     "Attack Speed: 0.05"
+   ],
+   "attrs_vi": [
+    "Tốc Độ Tấn Công: 0.05"
    ],
    "id": "mt:totems/shade",
    "pct": 100.0,
@@ -25738,6 +28740,10 @@ const MINE_TREASURE_DATA = {
     "A firework rocket used for",
     "traveling great distances."
    ],
+   "lore_vi": [
+    "Pháo hoa dùng để",
+    "bay đi xa."
+   ],
    "enchants": [],
    "attrs": [],
    "id": "mt:custom_items/better_flight_rocket",
@@ -25755,6 +28761,10 @@ const MINE_TREASURE_DATA = {
    "lore": [
     "Gives Strength III for",
     "20 seconds"
+   ],
+   "lore_vi": [
+    "Ban Sức Mạnh III trong",
+    "20 giây"
    ],
    "enchants": [],
    "attrs": [],
@@ -25775,6 +28785,11 @@ const MINE_TREASURE_DATA = {
     "Full immunity to explosions,",
     "breaks if user is damaged."
    ],
+   "lore_vi": [
+    "Kỹ năng:",
+    "Miễn nhiễm hoàn toàn nổ,",
+    "vỡ nếu người dùng bị thương."
+   ],
    "enchants": [],
    "attrs": [],
    "id": "mt:custom_items/boomproof_hat",
@@ -25792,6 +28807,10 @@ const MINE_TREASURE_DATA = {
    "lore": [
     "Gives Strength II",
     "and Speed II or 4s"
+   ],
+   "lore_vi": [
+    "Ban Sức Mạnh II",
+    "và Tăng Tốc II trong 4 giây"
    ],
    "enchants": [],
    "attrs": [],
@@ -25811,6 +28830,11 @@ const MINE_TREASURE_DATA = {
     "Right click on a block to put a",
     "ticking time bomb detonating in",
     "5 seconds after placement."
+   ],
+   "lore_vi": [
+    "Chuột phải vào khối để đặt",
+    "bom hẹn giờ phát nổ sau",
+    "5 giây kể từ khi đặt."
    ],
    "enchants": [],
    "attrs": [],
@@ -25846,6 +28870,11 @@ const MINE_TREASURE_DATA = {
     "Walking gives a small",
     "amount of experience."
    ],
+   "lore_vi": [
+    "Kỹ năng:",
+    "Đi bộ cho một lượng nhỏ",
+    "kinh nghiệm."
+   ],
    "enchants": [],
    "attrs": [],
    "id": "mt:custom_items/experient_trousers",
@@ -25863,6 +28892,10 @@ const MINE_TREASURE_DATA = {
    "lore": [
     "Gives the user Strength I and",
     "Fire Resistance for 2 minutes."
+   ],
+   "lore_vi": [
+    "Ban Sức Mạnh I và",
+    "Kháng Lửa trong 2 phút."
    ],
    "enchants": [],
    "attrs": [],
@@ -25882,6 +28915,10 @@ const MINE_TREASURE_DATA = {
     "A firework rocket used for",
     "traveling decent distances."
    ],
+   "lore_vi": [
+    "Pháo hoa dùng để",
+    "bay một quãng khá xa."
+   ],
    "enchants": [],
    "attrs": [],
    "id": "mt:custom_items/flight_5",
@@ -25899,6 +28936,10 @@ const MINE_TREASURE_DATA = {
    "lore": [
     "Damages all enemies on ground in a",
     "10 block radius every 2s, 10 times."
+   ],
+   "lore_vi": [
+    "Gây sát thương lên mọi kẻ địch trên mặt đất",
+    "trong bán kính 10 block mỗi 2 giây, 10 lần."
    ],
    "enchants": [],
    "attrs": [],
@@ -25918,6 +28959,10 @@ const MINE_TREASURE_DATA = {
     "Gives Instant Health I and",
     "Regeneration II for 10s"
    ],
+   "lore_vi": [
+    "Ban Hồi Máu Tức Thời I và",
+    "Hồi Phục II trong 10 giây"
+   ],
    "enchants": [],
    "attrs": [],
    "id": "mt:custom_items/flower_pie",
@@ -25935,6 +28980,10 @@ const MINE_TREASURE_DATA = {
    "lore": [
     "Gives Resistance I 2 min",
     "& Regeneration I for 30s"
+   ],
+   "lore_vi": [
+    "Ban Kháng Cự I 2 phút",
+    "& Hồi Phục I trong 30 giây"
    ],
    "enchants": [],
    "attrs": [],
@@ -25969,6 +29018,10 @@ const MINE_TREASURE_DATA = {
     "Step Height (08:00)",
     "Works on players only"
    ],
+   "lore_vi": [
+    "Chiều Cao Bước (08:00)",
+    "Chỉ tác dụng lên người chơi"
+   ],
    "enchants": [],
    "attrs": [],
    "id": "mt:custom_items/goat_potion_long",
@@ -25986,6 +29039,10 @@ const MINE_TREASURE_DATA = {
    "lore": [
     "Step Height (04:00)",
     "Works on players only"
+   ],
+   "lore_vi": [
+    "Chiều Cao Bước (04:00)",
+    "Chỉ tác dụng lên người chơi"
    ],
    "enchants": [],
    "attrs": [],
@@ -26005,7 +29062,14 @@ const MINE_TREASURE_DATA = {
     "Throws a short-fused TNT,",
     "same velocity as potion."
    ],
+   "lore_vi": [
+    "Ném TNT cháy nhanh,",
+    "cùng vận tốc với thuốc ném."
+   ],
    "enchants": [
+    "Grenade 1"
+   ],
+   "enchants_vi": [
     "Grenade 1"
    ],
    "attrs": [],
@@ -26025,6 +29089,10 @@ const MINE_TREASURE_DATA = {
     "Heals everyone in a 10 block",
     "radius every 2s, 10 times."
    ],
+   "lore_vi": [
+    "Hồi máu cho mọi người trong bán kính",
+    "10 block mỗi 2 giây, 10 lần."
+   ],
    "enchants": [],
    "attrs": [],
    "id": "mt:custom_items/healing_flower",
@@ -26043,9 +29111,16 @@ const MINE_TREASURE_DATA = {
    "enchants": [
     "Indestructia 1"
    ],
+   "enchants_vi": [
+    "Indestructia 1"
+   ],
    "attrs": [
     "Armor: 8",
     "Armor Toughness: 3"
+   ],
+   "attrs_vi": [
+    "Giáp: 8",
+    "Độ Bền Giáp: 3"
    ],
    "id": "mt:custom_items/indestructia",
    "pct": 100.0,
@@ -26062,6 +29137,10 @@ const MINE_TREASURE_DATA = {
    "lore": [
     "This bottle gives 500",
     "experience when consumed."
+   ],
+   "lore_vi": [
+    "Chai này cho 500",
+    "kinh nghiệm khi uống."
    ],
    "enchants": [],
    "attrs": [],
@@ -26080,7 +29159,13 @@ const MINE_TREASURE_DATA = {
    "lore": [
     "Throws a kinetic-charged bomb"
    ],
+   "lore_vi": [
+    "Ném một quả bom tích động năng"
+   ],
    "enchants": [
+    "Kinetic Bomb 1"
+   ],
+   "enchants_vi": [
     "Kinetic Bomb 1"
    ],
    "attrs": [],
@@ -26100,6 +29185,10 @@ const MINE_TREASURE_DATA = {
     "Ability:",
     "Insta-mines dirt and other blocks"
    ],
+   "lore_vi": [
+    "Kỹ năng:",
+    "Đào tức thì đất và các khối khác"
+   ],
    "enchants": [],
    "attrs": [],
    "id": "mt:custom_items/leaf_blower",
@@ -26117,6 +29206,10 @@ const MINE_TREASURE_DATA = {
    "lore": [
     "Ability:",
     "Insta-mines nether-related blocks"
+   ],
+   "lore_vi": [
+    "Kỹ năng:",
+    "Đào tức thì các khối liên quan Nether"
    ],
    "enchants": [],
    "attrs": [],
@@ -26154,7 +29247,17 @@ const MINE_TREASURE_DATA = {
     "the fall damage into damage in a",
     "small area. One use only."
    ],
+   "lore_vi": [
+    "Kỹ năng:",
+    "Rơi từ độ cao hơn",
+    "10 block sẽ chuyển",
+    "sát thương rơi thành sát thương",
+    "trong một vùng nhỏ. Chỉ dùng một lần."
+   ],
    "enchants": [
+    "Feather Falling 7"
+   ],
+   "enchants_vi": [
     "Feather Falling 7"
    ],
    "attrs": [],
@@ -26173,6 +29276,10 @@ const MINE_TREASURE_DATA = {
    "lore": [
     "Grants Haste II to everyone in a",
     "20 block radius every 2s, 20 times."
+   ],
+   "lore_vi": [
+    "Ban Đào Nhanh II cho mọi người trong",
+    "bán kính 20 block mỗi 2 giây, 20 lần."
    ],
    "enchants": [],
    "attrs": [],
@@ -26196,7 +29303,18 @@ const MINE_TREASURE_DATA = {
     "7.5 Attack Damage",
     "1.5 Attack Speed"
    ],
+   "lore_vi": [
+    "Kỹ năng:",
+    "Kẻ địch dưới nửa máu",
+    "nhận thêm 10 sát thương.",
+    "Khi cầm trên tay chính:",
+    "7.5 Sát thương tấn công",
+    "1.5 Tốc độ đánh"
+   ],
    "enchants": [
+    "Sharpened Sword 1"
+   ],
+   "enchants_vi": [
     "Sharpened Sword 1"
    ],
    "attrs": [],
@@ -26215,6 +29333,10 @@ const MINE_TREASURE_DATA = {
    "lore": [
     "Ability:",
     "Insta-mines dirt and other blocks"
+   ],
+   "lore_vi": [
+    "Kỹ năng:",
+    "Đào tức thì đất và các khối khác"
    ],
    "enchants": [],
    "attrs": [],
@@ -26235,7 +29357,15 @@ const MINE_TREASURE_DATA = {
     "Instantly kills a Warden",
     "on a direct hit. One use."
    ],
+   "lore_vi": [
+    "Kỹ năng:",
+    "Hạ Warden tức thì",
+    "khi trúng trực diện. Dùng một lần."
+   ],
    "enchants": [
+    "Warden Killer 1"
+   ],
+   "enchants_vi": [
     "Warden Killer 1"
    ],
    "attrs": [],
@@ -26258,6 +29388,11 @@ const MINE_TREASURE_DATA = {
     "treasure spawning for",
     "30 seconds"
    ],
+   "lore_vi": [
+    "Chuột phải để tăng",
+    "tỉ lệ sinh kho báu trong",
+    "30 giây"
+   ],
    "enchants": [],
    "attrs": [],
    "id": "mt:charms/common",
@@ -26276,6 +29411,11 @@ const MINE_TREASURE_DATA = {
     "Right click to increase",
     "treasure spawning for",
     "5 minutes"
+   ],
+   "lore_vi": [
+    "Chuột phải để tăng",
+    "tỉ lệ sinh kho báu trong",
+    "5 phút"
    ],
    "enchants": [],
    "attrs": [],
@@ -26296,6 +29436,11 @@ const MINE_TREASURE_DATA = {
     "treasure spawning for",
     "10 minutes"
    ],
+   "lore_vi": [
+    "Chuột phải để tăng",
+    "tỉ lệ sinh kho báu trong",
+    "10 phút"
+   ],
    "enchants": [],
    "attrs": [],
    "id": "mt:charms/legendary",
@@ -26314,6 +29459,11 @@ const MINE_TREASURE_DATA = {
     "Right click to increase",
     "treasure spawning for",
     "2 minutes"
+   ],
+   "lore_vi": [
+    "Chuột phải để tăng",
+    "tỉ lệ sinh kho báu trong",
+    "2 phút"
    ],
    "enchants": [],
    "attrs": [],

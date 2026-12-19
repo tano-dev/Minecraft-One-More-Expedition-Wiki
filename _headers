@@ -1,0 +1,13 @@
+# Cloudflare Pages static cache rules for the wiki.
+# HTML: always revalidate so deploys show up immediately.
+# Images/data: cache a week at the edge; filenames are not content-hashed,
+# so do NOT use immutable here or replaced icons would stay stale for a year.
+
+/*.html
+  Cache-Control: public, max-age=0, must-revalidate
+
+/assets/*
+  Cache-Control: public, max-age=604800
+
+/data/*
+  Cache-Control: public, max-age=300

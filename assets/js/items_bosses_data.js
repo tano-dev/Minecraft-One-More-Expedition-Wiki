@@ -73,7 +73,7 @@ const CUSTOM_ITEMS_DATA = [
     "stats_en": [],
     "stats_vi": [],
     "desc_en": "Consumes 3 Levels to cast",
-    "desc_vi": "Consumes 3 Levels to cast",
+    "desc_vi": "Tiêu tốn 3 Cấp độ để thi triển",
     "obtain_en": "Drops from Arachne & Theron Bosses (Katters Structures)",
     "obtain_vi": "Rơi từ boss Arachne & Theron (Katters Structures)",
     "base_item": "blaze_rod"
@@ -197,7 +197,7 @@ const CUSTOM_ITEMS_DATA = [
     "stats_en": [],
     "stats_vi": [],
     "desc_en": "Consumes 3 Levels to cast",
-    "desc_vi": "Consumes 3 Levels to cast",
+    "desc_vi": "Tiêu tốn 3 Cấp độ để thi triển",
     "obtain_en": "Drops from Rusta Boss (Katters Structures)",
     "obtain_vi": "Rơi từ boss Rusta (Katters Structures)",
     "base_item": "blaze_rod"
@@ -214,7 +214,7 @@ const CUSTOM_ITEMS_DATA = [
     "stats_en": [],
     "stats_vi": [],
     "desc_en": "Consumes 3 Levels to cast",
-    "desc_vi": "Consumes 3 Levels to cast",
+    "desc_vi": "Tiêu tốn 3 Cấp độ để thi triển",
     "obtain_en": "Drops from Raj Boss (Katters Structures)",
     "obtain_vi": "Rơi từ boss Raj (Katters Structures)",
     "base_item": "blaze_rod"
@@ -254,7 +254,7 @@ const CUSTOM_ITEMS_DATA = [
     "stats_en": [],
     "stats_vi": [],
     "desc_en": "Custom Stellarity item (cooked_cod).",
-    "desc_vi": "Custom Stellarity item (cooked_cod).",
+    "desc_vi": "Vật phẩm Stellarity tùy chỉnh (cooked_cod).",
     "obtain_en": "End Fishing (Fisher of Voids / End Void Pools)",
     "obtain_vi": "Câu cá tại The End (Cần Fisher of Voids / Hồ hư không)",
     "base_item": "cooked_cod"
@@ -407,7 +407,7 @@ const CUSTOM_ITEMS_DATA = [
     "stats_en": [],
     "stats_vi": [],
     "desc_en": "Custom Stellarity item (pufferfish).",
-    "desc_vi": "Custom Stellarity item (pufferfish).",
+    "desc_vi": "Vật phẩm Stellarity tùy chỉnh (pufferfish).",
     "obtain_en": "End Fishing (Fisher of Voids / End Void Pools)",
     "obtain_vi": "Câu cá tại The End (Cần Fisher of Voids / Hồ hư không)",
     "base_item": "pufferfish"
@@ -687,8 +687,8 @@ const CUSTOM_ITEMS_DATA = [
       "+10.0% Sát thương",
       "+10.0% Tốc độ",
       "+12.0% Tốc độ đánh",
-      "+0.2 Sweeping Damage Ratio",
-      "+25.0% Movement Efficiency"
+      "+0.2 Tỉ lệ sát thương quét",
+      "+25.0% Hiệu quả di chuyển"
     ],
     "desc_en": "Empowers your speed, sight • and strength while in your inventory • Consuming or planting might • have dire consequences",
     "desc_vi": "Tăng cường tốc độ, tầm nhìn • và sức mạnh khi nằm trong kho đồ của bạn • Việc ăn hoặc trồng loại quả này • có thể gây ra hậu quả thảm khốc",
@@ -748,7 +748,7 @@ const CUSTOM_ITEMS_DATA = [
     "stats_en": [],
     "stats_vi": [],
     "desc_en": "Custom Stellarity item (egg).",
-    "desc_vi": "Custom Stellarity item (egg).",
+    "desc_vi": "Vật phẩm Stellarity tùy chỉnh (egg).",
     "obtain_en": "Ender Dragon Boss Drop / Dragon Altar Crafting (The End)",
     "obtain_vi": "Rơi từ Ender Dragon / Chế tạo tại Dragon Altar (The End)",
     "base_item": "egg"
@@ -926,7 +926,7 @@ const CUSTOM_ITEMS_DATA = [
     "stats_en": [],
     "stats_vi": [],
     "desc_en": "Cookbook full of flavor • lost in The Void • vol 6.0.1",
-    "desc_vi": "Cookbook full of flavor • lost in The Void • vol 6.0.1",
+    "desc_vi": "Sách công thức đầy hương vị • lạc trôi trong The Void • tập 6.0.1",
     "obtain_en": "Stellarity Structures, End Altar Crafting & End Chests",
     "obtain_vi": "Công trình Stellarity, Chế tạo End Altar & Rương The End",
     "base_item": "written_book"
@@ -1113,7 +1113,7 @@ const CUSTOM_ITEMS_DATA = [
     "stats_en": [],
     "stats_vi": [],
     "desc_en": "Custom Stellarity item (endermite_spawn_egg).",
-    "desc_vi": "Custom Stellarity item (endermite_spawn_egg).",
+    "desc_vi": "Vật phẩm Stellarity tùy chỉnh (endermite_spawn_egg).",
     "obtain_en": "Stellarity Structures, End Altar Crafting & End Chests",
     "obtain_vi": "Công trình Stellarity, Chế tạo End Altar & Rương The End",
     "base_item": "endermite_spawn_egg"
@@ -1331,7 +1331,7 @@ const CUSTOM_ITEMS_DATA = [
     "stats_en": [],
     "stats_vi": [],
     "desc_en": "1 🍖 0.6 🍖 • - Developer Item -",
-    "desc_vi": "1 🍖 0.6 🍖 • - Developer Item -",
+    "desc_vi": "1 🍖 0.6 🍖 • - Vật phẩm Nhà phát triển -",
     "obtain_en": "End Fishing (Fisher of Voids / End Void Pools)",
     "obtain_vi": "Câu cá tại The End (Cần Fisher of Voids / Hồ hư không)",
     "base_item": "tropical_fish"
@@ -1369,7 +1369,7 @@ const CUSTOM_ITEMS_DATA = [
       "Stellarity: Technical/Prismatic Pearl Return 1"
     ],
     "desc_en": "Custom Stellarity item (ender_pearl).",
-    "desc_vi": "Custom Stellarity item (ender_pearl).",
+    "desc_vi": "Vật phẩm Stellarity tùy chỉnh (ender_pearl).",
     "obtain_en": "Stellarity Structures, End Altar Crafting & End Chests",
     "obtain_vi": "Công trình Stellarity, Chế tạo End Altar & Rương The End",
     "base_item": "ender_pearl"
@@ -1445,7 +1445,7 @@ const CUSTOM_ITEMS_DATA = [
     "stats_en": [],
     "stats_vi": [],
     "desc_en": "Enhances all Empress of Light items • while in any inventory slot",
-    "desc_vi": "Enhances all Empress of Light items • while in any inventory slot",
+    "desc_vi": "Cường hóa mọi vật phẩm của Empress of Light • khi nằm trong bất kỳ ô túi đồ nào",
     "obtain_en": "Drops from Empress of Light (The End / Chapel of Light)",
     "obtain_vi": "Rơi từ boss Empress of Light (The End / Chapel of Light)",
     "base_item": "endermite_spawn_egg"
@@ -1479,7 +1479,7 @@ const CUSTOM_ITEMS_DATA = [
     "stats_en": [],
     "stats_vi": [],
     "desc_en": "Custom Stellarity item (leather_horse_armor).",
-    "desc_vi": "Custom Stellarity item (leather_horse_armor).",
+    "desc_vi": "Vật phẩm Stellarity tùy chỉnh (leather_horse_armor).",
     "obtain_en": "Stellarity Structures, End Altar Crafting & End Chests",
     "obtain_vi": "Công trình Stellarity, Chế tạo End Altar & Rương The End",
     "base_item": "leather_horse_armor"
@@ -1517,7 +1517,7 @@ const CUSTOM_ITEMS_DATA = [
     "stats_en": [],
     "stats_vi": [],
     "desc_en": "Custom Stellarity item (endermite_spawn_egg).",
-    "desc_vi": "Custom Stellarity item (endermite_spawn_egg).",
+    "desc_vi": "Vật phẩm Stellarity tùy chỉnh (endermite_spawn_egg).",
     "obtain_en": "Stellarity Structures, End Altar Crafting & End Chests",
     "obtain_vi": "Công trình Stellarity, Chế tạo End Altar & Rương The End",
     "base_item": "endermite_spawn_egg"
@@ -1935,7 +1935,7 @@ const CUSTOM_ITEMS_DATA = [
     "stats_en": [],
     "stats_vi": [],
     "desc_en": "Consumes 3 Levels to cast",
-    "desc_vi": "Consumes 3 Levels to cast",
+    "desc_vi": "Tiêu tốn 3 Cấp độ để thi triển",
     "obtain_en": "Drops from Tenku Boss (Katters Structures)",
     "obtain_vi": "Rơi từ boss Tenku (Katters Structures)",
     "base_item": "blaze_rod"
@@ -2145,7 +2145,7 @@ const CUSTOM_ITEMS_DATA = [
       "+65.0% Gravity"
     ],
     "stats_vi": [
-      "+65.0% Gravity"
+      "+65.0% Trọng lực"
     ],
     "desc_en": "They leave a lot to wish for...",
     "desc_vi": "Họ để lại nhiều điều đáng mong ước...",
@@ -2239,7 +2239,7 @@ const CUSTOM_ITEMS_DATA = [
     "stats_en": [],
     "stats_vi": [],
     "desc_en": "Custom Kattersstructures item (trial_key).",
-    "desc_vi": "Custom Kattersstructures item (trial_key).",
+    "desc_vi": "Vật phẩm Kattersstructures tùy chỉnh (trial_key).",
     "obtain_en": "Katters Structures Dungeon Chests (Unlocks Boss Chambers)",
     "obtain_vi": "Rương Dungeon Katters Structures (Mở phòng Boss)",
     "base_item": "trial_key"
@@ -2341,7 +2341,7 @@ const CUSTOM_ITEMS_DATA = [
     "stats_en": [],
     "stats_vi": [],
     "desc_en": "Custom Incendium item (potion).",
-    "desc_vi": "Custom Incendium item (potion).",
+    "desc_vi": "Vật phẩm Incendium tùy chỉnh (potion).",
     "obtain_en": "Incendium Structures: Forbidden Castle, Sanctum, Pipeline, Quartz Flats & Reactor",
     "obtain_vi": "Rương công trình Incendium: Forbidden Castle, Sanctum, Pipeline, Quartz Flats & Reactor",
     "base_item": "potion"
@@ -2442,7 +2442,7 @@ const CUSTOM_ITEMS_DATA = [
     "stats_en": [],
     "stats_vi": [],
     "desc_en": "Custom Incendium item (potion).",
-    "desc_vi": "Custom Incendium item (potion).",
+    "desc_vi": "Vật phẩm Incendium tùy chỉnh (potion).",
     "obtain_en": "Incendium Structures: Forbidden Castle, Sanctum, Pipeline, Quartz Flats & Reactor",
     "obtain_vi": "Rương công trình Incendium: Forbidden Castle, Sanctum, Pipeline, Quartz Flats & Reactor",
     "base_item": "potion"
@@ -2476,7 +2476,7 @@ const CUSTOM_ITEMS_DATA = [
     "stats_en": [],
     "stats_vi": [],
     "desc_en": "Custom Incendium item (potion).",
-    "desc_vi": "Custom Incendium item (potion).",
+    "desc_vi": "Vật phẩm Incendium tùy chỉnh (potion).",
     "obtain_en": "Incendium Structures: Forbidden Castle, Sanctum, Pipeline, Quartz Flats & Reactor",
     "obtain_vi": "Rương công trình Incendium: Forbidden Castle, Sanctum, Pipeline, Quartz Flats & Reactor",
     "base_item": "potion"
@@ -2493,7 +2493,7 @@ const CUSTOM_ITEMS_DATA = [
     "stats_en": [],
     "stats_vi": [],
     "desc_en": "Custom Stellarity item (shield).",
-    "desc_vi": "Custom Stellarity item (shield).",
+    "desc_vi": "Vật phẩm Stellarity tùy chỉnh (shield).",
     "obtain_en": "Stellarity Structures, End Altar Crafting & End Chests",
     "obtain_vi": "Công trình Stellarity, Chế tạo End Altar & Rương The End",
     "base_item": "shield"
@@ -2544,7 +2544,7 @@ const CUSTOM_ITEMS_DATA = [
     "stats_en": [],
     "stats_vi": [],
     "desc_en": "• Summons lightning in a 12 block radius • • Cooldown: 2 seconds",
-    "desc_vi": "• Summons lightning in a 12 block radius • • Cooldown: 2 seconds",
+    "desc_vi": "• Gọi sét trong bán kính 12 block • • Hồi chiêu: 2 giây",
     "obtain_en": "Drops from Raj Boss / Crafted with Raj Rod Block",
     "obtain_vi": "Rơi từ boss Raj / Chế tạo từ Raj Rod Block",
     "base_item": "blaze_rod"
@@ -2561,7 +2561,7 @@ const CUSTOM_ITEMS_DATA = [
     "stats_en": [],
     "stats_vi": [],
     "desc_en": "Revives the player with an • additional random effect.",
-    "desc_vi": "Revives the player with an • additional random effect.",
+    "desc_vi": "Hồi sinh người chơi kèm • một hiệu ứng ngẫu nhiên bổ sung.",
     "obtain_en": "Katters Structures Bosses & Dungeon Vaults",
     "obtain_vi": "Boss & Rương hầm ngục Katters Structures",
     "base_item": "totem_of_undying"
@@ -2612,7 +2612,7 @@ const CUSTOM_ITEMS_DATA = [
     "stats_en": [],
     "stats_vi": [],
     "desc_en": "Custom Incendium item (potion).",
-    "desc_vi": "Custom Incendium item (potion).",
+    "desc_vi": "Vật phẩm Incendium tùy chỉnh (potion).",
     "obtain_en": "Incendium Structures: Forbidden Castle, Sanctum, Pipeline, Quartz Flats & Reactor",
     "obtain_vi": "Rương công trình Incendium: Forbidden Castle, Sanctum, Pipeline, Quartz Flats & Reactor",
     "base_item": "potion"
