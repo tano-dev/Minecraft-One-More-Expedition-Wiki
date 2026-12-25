@@ -219,6 +219,93 @@
       border-radius: 5px;
     }
     strong { color: #fff; }
+
+    /* ===== V1.10 Crafting Guide ===== */
+    .craft-guide { margin-top: 18px; }
+    .craft-guide[hidden] { display: none; }
+    .craft-head { display: flex; align-items: center; gap: 12px; margin-bottom: 14px; flex-wrap: wrap; }
+    .craft-head-icon {
+      width: 44px; height: 44px; border-radius: 12px; flex-shrink: 0;
+      background: rgba(245, 196, 81, 0.12); border: 1px solid rgba(245, 196, 81, 0.35);
+      display: flex; align-items: center; justify-content: center;
+    }
+    .craft-head-icon img { width: 26px; height: 26px; image-rendering: pixelated; }
+    .craft-title { font-size: 1.08rem; font-weight: 800; color: var(--gold-primary); }
+    .craft-sub { font-size: 0.82rem; color: var(--text-muted); margin-top: 2px; }
+    .craft-paths { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 14px; }
+    .craft-path {
+      display: inline-flex; align-items: center; gap: 6px; padding: 6px 10px; border-radius: 999px;
+      background: rgba(10, 14, 23, 0.7); border: 1px solid rgba(255, 255, 255, 0.08);
+      font-size: 0.78rem; font-weight: 700; color: #cbd5e1;
+    }
+    .craft-path img { width: 20px; height: 20px; image-rendering: pixelated; }
+    .craft-path .cp-arrow { color: var(--gold-primary); font-weight: 800; }
+    .craft-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 14px; }
+    .craft-card {
+      background: var(--card-inner); border: 1px solid rgba(255, 255, 255, 0.07);
+      border-radius: 12px; padding: 14px; display: flex; flex-direction: column; gap: 12px;
+    }
+    .craft-card-top { display: flex; align-items: center; gap: 10px; }
+    .craft-result-icon {
+      position: relative; width: 42px; height: 42px; border-radius: 9px; flex-shrink: 0;
+      background: rgba(10, 14, 23, 0.75); border: 1px solid rgba(245, 196, 81, 0.3);
+      display: flex; align-items: center; justify-content: center;
+    }
+    .craft-result-icon img { width: 28px; height: 28px; image-rendering: pixelated; }
+    .craft-name { font-size: 0.92rem; font-weight: 800; color: #fff; line-height: 1.2; }
+    .craft-station { font-size: 0.72rem; color: var(--text-muted); margin-top: 2px; display: inline-flex; align-items: center; gap: 4px; }
+    .craft-station img { width: 14px; height: 14px; image-rendering: pixelated; }
+    .craft-badge {
+      margin-left: auto; font-size: 0.62rem; font-weight: 800; letter-spacing: 0.04em; text-transform: uppercase;
+      padding: 3px 7px; border-radius: 999px; white-space: nowrap;
+      background: rgba(56, 189, 248, 0.12); border: 1px solid rgba(56, 189, 248, 0.35); color: var(--aqua);
+    }
+    .craft-badge.anvil { background: rgba(245, 196, 81, 0.12); border-color: rgba(245, 196, 81, 0.35); color: var(--gold-primary); }
+    .craft-badge.smith { background: rgba(232, 121, 249, 0.12); border-color: rgba(232, 121, 249, 0.35); color: var(--epic); }
+    .craft-visual {
+      display: flex; align-items: center; justify-content: center; gap: 12px; flex-wrap: wrap;
+      padding: 10px; border-radius: 10px;
+      background: rgba(10, 14, 23, 0.55); border: 1px solid rgba(255, 255, 255, 0.06);
+    }
+    .craft-grid-3x3 {
+      display: grid; grid-template-columns: repeat(3, 40px); grid-template-rows: repeat(3, 40px); gap: 3px;
+      padding: 5px; border-radius: 8px; background: rgba(30, 41, 59, 0.75); border: 1px solid rgba(255, 255, 255, 0.12);
+    }
+    .craft-slot {
+      position: relative; width: 40px; height: 40px; border-radius: 5px;
+      background: rgba(15, 23, 42, 0.95); border: 1px solid rgba(148, 163, 184, 0.25);
+      box-shadow: inset 0 2px 4px rgba(0, 0, 0, 0.55);
+      display: flex; align-items: center; justify-content: center;
+    }
+    .craft-slot img { width: 26px; height: 26px; object-fit: contain; image-rendering: pixelated; image-rendering: crisp-edges; }
+    .craft-slot.empty { background: rgba(15, 23, 42, 0.45); border-color: rgba(148, 163, 184, 0.12); }
+    .craft-slot.glint::after {
+      content: ""; position: absolute; inset: 2px; border-radius: 4px; pointer-events: none;
+      background: linear-gradient(125deg, rgba(232, 121, 249, 0) 20%, rgba(232, 121, 249, 0.32) 50%, rgba(168, 85, 247, 0) 80%);
+    }
+    .craft-count {
+      position: absolute; right: 3px; bottom: 1px; font-family: 'JetBrains Mono', monospace;
+      font-size: 0.66rem; font-weight: 800; color: #fff; text-shadow: 1px 1px 0 #000; line-height: 1;
+    }
+    .craft-plus { font-size: 0.95rem; font-weight: 800; color: var(--text-muted); }
+    .craft-arrow { font-size: 1.1rem; font-weight: 800; color: var(--gold-primary); }
+    .craft-slot-group { display: flex; align-items: center; gap: 6px; }
+    .craft-slot.out { width: 48px; height: 48px; border-color: rgba(245, 196, 81, 0.55); background: rgba(245, 196, 81, 0.08); }
+    .craft-slot.out img { width: 30px; height: 30px; }
+    .craft-note { font-size: 0.78rem; color: #cbd5e1; line-height: 1.45; }
+    .craft-note strong { color: #fff; }
+    .craft-note .ing { color: var(--gold-primary); font-weight: 700; }
+    .craft-note .subnote { display: block; margin-top: 3px; font-size: 0.72rem; color: var(--text-muted); }
+    .craft-tip { margin-top: 12px; font-size: 0.76rem; color: var(--text-muted); line-height: 1.45; }
+    body.lang-en .lang-vi, body:not(.lang-en) .lang-en { display: none !important; }
+    @media (max-width: 520px) {
+      .craft-grid-3x3 { grid-template-columns: repeat(3, 34px); grid-template-rows: repeat(3, 34px); }
+      .craft-slot { width: 34px; height: 34px; }
+      .craft-slot img { width: 22px; height: 22px; }
+      .craft-slot.out { width: 42px; height: 42px; }
+      .craft-slot.out img { width: 26px; height: 26px; }
+      .craft-card { padding: 12px; }
+    }
   </style>
   <meta name="robots" content="noai, noimageai" />
   <meta name="copyright" content="One More Expedition — All Rights Reserved" />
@@ -299,10 +386,293 @@
     <article class="md-card" id="changelogContent">
       <p style="color:var(--text-muted);">Loading changelog...</p>
     </article>
+
+    <section class="md-card craft-guide" id="v110CraftGuide" hidden>
+      <div class="craft-head">
+        <div class="craft-head-icon"><img src="assets/icons/mc/smithing_table.png" alt="" /></div>
+        <div>
+          <div class="craft-title">
+            <span class="lang-vi">🛠️ Hướng Dẫn Chế Tạo — V1.10</span>
+            <span class="lang-en">🛠️ Crafting Guide — V1.10</span>
+          </div>
+          <div class="craft-sub">
+            <span class="lang-vi">Sơ đồ trực quan cho các công thức mới trong bản 1.10 (dùng đúng vật phẩm gốc trong game).</span>
+            <span class="lang-en">Visual recipes for the new 1.10 crafts (using the exact base items in game).</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="craft-paths">
+        <span class="craft-path" title="Fire Sword line">
+          <img src="assets/icons/mc/netherite_sword.png" alt="" /> Grudge
+          <span class="cp-arrow">→</span>
+          <img src="assets/icons/mc/netherite_sword.png" alt="" /> Spite
+          <span class="cp-arrow">→</span>
+          <img src="assets/icons/mc/netherite_sword.png" alt="" /> Wrath
+        </span>
+        <span class="craft-path" title="Soul Sword line">
+          <img src="assets/icons/mc/netherite_sword.png" alt="" /> Regret
+          <span class="cp-arrow">→</span>
+          <img src="assets/icons/mc/netherite_sword.png" alt="" /> Sorrow
+          <span class="cp-arrow">→</span>
+          <img src="assets/icons/mc/netherite_sword.png" alt="" /> Despair
+        </span>
+        <span class="craft-path" title="Wings line">
+          <img src="assets/icons/mc/elytra.png" alt="" /> Elytra
+          <span class="cp-arrow">→</span>
+          <img src="assets/icons/items/incendium/infernal_elytra.png" alt="" /> Infernal Wings
+          <span class="cp-arrow">→</span>
+          <img src="assets/icons/mc/elytra.png" alt="" /> Spectral Wings
+        </span>
+      </div>
+
+      <div class="craft-grid">
+        <!-- Mining Sacks -->
+        <article class="craft-card">
+          <div class="craft-card-top">
+            <div class="craft-result-icon"><img src="assets/icons/mc/chest.png?v=20261225c" alt="Mining Sacks" /></div>
+            <div>
+              <div class="craft-name">Mining Sacks</div>
+              <div class="craft-station">
+                <img src="assets/icons/mc/chest.png?v=20261225c" alt="" />
+                <span class="lang-vi">Bàn chế tạo 3×3</span><span class="lang-en">3×3 Crafting Table</span>
+              </div>
+            </div>
+            <span class="craft-badge">3×3</span>
+          </div>
+          <div class="craft-visual">
+            <div class="craft-grid-3x3">
+              <div class="craft-slot glint" title="Enchanted Netherite Scrap"><img src="assets/icons/mc/netherite_scrap.png" alt="" /></div>
+              <div class="craft-slot glint" title="Enchanted Netherite Scrap"><img src="assets/icons/mc/netherite_scrap.png" alt="" /></div>
+              <div class="craft-slot glint" title="Enchanted Netherite Scrap"><img src="assets/icons/mc/netherite_scrap.png" alt="" /></div>
+              <div class="craft-slot glint" title="Enchanted Netherite Scrap"><img src="assets/icons/mc/netherite_scrap.png" alt="" /></div>
+              <div class="craft-slot" title="Chest"><img src="assets/icons/mc/chest.png?v=20261225c" alt="" /></div>
+              <div class="craft-slot glint" title="Enchanted Netherite Scrap"><img src="assets/icons/mc/netherite_scrap.png" alt="" /></div>
+              <div class="craft-slot glint" title="Enchanted Netherite Scrap"><img src="assets/icons/mc/netherite_scrap.png" alt="" /></div>
+              <div class="craft-slot glint" title="Enchanted Netherite Scrap"><img src="assets/icons/mc/netherite_scrap.png" alt="" /></div>
+              <div class="craft-slot glint" title="Enchanted Netherite Scrap"><img src="assets/icons/mc/netherite_scrap.png" alt="" /></div>
+            </div>
+            <span class="craft-arrow">→</span>
+            <div class="craft-slot out" title="Mining Sacks"><img src="assets/icons/mc/chest.png?v=20261225c" alt="Mining Sacks" /></div>
+          </div>
+          <div class="craft-note">
+            <span class="lang-vi"><span class="ing">8× Enchanted Netherite Scrap</span> (từ Enchanted Ancient Debris) bao quanh <span class="ing">1× Chest</span> ở giữa.</span>
+            <span class="lang-en"><span class="ing">8× Enchanted Netherite Scrap</span> (from Enchanted Ancient Debris) surrounding <span class="ing">1× Chest</span> in the center.</span>
+          </div>
+        </article>
+
+        <!-- Enchanted Mining Sacks -->
+        <article class="craft-card">
+          <div class="craft-card-top">
+            <div class="craft-result-icon"><img src="assets/icons/mc/chest.png?v=20261225c" alt="Enchanted Mining Sacks" /></div>
+            <div>
+              <div class="craft-name">Enchanted Mining Sacks</div>
+              <div class="craft-station">
+                <img src="assets/icons/mc/anvil.png" alt="" />
+                <span class="lang-vi">Đe (Anvil)</span><span class="lang-en">Anvil</span>
+              </div>
+            </div>
+            <span class="craft-badge anvil">Anvil</span>
+          </div>
+          <div class="craft-visual">
+            <div class="craft-slot-group">
+              <div class="craft-slot glint" title="Mining Sacks"><img src="assets/icons/mc/chest.png?v=20261225c" alt="" /></div>
+              <span class="craft-plus">+</span>
+              <div class="craft-slot glint" title="Nightmare's Fragment (Disc Fragment 5) — Enchanted Item"><img src="assets/icons/mc/disc_fragment_5.png?v=20261225a" alt="Nightmare's Fragment" /></div>
+            </div>
+            <span class="craft-arrow">→</span>
+            <div class="craft-slot out" title="Enchanted Mining Sacks"><img src="assets/icons/mc/chest.png?v=20261225c" alt="Enchanted Mining Sacks" /></div>
+          </div>
+          <div class="craft-note">
+            <span class="lang-vi"><span class="ing">Mining Sacks</span> + <span class="ing">Nightmare's Fragment</span> (Disc Fragment 5, <span class="ing">vật phẩm phù phép</span>).</span>
+            <span class="lang-en"><span class="ing">Mining Sacks</span> + <span class="ing">Nightmare's Fragment</span> (Disc Fragment 5, <span class="ing">enchanted item</span>).</span>
+          </div>
+        </article>
+
+        <!-- Spite -->
+        <article class="craft-card">
+          <div class="craft-card-top">
+            <div class="craft-result-icon"><img src="assets/icons/mc/netherite_sword.png" alt="Spite" /></div>
+            <div>
+              <div class="craft-name">Spite</div>
+              <div class="craft-station">
+                <img src="assets/icons/mc/smithing_table.png" alt="" />
+                <span class="lang-vi">Bàn rèn (Smithing Table)</span><span class="lang-en">Smithing Table</span>
+              </div>
+            </div>
+            <span class="craft-badge smith">Smithing</span>
+          </div>
+          <div class="craft-visual">
+            <div class="craft-slot-group">
+              <div class="craft-slot" title="Grudge"><img src="assets/icons/mc/netherite_sword.png" alt="" /></div>
+              <span class="craft-plus">+</span>
+              <div class="craft-slot glint" title="Infernal Feather"><img src="assets/icons/items/incendium/infernal_feather.png" alt="" /></div>
+            </div>
+            <span class="craft-arrow">→</span>
+            <div class="craft-slot out" title="Spite"><img src="assets/icons/mc/netherite_sword.png" alt="Spite" /></div>
+          </div>
+          <div class="craft-note">
+            <span class="lang-vi"><span class="ing">Grudge</span> + <span class="ing">Infernal Feather</span>.</span>
+            <span class="lang-en"><span class="ing">Grudge</span> + <span class="ing">Infernal Feather</span>.</span>
+            <span class="subnote"><span class="lang-vi">Không cần Smithing Template — chỉ đặt 2 vật phẩm vào bàn rèn.</span><span class="lang-en">No Smithing Template needed — just place the 2 items in the Smithing Table.</span></span>
+          </div>
+        </article>
+
+        <!-- Sorrow -->
+        <article class="craft-card">
+          <div class="craft-card-top">
+            <div class="craft-result-icon"><img src="assets/icons/mc/netherite_sword.png" alt="Sorrow" /></div>
+            <div>
+              <div class="craft-name">Sorrow</div>
+              <div class="craft-station">
+                <img src="assets/icons/mc/smithing_table.png" alt="" />
+                <span class="lang-vi">Bàn rèn (Smithing Table)</span><span class="lang-en">Smithing Table</span>
+              </div>
+            </div>
+            <span class="craft-badge smith">Smithing</span>
+          </div>
+          <div class="craft-visual">
+            <div class="craft-slot-group">
+              <div class="craft-slot" title="Regret"><img src="assets/icons/mc/netherite_sword.png" alt="" /></div>
+              <span class="craft-plus">+</span>
+              <div class="craft-slot glint" title="Soulfire Inverted Scale"><img src="assets/icons/mc/echo_shard.png" alt="" /></div>
+            </div>
+            <span class="craft-arrow">→</span>
+            <div class="craft-slot out" title="Sorrow"><img src="assets/icons/mc/netherite_sword.png" alt="Sorrow" /></div>
+          </div>
+          <div class="craft-note">
+            <span class="lang-vi"><span class="ing">Regret</span> + <span class="ing">Soulfire Inverted Scale</span>.</span>
+            <span class="lang-en"><span class="ing">Regret</span> + <span class="ing">Soulfire Inverted Scale</span>.</span>
+            <span class="subnote"><span class="lang-vi">Không cần Smithing Template — chỉ đặt 2 vật phẩm vào bàn rèn.</span><span class="lang-en">No Smithing Template needed — just place the 2 items in the Smithing Table.</span></span>
+          </div>
+        </article>
+
+        <!-- Wrath -->
+        <article class="craft-card">
+          <div class="craft-card-top">
+            <div class="craft-result-icon"><img src="assets/icons/mc/netherite_sword.png" alt="Wrath" /></div>
+            <div>
+              <div class="craft-name">Wrath</div>
+              <div class="craft-station">
+                <img src="assets/icons/mc/smithing_table.png" alt="" />
+                <span class="lang-vi">Bàn rèn (Smithing Table)</span><span class="lang-en">Smithing Table</span>
+              </div>
+            </div>
+            <span class="craft-badge smith">Smithing</span>
+          </div>
+          <div class="craft-visual">
+            <div class="craft-slot-group">
+              <div class="craft-slot" title="Spite"><img src="assets/icons/mc/netherite_sword.png" alt="" /></div>
+              <span class="craft-plus">+</span>
+              <div class="craft-slot glint" title="Infernal Flame"><img src="assets/icons/mc/blaze_powder.png" alt="" /></div>
+            </div>
+            <span class="craft-arrow">→</span>
+            <div class="craft-slot out" title="Wrath"><img src="assets/icons/mc/netherite_sword.png" alt="Wrath" /></div>
+          </div>
+          <div class="craft-note">
+            <span class="lang-vi"><span class="ing">Spite</span> + <span class="ing">Infernal Flame</span>.</span>
+            <span class="lang-en"><span class="ing">Spite</span> + <span class="ing">Infernal Flame</span>.</span>
+            <span class="subnote"><span class="lang-vi">Không cần Smithing Template — chỉ đặt 2 vật phẩm vào bàn rèn.</span><span class="lang-en">No Smithing Template needed — just place the 2 items in the Smithing Table.</span></span>
+          </div>
+        </article>
+
+        <!-- Despair -->
+        <article class="craft-card">
+          <div class="craft-card-top">
+            <div class="craft-result-icon"><img src="assets/icons/mc/netherite_sword.png" alt="Despair" /></div>
+            <div>
+              <div class="craft-name">Despair</div>
+              <div class="craft-station">
+                <img src="assets/icons/mc/smithing_table.png" alt="" />
+                <span class="lang-vi">Bàn rèn (Smithing Table)</span><span class="lang-en">Smithing Table</span>
+              </div>
+            </div>
+            <span class="craft-badge smith">Smithing</span>
+          </div>
+          <div class="craft-visual">
+            <div class="craft-slot-group">
+              <div class="craft-slot" title="Sorrow"><img src="assets/icons/mc/netherite_sword.png" alt="" /></div>
+              <span class="craft-plus">+</span>
+              <div class="craft-slot glint" title="Soulfire Wisp"><img src="assets/icons/mc/soul_lantern.png" alt="" /></div>
+            </div>
+            <span class="craft-arrow">→</span>
+            <div class="craft-slot out" title="Despair"><img src="assets/icons/mc/netherite_sword.png" alt="Despair" /></div>
+          </div>
+          <div class="craft-note">
+            <span class="lang-vi"><span class="ing">Sorrow</span> + <span class="ing">Soulfire Wisp</span>.</span>
+            <span class="lang-en"><span class="ing">Sorrow</span> + <span class="ing">Soulfire Wisp</span>.</span>
+            <span class="subnote"><span class="lang-vi">Không cần Smithing Template — chỉ đặt 2 vật phẩm vào bàn rèn.</span><span class="lang-en">No Smithing Template needed — just place the 2 items in the Smithing Table.</span></span>
+          </div>
+        </article>
+
+        <!-- Spectral Wings -->
+        <article class="craft-card">
+          <div class="craft-card-top">
+            <div class="craft-result-icon"><img src="assets/icons/mc/elytra.png" alt="Spectral Wings" /></div>
+            <div>
+              <div class="craft-name">Spectral Wings</div>
+              <div class="craft-station">
+                <img src="assets/icons/mc/smithing_table.png" alt="" />
+                <span class="lang-vi">Bàn rèn (Smithing Table)</span><span class="lang-en">Smithing Table</span>
+              </div>
+            </div>
+            <span class="craft-badge smith">Smithing</span>
+          </div>
+          <div class="craft-visual">
+            <div class="craft-slot-group">
+              <div class="craft-slot glint" title="Infernal Wings"><img src="assets/icons/items/incendium/infernal_elytra.png" alt="" /></div>
+              <span class="craft-plus">+</span>
+              <div class="craft-slot glint" title="Soulfire Inverted Scale"><img src="assets/icons/mc/echo_shard.png" alt="" /></div>
+            </div>
+            <span class="craft-arrow">→</span>
+            <div class="craft-slot out glint" title="Spectral Wings"><img src="assets/icons/mc/elytra.png" alt="Spectral Wings" /></div>
+          </div>
+          <div class="craft-note">
+            <span class="lang-vi"><span class="ing">Infernal Wings</span> + <span class="ing">Soulfire Inverted Scale</span>.</span>
+            <span class="lang-en"><span class="ing">Infernal Wings</span> + <span class="ing">Soulfire Inverted Scale</span>.</span>
+            <span class="subnote"><span class="lang-vi">Không cần Smithing Template — chỉ đặt 2 vật phẩm vào bàn rèn.</span><span class="lang-en">No Smithing Template needed — just place the 2 items in the Smithing Table.</span></span>
+          </div>
+        </article>
+      </div>
+
+      <div class="craft-tip">
+        <span class="lang-vi">💡 Mẹo: các vật phẩm mới như Grudge / Spite / Wrath / Regret / Sorrow / Despair dùng hình ảnh kiếm Netherite và Spectral Wings dùng hình ảnh Elytra — đây là vật phẩm gốc tương ứng trong game khi chưa có texture riêng. Di chuột lên từng ô để xem tên vật phẩm.</span>
+        <span class="lang-en">💡 Tip: new items like Grudge / Spite / Wrath / Regret / Sorrow / Despair use the Netherite Sword icon and Spectral Wings uses the Elytra icon — these are their base items in game. Hover any slot to see the item name.</span>
+      </div>
+    </section>
   </main>
 
+  <script>
+    (function () {
+      var guide = document.getElementById('v110CraftGuide');
+      if (!guide) return;
+      function syncVersion() {
+        var active = document.querySelector('.version-pills .ver-pill.active');
+        var is110 = !!(active && (active.getAttribute('onclick') || '').indexOf('v1.10') !== -1);
+        guide.hidden = !is110;
+      }
+      function syncLang() {
+        var enBtn = document.getElementById('btnLangEn');
+        var isEn = !!(enBtn && enBtn.classList.contains('active')) ||
+          (document.documentElement.lang || '').toLowerCase().indexOf('en') === 0;
+        document.body.classList.toggle('lang-en', isEn);
+      }
+      var pills = document.querySelector('.version-pills');
+      if (pills) {
+        new MutationObserver(syncVersion).observe(pills, { subtree: true, attributes: true, attributeFilter: ['class'] });
+        pills.addEventListener('click', function () { setTimeout(syncVersion, 0); });
+      }
+      var langPill = document.querySelector('.ome-lang-pill');
+      if (langPill) {
+        new MutationObserver(syncLang).observe(langPill, { subtree: true, attributes: true, attributeFilter: ['class'] });
+        langPill.addEventListener('click', function () { setTimeout(syncLang, 0); });
+      }
+      new MutationObserver(syncLang).observe(document.documentElement, { attributes: true, attributeFilter: ['lang'] });
+      syncVersion();
+      syncLang();
+    })();
+  </script>
   <script src="assets/pages/changelog.js?v=20261212a"></script>
-  <script src="assets/pages/changelog_v19.js?v=20261221"></script>
   <script src="assets/wiki-sidemenu.js" defer></script>
 </body>
 </html>
