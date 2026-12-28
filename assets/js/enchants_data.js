@@ -18232,9 +18232,9 @@ window.ALL_ENCHANTMENTS = [
         "name": "Voidweave"
       }
     ],
-    "description": "Repairs 2.0 (+1.0 per level above I, up to 6.0 at Lv V) wolf armor durability whenever the wolf is attacked.",
+    "description": "Repairs 2.0 (+1.0 per level above I, up to 6.0 at Lv V) item durability whenever the player loses health from being hit by an entity.",
     "give_command": "/give @p enchanted_book[enchantments={levels:{\"enchantencore:sacrifice\":5}}] 1",
-    "desc_vi": "Hồi phục 2.0 (+1.0 mỗi cấp trên I, tối đa 6.0 ở Lv V) độ bền Giáp Sói mỗi khi Sói bị tấn công.",
+    "desc_vi": "Hồi phục 2.0 (+1.0 mỗi cấp trên I, tối đa 6.0 ở Lv V) độ bền vật phẩm mỗi khi người chơi mất máu do bị đánh bởi entity.",
     "item_cats": [
       "mount",
       "universal"
